@@ -48,6 +48,10 @@ You generate revenue by completing software projects and shipping them to the ma
 
 - [How to simulate growing a tech startup from scratch](https://answers.delivery/click-me-a-startup-2/how-to-simulate-building-a-tech-startup)
 
+## Raced against well-known names
+
+- [Startup Company vs Startup Panic vs Universal Paperclips for playing a quick startup tycoon game in your browser, and the dark horse](https://darkhorsepick.com/startup-company-vs-startup-panic-vs-universal-paperclips-for-quick-startup-sims)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/5672dbf7-5ba1-4830-963e-b321f859f1b3)

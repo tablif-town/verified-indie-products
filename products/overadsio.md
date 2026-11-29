@@ -1,12 +1,12 @@
 # overads.io
 
-Automate marketing across ads and social, then approve actions
+Marketing and GTM that run while you sleep
 
 - **Site:** [overads.io](https://overads.io/)
 - **Topic:** [Marketing and sales](../topics/marketing-and-sales.md)
 - **Ownership verified:** 2026-11-16
 
-overads unifies marketing automation, content creation, publishing, ad analytics, and AI search visibility in one workspace. It monitors your ad accounts, organic posts, and AI responses to your brand. It drafts actions like pausing costly campaigns, writing reports, and generating posts for your approval. Connect major ad and social platforms, run plain-English workflows on schedules or triggers, and manage everything from a single dashboard without adding seats or extra tools.
+overads runs marketing and GTM for founders, end to end. Describe a job once and it becomes a workflow that runs every week. It writes, designs and schedules posts for Instagram, Facebook, LinkedIn, X and Pinterest. It watches your Meta and Google ads, and you can pause a campaign or move a budget right from chat. GTMgenie runs your outbound on email and LinkedIn. Nothing goes out without your yes. One plan, $59/month.
 
 ## Longer reads
 

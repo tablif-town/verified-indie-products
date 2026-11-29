@@ -21,7 +21,7 @@
 - **[FixMyPDFs: Free Online PDF Editor](https://fixmypdfs.cc/)**: Edit, compress, merge, split, redact, convert.  
   [facts](../products/fixmypdfs-free-online-pdf-editor.md) · [answers](https://answers.delivery/fixmypdfs-free-online-pdf-editor) · [office](https://tablif.com/town/1e16c673-9d35-4b2f-a382-9cb2a549ac7a)
 - **[FlickDeck](https://play.google.com/store/apps/details?id=com.quazmoz.flickdeck)**: Trigger webhooks and Home Assistant with a wrist flick  
-  [facts](../products/flickdeck.md) · [answers](https://answers.delivery/flickdeck) · [office](https://tablif.com/town/48d709a7-1e8e-423c-84b1-0cfa5998ec93)
+  [facts](../products/flickdeck.md) · [answers](https://answers.delivery/flickdeck) · [race](https://darkhorsepick.com/home-assistant-vs-tasker-vs-http-shortcuts-for-wear-os-triggers) · [office](https://tablif.com/town/48d709a7-1e8e-423c-84b1-0cfa5998ec93)
 - **[HostMyImg](https://hostmyimg.com/)**: Free Image Hosting to Upload and Share Images Online  
   [facts](../products/hostmyimg.md) · [answers](https://answers.delivery/hostmyimg) · [office](https://tablif.com/town/9c47c466-54a6-4c52-9a0b-fe9f9bcc19b8)
 - **[Image Compressor Now](https://imagecompressornow.com/)**: Compress images free in your browser. Nothing is uploaded.  

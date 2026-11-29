@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-11-28",
-  "count": 205,
+  "updated": "2026-11-29",
+  "count": 206,
   "products": [
     {
       "id": "219875",
@@ -452,7 +452,12 @@
       "verifiedAt": "2026-11-10",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/click-me-a-startup-2.md",
       "answers": "https://answers.delivery/click-me-a-startup-2",
-      "races": [],
+      "races": [
+        {
+          "title": "Startup Company vs Startup Panic vs Universal Paperclips for playing a quick startup tycoon game in your browser, and the dark horse",
+          "url": "https://darkhorsepick.com/startup-company-vs-startup-panic-vs-universal-paperclips-for-quick-startup-sims"
+        }
+      ],
       "office": "https://tablif.com/town/5672dbf7-5ba1-4830-963e-b321f859f1b3"
     },
     {
@@ -909,7 +914,12 @@
       "verifiedAt": "2026-11-12",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/flickdeck.md",
       "answers": "https://answers.delivery/flickdeck",
-      "races": [],
+      "races": [
+        {
+          "title": "Home Assistant vs Tasker vs HTTP Shortcuts for triggering webhooks and scenes from your Wear OS watch, and the dark horse",
+          "url": "https://darkhorsepick.com/home-assistant-vs-tasker-vs-http-shortcuts-for-wear-os-triggers"
+        }
+      ],
       "office": "https://tablif.com/town/48d709a7-1e8e-423c-84b1-0cfa5998ec93"
     },
     {
@@ -1289,8 +1299,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-18",
       "verifiedAt": "2026-11-20",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/karadesk.md",
+      "answers": "https://answers.delivery/karadesk",
       "races": [],
       "office": "https://tablif.com/town/c0e86dc5-788b-48db-8653-d22d115be846"
     },
@@ -1669,7 +1679,7 @@
       "id": "255121",
       "name": "overads.io",
       "url": "https://overads.io/",
-      "tagline": "Automate marketing across ads and social, then approve actions",
+      "tagline": "Marketing and GTM that run while you sleep",
       "topic": "Marketing and sales",
       "firstSeen": "2026-10-24",
       "verifiedAt": "2026-11-16",
@@ -1738,8 +1748,8 @@
       "topic": "Developer",
       "firstSeen": "2026-11-24",
       "verifiedAt": "2026-11-25",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/perfos.md",
+      "answers": "https://answers.delivery/perfos",
       "races": [],
       "office": "https://tablif.com/town/8a79e875-c23c-445f-ab58-8bf6b168469f"
     },
@@ -2364,8 +2374,8 @@
       "topic": "Industry",
       "firstSeen": "2026-09-16",
       "verifiedAt": "2026-11-27",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/supagym.md",
+      "answers": "https://answers.delivery/supagym",
       "races": [],
       "office": "https://tablif.com/town/0356a2dc-0b9f-4b09-9164-49ff5f195d0e"
     },
@@ -2531,6 +2541,19 @@
       "answers": "https://answers.delivery/trackmedia",
       "races": [],
       "office": "https://tablif.com/town/84af99bc-d6ca-4c83-a610-26919e9b6415"
+    },
+    {
+      "id": "414394",
+      "name": "TRELLIS 2",
+      "url": "https://trellis2.com",
+      "tagline": null,
+      "topic": "Industry",
+      "firstSeen": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/e9fd2e48-d5d2-4f70-a34e-c78d69ead5d1"
     },
     {
       "id": "244651",

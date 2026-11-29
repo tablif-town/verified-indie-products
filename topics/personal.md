@@ -25,7 +25,7 @@
 - **[CineTrack](https://cinetrack.tv)**: Track movies and TV shows; describe a plot or a vibe to find it  
   [facts](../products/cinetrack.md) · [answers](https://answers.delivery/cinetrack) · [office](https://tablif.com/town/4f352f07-722c-4398-90dc-dcaa25fc377c)
 - **[Click me a Startup 2](https://praveenax.itch.io/click-me-a-startup-2)**: Can you build a Startup in 365 days one click at a time?  
-  [facts](../products/click-me-a-startup-2.md) · [answers](https://answers.delivery/click-me-a-startup-2) · [office](https://tablif.com/town/5672dbf7-5ba1-4830-963e-b321f859f1b3)
+  [facts](../products/click-me-a-startup-2.md) · [answers](https://answers.delivery/click-me-a-startup-2) · [race](https://darkhorsepick.com/startup-company-vs-startup-panic-vs-universal-paperclips-for-quick-startup-sims) · [office](https://tablif.com/town/5672dbf7-5ba1-4830-963e-b321f859f1b3)
 - **[Clinicone](https://clinicone.app)**  
   [facts](../products/clinicone.md) · [answers](https://answers.delivery/clinicone) · [office](https://tablif.com/town/cbfe7100-033a-4de7-892c-fc453ea9f3ad)
 - **[Confessit.lol](https://confessit.lol/)**: Anonymous college confessions, minus the sign-up  

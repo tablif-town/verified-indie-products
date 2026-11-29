@@ -17,7 +17,7 @@
 - **[Muchhad Quiz](https://muchhad-quiz.cc.cd/)**: Kahoot killer: Free, no-signup live quizzes for 150+ players  
   [office](https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b)
 - **[PerfOS](https://perfos.pl/)**: AI that creates, launches and optimizes your Meta Ads 24/7.  
-  [office](https://tablif.com/town/8a79e875-c23c-445f-ab58-8bf6b168469f)
+  [facts](../products/perfos.md) · [answers](https://answers.delivery/perfos) · [office](https://tablif.com/town/8a79e875-c23c-445f-ab58-8bf6b168469f)
 - **[Prodfix AI](https://prodfixai.com)**  
   [facts](../products/prodfix-ai.md) · [answers](https://answers.delivery/prodfix-ai) · [office](https://tablif.com/town/d00fce68-8211-4b1d-9e60-7ccc79e6afd2)
 - **[Pulsecima Pulse](https://pulse.pulsecima.com/)**: Uptime alerts only when it's real  

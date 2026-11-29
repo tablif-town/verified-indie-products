@@ -1,12 +1,12 @@
 # Verified indie products
 
-A list of **205** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
+A list of **206** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
 
 Each entry has the product, its one-line description, and where to read more about it:
 
-- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (184 products)
-- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (184 products)
-- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (27 products)
+- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (187 products)
+- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (187 products)
+- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (29 products)
 - **office**: its office in Tablif Town
 
 The whole list as data: [`products.json`](products.json).
@@ -21,7 +21,7 @@ The whole list as data: [`products.json`](products.json).
 | [Desktop and utilities](topics/desktop-and-utilities.md) | 17 | AP Stats Calculator, Calcul Volume, WristBridge |
 | [Developer](topics/developer.md) | 17 | SaaS Emailer, FreeToolWise, Muchhad Quiz |
 | [Education](topics/education.md) | 5 | CursorFlow, MasterAI Now, Mbeng — Ton parcours pour étudier en France |
-| [Industry](topics/industry.md) | 28 | ContentsKeeper, SupaGym, Evergen AI |
+| [Industry](topics/industry.md) | 29 | TRELLIS 2, ContentsKeeper, SupaGym |
 | [Marketing and sales](topics/marketing-and-sales.md) | 27 | Upbiddr, GitOne, iBlueText |
 | [Personal](topics/personal.md) | 41 | Canopy Arabian Astrology, Mars Rally Championship, WristPet |
 | [Startup](topics/startup.md) | 8 | ChessGPT, AIOHM White Label, SpinBuild |
@@ -31,6 +31,8 @@ The whole list as data: [`products.json`](products.json).
 
 ## Newly verified
 
+- **[TRELLIS 2](https://trellis2.com)**  
+  [Industry](topics/industry.md) · [office](https://tablif.com/town/e9fd2e48-d5d2-4f70-a34e-c78d69ead5d1)
 - **[ContentsKeeper](https://contentskeeper.com/)**: Private on-device AI home inventory for insurance claims  
   [Industry](topics/industry.md) · [office](https://tablif.com/town/91611a51-ae2c-4033-9c63-debf4d2d6c1c)
 - **[SaaS Emailer](https://saasemailer.com)**  
@@ -46,11 +48,9 @@ The whole list as data: [`products.json`](products.json).
 - **[Upbiddr](https://www.upbiddr.com/)**: Showcase your work, products and projects for free  
   [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
 - **[SupaGym](https://supagym.app/)**: Gym management system for member and payment control  
-  [Industry](topics/industry.md) · [office](https://tablif.com/town/0356a2dc-0b9f-4b09-9164-49ff5f195d0e)
+  [Industry](topics/industry.md) · [facts](products/supagym.md) · [answers](https://answers.delivery/supagym) · [office](https://tablif.com/town/0356a2dc-0b9f-4b09-9164-49ff5f195d0e)
 - **[Evergen AI](https://evergenai.app)**  
   [Industry](topics/industry.md) · [office](https://tablif.com/town/37052799-9f3b-4431-a7a7-d9db84cca0dc)
-- **[Muchhad Quiz](https://muchhad-quiz.cc.cd/)**: Kahoot killer: Free, no-signup live quizzes for 150+ players  
-  [Developer](topics/developer.md) · [office](https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b)
 
 ## Add your product
 

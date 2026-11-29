@@ -1,6 +1,6 @@
 # Industry
 
-28 verified products. Part of [Verified indie products](../README.md).
+29 verified products. Part of [Verified indie products](../README.md).
 
 - **[3DJ.app](https://www.3dj.app/)**: AI-assisted CAD and 3D creation for makers and agents  
   [facts](../products/3djapp.md) · [answers](https://answers.delivery/3djapp) · [office](https://tablif.com/town/33a80ef5-8ffb-4fef-a184-2d701a523653)
@@ -53,8 +53,10 @@
 - **[Stylino GR](https://stylino.gr/)**: One search, every fashion store shipping to Greece  
   [facts](../products/stylino-gr.md) · [answers](https://answers.delivery/stylino-gr) · [office](https://tablif.com/town/296a7680-41d5-478d-8e76-36a75eda7d41)
 - **[SupaGym](https://supagym.app/)**: Gym management system for member and payment control  
-  [office](https://tablif.com/town/0356a2dc-0b9f-4b09-9164-49ff5f195d0e)
+  [facts](../products/supagym.md) · [answers](https://answers.delivery/supagym) · [office](https://tablif.com/town/0356a2dc-0b9f-4b09-9164-49ff5f195d0e)
 - **[SuperBox S8 Max](https://mysuperboxtvbox.com/product/superbox-s8-max/)**: A powerful Android TV box for everyday home entertainment  
   [office](https://tablif.com/town/2927ce49-1ffe-4510-9af2-47bd41b2279b)
 - **[Towami](https://towami.com)**  
   [facts](../products/towami.md) · [answers](https://answers.delivery/towami) · [race](https://darkhorsepick.com/tiendanube-vs-jumpseller-vs-mercado-libre-for-store-plus-marketplace) · [office](https://tablif.com/town/d06b1a85-bab7-4297-8ef5-692708682cca)
+- **[TRELLIS 2](https://trellis2.com)**  
+  [office](https://tablif.com/town/e9fd2e48-d5d2-4f70-a34e-c78d69ead5d1)

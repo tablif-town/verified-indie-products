@@ -27,7 +27,7 @@
 - **[iBlueText](https://ibluetext.com/)**: iMessage Marketing & iPhone Number Lookup SMS - Whatsapp  
   [facts](../products/ibluetext.md) · [answers](https://answers.delivery/ibluetext) · [office](https://tablif.com/town/0414c9e2-0947-4b70-83bf-632df9cc990e)
 - **[KaraDesk](https://karadesk.com/)**: One place, every customer conversation, faster replies together.  
-  [office](https://tablif.com/town/c0e86dc5-788b-48db-8653-d22d115be846)
+  [facts](../products/karadesk.md) · [answers](https://answers.delivery/karadesk) · [office](https://tablif.com/town/c0e86dc5-788b-48db-8653-d22d115be846)
 - **[launchese](https://launchese.com)**  
   [facts](../products/launchese.md) · [answers](https://answers.delivery/launchese) · [office](https://tablif.com/town/61cb2547-7fc4-49bf-abe5-431d409d121d)
 - **[Lead Pipeline Pro](https://leads.integrators.cc/)**: Turn raw business data into ready-to-contact leads  
@@ -36,7 +36,7 @@
   [facts](../products/loclay.md) · [answers](https://answers.delivery/loclay) · [office](https://tablif.com/town/963061a4-39d9-43f9-9b69-80aaceca2d3e)
 - **[MIZAN SEO](https://www.mizanseo.com/)**: All In one SEO Tools and intellegence  
   [facts](../products/mizan-seo.md) · [answers](https://answers.delivery/mizan-seo) · [office](https://tablif.com/town/6260a1ac-7c1a-4b62-831d-db7f319d2e32)
-- **[overads.io](https://overads.io/)**: Automate marketing across ads and social, then approve actions  
+- **[overads.io](https://overads.io/)**: Marketing and GTM that run while you sleep  
   [facts](../products/overadsio.md) · [answers](https://answers.delivery/overadsio) · [office](https://tablif.com/town/e9d979df-8311-43a3-88f9-13e628d55231)
 - **[Rowsend](https://rowsend.com/)**: Marketing emails from your database  
   [facts](../products/rowsend.md) · [answers](https://answers.delivery/rowsend) · [office](https://tablif.com/town/14c3ec32-e7ea-4c5a-80f1-6a82b16cf3b2)
