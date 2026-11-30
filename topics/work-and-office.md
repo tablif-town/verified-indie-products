@@ -3,7 +3,7 @@
 24 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Queue Master](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)**: Batch CSVs & queue prompts in your AI tabs or own API  
-  [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
+  [facts](../products/ai-queue-master.md) · [answers](https://answers.delivery/ai-queue-master) · [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
 - **[Ariftly](https://ariftly.io)**  
   [facts](../products/ariftly.md) · [answers](https://answers.delivery/ariftly) · [office](https://tablif.com/town/cdaea6e9-893f-48af-b0b0-520b6847a6ea)
 - **[Assay](https://getassay.io/)**: Every call gets caught, in or out. What matters gets through  
@@ -25,7 +25,7 @@
 - **[HostMyImg](https://hostmyimg.com/)**: Free Image Hosting to Upload and Share Images Online  
   [facts](../products/hostmyimg.md) · [answers](https://answers.delivery/hostmyimg) · [office](https://tablif.com/town/9c47c466-54a6-4c52-9a0b-fe9f9bcc19b8)
 - **[Image Compressor Now](https://imagecompressornow.com/)**: Compress images free in your browser. Nothing is uploaded.  
-  [office](https://tablif.com/town/6bf88276-7eb9-4731-a463-8b563a6fec02)
+  [facts](../products/image-compressor-now.md) · [answers](https://answers.delivery/image-compressor-now) · [office](https://tablif.com/town/6bf88276-7eb9-4731-a463-8b563a6fec02)
 - **[InvoiceKit by RoohSites](https://invoice.roohsites.com/)**: Professional invoices. No signup. No subscription.  
   [facts](../products/invoicekit-by-roohsites.md) · [answers](https://answers.delivery/invoicekit-by-roohsites) · [office](https://tablif.com/town/45f795ef-1f4a-4f3a-a887-8386ed5d9dbd)
 - **[KDCI](https://kdci.co/)**: Great Teams, Delivered.  

@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-11-29",
-  "count": 206,
+  "updated": "2026-11-30",
+  "count": 208,
   "products": [
     {
       "id": "219875",
@@ -34,13 +34,18 @@
       "id": "298433",
       "name": "AdiSaan",
       "url": "https://adisaan.com/",
-      "tagline": "The arena where people and AI answer the same question",
+      "tagline": "An open observatory where people and AI models answer honest questions side by side",
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-10",
       "verifiedAt": "2026-11-18",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/adisaan.md",
       "answers": "https://answers.delivery/adisaan",
-      "races": [],
+      "races": [
+        {
+          "title": "LMArena vs Quora vs Poe for seeing how people and AI answer the same question, and the dark horse",
+          "url": "https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers"
+        }
+      ],
       "office": "https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2"
     },
     {
@@ -82,10 +87,23 @@
       "topic": "Work and office",
       "firstSeen": "2026-11-26",
       "verifiedAt": "2026-11-27",
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/ai-queue-master.md",
+      "answers": "https://answers.delivery/ai-queue-master",
+      "races": [],
+      "office": "https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1"
+    },
+    {
+      "id": "168129",
+      "name": "aiMakeVideo",
+      "url": "https://aimakevideo.com/",
+      "tagline": "Free AI video & image studio: Text/Image to video",
+      "topic": "Visual and media",
+      "firstSeen": "2026-09-21",
+      "verifiedAt": "2026-11-29",
       "facts": null,
       "answers": null,
       "races": [],
-      "office": "https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1"
+      "office": "https://tablif.com/town/44b4226a-1823-45d2-aa84-c9564b5452d7"
     },
     {
       "id": "306698",
@@ -218,19 +236,6 @@
         }
       ],
       "office": "https://tablif.com/town/52666727-439f-4ead-875e-aa6769a570b0"
-    },
-    {
-      "id": "206667",
-      "name": "BEQ — Build Estimate Quote",
-      "url": "https://beq.ae/",
-      "tagline": "Professional quotations. In just a few clicks.",
-      "topic": "Startup",
-      "firstSeen": "2026-10-06",
-      "verifiedAt": "2026-10-26",
-      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/beq-build-estimate-quote.md",
-      "answers": "https://answers.delivery/beq-build-estimate-quote",
-      "races": [],
-      "office": "https://tablif.com/town/08585f5b-f70e-4245-8ef7-3bc126ecff94"
     },
     {
       "id": "274573",
@@ -533,8 +538,8 @@
       "topic": "Industry",
       "firstSeen": "2026-11-22",
       "verifiedAt": "2026-11-28",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/contentskeeper.md",
+      "answers": "https://answers.delivery/contentskeeper",
       "races": [],
       "office": "https://tablif.com/town/91611a51-ae2c-4033-9c63-debf4d2d6c1c"
     },
@@ -1221,8 +1226,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-11-18",
       "verifiedAt": "2026-11-27",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/image-compressor-now.md",
+      "answers": "https://answers.delivery/image-compressor-now",
       "races": [],
       "office": "https://tablif.com/town/6bf88276-7eb9-4731-a463-8b563a6fec02"
     },
@@ -1663,6 +1668,19 @@
       "office": "https://tablif.com/town/a571c267-86d0-4921-98e3-25f31a158e91"
     },
     {
+      "id": "395441",
+      "name": "Olympus Coder",
+      "url": "https://github.com/martianacademy/olympus-coder",
+      "tagline": "Open-source desktop & VPS workbench for 18+ AI coding agents",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-25",
+      "verifiedAt": "2026-11-29",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93"
+    },
+    {
       "id": "219711",
       "name": "opencourts.us",
       "url": "https://opencourts.us/",
@@ -1674,6 +1692,19 @@
       "answers": "https://answers.delivery/opencourts",
       "races": [],
       "office": "https://tablif.com/town/da728658-f2cb-485c-b8b9-4cf34bc37378"
+    },
+    {
+      "id": "321659",
+      "name": "Optimator",
+      "url": "https://optimator.xyz/",
+      "tagline": "Audit your landing page, see how you stack up against competitors, and find what to improve so AI search tools can discover and recommend your product.",
+      "topic": "AI and agents",
+      "firstSeen": "2026-11-17",
+      "verifiedAt": "2026-11-30",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/c843adbe-29bc-4f88-8caa-4de2fa3f95e1"
     },
     {
       "id": "255121",
@@ -2412,7 +2443,7 @@
       "tagline": "Every new product launch gets a 3D office in Tablif Town. Founders claim theirs, publish pages and climb a weekly Season 1 ranking.",
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-14",
-      "verifiedAt": null,
+      "verifiedAt": "2026-11-29",
       "facts": null,
       "answers": null,
       "races": [],
@@ -2811,7 +2842,12 @@
       "verifiedAt": "2026-11-11",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/zambo.md",
       "answers": "https://answers.delivery/zambo",
-      "races": [],
+      "races": [
+        {
+          "title": "LangSmith vs Langfuse vs Helicone for proving AI work to a client, and the dark horse",
+          "url": "https://darkhorsepick.com/langsmith-vs-langfuse-vs-helicone-for-client-proof"
+        }
+      ],
       "office": "https://tablif.com/town/9c321314-f71a-453a-ab69-71c3387ecdd8"
     },
     {

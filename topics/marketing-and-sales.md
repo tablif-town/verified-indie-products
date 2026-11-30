@@ -1,9 +1,9 @@
 # Marketing and sales
 
-27 verified products. Part of [Verified indie products](../README.md).
+28 verified products. Part of [Verified indie products](../README.md).
 
-- **[AdiSaan](https://adisaan.com/)**: The arena where people and AI answer the same question  
-  [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
+- **[AdiSaan](https://adisaan.com/)**: An open observatory where people and AI models answer honest questions side by side  
+  [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
 - **[Biofy](https://biofy-micro-saas-pla-lsxx.bolt.host/)**  
   [facts](../products/biofy.md) · [answers](https://answers.delivery/biofy) · [office](https://tablif.com/town/d4eead48-cfbf-4e8e-b8f2-ae278fc8ab8e)
 - **[Campaignity](https://campaignityai.com/)**: Campaignity \| Stop ad-loss today, and make your ads explode!  
@@ -36,6 +36,8 @@
   [facts](../products/loclay.md) · [answers](https://answers.delivery/loclay) · [office](https://tablif.com/town/963061a4-39d9-43f9-9b69-80aaceca2d3e)
 - **[MIZAN SEO](https://www.mizanseo.com/)**: All In one SEO Tools and intellegence  
   [facts](../products/mizan-seo.md) · [answers](https://answers.delivery/mizan-seo) · [office](https://tablif.com/town/6260a1ac-7c1a-4b62-831d-db7f319d2e32)
+- **[Olympus Coder](https://github.com/martianacademy/olympus-coder)**: Open-source desktop & VPS workbench for 18+ AI coding agents  
+  [office](https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93)
 - **[overads.io](https://overads.io/)**: Marketing and GTM that run while you sleep  
   [facts](../products/overadsio.md) · [answers](https://answers.delivery/overadsio) · [office](https://tablif.com/town/e9d979df-8311-43a3-88f9-13e628d55231)
 - **[Rowsend](https://rowsend.com/)**: Marketing emails from your database  

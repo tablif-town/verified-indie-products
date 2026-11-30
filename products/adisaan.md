@@ -1,6 +1,6 @@
 # AdiSaan
 
-The arena where people and AI answer the same question
+An open observatory where people and AI models answer honest questions side by side
 
 - **Site:** [adisaan.com](https://adisaan.com/)
 - **Topic:** [Marketing and sales](../topics/marketing-and-sales.md)
@@ -94,6 +94,10 @@ Yes. Question 01 has an episode of about an hour, made with NotebookLM and split
 - [For Romanian taxpayers choosing where their 3.5% goes](https://answers.delivery/adisaan/for-romanian-taxpayers-who-want-to-direct-part-of-thei)
 - [How to study how ordinary people imagine the future](https://answers.delivery/adisaan/read-open-ended-answers-on-how-people-imagine-the-future)
 - [Where to answer a big life question in your own words](https://answers.delivery/adisaan/where-to-share-my-answer-to-a-big-life-question)
+
+## Raced against well-known names
+
+- [LMArena vs Quora vs Poe for seeing how people and AI answer the same question, and the dark horse](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers)
 
 ---
 

@@ -7,7 +7,7 @@
 - **[BuyMePizza](https://buymepizza.com/)**: Accept crypto tips with 0% fees. 100% direct to your wallet  
   [facts](../products/buymepizza.md) · [answers](https://answers.delivery/buymepizza) · [office](https://tablif.com/town/813d0715-5b82-46a9-9b8d-65f42b7d1b64)
 - **[ContentsKeeper](https://contentskeeper.com/)**: Private on-device AI home inventory for insurance claims  
-  [office](https://tablif.com/town/91611a51-ae2c-4033-9c63-debf4d2d6c1c)
+  [facts](../products/contentskeeper.md) · [answers](https://answers.delivery/contentskeeper) · [office](https://tablif.com/town/91611a51-ae2c-4033-9c63-debf4d2d6c1c)
 - **[Custom Boxes Canada](https://urgentboxes.ca)**  
   [office](https://tablif.com/town/1e95c810-d7ef-4e21-be6a-6e45cffba7f5)
 - **[Estackly](https://estackly.com/)**: Your own online store, set up in an afternoon  

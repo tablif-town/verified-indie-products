@@ -1,0 +1,18 @@
+# AI Queue Master
+
+Batch CSVs & queue prompts in your AI tabs or own API
+
+- **Site:** [chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedea](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)
+- **Topic:** [Work and office](../topics/work-and-office.md)
+- **Ownership verified:** 2026-11-27
+
+Stop babysitting AI tabs. AI Queue Master runs prompt sequences and CSV batches (up to 500 prompts) inside your signed-in ChatGPT, Claude, Grok, Gemini, AI Studio, or Qwen tabs — or through your own OpenAI, Anthropic, Gemini, or compatible API key. Unlike basic prompt queues or $29/mo wrappers, you get reusable {{variable}} workflows, step chaining, structured JSON-to-CSV export, 50% Economy Batch API runs, and a built-in Practice mode (no AI/account needed) — stored locally in Chrome.
+
+## Longer reads
+
+- **[How to batch multiple prompts in ChatGPT](https://answers.delivery/ai-queue-master/how-to-batch-prompts-in-chatgpt)**  
+  People who run long lists of AI prompts in ChatGPT waste hours copying messages and waiting for answers one by one.
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)

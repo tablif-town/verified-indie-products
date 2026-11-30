@@ -3,6 +3,8 @@
 - **Site:** [vuneli.com](https://vuneli.com)
 - **Topic:** [Work and office](../topics/work-and-office.md)
 
+Vuneli reads your bills and payments, tracks the EU and Cyprus rules that apply to you, and prepares reports and funding matches for your approval.
+
 ## Longer reads
 
 - **[How to work out your carbon footprint from utility bills](https://answers.delivery/vuneli/how-to-automate-carbon-footprint-from-utility-bills)**  

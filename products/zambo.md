@@ -155,6 +155,10 @@ No. Finishing a job in ChatGPT needs a paid ChatGPT plan with developer mode tur
 - [How to check a bill for errors with your AI assistant](https://answers.delivery/zambo/use-ai-to-check-a-bill-for-errors-and-dispute-it)
 - [How to report a week of retainer work in one link](https://answers.delivery/zambo/weekly-proof-report-for-ai-client-work)
 
+## Raced against well-known names
+
+- [LangSmith vs Langfuse vs Helicone for proving AI work to a client, and the dark horse](https://darkhorsepick.com/langsmith-vs-langfuse-vs-helicone-for-client-proof)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/9c321314-f71a-453a-ab69-71c3387ecdd8)

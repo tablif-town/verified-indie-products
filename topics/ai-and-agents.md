@@ -1,6 +1,6 @@
 # AI and agents
 
-18 verified products. Part of [Verified indie products](../README.md).
+19 verified products. Part of [Verified indie products](../README.md).
 
 - **[AELDER](https://aelder.dev)**  
   [facts](../products/aelder.md) · [answers](https://answers.delivery/aelder) · [office](https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4)
@@ -24,6 +24,8 @@
   [facts](../products/notra.md) · [answers](https://answers.delivery/notra) · [office](https://tablif.com/town/f65bcc63-2ab0-479c-8f58-ab389dca4a60)
 - **[OkAiHub](https://okaihub.com/)**: AI tools: get discovered. Find what's next.  
   [facts](../products/okaihub.md) · [answers](https://answers.delivery/okaihub) · [office](https://tablif.com/town/a571c267-86d0-4921-98e3-25f31a158e91)
+- **[Optimator](https://optimator.xyz/)**: Audit your landing page, see how you stack up against competitors, and find what to improve so AI search tools can discover and recommend your product.  
+  [office](https://tablif.com/town/c843adbe-29bc-4f88-8caa-4de2fa3f95e1)
 - **[Rivet](https://github.com/Kaiser0733/rivet)**: AI coding agent that runs on your Android phone  
   [facts](../products/rivet.md) · [answers](https://answers.delivery/rivet) · [office](https://tablif.com/town/ec550186-6d5d-49d1-a2c4-d4554cb30864)
 - **[Semlith](https://semlith.com/)**: Local search over your code and documents for AI agents.  
@@ -37,4 +39,4 @@
 - **[The Codex AI](https://thecodexai.com/)**: Immersive multimodal AI storytelling & roleplay sandbox  
   [facts](../products/the-codex-ai.md) · [answers](https://answers.delivery/the-codex-ai) · [race](https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay) · [office](https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24)
 - **[Zambo: The verifiable work layer for AI](https://zambo.dev/)**: Zambo, by Brennan Zambo: the verifiable work layer for AI. AER-1 receipts.  
-  [facts](../products/zambo.md) · [answers](https://answers.delivery/zambo) · [office](https://tablif.com/town/9c321314-f71a-453a-ab69-71c3387ecdd8)
+  [facts](../products/zambo.md) · [answers](https://answers.delivery/zambo) · [race](https://darkhorsepick.com/langsmith-vs-langfuse-vs-helicone-for-client-proof) · [office](https://tablif.com/town/9c321314-f71a-453a-ab69-71c3387ecdd8)
