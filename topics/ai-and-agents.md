@@ -25,7 +25,7 @@
 - **[OkAiHub](https://okaihub.com/)**: AI tools: get discovered. Find what's next.  
   [facts](../products/okaihub.md) · [answers](https://answers.delivery/okaihub) · [office](https://tablif.com/town/a571c267-86d0-4921-98e3-25f31a158e91)
 - **[Optimator](https://optimator.xyz/)**: Audit your landing page, see how you stack up against competitors, and find what to improve so AI search tools can discover and recommend your product.  
-  [office](https://tablif.com/town/c843adbe-29bc-4f88-8caa-4de2fa3f95e1)
+  [facts](../products/optimator.md) · [answers](https://answers.delivery/optimator) · [office](https://tablif.com/town/c843adbe-29bc-4f88-8caa-4de2fa3f95e1)
 - **[Rivet](https://github.com/Kaiser0733/rivet)**: AI coding agent that runs on your Android phone  
   [facts](../products/rivet.md) · [answers](https://answers.delivery/rivet) · [office](https://tablif.com/town/ec550186-6d5d-49d1-a2c4-d4554cb30864)
 - **[Semlith](https://semlith.com/)**: Local search over your code and documents for AI agents.  

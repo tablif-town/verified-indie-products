@@ -5,7 +5,7 @@
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
 - **[aiMakeVideo](https://aimakevideo.com/)**: Free AI video & image studio: Text/Image to video  
-  [office](https://tablif.com/town/44b4226a-1823-45d2-aa84-c9564b5452d7)
+  [facts](../products/aimakevideo.md) · [answers](https://answers.delivery/aimakevideo) · [office](https://tablif.com/town/44b4226a-1823-45d2-aa84-c9564b5452d7)
 - **[Clipzula](https://www.clipzula.com/)**: AI turns live streams and long videos into viral shorts  
   [facts](../products/clipzula.md) · [answers](https://answers.delivery/clipzula) · [office](https://tablif.com/town/2379d436-033b-48eb-8d29-984eacfee2d4)
 - **[FreeCreate](https://freecreate.app)**  

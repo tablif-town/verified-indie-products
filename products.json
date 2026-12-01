@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-11-30",
-  "count": 208,
+  "updated": "2026-12-01",
+  "count": 210,
   "products": [
     {
       "id": "219875",
@@ -100,8 +100,8 @@
       "topic": "Visual and media",
       "firstSeen": "2026-09-21",
       "verifiedAt": "2026-11-29",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/aimakevideo.md",
+      "answers": "https://answers.delivery/aimakevideo",
       "races": [],
       "office": "https://tablif.com/town/44b4226a-1823-45d2-aa84-c9564b5452d7"
     },
@@ -205,6 +205,19 @@
         }
       ],
       "office": "https://tablif.com/town/3f16922e-fd00-48ce-90bb-0b30cb0a3e1d"
+    },
+    {
+      "id": "119340",
+      "name": "AuraLoop",
+      "url": "https://www.aura.net.za/",
+      "tagline": "Review discovery platform for genuine business reviews",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-09-05",
+      "verifiedAt": "2026-11-30",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/5d079c0a-f157-4023-b115-fa3fa0c651cd"
     },
     {
       "id": "205900",
@@ -1015,7 +1028,12 @@
       "verifiedAt": "2026-11-06",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freveo.md",
       "answers": "https://answers.delivery/freveo",
-      "races": [],
+      "races": [
+        {
+          "title": "Indy vs Moxie vs Plutio for making sure clients pay before work starts, and the dark horse",
+          "url": "https://darkhorsepick.com/indy-vs-moxie-vs-plutio-for-getting-paid-before-work-starts"
+        }
+      ],
       "office": "https://tablif.com/town/09b87829-8829-413d-bbbe-b68e0e666573"
     },
     {
@@ -1092,7 +1110,7 @@
       "id": "195366",
       "name": "GroupBlaster",
       "url": "https://groupblaster.marbelona.com/",
-      "tagline": "Facebook Groups Auto Poster",
+      "tagline": "Publish to the Facebook groups you belong to with GroupBlaster.",
       "topic": "Marketing and sales",
       "firstSeen": "2026-10-01",
       "verifiedAt": null,
@@ -1701,8 +1719,8 @@
       "topic": "AI and agents",
       "firstSeen": "2026-11-17",
       "verifiedAt": "2026-11-30",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/optimator.md",
+      "answers": "https://answers.delivery/optimator",
       "races": [],
       "office": "https://tablif.com/town/c843adbe-29bc-4f88-8caa-4de2fa3f95e1"
     },
@@ -2081,6 +2099,19 @@
       "office": "https://tablif.com/town/14c3ec32-e7ea-4c5a-80f1-6a82b16cf3b2"
     },
     {
+      "id": "407568",
+      "name": "runs.space",
+      "url": "https://runs.space/",
+      "tagline": "The endless space race for products",
+      "topic": "Industry",
+      "firstSeen": "2026-11-27",
+      "verifiedAt": "2026-11-30",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b"
+    },
+    {
       "id": "407869",
       "name": "SaaS Emailer",
       "url": "https://saasemailer.com",
@@ -2246,7 +2277,12 @@
       "verifiedAt": "2026-11-16",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/smartappaz.md",
       "answers": "https://answers.delivery/smartappaz",
-      "races": [],
+      "races": [
+        {
+          "title": "ggLeap vs SENET vs Gizmo for running a console lounge that also serves food and drinks, and the dark horse",
+          "url": "https://darkhorsepick.com/ggleap-vs-senet-vs-gizmo-for-console-lounges-with-food"
+        }
+      ],
       "office": "https://tablif.com/town/e2a6f522-f12a-4cc1-994d-67242d97b599"
     },
     {
@@ -2581,8 +2617,8 @@
       "topic": "Industry",
       "firstSeen": "2026-11-29",
       "verifiedAt": "2026-11-29",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/trellis-2.md",
+      "answers": "https://answers.delivery/trellis-2",
       "races": [],
       "office": "https://tablif.com/town/e9fd2e48-d5d2-4f70-a34e-c78d69ead5d1"
     },

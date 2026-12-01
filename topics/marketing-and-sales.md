@@ -1,9 +1,11 @@
 # Marketing and sales
 
-28 verified products. Part of [Verified indie products](../README.md).
+29 verified products. Part of [Verified indie products](../README.md).
 
 - **[AdiSaan](https://adisaan.com/)**: An open observatory where people and AI models answer honest questions side by side  
   [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
+- **[AuraLoop](https://www.aura.net.za/)**: Review discovery platform for genuine business reviews  
+  [office](https://tablif.com/town/5d079c0a-f157-4023-b115-fa3fa0c651cd)
 - **[Biofy](https://biofy-micro-saas-pla-lsxx.bolt.host/)**  
   [facts](../products/biofy.md) · [answers](https://answers.delivery/biofy) · [office](https://tablif.com/town/d4eead48-cfbf-4e8e-b8f2-ae278fc8ab8e)
 - **[Campaignity](https://campaignityai.com/)**: Campaignity \| Stop ad-loss today, and make your ads explode!  
@@ -18,7 +20,7 @@
   [facts](../products/flexlio-30.md) · [answers](https://answers.delivery/flexlio-30) · [office](https://tablif.com/town/b4c8755f-bef0-4f4f-91ed-2cea68c286e4)
 - **[GitOne](https://gitone.langersword.in/)**: Your GitHub, rated like an F1 driver  
   [race](https://darkhorsepick.com/github-readme-stats-vs-gitroll-vs-profile-summary-for-fun-github-cards) · [office](https://tablif.com/town/d672a6d6-b362-4c32-b462-4fe101b6e7a5)
-- **[GroupBlaster](https://groupblaster.marbelona.com/)**: Facebook Groups Auto Poster  
+- **[GroupBlaster](https://groupblaster.marbelona.com/)**: Publish to the Facebook groups you belong to with GroupBlaster.  
   [facts](../products/groupblaster.md) · [answers](https://answers.delivery/groupblaster) · [office](https://tablif.com/town/23bc58c7-ce9e-447e-bbfb-266620436af7)
 - **[Heigin](https://heigin.com/)**  
   [facts](../products/heigin.md) · [answers](https://answers.delivery/heigin) · [office](https://tablif.com/town/e505c5d8-55b7-4dc0-b9b2-91f2f691bb4c)

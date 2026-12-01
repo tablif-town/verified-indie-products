@@ -1,6 +1,6 @@
 # Industry
 
-29 verified products. Part of [Verified indie products](../README.md).
+30 verified products. Part of [Verified indie products](../README.md).
 
 - **[3DJ.app](https://www.3dj.app/)**: AI-assisted CAD and 3D creation for makers and agents  
   [facts](../products/3djapp.md) · [answers](https://answers.delivery/3djapp) · [office](https://tablif.com/town/33a80ef5-8ffb-4fef-a184-2d701a523653)
@@ -46,10 +46,12 @@
   [office](https://tablif.com/town/992fbf5d-f45d-425e-9543-9bb53b54f7f9)
 - **[RIZER](https://rizer.lk/)**: Sri Lanka's 1st Sustainable Fashion & rPET Fabric Brand  
   [facts](../products/rizer.md) · [answers](https://answers.delivery/rizer) · [race](https://darkhorsepick.com/custom-ink-vs-vistaprint-vs-printful-for-staff-t-shirts-in-sri-lanka) · [office](https://tablif.com/town/66fa58d0-660f-43f5-b242-316f1d017a33)
+- **[runs.space](https://runs.space/)**: The endless space race for products  
+  [office](https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b)
 - **[Shoptimist](https://shoptimist.co/)**: Shoptimist is curated Amazon. Amazon is a great place to shop. It is not a great place to browse. Find the best products.  
   [facts](../products/shoptimist.md) · [answers](https://answers.delivery/shoptimist) · [office](https://tablif.com/town/b02dcacc-6538-4e79-8c53-36785c8884dc)
 - **[SmartApp.az](https://smartapp.az/en)**: All-in-one platform for POS, inventory, and CRM  
-  [facts](../products/smartappaz.md) · [answers](https://answers.delivery/smartappaz) · [office](https://tablif.com/town/e2a6f522-f12a-4cc1-994d-67242d97b599)
+  [facts](../products/smartappaz.md) · [answers](https://answers.delivery/smartappaz) · [race](https://darkhorsepick.com/ggleap-vs-senet-vs-gizmo-for-console-lounges-with-food) · [office](https://tablif.com/town/e2a6f522-f12a-4cc1-994d-67242d97b599)
 - **[Stylino GR](https://stylino.gr/)**: One search, every fashion store shipping to Greece  
   [facts](../products/stylino-gr.md) · [answers](https://answers.delivery/stylino-gr) · [office](https://tablif.com/town/296a7680-41d5-478d-8e76-36a75eda7d41)
 - **[SupaGym](https://supagym.app/)**: Gym management system for member and payment control  
@@ -59,4 +61,4 @@
 - **[Towami](https://towami.com)**  
   [facts](../products/towami.md) · [answers](https://answers.delivery/towami) · [race](https://darkhorsepick.com/tiendanube-vs-jumpseller-vs-mercado-libre-for-store-plus-marketplace) · [office](https://tablif.com/town/d06b1a85-bab7-4297-8ef5-692708682cca)
 - **[TRELLIS 2](https://trellis2.com)**  
-  [office](https://tablif.com/town/e9fd2e48-d5d2-4f70-a34e-c78d69ead5d1)
+  [facts](../products/trellis-2.md) · [answers](https://answers.delivery/trellis-2) · [office](https://tablif.com/town/e9fd2e48-d5d2-4f70-a34e-c78d69ead5d1)

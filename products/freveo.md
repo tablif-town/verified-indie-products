@@ -76,6 +76,10 @@ Yes. NDAs, service agreements and statements of work are filled in from a form a
 - [How to know if a client opened an invoice](https://answers.delivery/freveo/how-to-know-if-a-client-opened-an-invoice)
 - [How to track unpaid client invoices without a spreadsheet](https://answers.delivery/freveo/track-unpaid-invoices-freelancer-without-spreadsheet)
 
+## Raced against well-known names
+
+- [Indy vs Moxie vs Plutio for making sure clients pay before work starts, and the dark horse](https://darkhorsepick.com/indy-vs-moxie-vs-plutio-for-getting-paid-before-work-starts)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/09b87829-8829-413d-bbbe-b68e0e666573)

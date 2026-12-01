@@ -11,7 +11,7 @@
 - **[Client Finch](https://clientfinch.co.uk/)**: Discover UK businesses with actionable website opportunities  
   [facts](../products/client-finch.md) · [answers](https://answers.delivery/client-finch) · [office](https://tablif.com/town/591720df-e471-47a0-ba8c-886774eb3c05)
 - **[Freveo](https://freveo.app/)**: A freelancer workspace that won’t let you start unpaid work  
-  [facts](../products/freveo.md) · [answers](https://answers.delivery/freveo) · [office](https://tablif.com/town/09b87829-8829-413d-bbbe-b68e0e666573)
+  [facts](../products/freveo.md) · [answers](https://answers.delivery/freveo) · [race](https://darkhorsepick.com/indy-vs-moxie-vs-plutio-for-getting-paid-before-work-starts) · [office](https://tablif.com/town/09b87829-8829-413d-bbbe-b68e0e666573)
 - **[Gitfolio 2.0](https://gitfolio.in/)**: Turn your GitHub into a personal portfolio in seconds.  
   [facts](../products/gitfolio-20.md) · [answers](https://answers.delivery/gitfolio-20) · [office](https://tablif.com/town/6b51cdb5-9dc9-4736-8f45-8bf524850449)
 - **[SpinBuild](https://spinbuild.ai/)**: Turn your ideas into full-stack apps with AI  

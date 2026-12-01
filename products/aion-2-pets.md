@@ -6,6 +6,8 @@
 
 ## Longer reads
 
+- **[How many souls it takes to level an AION 2 pet to 3](https://answers.delivery/aion-2-pets/aion-2-pet-leveling-soul-requirements)**  
+  You picked up your first souls for a pet in AION 2 and now want to know how many more it takes before that pet can glide or transform.
 - **[How to find pet soul drops and monster locations in AION 2](https://answers.delivery/aion-2-pets/how-to-get-pets-in-aion-2)**  
   AION 2 Global players who want to build their mount collection need to know which monsters drop pet souls and where to farm them.
 

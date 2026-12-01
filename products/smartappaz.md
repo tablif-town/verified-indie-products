@@ -13,6 +13,10 @@ SmartApp.az provides a centralized platform to manage business operations from o
 - **[How to bill gaming lounge sessions by the minute](https://answers.delivery/smartappaz/gaming-lounge-billing-software-per-minute)**  
   You run a PlayStation, Xbox or PC lounge and want every session timed and billed by the hour or the minute, without staff watching a wall clock.
 
+## Raced against well-known names
+
+- [ggLeap vs SENET vs Gizmo for running a console lounge that also serves food and drinks, and the dark horse](https://darkhorsepick.com/ggleap-vs-senet-vs-gizmo-for-console-lounges-with-food)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/e2a6f522-f12a-4cc1-994d-67242d97b599)

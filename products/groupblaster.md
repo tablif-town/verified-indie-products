@@ -1,11 +1,11 @@
 # GroupBlaster
 
-Facebook Groups Auto Poster
+Publish to the Facebook groups you belong to with GroupBlaster.
 
 - **Site:** [groupblaster.marbelona.com](https://groupblaster.marbelona.com/)
 - **Topic:** [Marketing and sales](../topics/marketing-and-sales.md)
 
-Post to your Facebook groups in minutes — no more tab-hopping. GroupBlaster is a Chrome extension for people who manage listings, announcements, or community updates across many Facebook Groups. Write your post once, pick the groups, and publish with full control over how much automation you allow — and on a paid plan, let a schedule dispatch it for you.
+Write your post once, pick your groups, set a schedule — and GroupBlaster handles the rest. Start free with 5 campaigns and 10 posts/month. Upgrade for unlimited posting. Facebook Group Poster &amp; Publisher Next post in 42s— then Harbor Sellers
 
 ## Longer reads
 
