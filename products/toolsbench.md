@@ -48,6 +48,10 @@ The tool isolates the main subject of an image directly inside your web browser,
 
 - [How to merge PDF files online without an account](https://answers.delivery/toolsbench/how-to-merge-pdf-files-for-free)
 
+## Raced against well-known names
+
+- [TinyWow vs PDF24 Tools vs 10015.io for doing everyday file tasks in the browser without uploading files, and the dark horse](https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-in-browser-file-tasks)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/b02bc1cb-b38f-4def-a8b9-936e365902c2)

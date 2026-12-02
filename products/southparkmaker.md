@@ -10,6 +10,8 @@ Create a South Park-inspired avatar with southparkmaker. Customize hair, outfits
 
 - **[How to make a paper cut cartoon avatar online](https://answers.delivery/southparkmaker/how-to-make-a-south-park-character)**  
   Many people want to create a cartoon avatar with a paper-cut style without having to learn complex graphic design software.
+- **[Get a South Park style avatar as SVG or transparent PNG](https://answers.delivery/southparkmaker/south-park-character-transparent-png-and-svg-download)**  
+  You want a South Park style version of yourself or a friend for a sticker, a card or a slide, and a flat image with a white box around it will not do.
 
 ---
 

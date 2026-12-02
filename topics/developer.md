@@ -13,7 +13,7 @@
 - **[FreeToolWise](https://www.freetoolwise.com/)**: 259+ free, private browser utilities & AI writing tools  
   [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
 - **[kafkaesque](https://github.com/nikhil25803/kafkaesque)**: A lightweight Kafka observability tool and monitoring system  
-  [facts](../products/kafkaesque.md) · [answers](https://answers.delivery/kafkaesque) · [office](https://tablif.com/town/b45b36d4-2dce-47b7-8745-480c63d2e36d)
+  [facts](../products/kafkaesque.md) · [answers](https://answers.delivery/kafkaesque) · [race](https://darkhorsepick.com/kafdrop-vs-akhq-vs-burrow-for-read-only-kafka-monitoring) · [office](https://tablif.com/town/b45b36d4-2dce-47b7-8745-480c63d2e36d)
 - **[Muchhad Quiz](https://muchhad-quiz.cc.cd/)**: Kahoot killer: Free, no-signup live quizzes for 150+ players  
   [office](https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b)
 - **[PerfOS](https://perfos.pl/)**: AI that creates, launches and optimizes your Meta Ads 24/7.  
@@ -33,6 +33,6 @@
 - **[Tactile UI](https://tactileui.dev/)**: UI components that work like real hardware  
   [facts](../products/tactile-ui.md) · [answers](https://answers.delivery/tactile-ui) · [office](https://tablif.com/town/716f4b60-09aa-4c13-8dc1-00b1c422b1e9)
 - **[ToolsBench](https://toolsbench.net/)**: 190+ free tools for PDFs, images and code. No sign-up  
-  [facts](../products/toolsbench.md) · [answers](https://answers.delivery/toolsbench) · [office](https://tablif.com/town/b02bc1cb-b38f-4def-a8b9-936e365902c2)
+  [facts](../products/toolsbench.md) · [answers](https://answers.delivery/toolsbench) · [race](https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-in-browser-file-tasks) · [office](https://tablif.com/town/b02bc1cb-b38f-4def-a8b9-936e365902c2)
 - **[모아키트 MoaKit](https://moakit.win/)**: Little tools, less hassle ✨Handy web tools, made simple!  
   [facts](../products/moakit.md) · [answers](https://answers.delivery/moakit) · [office](https://tablif.com/town/76038aca-d3bc-48da-845e-9783ccdd2b87)

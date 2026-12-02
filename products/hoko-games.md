@@ -12,6 +12,8 @@ Play free online games at Hoko Games, the best place to play high-quality browse
 
 - **[How to find a new game when you can't decide what to play](https://answers.delivery/hoko-games/find-random-online-browser-games-to-play)**  
   Bored players with a few free minutes often spend most of them scrolling game lists, unsure what to try, and then close the tab without playing anything.
+- **[Where to play chess, checkers or ludo in a browser](https://answers.delivery/hoko-games/play-chess-checkers-ludo-online-free-no-sign-up)**  
+  For a quick game of chess, checkers, ludo or solitaire on a break, you want a board that opens in a browser tab with no account, app or payment.
 - **[How to play free browser games online without downloading](https://answers.delivery/hoko-games/play-free-browser-games-online-no-download)**  
   Casual gamers who want to play browser games online often face long installation processes, account registration prompts, and intrusive paywalls.
 

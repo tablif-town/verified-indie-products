@@ -11,7 +11,7 @@
 - **[BookingMachine](https://bookingmachine.io/)**: Quote-first booking for local service businesses  
   [facts](../products/bookingmachine.md) · [answers](https://answers.delivery/bookingmachine) · [office](https://tablif.com/town/d236d431-56ab-41b7-8f83-2a23a5522ad4)
 - **[CloakAI](https://cloakai.me/)**: The invisible AI copilot for live job interviews.  
-  [office](https://tablif.com/town/549ea53b-7f3c-4ace-ac00-4545e8cb08a8)
+  [race](https://darkhorsepick.com/final-round-ai-vs-parakeet-ai-vs-interview-coder-for-short-job-hunts) · [office](https://tablif.com/town/549ea53b-7f3c-4ace-ac00-4545e8cb08a8)
 - **[Dispoly](https://dispoly.net/)**: Dispoly: Book vehicles, rooms and equipment in one place  
   [facts](../products/dispoly.md) · [answers](https://answers.delivery/dispoly) · [office](https://tablif.com/town/29390ac8-a779-47b1-8f92-797b41c0ea77)
 - **[DonePDF – Free PDF Tools](https://donepdf.com/)**: Free online PDF tools. No signup. No watermark.  

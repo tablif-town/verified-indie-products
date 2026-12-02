@@ -12,6 +12,8 @@ overads runs marketing and GTM for founders, end to end. Describe a job once and
 
 - **[How to make sure no social post goes out unapproved](https://answers.delivery/overadsio/how-to-automate-social-media-post-approval)**  
   Small marketing teams and agencies need every scheduled social post checked by the right person before it goes live, without chasing approvals over chat.
+- **[How to catch ad sets that spend money with no sales](https://answers.delivery/overadsio/how-to-find-ad-sets-spending-with-no-sales)**  
+  Small teams running Meta and Google ads want to spot ad sets that keep spending without a single sale, and pause them before a week of budget is gone.
 
 ---
 

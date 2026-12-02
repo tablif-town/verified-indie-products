@@ -12,6 +12,8 @@ Turn raw voice notes, audio files, and rough text into structured LinkedIn posts
 
 - **[How to turn raw voice notes into LinkedIn posts](https://answers.delivery/empire-content-vault/how-to-turn-voice-notes-into-linkedin-posts)**  
   Busy founders record great content ideas on voice memos while walking or driving but lack time to format them into LinkedIn posts.
+- **[How to turn a podcast episode into written posts](https://answers.delivery/empire-content-vault/turn-podcast-episode-into-linkedin-posts-and-newsletter)**  
+  You record a podcast or sit for long YouTube interviews, and the sharpest lines in them never make it into a LinkedIn post, an X thread or your newsletter.
 
 ---
 

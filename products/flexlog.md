@@ -194,6 +194,7 @@ Yes. Next to workout and exercise history, the watch keeps heaviest-weight recor
 - [How to Keep Gym Rest Periods on Track with a Watch Timer](https://answers.delivery/flexlog/gym-rest-timer-for-watch)
 - [How to keep your lifting log simple mid-workout](https://answers.delivery/flexlog/how-to-log-gym-sets-on-wear-os)
 - [How to Log Gym Workouts Directly from Your Wear OS Watch](https://answers.delivery/flexlog/how-to-log-workouts-on-wear-os)
+- [How to reach your gym log in one swipe on Wear OS](https://answers.delivery/flexlog/how-to-reach-your-gym-log-in-one-swipe-on-wear-os)
 - [How to save a copy of your phone workout log](https://answers.delivery/flexlog/how-to-save-a-copy-of-your-phone-workout-log)
 - [How to track a workout and rest periods on Wear OS](https://answers.delivery/flexlog/how-to-track-a-workout-and-rest-periods-on-wear-os)
 - [How to turn a past workout into a reusable routine](https://answers.delivery/flexlog/how-to-turn-a-past-workout-into-a-reusable-routine)

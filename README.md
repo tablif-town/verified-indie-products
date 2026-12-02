@@ -1,12 +1,12 @@
 # Verified indie products
 
-A list of **210** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
+A list of **211** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
 
 Each entry has the product, its one-line description, and where to read more about it:
 
 - **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (192 products)
 - **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (192 products)
-- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (33 products)
+- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (38 products)
 - **office**: its office in Tablif Town
 
 The whole list as data: [`products.json`](products.json).
@@ -25,12 +25,14 @@ The whole list as data: [`products.json`](products.json).
 | [Marketing and sales](topics/marketing-and-sales.md) | 29 | AuraLoop, Olympus Coder, Tablif |
 | [Personal](topics/personal.md) | 41 | Canopy Arabian Astrology, Mars Rally Championship, WristPet |
 | [Startup](topics/startup.md) | 7 | ChessGPT, AIOHM White Label, SpinBuild |
-| [Visual and media](topics/visual-and-media.md) | 14 | aiMakeVideo, southparkmaker, PavoAI |
+| [Visual and media](topics/visual-and-media.md) | 15 | AI Tattoo Creator, aiMakeVideo, southparkmaker |
 | [Work and office](topics/work-and-office.md) | 24 | AI Queue Master, Image Compressor Now, HostMyImg |
 | [More products](topics/more-products.md) | 2 | dirtool, Cala HQ |
 
 ## Newly verified
 
+- **[AI Tattoo Creator](https://aitattoocreator.com/)**: Turn your words into a tattoo concept  
+  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468)
 - **[runs.space](https://runs.space/)**: The endless space race for products  
   [Industry](topics/industry.md) · [office](https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b)
 - **[Optimator](https://optimator.xyz/)**: Audit your landing page, see how you stack up against competitors, and find what to improve so AI search tools can discover and recommend your product.  
@@ -49,8 +51,6 @@ The whole list as data: [`products.json`](products.json).
   [Industry](topics/industry.md) · [facts](products/contentskeeper.md) · [answers](https://answers.delivery/contentskeeper) · [office](https://tablif.com/town/91611a51-ae2c-4033-9c63-debf4d2d6c1c)
 - **[SaaS Emailer](https://saasemailer.com)**  
   [Developer](topics/developer.md) · [office](https://tablif.com/town/22670a73-8701-4c91-8c48-1125466b863c)
-- **[ChessGPT](https://chess-gpt-two.vercel.app/)**: Play tournament-grade chess against any model in your ChatGPT account  
-  [Startup](topics/startup.md) · [office](https://tablif.com/town/2a3ea3c1-83c6-41b4-bb7a-a6c8ea36745d)
 
 ## Add your product
 

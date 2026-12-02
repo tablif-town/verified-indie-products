@@ -138,6 +138,10 @@ Yes. Next to retro palettes like Game Boy or Master System you can use your own,
 - [How to make pixel art and sprite animations on your phone](https://answers.delivery/pixel-pak/pixel-art-editor-for-phone)
 - [How to recolour sprites in a retro console palette](https://answers.delivery/pixel-pak/recolor-pixel-art-to-game-boy-palette)
 
+## Raced against well-known names
+
+- [Piskel vs Lospec Pixel Editor vs dotpict for making game-ready pixel art on a phone or a PC, and the dark horse](https://darkhorsepick.com/piskel-vs-lospec-pixel-editor-vs-dotpict-for-game-ready-pixel-art)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/5258b0dc-4071-4cd5-8248-94edb09637d3)

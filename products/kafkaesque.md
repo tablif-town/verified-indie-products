@@ -15,6 +15,10 @@ A lightweight Kafka observability dashboard for understanding your cluster befor
 - **[How to get a Slack alert when Kafka lag gets too high](https://answers.delivery/kafkaesque/slack-notification-when-kafka-consumer-lag-is-high)**  
   Your consumers fall behind on a Kafka topic, and nobody notices until a downstream team asks why their data is an hour late. You do not want a full observability stack just to watch one number.
 
+## Raced against well-known names
+
+- [Kafdrop vs AKHQ vs Burrow for watching Kafka health and consumer lag without risking changes, and the dark horse](https://darkhorsepick.com/kafdrop-vs-akhq-vs-burrow-for-read-only-kafka-monitoring)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/b45b36d4-2dce-47b7-8745-480c63d2e36d)

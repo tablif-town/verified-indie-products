@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-01",
-  "count": 210,
+  "updated": "2026-12-02",
+  "count": 211,
   "products": [
     {
       "id": "219875",
@@ -91,6 +91,19 @@
       "answers": "https://answers.delivery/ai-queue-master",
       "races": [],
       "office": "https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1"
+    },
+    {
+      "id": "271590",
+      "name": "AI Tattoo Creator",
+      "url": "https://aitattoocreator.com/",
+      "tagline": "Turn your words into a tattoo concept",
+      "topic": "Visual and media",
+      "firstSeen": "2026-10-31",
+      "verifiedAt": "2026-12-02",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468"
     },
     {
       "id": "168129",
@@ -299,7 +312,12 @@
       "verifiedAt": "2026-11-11",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/bottleneck-calculator.md",
       "answers": "https://answers.delivery/bottleneck-calculator",
-      "races": [],
+      "races": [
+        {
+          "title": "IObit Bottleneck Calculator vs Your Bottleneck Calculator vs PCGameBenchmark for finding which part of your PC is holding your games back, and the dark horse",
+          "url": "https://darkhorsepick.com/iobit-vs-your-bottleneck-calculator-vs-pcgamebenchmark-for-finding-pc-bottlenecks"
+        }
+      ],
       "office": "https://tablif.com/town/53a1fce5-a391-47c8-9d3b-a61519a34648"
     },
     {
@@ -527,7 +545,12 @@
       "verifiedAt": "2026-10-21",
       "facts": null,
       "answers": null,
-      "races": [],
+      "races": [
+        {
+          "title": "Final Round AI vs Parakeet AI vs Interview Coder for getting real-time AI answer help during a short job hunt, and the dark horse",
+          "url": "https://darkhorsepick.com/final-round-ai-vs-parakeet-ai-vs-interview-coder-for-short-job-hunts"
+        }
+      ],
       "office": "https://tablif.com/town/549ea53b-7f3c-4ace-ac00-4545e8cb08a8"
     },
     {
@@ -1311,7 +1334,12 @@
       "verifiedAt": "2026-11-11",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/kafkaesque.md",
       "answers": "https://answers.delivery/kafkaesque",
-      "races": [],
+      "races": [
+        {
+          "title": "Kafdrop vs AKHQ vs Burrow for watching Kafka health and consumer lag without risking changes, and the dark horse",
+          "url": "https://darkhorsepick.com/kafdrop-vs-akhq-vs-burrow-for-read-only-kafka-monitoring"
+        }
+      ],
       "office": "https://tablif.com/town/b45b36d4-2dce-47b7-8745-480c63d2e36d"
     },
     {
@@ -1825,7 +1853,12 @@
       "verifiedAt": "2026-10-22",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/pixel-pak.md",
       "answers": "https://answers.delivery/pixel-pak",
-      "races": [],
+      "races": [
+        {
+          "title": "Piskel vs Lospec Pixel Editor vs dotpict for making game-ready pixel art on a phone or a PC, and the dark horse",
+          "url": "https://darkhorsepick.com/piskel-vs-lospec-pixel-editor-vs-dotpict-for-game-ready-pixel-art"
+        }
+      ],
       "office": "https://tablif.com/town/5258b0dc-4071-4cd5-8248-94edb09637d3"
     },
     {
@@ -2557,7 +2590,12 @@
       "verifiedAt": "2026-11-11",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/toolsbench.md",
       "answers": "https://answers.delivery/toolsbench",
-      "races": [],
+      "races": [
+        {
+          "title": "TinyWow vs PDF24 Tools vs 10015.io for doing everyday file tasks in the browser without uploading files, and the dark horse",
+          "url": "https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-in-browser-file-tasks"
+        }
+      ],
       "office": "https://tablif.com/town/b02bc1cb-b38f-4def-a8b9-936e365902c2"
     },
     {

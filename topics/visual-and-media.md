@@ -1,9 +1,11 @@
 # Visual and media
 
-14 verified products. Part of [Verified indie products](../README.md).
+15 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
+- **[AI Tattoo Creator](https://aitattoocreator.com/)**: Turn your words into a tattoo concept  
+  [office](https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468)
 - **[aiMakeVideo](https://aimakevideo.com/)**: Free AI video & image studio: Text/Image to video  
   [facts](../products/aimakevideo.md) · [answers](https://answers.delivery/aimakevideo) · [office](https://tablif.com/town/44b4226a-1823-45d2-aa84-c9564b5452d7)
 - **[Clipzula](https://www.clipzula.com/)**: AI turns live streams and long videos into viral shorts  
@@ -19,7 +21,7 @@
 - **[picttool](https://picttool.com)**  
   [facts](../products/picttool.md) · [answers](https://answers.delivery/picttool) · [office](https://tablif.com/town/975cb92e-2146-4070-9a00-bd90815661e4)
 - **[Pixel Pak](https://mipixel.co.uk/pixel-pak)**: The pixel art editor in your pocket. Free to start  
-  [facts](../products/pixel-pak.md) · [answers](https://answers.delivery/pixel-pak) · [office](https://tablif.com/town/5258b0dc-4071-4cd5-8248-94edb09637d3)
+  [facts](../products/pixel-pak.md) · [answers](https://answers.delivery/pixel-pak) · [race](https://darkhorsepick.com/piskel-vs-lospec-pixel-editor-vs-dotpict-for-game-ready-pixel-art) · [office](https://tablif.com/town/5258b0dc-4071-4cd5-8248-94edb09637d3)
 - **[qwenimage-21](https://qwenimage-21.org/)**: Turn every idea into a vivid image.  
   [facts](../products/qwenimage-21.md) · [answers](https://answers.delivery/qwenimage-21) · [office](https://tablif.com/town/1046752d-4053-4444-b7b6-dce5eea449bb)
 - **[Resona](https://resonaio.com/)**: Clone any voice in minutes — pay only for what you use  

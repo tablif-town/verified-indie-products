@@ -7,7 +7,7 @@
 - **[Body Type Calculator](https://bodytypecalc.net)**  
   [facts](../products/body-type-calculator.md) · [answers](https://answers.delivery/body-type-calculator) · [office](https://tablif.com/town/bc4548b6-4643-430d-9ab7-140c821c413e)
 - **[Bottleneck Calculator](https://abottleneckcalculator.com/)**: Bottleneck Calculator: Find the Part That’s Slowing Your PC  
-  [facts](../products/bottleneck-calculator.md) · [answers](https://answers.delivery/bottleneck-calculator) · [office](https://tablif.com/town/53a1fce5-a391-47c8-9d3b-a61519a34648)
+  [facts](../products/bottleneck-calculator.md) · [answers](https://answers.delivery/bottleneck-calculator) · [race](https://darkhorsepick.com/iobit-vs-your-bottleneck-calculator-vs-pcgamebenchmark-for-finding-pc-bottlenecks) · [office](https://tablif.com/town/53a1fce5-a391-47c8-9d3b-a61519a34648)
 - **[BuildRuler](https://buildruler.com/)**: Free calculators for home, yard, and construction projects  
   [facts](../products/buildruler.md) · [answers](https://answers.delivery/buildruler) · [race](https://darkhorsepick.com/inch-calculator-vs-calculator-net-vs-omni-calculator-for-diy-material-estimates) · [office](https://tablif.com/town/7e4c8aae-a17c-4ead-bb84-b5560e18fe6e)
 - **[Calc Zest](https://calczest.com/)**: Free online calculators for finance, tax, and healthcare  

@@ -30,6 +30,12 @@ You generate revenue by completing software projects and shipping them to the ma
 
 > Ship projects to earn money
 
+### How long does one game last?
+
+One run is 365 in-game days. Whatever company you have built by then is your result.
+
+> You have 365 in-game days to turn a solo coding gig into a software company.
+
 ## What it does not do
 
 - It doesn't provide a way to continue playing once the 365-day timer expires.

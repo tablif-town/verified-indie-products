@@ -12,6 +12,8 @@ OkaiHub is a curated discovery platform for AI and creative products. Creators s
 
 - **[How to get a new AI tool seen by early adopters](https://answers.delivery/okaihub/how-to-promote-new-artificial-intelligence-tools)**  
   You shipped an AI tool, posted it on your own accounts, and now you need people outside your circle to find it without a big ad budget. Launch day passes quickly.
+- **[Where to buy a sponsored spot for your AI product](https://answers.delivery/okaihub/where-to-buy-sponsored-placement-for-an-ai-tool)**  
+  Makers of small AI and creative tools often want to pay for a visible spot in a directory, but most ad options hide how placement is decided. You have a product that works, a launch behind you, and a trickle of visitors.
 
 ---
 
