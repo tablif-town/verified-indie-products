@@ -126,6 +126,12 @@ Not in the sources. MotionGuard is listed on Google Play for Android phones.
 
 > MotionGuard: Motion Alarm - Google Play
 
+### Will a small bump on the table set it off?
+
+That depends on the sensitivity. Run the sensitivity test first, and if Normal is too touchy, Pro adds a Low preset.
+
+> MotionGuard Pro adds Low and High presets.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

@@ -8,10 +8,19 @@ Mac screen recorder that zooms into your clicks for you
 
 Native macOS screen recorder with automatic zoom, smooth cursor motion and a real-time multi-track editor.
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Can you manually edit click zooms after recording?
+
+Yes. You can manually add, move, or override any zoom point directly on the timeline, as well as customize the zoom scale and speed.
+
+> Add, move or override any zoom by hand on the timeline.
+
 ## Longer reads
 
-- **[How to auto zoom on clicks during screen recording](https://answers.delivery/cursorflow/how-to-auto-zoom-on-clicks-during-screen-recording)**  
-  Video creators often struggle to show small interface details clearly to viewers who watch tutorials on mobile devices.
+- [How to auto zoom on clicks during screen recording](https://answers.delivery/cursorflow/how-to-auto-zoom-on-clicks-during-screen-recording)
 
 ---
 

@@ -251,6 +251,12 @@ No. The founder describes Randomverse as a platform without popularity contests 
 
 > without popularity contests or personalized feeds
 
+### Who is Randomverse made for?
+
+For people who want unexpected posts from around the world, and for creators who want a fair chance of being seen without popularity contests.
+
+> Randomverse is an algorithm-free social platform where users discover unexpected content from around the world and creators share their work with a chance of being seen
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

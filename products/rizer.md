@@ -204,6 +204,12 @@ Ask when you request a quote. Include the delivery location and the date you nee
 
 > Include the delivery location and requested timing so availability can be confirmed.
 
+### Can a government office order recycled uniforms?
+
+Yes. Government and nonprofit institutions are one of the groups RIZER makes recycled PET apparel for.
+
+> Institutions dedicated to leading by example in environmental stewardship, by adopting recycled PET bottle apparel
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.

@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-02",
-  "count": 211,
+  "updated": "2026-12-03",
+  "count": 212,
   "products": [
     {
       "id": "219875",
@@ -628,7 +628,12 @@
       "verifiedAt": "2026-11-11",
       "facts": null,
       "answers": null,
-      "races": [],
+      "races": [
+        {
+          "title": "Arka vs PakFactory vs noissue for getting custom printed boxes delivered in Canada without surprise fees, and the dark horse",
+          "url": "https://darkhorsepick.com/arka-vs-pakfactory-vs-noissue-for-custom-boxes-in-canada"
+        }
+      ],
       "office": "https://tablif.com/town/1e95c810-d7ef-4e21-be6a-6e45cffba7f5"
     },
     {
@@ -721,6 +726,19 @@
       "answers": "https://answers.delivery/donepdf-free-pdf-tools",
       "races": [],
       "office": "https://tablif.com/town/b6078dd0-e233-49c0-8fb0-8fb02392d127"
+    },
+    {
+      "id": "395556",
+      "name": "Duet",
+      "url": "https://duet.lat/",
+      "tagline": "Frontier intelligence, right inside your terminal.",
+      "topic": "Industry",
+      "firstSeen": "2026-11-25",
+      "verifiedAt": "2026-12-02",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/c7a36a6f-cf36-4bf9-b544-46469ce05db5"
     },
     {
       "id": "236435",
@@ -830,7 +848,7 @@
       "id": "178335",
       "name": "Fashion Try-On AI",
       "url": "https://fashiontryon.vishnexa.com/",
-      "tagline": "Turn fabric into outfits and virtually try them on with AI",
+      "tagline": "Turn fabric into outfits, explore AI-generated fashion designs, and virtually try them on before bringing them to life.",
       "topic": "Industry",
       "firstSeen": "2026-09-25",
       "verifiedAt": "2026-10-31",
@@ -1206,19 +1224,6 @@
       "answers": "https://answers.delivery/hoppvia",
       "races": [],
       "office": "https://tablif.com/town/c7069c0e-20be-407b-a174-4243af8c6474"
-    },
-    {
-      "id": "309526",
-      "name": "HostMyImg",
-      "url": "https://hostmyimg.com/",
-      "tagline": "Free Image Hosting to Upload and Share Images Online",
-      "topic": "Work and office",
-      "firstSeen": "2026-11-14",
-      "verifiedAt": "2026-11-24",
-      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/hostmyimg.md",
-      "answers": "https://answers.delivery/hostmyimg",
-      "races": [],
-      "office": "https://tablif.com/town/9c47c466-54a6-4c52-9a0b-fe9f9bcc19b8"
     },
     {
       "id": "188110",
@@ -1699,6 +1704,19 @@
         }
       ],
       "office": "https://tablif.com/town/895d214d-4d97-4308-b5aa-104502741ad1"
+    },
+    {
+      "id": "437776",
+      "name": "OHM events Agency",
+      "url": "https://ohm.events",
+      "tagline": null,
+      "topic": "Work and office",
+      "firstSeen": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b"
     },
     {
       "id": "281118",

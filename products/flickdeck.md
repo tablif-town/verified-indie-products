@@ -8,10 +8,19 @@ Trigger webhooks and Home Assistant with a wrist flick
 
 FlickDeck maps deliberate Wear OS gestures (double twist, flick up, flick down) to webhooks and Home Assistant actions. Set up a profile on your phone, sync it to the watch, then arm a short session when you want it, so gesture listening isn't on all day. Cooldowns, confirmations and haptic feedback cut accidental triggers, and a test mode shows gesture confidence. No account, ads, analytics or cloud. Free covers one complete setup; Pro is a one-time unlock.
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Is FlickDeck an official Home Assistant app?
+
+No. It is an independent app and is not affiliated with or endorsed by Home Assistant, Google or Samsung.
+
+> FlickDeck is independent and is not affiliated with or endorsed by Google, Wear OS, Home Assistant, Open Home Foundation, n8n, Tasker, Samsung, or any other third-party service.
+
 ## Longer reads
 
-- **[How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)**  
-  You run Home Assistant at home and want to fire a scene from your Wear OS watch with a quick wrist movement instead of tapping through menus.
+- [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)
 
 ## Raced against well-known names
 

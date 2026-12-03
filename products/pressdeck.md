@@ -302,6 +302,7 @@ Play or pause, app launch, camera, flashlight and Android's screenshot action, o
 - [How to set up more than one volume button shortcut](https://answers.delivery/pressdeck/how-to-set-up-more-than-one-volume-button-shortcut)
 - [How to open a settings screen with a phone button](https://answers.delivery/pressdeck/open-android-settings-with-volume-button)
 - [How to open the camera faster with a volume button](https://answers.delivery/pressdeck/open-camera-with-volume-button-android)
+- [How to open Gemini from a phone side button](https://answers.delivery/pressdeck/remap-bixby-button-to-gemini)
 - [How to remap a Bixby or AI button without rooting](https://answers.delivery/pressdeck/remap-bixby-button-without-root)
 - [How to use your Android volume buttons as shortcuts](https://answers.delivery/pressdeck/remap-volume-buttons-android-free)
 - [How to get button shortcuts without learning a macro app](https://answers.delivery/pressdeck/simple-button-shortcut-app-without-macros-android)

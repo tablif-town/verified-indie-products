@@ -12,6 +12,8 @@ A free 3D rally racing game that runs in your browser: no download, no account, 
 
 - **[How to play 3D rally racing games in a browser](https://answers.delivery/mars-rally-championship/free-browser-rally-racing-game-no-download)**  
   Gamers looking for instant 3D rally racing often face tedious installer downloads, account registrations, and intrusive paywalls.
+- **[How to race friends online without installing a game](https://answers.delivery/mars-rally-championship/multiplayer-web-rally-game-with-friends)**  
+  You want a racing game that you and a few friends can all join tonight, without anyone installing a client or making an account first.
 
 ---
 

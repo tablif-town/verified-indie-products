@@ -1,6 +1,6 @@
 # Industry
 
-30 verified products. Part of [Verified indie products](../README.md).
+31 verified products. Part of [Verified indie products](../README.md).
 
 - **[3DJ.app](https://www.3dj.app/)**: AI-assisted CAD and 3D creation for makers and agents  
   [facts](../products/3djapp.md) · [answers](https://answers.delivery/3djapp) · [office](https://tablif.com/town/33a80ef5-8ffb-4fef-a184-2d701a523653)
@@ -9,7 +9,9 @@
 - **[ContentsKeeper](https://contentskeeper.com/)**: Private on-device AI home inventory for insurance claims  
   [facts](../products/contentskeeper.md) · [answers](https://answers.delivery/contentskeeper) · [office](https://tablif.com/town/91611a51-ae2c-4033-9c63-debf4d2d6c1c)
 - **[Custom Boxes Canada](https://urgentboxes.ca)**  
-  [office](https://tablif.com/town/1e95c810-d7ef-4e21-be6a-6e45cffba7f5)
+  [race](https://darkhorsepick.com/arka-vs-pakfactory-vs-noissue-for-custom-boxes-in-canada) · [office](https://tablif.com/town/1e95c810-d7ef-4e21-be6a-6e45cffba7f5)
+- **[Duet](https://duet.lat/)**: Frontier intelligence, right inside your terminal.  
+  [office](https://tablif.com/town/c7a36a6f-cf36-4bf9-b544-46469ce05db5)
 - **[Estackly](https://estackly.com/)**: Your own online store, set up in an afternoon  
   [facts](../products/estackly.md) · [answers](https://answers.delivery/estackly) · [office](https://tablif.com/town/922936c1-2192-410a-b9fb-7de315be3a11)
 - **[EV Plug Finder](https://evplugfinder.com/)**: Find the right EV charger. Fast.  
@@ -18,7 +20,7 @@
   [office](https://tablif.com/town/37052799-9f3b-4431-a7a7-d9db84cca0dc)
 - **[Facebook Marketplace](https://facebook-usa-marketplace.blogspot.com/)**: Search Products by Location on Facebook Marketplace  
   [facts](../products/facebook-marketplace.md) · [answers](https://answers.delivery/facebook-marketplace) · [office](https://tablif.com/town/3993c38d-5e0c-4994-89a0-308ea886539c)
-- **[Fashion Try-On AI](https://fashiontryon.vishnexa.com/)**: Turn fabric into outfits and virtually try them on with AI  
+- **[Fashion Try-On AI](https://fashiontryon.vishnexa.com/)**: Turn fabric into outfits, explore AI-generated fashion designs, and virtually try them on before bringing them to life.  
   [facts](../products/fashion-try-on-ai.md) · [answers](https://answers.delivery/fashion-try-on-ai) · [race](https://darkhorsepick.com/fashn-vs-botika-vs-doji-for-designing-outfits-from-fabric) · [office](https://tablif.com/town/48ec248d-0050-4a7c-9cbf-781004b8238a)
 - **[Hoppvia](https://hoppvia.com/)**: Launch your own branded taxi platform  
   [facts](../products/hoppvia.md) · [answers](https://answers.delivery/hoppvia) · [office](https://tablif.com/town/c7069c0e-20be-407b-a174-4243af8c6474)

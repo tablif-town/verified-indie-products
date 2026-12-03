@@ -8,10 +8,19 @@ Walking-break reminders that check you actually walked
 
 WalkReset puts walking-break reminders on your Wear OS watch, and a break only counts after a real five-minute walk of at least 300 steps, checked with the watch step counter. Snooze, pause, skip or stop for today from your wrist, and see today's breaks plus a seven-day summary. Standalone, with no account, ads, location or heart-rate use. Free runs every 30 minutes from 08:00 to 22:00; Lifetime Pro is a one-time purchase for other intervals and custom schedules.
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Does WalkReset work when my phone is not nearby?
+
+Yes. It is a standalone Wear OS app, so reminders, settings, progress and even the purchase work on the watch alone.
+
+> WalkReset is designed as a standalone Wear OS app, so reminders, controls, progress, settings, purchase and restore work without a phone companion.
+
 ## Longer reads
 
-- **[How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)**  
-  Desk workers who sit for long hours often forget to take regular walking breaks throughout their busy workday.
+- [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)
 
 ## Raced against well-known names
 

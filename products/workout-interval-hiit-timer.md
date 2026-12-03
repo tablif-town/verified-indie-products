@@ -8,10 +8,19 @@ A Wear OS interval timer you feel instead of watch
 
 A standalone Wear OS timer for HIIT, Tabata, AMRAP, EMOM, boxing rounds and plain work/rest intervals. Different haptic cues mark work, rest, the countdown and the finish, so you don't need to look at the screen mid-round. No phone or account needed. A Tile starts your last preset and a complication shows timer status. Free includes the main timers and 1 saved preset; Pro is a one-time purchase for custom circuits and up to 20 presets.
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Do I need my phone with me during a workout?
+
+No. It is a standalone Wear OS app, so the timer runs on the watch alone.
+
+> Standalone watch app, no phone required
+
 ## Longer reads
 
-- **[How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)**  
-  Athletes training with high intensity intervals need a way to track workout phases from their smartwatch without stopping to check the screen.
+- [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)
 
 ---
 

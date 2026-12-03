@@ -216,6 +216,12 @@ Yes. The support page has a setup guide that covers the requirements, linking yo
 
 > Requirements, account linking and your first connection.
 
+### Will 2D mode stay free?
+
+Yes. 2D will stay free, and 3D is planned to move to a subscription later.
+
+> 2D will stay free, 3D will be subscription based in the future
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

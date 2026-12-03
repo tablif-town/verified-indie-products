@@ -42,6 +42,12 @@ Yes. Each settings file is backed up before any change, and one click with a con
 
 > Remove every hook with one click and a confirm, any time.
 
+### Does Night Crew run on Intel Macs?
+
+No. It needs an Apple silicon Mac running macOS 14 or later.
+
+> macOS 14+ · Apple silicon · signed and notarized by Apple
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

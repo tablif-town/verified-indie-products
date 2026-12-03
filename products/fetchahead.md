@@ -126,6 +126,12 @@ Not in the sources. FetchAhead is an Android app on Google Play.
 
 > FetchAhead: Offline Cache - Google Play
 
+### Can FetchAhead replace Pocket for me?
+
+It covers saving links and files on Android to read later offline, grouped into packs. It is local-first with no account, so there is no web app or cross-device sync described.
+
+> Core use does not require a FetchAhead account or cloud service.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

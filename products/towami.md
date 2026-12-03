@@ -261,6 +261,12 @@ By email at support&&#35;64;towami.com. The site footer also links to a support 
 
 > support&&#35;64;towami.com
 
+### Does the Enterprise plan have a product limit?
+
+No. Enterprise has no product cap and is priced on request.
+
+> Enterprise is priced on request with no product cap.
+
 ## What it does not do
 
 - It doesn't include online payments on the Free and Start plans. They start with Business.

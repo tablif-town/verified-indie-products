@@ -222,6 +222,12 @@ Yes. Follow-up is the last step of the agency workflow, where you measure progre
 
 > Mesurez les progrès, ajustez les priorités et préparez les prochaines actions dans le temps.
 
+### Can I run a local audit during a client meeting?
+
+Yes. One of the use cases is a local audit in about 30 minutes, covering Google Maps visibility, NAP consistency and a prioritised action plan.
+
+> Audit local en 30 minutes : visibilité Google Maps, cohérence NAP et plan d’action priorisé.
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

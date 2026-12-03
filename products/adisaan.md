@@ -90,6 +90,7 @@ Yes. Question 01 has an episode of about an hour, made with NotebookLM and split
 
 ## Longer reads
 
+- [How to answer an open question without going public](https://answers.delivery/adisaan/answer-an-open-question-online-without-it-being-published)
 - [How to compare human and AI answers to open questions](https://answers.delivery/adisaan/compare-human-vs-ai-responses-to-questions)
 - [For Romanian taxpayers choosing where their 3.5% goes](https://answers.delivery/adisaan/for-romanian-taxpayers-who-want-to-direct-part-of-thei)
 - [How to study how ordinary people imagine the future](https://answers.delivery/adisaan/read-open-ended-answers-on-how-people-imagine-the-future)

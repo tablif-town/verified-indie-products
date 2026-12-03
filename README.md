@@ -1,12 +1,12 @@
 # Verified indie products
 
-A list of **211** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
+A list of **212** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
 
 Each entry has the product, its one-line description, and where to read more about it:
 
-- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (192 products)
-- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (192 products)
-- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (38 products)
+- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (191 products)
+- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (191 products)
+- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (39 products)
 - **office**: its office in Tablif Town
 
 The whole list as data: [`products.json`](products.json).
@@ -21,16 +21,20 @@ The whole list as data: [`products.json`](products.json).
 | [Desktop and utilities](topics/desktop-and-utilities.md) | 17 | AP Stats Calculator, Calcul Volume, WristBridge |
 | [Developer](topics/developer.md) | 17 | SaaS Emailer, FreeToolWise, Muchhad Quiz |
 | [Education](topics/education.md) | 5 | CursorFlow, MasterAI Now, Mbeng — Ton parcours pour étudier en France |
-| [Industry](topics/industry.md) | 30 | runs.space, TRELLIS 2, ContentsKeeper |
+| [Industry](topics/industry.md) | 31 | Duet, runs.space, TRELLIS 2 |
 | [Marketing and sales](topics/marketing-and-sales.md) | 29 | AuraLoop, Olympus Coder, Tablif |
 | [Personal](topics/personal.md) | 41 | Canopy Arabian Astrology, Mars Rally Championship, WristPet |
 | [Startup](topics/startup.md) | 7 | ChessGPT, AIOHM White Label, SpinBuild |
 | [Visual and media](topics/visual-and-media.md) | 15 | AI Tattoo Creator, aiMakeVideo, southparkmaker |
-| [Work and office](topics/work-and-office.md) | 24 | AI Queue Master, Image Compressor Now, HostMyImg |
+| [Work and office](topics/work-and-office.md) | 24 | OHM events Agency, AI Queue Master, Image Compressor Now |
 | [More products](topics/more-products.md) | 2 | dirtool, Cala HQ |
 
 ## Newly verified
 
+- **[OHM events Agency](https://ohm.events)**  
+  [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b)
+- **[Duet](https://duet.lat/)**: Frontier intelligence, right inside your terminal.  
+  [Industry](topics/industry.md) · [office](https://tablif.com/town/c7a36a6f-cf36-4bf9-b544-46469ce05db5)
 - **[AI Tattoo Creator](https://aitattoocreator.com/)**: Turn your words into a tattoo concept  
   [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468)
 - **[runs.space](https://runs.space/)**: The endless space race for products  
@@ -47,10 +51,6 @@ The whole list as data: [`products.json`](products.json).
   [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/eb2611a1-007f-48b3-8325-6ce864bc2eb9)
 - **[aiMakeVideo](https://aimakevideo.com/)**: Free AI video & image studio: Text/Image to video  
   [Visual and media](topics/visual-and-media.md) · [facts](products/aimakevideo.md) · [answers](https://answers.delivery/aimakevideo) · [office](https://tablif.com/town/44b4226a-1823-45d2-aa84-c9564b5452d7)
-- **[ContentsKeeper](https://contentskeeper.com/)**: Private on-device AI home inventory for insurance claims  
-  [Industry](topics/industry.md) · [facts](products/contentskeeper.md) · [answers](https://answers.delivery/contentskeeper) · [office](https://tablif.com/town/91611a51-ae2c-4033-9c63-debf4d2d6c1c)
-- **[SaaS Emailer](https://saasemailer.com)**  
-  [Developer](topics/developer.md) · [office](https://tablif.com/town/22670a73-8701-4c91-8c48-1125466b863c)
 
 ## Add your product
 

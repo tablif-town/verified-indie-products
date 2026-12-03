@@ -126,6 +126,12 @@ No. Finishing a job in ChatGPT needs a paid ChatGPT plan with developer mode tur
 
 > Start in Claude, finish in ChatGPT (paid plans with developer mode).
 
+### What is the AER-1 receipt format?
+
+An open IETF draft for portable AI work receipts, which Zambo uses so a receipt can be checked outside Zambo too.
+
+> AER-1 is an open IETF draft for portable AI work receipts.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

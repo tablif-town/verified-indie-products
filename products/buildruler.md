@@ -126,6 +126,12 @@ It works out the running and starting watts for what you want to power, which is
 
 > Running and starting watts for what you need to power.
 
+### How does BuildRuler pay for itself if it is free?
+
+The site is supported by ads.
+
+> The site is supported by ads.
+
 ## What it does not do
 
 - It doesn't provide guaranteed final engineering calculations or local code compliance checks.

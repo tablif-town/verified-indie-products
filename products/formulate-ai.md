@@ -57,6 +57,7 @@ No. Each workspace is kept separate, and your data and lessons are not used for 
 ## Longer reads
 
 - [How to manage automated business tasks in one chat](https://answers.delivery/formulate-ai/how-to-manage-automated-business-tasks-in-one-chat)
+- [How to make AI agents wait for approval before sending](https://answers.delivery/formulate-ai/how-to-stop-ai-agents-from-sending-unreviewed-messages)
 
 ---
 

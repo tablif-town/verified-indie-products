@@ -246,6 +246,12 @@ Yes. The crew pattern Quinn builds for clients also runs Quinn's own app studio,
 
 > The same crew pattern I build for clients runs my app studio.
 
+### How much is the AI Ops Starter package?
+
+It starts at $4,500 for a 3 to 4 week engagement. No upper range is published.
+
+> From $4,500 (3–4 weeks); no upper range is published.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

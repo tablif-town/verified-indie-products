@@ -10,6 +10,8 @@ An automated website accessibility scanner and monitor enables organizations to 
 
 ## Longer reads
 
+- **[How to keep a website accessible after every update](https://answers.delivery/skynetaccessibility-scanner/automate-website-accessibility-testing-for-ada-compliance)**  
+  Compliance managers and site owners who passed an accessibility check once want new pages and edits checked again without booking a manual audit each time. The site was in decent shape after the last review.
 - **[How to scan a website for WCAG violations](https://answers.delivery/skynetaccessibility-scanner/how-to-scan-a-website-for-wcag-violations)**  
   Website owners who manage large websites often struggle to find web accessibility errors across hundreds of published pages.
 

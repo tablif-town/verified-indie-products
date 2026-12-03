@@ -270,6 +270,12 @@ Yes. The chart compares changes across time windows, and a watch-face complicati
 
 > Add pressure, trend, delta, gauge-style, or estimated-altitude data to supported complication slots.
 
+### What are the default pressure alert settings?
+
+Alerts are off by default. When you turn them on, the default is a 3 hPa change over a 3-hour window, with a 3-hour cooldown.
+
+> Default threshold 3 hPa, 3-hour trend window, 3-hour cooldown, alerts off by default.
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.

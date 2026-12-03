@@ -275,6 +275,7 @@ No. WristLux runs on the watch on its own, with no phone companion app or accoun
 - [Finding steady light for painting in a small flat](https://answers.delivery/wristlux/finding-steady-light-for-painting-in-a-small-flat)
 - [How to recheck your plant spots as the seasons change](https://answers.delivery/wristlux/houseplant-not-getting-enough-light-in-winter)
 - [How to check if your evening lighting is too bright](https://answers.delivery/wristlux/how-bright-is-my-room-in-the-evening)
+- [How many lux a light therapy lamp gives at your desk](https://answers.delivery/wristlux/how-many-lux-for-light-therapy)
 - [How to check the light under a grow light](https://answers.delivery/wristlux/how-much-light-does-my-plant-get)
 - [How to check light levels in lux from your Wear OS watch](https://answers.delivery/wristlux/how-to-check-lux-on-wear-os)
 - [How to compare light in two rooms with your watch](https://answers.delivery/wristlux/how-to-compare-light-in-two-rooms-with-your-watch)

@@ -168,6 +168,12 @@ Not yet. The founder says a mobile app is currently being developed, so for now 
 
 > its currently being developed
 
+### Which cities are live for customers today?
+
+Riyadh, Jeddah, Dammam, Khobar, Dhahran, Makkah, Taif, Madinah, Al Ahsa, Abha, Khamis Mushait, Buraydah and Unaizah.
+
+> Riyadh, Jeddah, Dammam, Khobar and Dhahran, Makkah, Taif, Madinah, Al Ahsa, Abha, Khamis Mushait, Buraydah and Unaizah.
+
 ## What it does not do
 
 - It doesn't offer services to customers outside of Riyadh, Jeddah, Dammam, Khobar, and Dhahran yet.

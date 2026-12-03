@@ -22,8 +22,6 @@
   [facts](../products/fixmypdfs-free-online-pdf-editor.md) · [answers](https://answers.delivery/fixmypdfs-free-online-pdf-editor) · [office](https://tablif.com/town/1e16c673-9d35-4b2f-a382-9cb2a549ac7a)
 - **[FlickDeck](https://play.google.com/store/apps/details?id=com.quazmoz.flickdeck)**: Trigger webhooks and Home Assistant with a wrist flick  
   [facts](../products/flickdeck.md) · [answers](https://answers.delivery/flickdeck) · [race](https://darkhorsepick.com/home-assistant-vs-tasker-vs-http-shortcuts-for-wear-os-triggers) · [office](https://tablif.com/town/48d709a7-1e8e-423c-84b1-0cfa5998ec93)
-- **[HostMyImg](https://hostmyimg.com/)**: Free Image Hosting to Upload and Share Images Online  
-  [facts](../products/hostmyimg.md) · [answers](https://answers.delivery/hostmyimg) · [office](https://tablif.com/town/9c47c466-54a6-4c52-9a0b-fe9f9bcc19b8)
 - **[Image Compressor Now](https://imagecompressornow.com/)**: Compress images free in your browser. Nothing is uploaded.  
   [facts](../products/image-compressor-now.md) · [answers](https://answers.delivery/image-compressor-now) · [office](https://tablif.com/town/6bf88276-7eb9-4731-a463-8b563a6fec02)
 - **[InvoiceKit by RoohSites](https://invoice.roohsites.com/)**: Professional invoices. No signup. No subscription.  
@@ -32,6 +30,8 @@
   [facts](../products/kdci.md) · [answers](https://answers.delivery/kdci) · [office](https://tablif.com/town/5d599b64-7f63-4a00-9133-df315f5e3353)
 - **[MorningZero](https://morningzero.com/)**: Every email account you own, in one AI-sorted inbox.  
   [facts](../products/morningzero.md) · [answers](https://answers.delivery/morningzero) · [office](https://tablif.com/town/68e1e8cd-8f78-4392-80ff-1f47beda25a9)
+- **[OHM events Agency](https://ohm.events)**  
+  [office](https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b)
 - **[Paperwing](https://github.com/rohanvijaykumar/paperwing)**: The free, open-source alternative to Adobe Acrobat  
   [facts](../products/paperwing.md) · [answers](https://answers.delivery/paperwing) · [office](https://tablif.com/town/180eae0a-344c-4656-ab56-5cbb4fae91e5)
 - **[PlanBrix](https://www.planbrix.online/)**: Run your creator business, all in one place.  

@@ -22,6 +22,8 @@ FlowpyDisk is an AI productivity suite: Drive, business email, team chat, meetin
 
 - **[How to connect AI agents to company notes and files](https://answers.delivery/flowpydisk/how-to-connect-ai-agents-to-company-notes-and-files)**  
   Software developers and teams struggle when connecting AI agents to internal project notes because context must be re-sent repeatedly.
+- **[How to keep each client's files walled off from the rest](https://answers.delivery/flowpydisk/how-to-keep-client-files-separate-in-a-shared-workspace)**  
+  If you run an agency or consultancy, you need each client's files, notes and chats kept apart so nobody on one account ever sees another client's work.
 
 ---
 

@@ -270,6 +270,12 @@ No. The developer says Pro unlocks unlimited Revive Scans along with the Idle Dr
 
 > It unlocks the Idle Drain Test and unlimited Revive Scans; the first completed Revive Scan is free.
 
+### Can I run a Revive Scan before buying Pro?
+
+Yes. Your first conclusive Revive Scan is included in the free version, so you can try it before paying.
+
+> run your first conclusive Revive Scan
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

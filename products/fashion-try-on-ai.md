@@ -1,6 +1,6 @@
 # Fashion Try-On AI
 
-Turn fabric into outfits and virtually try them on with AI
+Turn fabric into outfits, explore AI-generated fashion designs, and virtually try them on before bringing them to life.
 
 - **Site:** [fashiontryon.vishnexa.com](https://fashiontryon.vishnexa.com/)
 - **Topic:** [Industry](../topics/industry.md)
@@ -77,6 +77,12 @@ Several. The style list includes jumpsuit, bodycon dress, co-ord set and maxi dr
 Use a well-lit photo where your face and body are visible, and keep hands, bags and hair away from the clothing area.
 
 > Keep hands, bags, hair and other objects from covering important body or garment areas.
+
+### What do I get back from one generation?
+
+Two images: the outfit on its own and the same outfit on the person in your photo.
+
+> Receive both a standalone outfit and an outfit-on-person result
 
 ## What it does not do
 
