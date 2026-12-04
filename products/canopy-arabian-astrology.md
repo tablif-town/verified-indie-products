@@ -10,6 +10,8 @@ Canopy brings Ancient Arabian astrology to your phone with precise, source-based
 
 ## Longer reads
 
+- **[How to pick an astrologically good date to begin](https://answers.delivery/canopy-arabian-astrology/electional-astrology-best-date-for-signing-a-contract)**  
+  If you are planning a contract, a trip or a wedding, you may want to know which days in the coming months the sky favors by the old electional rules.
 - **[Finding a traditional astrology app that is not AI](https://answers.delivery/canopy-arabian-astrology/traditional-arabic-astrology-app-for-mobile)**  
   People who study traditional astrology want a phone app that casts a real chart by the old rules, not a sun-sign blurb or a horoscope written by AI.
 

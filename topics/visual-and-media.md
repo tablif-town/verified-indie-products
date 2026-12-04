@@ -17,13 +17,13 @@
 - **[Mixify](https://github.com/scisims12/Mixify)**: Your music, your vibe — open source Android music player  
   [facts](../products/mixify.md) · [answers](https://answers.delivery/mixify) · [office](https://tablif.com/town/c742eaaf-9d7d-4fcd-9a8a-f53bc4570a9d)
 - **[PavoAI](https://pavoai.net/)**: One idea, every model, one finished video  
-  [facts](../products/pavoai.md) · [answers](https://answers.delivery/pavoai) · [office](https://tablif.com/town/52202f4d-e3e3-41d2-9c82-bfc7b9113e3e)
+  [facts](../products/pavoai.md) · [answers](https://answers.delivery/pavoai) · [race](https://darkhorsepick.com/vidful-vs-goenhance-vs-vadoo-for-pay-once-ai-video-clips) · [office](https://tablif.com/town/52202f4d-e3e3-41d2-9c82-bfc7b9113e3e)
 - **[picttool](https://picttool.com)**  
   [facts](../products/picttool.md) · [answers](https://answers.delivery/picttool) · [office](https://tablif.com/town/975cb92e-2146-4070-9a00-bd90815661e4)
 - **[Pixel Pak](https://mipixel.co.uk/pixel-pak)**: The pixel art editor in your pocket. Free to start  
   [facts](../products/pixel-pak.md) · [answers](https://answers.delivery/pixel-pak) · [race](https://darkhorsepick.com/piskel-vs-lospec-pixel-editor-vs-dotpict-for-game-ready-pixel-art) · [office](https://tablif.com/town/5258b0dc-4071-4cd5-8248-94edb09637d3)
 - **[qwenimage-21](https://qwenimage-21.org/)**: Turn every idea into a vivid image.  
-  [facts](../products/qwenimage-21.md) · [answers](https://answers.delivery/qwenimage-21) · [office](https://tablif.com/town/1046752d-4053-4444-b7b6-dce5eea449bb)
+  [facts](../products/qwenimage-21.md) · [answers](https://answers.delivery/qwenimage-21) · [race](https://darkhorsepick.com/qwenimage-net-vs-qwen-image-ai-vs-qwen-image-org-for-trying-qwen-image-online) · [office](https://tablif.com/town/1046752d-4053-4444-b7b6-dce5eea449bb)
 - **[Resona](https://resonaio.com/)**: Clone any voice in minutes — pay only for what you use  
   [facts](../products/resona.md) · [answers](https://answers.delivery/resona) · [office](https://tablif.com/town/0f75e715-1929-4f73-9c62-8940fb3c00c3)
 - **[southparkmaker](https://southparkmaker.com)**  

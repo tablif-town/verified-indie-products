@@ -12,6 +12,8 @@ Send real blue-bubble iMessage from a dedicated US number, with SMS, RCS and Wha
 
 - **[How to check which numbers on your list are iPhones](https://answers.delivery/ibluetext/check-if-a-phone-number-is-an-iphone)**  
   Businesses texting a customer list often want to know which numbers are iPhones before a campaign, so they can send iMessage to some and SMS to the rest.
+- **[How to answer customer texts after hours without a team](https://answers.delivery/ibluetext/how-to-auto-reply-to-customer-text-messages-after-hours)**  
+  Small businesses that market by text often want replies answered at night and on weekends, so a lead who writes at 11 pm is not cold by morning.
 
 ---
 

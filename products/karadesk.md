@@ -12,6 +12,8 @@ KaraDesk unifies AI-powered customer support with a shared inbox, website messen
 
 - **[How to stop answering the same customer questions](https://answers.delivery/karadesk/ai-chatbot-that-answers-from-your-help-center-articles)**  
   You run support for a small product, often alone, and most of your day goes to typing the same answers to the same customer questions again.
+- **[How to handle support email and live chat in one place](https://answers.delivery/karadesk/shared-inbox-for-support-email-and-live-chat)**  
+  Your support questions arrive through a shared email address and a chat widget on your site, and your small team keeps losing track of who answered what.
 
 ---
 

@@ -10,6 +10,8 @@ overads runs marketing and GTM for founders, end to end. Describe a job once and
 
 ## Longer reads
 
+- **[How to run cold outreach that stops when people reply](https://answers.delivery/overadsio/cold-email-and-linkedin-outreach-that-stops-when-prospect-replies)**  
+  B2B founders and sales reps want to write to prospects by email and LinkedIn, follow up on schedule, and stop the sequence the moment someone answers.
 - **[How to make sure no social post goes out unapproved](https://answers.delivery/overadsio/how-to-automate-social-media-post-approval)**  
   Small marketing teams and agencies need every scheduled social post checked by the right person before it goes live, without chasing approvals over chat.
 - **[How to catch ad sets that spend money with no sales](https://answers.delivery/overadsio/how-to-find-ad-sets-spending-with-no-sales)**  

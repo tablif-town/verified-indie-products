@@ -1,6 +1,6 @@
 # AI and agents
 
-19 verified products. Part of [Verified indie products](../README.md).
+21 verified products. Part of [Verified indie products](../README.md).
 
 - **[AELDER](https://aelder.dev)**  
   [facts](../products/aelder.md) · [answers](https://answers.delivery/aelder) · [office](https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4)
@@ -16,6 +16,8 @@
   [facts](../products/foldif.md) · [answers](https://answers.delivery/foldif) · [office](https://tablif.com/town/31e3d248-9273-4904-91d8-7f7a186d2232)
 - **[Formulate AI](https://www.formulateai.in/)**: An AI workspace where people and agents run work together  
   [facts](../products/formulate-ai.md) · [answers](https://answers.delivery/formulate-ai) · [office](https://tablif.com/town/bb23605b-963a-48e0-bb70-4cef3002240b)
+- **[Memoe](https://memoe.app/)**: No chat box. Talk from any app, and it talks back.  
+  [office](https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4)
 - **[Milvago AI](https://www.milvago.ai/)**: Open-core - AI usage and Shadow AI control for Endpoint  
   [facts](../products/milvago-ai.md) · [answers](https://answers.delivery/milvago-ai) · [office](https://tablif.com/town/039bec6f-ed9f-4589-b8e2-93eb0be00bc7)
 - **[Night Crew](https://nightcrewapp.com/)**: Keep your Mac awake only while coding agents work lid closed  
@@ -26,6 +28,8 @@
   [facts](../products/okaihub.md) · [answers](https://answers.delivery/okaihub) · [office](https://tablif.com/town/a571c267-86d0-4921-98e3-25f31a158e91)
 - **[Optimator](https://optimator.xyz/)**: Audit your landing page, see how you stack up against competitors, and find what to improve so AI search tools can discover and recommend your product.  
   [facts](../products/optimator.md) · [answers](https://answers.delivery/optimator) · [office](https://tablif.com/town/c843adbe-29bc-4f88-8caa-4de2fa3f95e1)
+- **[Original free browser games (Warship Workshop, Bridge Stress](https://antgames.ai)**: Free original browser games (Warship Workshop, Bridge Stress Test, Scarecrow Smasher, Star Against the Dark) — no pay-to-win, no sign-up, plays in the browser.  
+  [office](https://tablif.com/town/876aeaaf-4cdb-4957-927e-d44cf87aa284)
 - **[Rivet](https://github.com/Kaiser0733/rivet)**: AI coding agent that runs on your Android phone  
   [facts](../products/rivet.md) · [answers](https://answers.delivery/rivet) · [office](https://tablif.com/town/ec550186-6d5d-49d1-a2c4-d4554cb30864)
 - **[Semlith](https://semlith.com/)**: Local search over your code and documents for AI agents.  

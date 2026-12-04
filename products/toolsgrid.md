@@ -102,6 +102,7 @@ Only one. The optional AI audit is the exception, and every other tool processes
 - [Job hunting with a cover letter for every application](https://answers.delivery/toolsgrid/for-job-seekers-who-need-a-resume-or-cover-letter-as-a)
 - [How to make a resume applicant tracking systems can read](https://answers.delivery/toolsgrid/free-ats-friendly-resume-builder-no-sign-up)
 - [How to merge PDF files without uploading them](https://answers.delivery/toolsgrid/merge-pdf-files-without-uploading-them)
+- [How to sign and fill a PDF without paying for a subscription](https://answers.delivery/toolsgrid/sign-pdf-online-free-without-subscription)
 
 ## Raced against well-known names
 

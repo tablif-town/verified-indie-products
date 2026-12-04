@@ -46,6 +46,7 @@ Yes, the results include step-by-step explanations and formulas. This helps stud
 
 ## Longer reads
 
+- [How to check stats homework without a graphing calculator](https://answers.delivery/ap-stats-calculator/check-ap-stats-homework-without-a-graphing-calculator)
 - [How to estimate your AP Statistics exam score](https://answers.delivery/ap-stats-calculator/how-to-calculate-predicted-ap-statistics-exam-score)
 
 ---

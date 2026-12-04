@@ -12,6 +12,8 @@ Patch takes over your Omarchy audio: volume, outputs, a mixer and headphone EQ o
 
 - **[How to route application audio on Omarchy Linux](https://answers.delivery/patch/how-to-route-application-audio-on-omarchy-linux)**  
   Linux desktop users running Omarchy need an easy way to control application volume, manage microphone inputs, and route sound.
+- **[How to record a podcast call with guests on Linux](https://answers.delivery/patch/record-podcast-with-remote-guest-call-audio-on-linux)**  
+  You want to record a podcast on a Linux desktop with your own mic and a remote guest on a call, and get both voices into one clean recording. On a Mac or Windows machine there are well-known apps for this.
 
 ---
 

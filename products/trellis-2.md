@@ -6,10 +6,19 @@
 
 Trellis2.com turns a reference image into a textured 3D model in your browser. Upload a photo or concept image, inspect the generated asset, and export a GLB for use in a compatible 3D workflow. Try a sample model or the limited demo before using paid generation credits.
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Is trellis2.com made by Microsoft?
+
+No. It is an independent workbench that uses Microsoft's open-source TRELLIS.2 model and is not owned or endorsed by Microsoft.
+
+> trellis2.com is not owned, operated, or endorsed by Microsoft.
+
 ## Longer reads
 
-- **[How to convert single images into 3D meshes with PBR](https://answers.delivery/trellis-2/convert-image-to-3d-mesh-with-pbr)**  
-  Game developers often need to turn a single reference image into a textured 3D mesh with PBR materials to quickly prototype assets.
+- [How to convert single images into 3D meshes with PBR](https://answers.delivery/trellis-2/convert-image-to-3d-mesh-with-pbr)
 
 ---
 

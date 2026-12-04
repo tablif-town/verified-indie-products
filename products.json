@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-03",
-  "count": 212,
+  "updated": "2026-12-04",
+  "count": 217,
   "products": [
     {
       "id": "219875",
@@ -409,6 +409,19 @@
       "office": "https://tablif.com/town/fd5ec958-6eec-4457-a789-e2fdf03be754"
     },
     {
+      "id": "112039",
+      "name": "Calculadora de Alicia",
+      "url": "https://calculadoradealiciaonline.com/",
+      "tagline": "Free step-by-step math calculator for students and teachers",
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-08-31",
+      "verifiedAt": "2026-12-03",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/02c92c15-210d-4998-8e34-344e1aca059f"
+    },
+    {
       "id": "251014",
       "name": "Campaignity",
       "url": "https://campaignityai.com/",
@@ -646,7 +659,12 @@
       "verifiedAt": "2026-11-12",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/dailyclue.md",
       "answers": "https://answers.delivery/dailyclue",
-      "races": [],
+      "races": [
+        {
+          "title": "Nerdle vs Puzzmo vs Weaver Games for a quick set of daily puzzles with no sign-up, and the dark horse",
+          "url": "https://darkhorsepick.com/nerdle-vs-puzzmo-vs-weaver-games-for-no-signup-daily-puzzles"
+        }
+      ],
       "office": "https://tablif.com/town/4253f0a0-dc41-4c5f-bd54-693cdb7accda"
     },
     {
@@ -1431,6 +1449,19 @@
       "office": "https://tablif.com/town/972c2911-5b5a-4af5-a19f-657bfed09338"
     },
     {
+      "id": "444126",
+      "name": "ListHelm",
+      "url": "https://listhelm.com",
+      "tagline": "AI crosslisting and inventory software for resellers and warehouses",
+      "topic": "Education",
+      "firstSeen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/ac8ab7b1-ff69-4ecd-97e0-6b427835e5d8"
+    },
+    {
       "id": "275563",
       "name": "LockinTown",
       "url": "https://lockintown.app/",
@@ -1546,6 +1577,19 @@
       "answers": "https://answers.delivery/meet-anvi",
       "races": [],
       "office": "https://tablif.com/town/6d114838-9071-4992-b04c-80ad4b1abe1c"
+    },
+    {
+      "id": "186358",
+      "name": "Memoe",
+      "url": "https://memoe.app/",
+      "tagline": "No chat box. Talk from any app, and it talks back.",
+      "topic": "AI and agents",
+      "firstSeen": "2026-09-28",
+      "verifiedAt": "2026-12-04",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4"
     },
     {
       "id": "185793",
@@ -1771,6 +1815,19 @@
       "office": "https://tablif.com/town/c843adbe-29bc-4f88-8caa-4de2fa3f95e1"
     },
     {
+      "id": "439587",
+      "name": "Original free browser games (Warship Workshop, Bridge Stress",
+      "url": "https://antgames.ai",
+      "tagline": "Free original browser games (Warship Workshop, Bridge Stress Test, Scarecrow Smasher, Star Against the Dark) — no pay-to-win, no sign-up, plays in the browser.",
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/876aeaaf-4cdb-4957-927e-d44cf87aa284"
+    },
+    {
       "id": "255121",
       "name": "overads.io",
       "url": "https://overads.io/",
@@ -1832,7 +1889,12 @@
       "verifiedAt": "2026-11-12",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/pavoai.md",
       "answers": "https://answers.delivery/pavoai",
-      "races": [],
+      "races": [
+        {
+          "title": "Vidful.ai vs GoEnhance vs Vadoo for making short AI clips and images from text without a subscription, and the dark horse",
+          "url": "https://darkhorsepick.com/vidful-vs-goenhance-vs-vadoo-for-pay-once-ai-video-clips"
+        }
+      ],
       "office": "https://tablif.com/town/52202f4d-e3e3-41d2-9c82-bfc7b9113e3e"
     },
     {
@@ -1993,7 +2055,12 @@
       "verifiedAt": "2026-11-12",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/qwenimage-21.md",
       "answers": "https://answers.delivery/qwenimage-21",
-      "races": [],
+      "races": [
+        {
+          "title": "QwenImage.net vs Qwen-Image.ai vs Qwen-Image.org for picking an independent web studio to try the Qwen Image model, and the dark horse",
+          "url": "https://darkhorsepick.com/qwenimage-net-vs-qwen-image-ai-vs-qwen-image-org-for-trying-qwen-image-online"
+        }
+      ],
       "office": "https://tablif.com/town/1046752d-4053-4444-b7b6-dce5eea449bb"
     },
     {
@@ -2579,6 +2646,19 @@
       "answers": "https://answers.delivery/tcg-machine",
       "races": [],
       "office": "https://tablif.com/town/0379eb3b-b01f-4d5d-bfeb-f03a5507d9df"
+    },
+    {
+      "id": "443867",
+      "name": "TextFromReel",
+      "url": "https://textfromreel.com",
+      "tagline": "Instagram transcript generator: paste a public Reel link and get the full text with timestamps in seconds.",
+      "topic": "Personal",
+      "firstSeen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/9f14c4c6-074c-4764-bfcc-c9c40f11136c"
     },
     {
       "id": "130482",

@@ -14,6 +14,8 @@ A free desktop app for macOS, Windows and Linux. Save sessions, split panes, for
   Developers managing multiple remote SSH servers need a safe way to identify production tabs before running critical terminal commands.
 - **[How to keep many SSH hosts organized on your desktop](https://answers.delivery/quay-term/how-to-organize-ssh-connections-on-desktop)**  
   Developers and sysadmins who juggle many servers want one desktop app where every SSH host is saved, labeled and quick to open in the right layout.
+- **[How to type the same command on several servers at once](https://answers.delivery/quay-term/how-to-run-the-same-command-on-multiple-ssh-servers-at-once)**  
+  Sysadmins who look after a handful of similar servers often need to run the same command on all of them without retyping it in every terminal window.
 - **[How to move files over SSH without a second app](https://answers.delivery/quay-term/how-to-transfer-files-over-ssh-without-separate-sftp-client)**  
   Developers and sysadmins who live in an SSH terminal often still open a separate SFTP client every time they need to pull a log or push a config file.
 

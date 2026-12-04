@@ -14,6 +14,8 @@ Estackly gives you a proper online store without the setup headache. Pick a them
   Small sellers who ship parcels want to take card payments and print courier labels from the same order screen, without copying addresses around.
 - **[How to set up an online store without writing code](https://answers.delivery/estackly/how-to-build-an-online-store-without-coding)**  
   Small business owners who want to sell online often stall because a proper store seems to need a developer, a theme budget and weeks of setup.
+- **[How to sell digital files with download links that expire](https://answers.delivery/estackly/how-to-sell-digital-downloads-with-expiring-links)**  
+  Creators selling ebooks or templates want each buyer to get a private download link that stops working after a while, so files are not passed around.
 
 ---
 

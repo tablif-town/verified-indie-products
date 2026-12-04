@@ -1,6 +1,6 @@
 # Personal
 
-41 verified products. Part of [Verified indie products](../README.md).
+42 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w)
 
@@ -36,7 +36,7 @@
 ## D
 
 - **[DailyClue](https://dailyclue.fun/)**: Three free daily puzzles. Play each once a day.  
-  [facts](../products/dailyclue.md) · [answers](https://answers.delivery/dailyclue) · [office](https://tablif.com/town/4253f0a0-dc41-4c5f-bd54-693cdb7accda)
+  [facts](../products/dailyclue.md) · [answers](https://answers.delivery/dailyclue) · [race](https://darkhorsepick.com/nerdle-vs-puzzmo-vs-weaver-games-for-no-signup-daily-puzzles) · [office](https://tablif.com/town/4253f0a0-dc41-4c5f-bd54-693cdb7accda)
 
 ## E
 
@@ -127,6 +127,8 @@
 
 - **[TCG Machine](https://tcgmachine.app)**  
   [facts](../products/tcg-machine.md) · [answers](https://answers.delivery/tcg-machine) · [office](https://tablif.com/town/0379eb3b-b01f-4d5d-bfeb-f03a5507d9df)
+- **[TextFromReel](https://textfromreel.com)**: Instagram transcript generator: paste a public Reel link and get the full text with timestamps in seconds.  
+  [office](https://tablif.com/town/9f14c4c6-074c-4764-bfcc-c9c40f11136c)
 
 ## V
 

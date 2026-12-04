@@ -12,6 +12,8 @@ Jot is a capture inbox for macOS. Select anything, tap Shift twice, and it becom
 
 - **[How to dictate into any Mac app without sending audio online](https://answers.delivery/jot-20/how-to-dictate-text-into-any-mac-app-offline)**  
   Mac users who want to speak instead of type often look for dictation that works in every app and keeps their audio on the Mac instead of in the cloud.
+- **[How to hand your notes and snippets to a coding agent](https://answers.delivery/jot-20/how-to-give-claude-code-access-to-my-notes)**  
+  Developers who save stack traces, file paths and prompt ideas want a quick way to pass them to Claude Code, Codex or Cursor without copy and paste.
 
 ---
 

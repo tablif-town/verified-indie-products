@@ -6,6 +6,8 @@
 
 ## Longer reads
 
+- **[Track stunt jumps and hoops for a GTA 6 100% run](https://answers.delivery/gta-6-map/gta-6-100-completion-checklist)**  
+  You are going for 100% in GTA 6 and want a clear list of the stunt jumps, basketball hoops and other side tasks you still have left to do.
 - **[How to find all 90 dancer cards in GTA 6](https://answers.delivery/gta-6-map/how-to-find-all-dancer-cards-in-gta-6)**  
   You are collecting dancer cards in GTA 6 and keep losing count of which ones you already picked up and where the rest are hiding.
 - **[How to search Vice City and Leonida game places online](https://answers.delivery/gta-6-map/interactive-map-of-vice-city-and-leonida)**  

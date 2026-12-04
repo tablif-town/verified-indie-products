@@ -8,10 +8,19 @@ Gym management system for member and payment control
 
 SupaGym is a management system specifically designed for gym businesses in Asia. It provides a centralized platform to manage member data, track payments, monitor attendance, and generate reports, allowing owners to control their gym operations with data-driven insights. It also has a mobile app for gym members and personal trainers
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### What is the difference between the Standard Plan and the Growth Plan?
+
+The Standard Plan includes only the web admin dashboard. The Growth Plan provides access to both the admin dashboard and dedicated mobile applications for personal trainers and gym members.
+
+> Admin dashboard သီးသန့်သုံးမလား၊ trainer နဲ့ member mobile app ပါ လိုချင်လား ရွေးချယ်နိုင်ပါတယ်။
+
 ## Longer reads
 
-- **[How to track gym membership renewals effectively](https://answers.delivery/supagym/how-to-track-gym-membership-renewals)**  
-  Gym owners in Asia often struggle to monitor member package expiration dates, leading to delayed follow-ups and lost revenue.
+- [How to track gym membership renewals effectively](https://answers.delivery/supagym/how-to-track-gym-membership-renewals)
 
 ---
 

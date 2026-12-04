@@ -10,6 +10,8 @@ PerfOS turns a short brief into ready-to-run Meta ads: images, copy and ad sets 
 
 ## Longer reads
 
+- **[How to stop paying for Facebook ads that do not work](https://answers.delivery/perfos/automatically-pause-facebook-ads-that-are-not-working)**  
+  You have Facebook and Instagram ads running, but you only open Ads Manager once a week, and by then a weak ad has eaten a good part of the budget. You know you should check every day.
 - **[How to run Facebook ads without hiring an agency](https://answers.delivery/perfos/run-facebook-ads-without-a-marketing-agency)**  
   You run a small business, an agency takes a share of your ad budget every month, and you want to run Facebook and Instagram ads on your own. The catch is time.
 

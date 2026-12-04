@@ -8,10 +8,19 @@ Audit your landing page, see how you stack up against competitors, and find what
 
 Audit your landing page, see how you stack up against competitors, and find what to improve so AI search tools can discover and recommend your product.
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Which AI search engines does Optimator check?
+
+It samples answers from ChatGPT and Google AI Mode through Bright Data.
+
+> Optimator uses Bright Data to sample answers from ChatGPT and Google AI Mode.
+
 ## Longer reads
 
-- **[How to see if AI tools recommend your product](https://answers.delivery/optimator/how-to-see-if-ai-recommends-my-product)**  
-  SaaS founders often struggle to check if AI search engines like ChatGPT mention their brand or recommend competitors instead.
+- [How to see if AI tools recommend your product](https://answers.delivery/optimator/how-to-see-if-ai-recommends-my-product)
 
 ---
 

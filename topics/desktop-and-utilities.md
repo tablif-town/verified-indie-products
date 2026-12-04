@@ -1,6 +1,6 @@
 # Desktop and utilities
 
-17 verified products. Part of [Verified indie products](../README.md).
+18 verified products. Part of [Verified indie products](../README.md).
 
 - **[AP Stats Calculator](https://www.apstatscalculator.com/)**: Free AP Statistics calculators with step-by-step solutions  
   [facts](../products/ap-stats-calculator.md) · [answers](https://answers.delivery/ap-stats-calculator) · [office](https://tablif.com/town/314d3f98-61c2-4561-a9eb-456207a5fd75)
@@ -14,6 +14,8 @@
   [facts](../products/calc-zest.md) · [answers](https://answers.delivery/calc-zest) · [office](https://tablif.com/town/d29f436c-81bb-45bc-8ca6-bde04357b0bc)
 - **[Calcul Volume](https://www.calculvolume.com/)**: Free volume calculators in French & 18 other languages  
   [facts](../products/calcul-volume.md) · [answers](https://answers.delivery/calcul-volume) · [office](https://tablif.com/town/fd5ec958-6eec-4457-a789-e2fdf03be754)
+- **[Calculadora de Alicia](https://calculadoradealiciaonline.com/)**: Free step-by-step math calculator for students and teachers  
+  [office](https://tablif.com/town/02c92c15-210d-4998-8e34-344e1aca059f)
 - **[Disk Census](https://diskcensus.com/)**: A Mac disk cleaner that works with your AI agents  
   [facts](../products/disk-census.md) · [answers](https://answers.delivery/disk-census) · [office](https://tablif.com/town/7b01e1e1-78d1-478d-b913-a549d07eaf78)
 - **[FeelMyMac](https://feelmymac.thehighjack.it/)**: Lets you feel different textures through your Mac’s trackpad  

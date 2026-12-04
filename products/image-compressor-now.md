@@ -8,10 +8,19 @@ Compress images free in your browser. Nothing is uploaded.
 
 Free image compressor that runs entirely in your browser. Shrink JPG, PNG, WebP, AVIF and HEIC photos with MozJPEG, libwebp and AVIF encoders, in batches, with ZIP download. No signup, no watermark, no limits, and your files never leave your device. Available in 10 languages, plus a free WordPress plugin (beta).
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Are my images uploaded to a server?
+
+No. Compression runs in your browser, and none of your image data is sent to a server.
+
+> 0 bytes of your images are ever sent to a server. Everything runs locally.
+
 ## Longer reads
 
-- **[How to compress private images without uploading files](https://answers.delivery/image-compressor-now/how-to-compress-images-without-uploading)**  
-  People handling private documents or personal photos often need to reduce file sizes without uploading data to online servers.
+- [How to compress private images without uploading files](https://answers.delivery/image-compressor-now/how-to-compress-images-without-uploading)
 
 ---
 

@@ -12,6 +12,8 @@ SmartApp.az provides a centralized platform to manage business operations from o
 
 - **[How to bill gaming lounge sessions by the minute](https://answers.delivery/smartappaz/gaming-lounge-billing-software-per-minute)**  
   You run a PlayStation, Xbox or PC lounge and want every session timed and billed by the hour or the minute, without staff watching a wall clock.
+- **[How to track ingredient stock and food cost per order](https://answers.delivery/smartappaz/how-to-track-restaurant-ingredient-stock-and-food-cost)**  
+  Restaurant and cafe owners want to know where their ingredients go and what each dish really costs, without counting the storeroom by hand every week. You buy flour, milk and meat in bulk, but you sell plates and cups.
 
 ## Raced against well-known names
 

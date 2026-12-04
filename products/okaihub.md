@@ -10,6 +10,8 @@ OkaiHub is a curated discovery platform for AI and creative products. Creators s
 
 ## Longer reads
 
+- **[How to browse newly launched AI tools by category](https://answers.delivery/okaihub/directory-of-new-ai-tools-by-category)**  
+  Early adopters who like trying fresh AI products want one place to browse new launches by topic instead of chasing links across feeds and newsletters.
 - **[How to get a new AI tool seen by early adopters](https://answers.delivery/okaihub/how-to-promote-new-artificial-intelligence-tools)**  
   You shipped an AI tool, posted it on your own accounts, and now you need people outside your circle to find it without a big ad budget. Launch day passes quickly.
 - **[Where to buy a sponsored spot for your AI product](https://answers.delivery/okaihub/where-to-buy-sponsored-placement-for-an-ai-tool)**  

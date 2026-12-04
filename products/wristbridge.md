@@ -36,6 +36,12 @@ No. REST/JSON sources are a Pro feature. The free version covers the core phone-
 
 > WristBridge Pro unlocks REST/JSON sources, unlimited sources, and advanced presentation features.
 
+### Do I set up sources on the phone or on the watch?
+
+On the phone. You create and manage sources in the Android app, sync them to the watch, then pick WristBridge in a complication slot or add its Tile.
+
+> Create and manage sources on your Android phone, sync them to your Wear OS watch
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)

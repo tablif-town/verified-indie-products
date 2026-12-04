@@ -8,10 +8,19 @@ Private on-device AI home inventory for insurance claims
 
 Ready for an insurance claim in minutes. Private, on-device AI. No account, no ads.
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Can ContentsKeeper be locked with Face ID or Touch ID?
+
+Yes, you can secure the app using Face ID, Touch ID, or a device passcode.
+
+> Optional App Lock with Face ID, Touch ID or your passcode.
+
 ## Longer reads
 
-- **[How to create a home inventory for insurance](https://answers.delivery/contentskeeper/how-to-make-a-home-inventory-for-insurance)**  
-  Homeowners and renters need a straightforward way to catalog their belongings with proof of ownership before filing an insurance claim.
+- [How to create a home inventory for insurance](https://answers.delivery/contentskeeper/how-to-make-a-home-inventory-for-insurance)
 
 ---
 

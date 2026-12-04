@@ -8,10 +8,19 @@ Free volume calculators in French & 18 other languages
 
 Calcul Volume is a free suite of online volume calculators — cube, cylinder, sphere, cone, concrete, pool, pipe and more — in French and 18 other languages, for students, teachers, builders and DIY users. Instant results with formulas shown.
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### How many calculators does Calcul Volume have?
+
+47: 15 geometric shapes, 8 unit converters, 9 water and tank tools, 9 construction tools and 6 practical calculators.
+
+> Le site regroupe 47 calculateurs : 15 formes géométriques, 8 convertisseurs d’unités, 9 outils pour l’eau et les cuves, 9 outils de construction et 6 calculs pratiques.
+
 ## Longer reads
 
-- **[How to work out the volume of a cylinder in liters](https://answers.delivery/calcul-volume/how-to-calculate-cylinder-volume-in-liters)**  
-  You need to know how many liters a round tank, barrel, pipe section or bucket holds, and all you have is a tape measure and a rough memory of school maths. The formula itself is short.
+- [How to work out the volume of a cylinder in liters](https://answers.delivery/calcul-volume/how-to-calculate-cylinder-volume-in-liters)
 
 ---
 
