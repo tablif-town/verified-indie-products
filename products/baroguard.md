@@ -299,6 +299,7 @@ Alerts are off by default. When you turn them on, the default is a 3 hPa change 
 - [A weekly air pressure review you can do on your watch](https://answers.delivery/baroguard/a-weekly-air-pressure-review-you-can-do-on-your-watch)
 - [How to check air pressure without draining your watch](https://answers.delivery/baroguard/barometer-app-that-doesnt-drain-watch-battery)
 - [Barometer watch checklist before a day outdoors](https://answers.delivery/baroguard/barometer-watch-checklist-before-a-day-outdoors)
+- [How to log pressure changes on headache days](https://answers.delivery/baroguard/barometric-pressure-headache-tracker)
 - [Checks to run when a pressure reading looks wrong](https://answers.delivery/baroguard/checks-to-run-when-a-pressure-reading-looks-wrong)
 - [How to estimate altitude on your watch with no signal](https://answers.delivery/baroguard/estimate-altitude-without-gps-on-wear-os)
 - [How to calibrate a watch barometer to a known reading](https://answers.delivery/baroguard/how-to-calibrate-a-watch-barometer-to-a-known-reading)

@@ -18,6 +18,12 @@ Yes. You can manually add, move, or override any zoom point directly on the time
 
 > Add, move or override any zoom by hand on the timeline.
 
+### Is a green screen required to remove webcam backgrounds?
+
+No. CursorFlow automatically removes your webcam background on-device without requiring a physical green screen.
+
+> Drop your real background — no green screen needed, runs on-device.
+
 ## Longer reads
 
 - [How to auto zoom on clicks during screen recording](https://answers.delivery/cursorflow/how-to-auto-zoom-on-clicks-during-screen-recording)

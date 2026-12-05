@@ -132,6 +132,12 @@ The site is supported by ads.
 
 > The site is supported by ads.
 
+### Is there a rebar calculator for a slab?
+
+Yes. It works out bars, linear feet and weight of rebar for a slab grid.
+
+> Bars, linear feet and weight of rebar for a slab grid.
+
 ## What it does not do
 
 - It doesn't provide guaranteed final engineering calculations or local code compliance checks.

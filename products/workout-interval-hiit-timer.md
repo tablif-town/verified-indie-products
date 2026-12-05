@@ -18,6 +18,12 @@ No. It is a standalone Wear OS app, so the timer runs on the watch alone.
 
 > Standalone watch app, no phone required
 
+### Which kinds of workouts does it time?
+
+HIIT, Tabata, AMRAP, EMOM, boxing rounds, circuits, stretching, warmups and simple work and rest intervals.
+
+> Use it for HIIT, Tabata, AMRAP, EMOM, boxing rounds, calisthenics, conditioning circuits, stretching blocks, warmups, and simple work/rest intervals.
+
 ## Longer reads
 
 - [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)

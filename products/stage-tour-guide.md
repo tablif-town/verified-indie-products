@@ -6,6 +6,8 @@
 
 ## Longer reads
 
+- **[Can you play a guitar rhythm game with just a gamepad](https://answers.delivery/stage-tour-guide/can-you-play-stage-tour-without-a-guitar-controller)**  
+  If you want to try a band rhythm game but own no plastic guitar or drum kit, you want to know if a normal gamepad or keyboard is enough before you pay. Instruments take up space and add to the cost of the game.
 - **[How to get back into Guitar Hero style band games](https://answers.delivery/stage-tour-guide/is-there-a-new-guitar-hero-game-coming-out)**  
   You miss plastic guitars and the note highway, and you want to know if a new Guitar Hero is coming or if another game has taken its place.
 - **[How to prepare for an upcoming rhythm game launch](https://answers.delivery/stage-tour-guide/stage-tour-game-release-date-setlist-platform-support)**  

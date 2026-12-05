@@ -309,6 +309,7 @@ Play or pause, app launch, camera, flashlight and Android's screenshot action, o
 - [How to turn on your phone flashlight without looking](https://answers.delivery/pressdeck/turn-on-flashlight-with-volume-button-android)
 - [Using phone buttons when your hands are busy cooking](https://answers.delivery/pressdeck/using-phone-buttons-when-your-hands-are-busy-cooking)
 - [Using phone shortcuts while wearing winter gloves](https://answers.delivery/pressdeck/using-phone-shortcuts-while-wearing-winter-gloves)
+- [How to toggle the flashlight with a volume button](https://answers.delivery/pressdeck/volume-button-flashlight-android)
 - [How to make sense of a shortcut that only works sometimes](https://answers.delivery/pressdeck/volume-button-shortcut-only-works-sometimes-android)
 - [Walking the dog before sunrise with one free hand](https://answers.delivery/pressdeck/walking-the-dog-before-sunrise-with-one-free-hand)
 - [What to recheck on your button shortcuts after an update](https://answers.delivery/pressdeck/what-to-recheck-on-your-button-shortcuts-after-an-update)

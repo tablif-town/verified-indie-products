@@ -1,6 +1,6 @@
 # Desktop and utilities
 
-18 verified products. Part of [Verified indie products](../README.md).
+19 verified products. Part of [Verified indie products](../README.md).
 
 - **[AP Stats Calculator](https://www.apstatscalculator.com/)**: Free AP Statistics calculators with step-by-step solutions  
   [facts](../products/ap-stats-calculator.md) · [answers](https://answers.delivery/ap-stats-calculator) · [office](https://tablif.com/town/314d3f98-61c2-4561-a9eb-456207a5fd75)
@@ -22,6 +22,8 @@
   [facts](../products/feelmymac.md) · [answers](https://answers.delivery/feelmymac) · [office](https://tablif.com/town/e4648504-9dc4-4897-b911-7d6d6f47fdc8)
 - **[IconCraft for Mac](https://iconcraft.co/)**: Rename and re-icon any Mac app, reversibly  
   [facts](../products/iconcraft-for-mac.md) · [answers](https://answers.delivery/iconcraft-for-mac) · [office](https://tablif.com/town/963b6bd5-89c9-49c1-bb05-cc5fa8a133d3)
+- **[Menlo Business Insurance Cost Calculator](https://menloinsurance.com)**  
+  [office](https://tablif.com/town/22163cd6-a2cb-4f11-ac6c-5f3c62a671e7)
 - **[MotionGuard](https://play.google.com/store/apps/details?id=com.quazmoz.motionguard)**: A motion alarm for your phone when you step away  
   [facts](../products/motionguard.md) · [answers](https://answers.delivery/motionguard) · [race](https://darkhorsepick.com/anti-theft-phone-alarm-vs-dont-touch-my-phone-vs-hands-off-my-phone-for-desk-alarms) · [office](https://tablif.com/town/01f2fcdd-2bec-477e-b658-28875a6cb736)
 - **[PressDeck](https://play.google.com/store/apps/details?id=com.quazmoz.pressdeck)**: Turn Android volume buttons into useful shortcuts  

@@ -276,6 +276,12 @@ Yes. Your first conclusive Revive Scan is included in the free version, so you c
 
 > run your first conclusive Revive Scan
 
+### Is WristRevive free to download from Google Play?
+
+Yes. The app is listed as free on Google Play, and Pro is an optional one-time purchase inside it.
+
+> Category: TOOLS · Price: Free
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

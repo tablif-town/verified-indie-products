@@ -306,6 +306,7 @@ No. It is a standalone Wear OS app, and it runs without a phone connection.
 - [How to do a quick stock count with your hands full](https://answers.delivery/tally-counter-app-for-wear-os/inventory-counter-app-for-wear-os)
 - [Keeping several counts going at a community event](https://answers.delivery/tally-counter-app-for-wear-os/keeping-several-counts-going-at-a-community-event)
 - [Keeping track of knitting rows and pattern repeats](https://answers.delivery/tally-counter-app-for-wear-os/keeping-track-of-knitting-rows-and-pattern-repeats)
+- [How to keep a daily prayer count with rounds](https://answers.delivery/tally-counter-app-for-wear-os/prayer-tracker-app)
 - [How to count knitting rows from your watch](https://answers.delivery/tally-counter-app-for-wear-os/row-counter-app-for-knitting)
 - [How to stop stray taps from changing your count](https://answers.delivery/tally-counter-app-for-wear-os/stop-accidental-taps-changing-watch-counter)
 - [How to count people coming through a door](https://answers.delivery/tally-counter-app-for-wear-os/tally-counter-for-wear-os-watch)

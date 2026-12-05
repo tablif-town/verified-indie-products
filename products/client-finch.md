@@ -10,8 +10,8 @@ ClientFinch helps agencies discover UK businesses with high-confidence website m
 
 ## Longer reads
 
-- **[How to find UK businesses with real website problems](https://answers.delivery/client-finch/find-uk-businesses-with-website-problems-to-pitch)**  
-  You run a small SEO or web agency in the UK, and most of your cold outreach gets ignored because it sounds like everyone else's. The emails that do get replies point to one specific problem on the prospect's own site.
+- **[How to find businesses with real website problems](https://answers.delivery/client-finch/find-uk-businesses-with-website-problems-to-pitch)**  
+  You run a small SEO or web agency, and most of your cold outreach gets ignored because it sounds like everyone else's. The emails that do get replies point to one specific problem on the prospect's own site.
 
 ---
 

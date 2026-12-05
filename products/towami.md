@@ -267,6 +267,12 @@ No. Enterprise has no product cap and is priced on request.
 
 > Enterprise is priced on request with no product cap.
 
+### How many vehicle, property or service listings fit on each plan?
+
+Five each on Free, 20 on Start, 100 on Business and 300 on Profi.
+
+> Up to 300 products. Vehicles, real estate and services: 20 each.
+
 ## What it does not do
 
 - It doesn't include online payments on the Free and Start plans. They start with Business.

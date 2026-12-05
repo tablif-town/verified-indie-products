@@ -48,6 +48,12 @@ No. It needs an Apple silicon Mac running macOS 14 or later.
 
 > macOS 14+ · Apple silicon · signed and notarized by Apple
 
+### Do I have to set anything up for Claude Code?
+
+No. Claude Code is detected with no setup. For the other agents Night Crew adds one small hook to each agent's settings.
+
+> Claude Code works with no setup at all.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

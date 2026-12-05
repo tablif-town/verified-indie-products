@@ -12,6 +12,8 @@ Turn raw voice notes, audio files, and rough text into structured LinkedIn posts
 
 - **[How to turn raw voice notes into LinkedIn posts](https://answers.delivery/empire-content-vault/how-to-turn-voice-notes-into-linkedin-posts)**  
   Busy founders record great content ideas on voice memos while walking or driving but lack time to format them into LinkedIn posts.
+- **[Get AI post drafts checked by a human ghostwriter](https://answers.delivery/empire-content-vault/human-edited-ai-linkedin-posts-in-my-own-voice)**  
+  You have tried AI writing tools for your LinkedIn posts, and the drafts come back sounding like everyone else, full of filler and facts you never said. Rewriting them takes nearly as long as writing from scratch.
 - **[How to turn a podcast episode into written posts](https://answers.delivery/empire-content-vault/turn-podcast-episode-into-linkedin-posts-and-newsletter)**  
   You record a podcast or sit for long YouTube interviews, and the sharpest lines in them never make it into a LinkedIn post, an X thread or your newsletter.
 

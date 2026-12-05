@@ -173,6 +173,12 @@ Yes. Next to workout and exercise history, the watch keeps heaviest-weight recor
 
 > Review workout history, exercise history and heaviest-weight records
 
+### Do I need to install it on both my watch and my phone?
+
+Only if you want the optional connection. With FlexLog on both a paired Wear OS watch and an Android phone, the phone shows recent watch workout summaries and your watch template names.
+
+> Install FlexLog on both a paired Wear OS watch and Android phone to view recent watch workout summaries and watch template names in the phone app.
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

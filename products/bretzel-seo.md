@@ -228,6 +228,12 @@ Yes. One of the use cases is a local audit in about 30 minutes, covering Google 
 
 > Audit local en 30 minutes : visibilité Google Maps, cohérence NAP et plan d’action priorisé.
 
+### Does it check Google Business Profile posts and reviews?
+
+Yes. The Google Business Profile module looks at the listing's categories, reviews, posts and local consistency, which otherwise takes many manual checks.
+
+> Vérifier les catégories, les avis, les posts et la cohérence locale demande de nombreuses vérifications manuelles.
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

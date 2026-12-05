@@ -1,6 +1,6 @@
 # Industry
 
-31 verified products. Part of [Verified indie products](../README.md).
+32 verified products. Part of [Verified indie products](../README.md).
 
 - **[3DJ.app](https://www.3dj.app/)**: AI-assisted CAD and 3D creation for makers and agents  
   [facts](../products/3djapp.md) · [answers](https://answers.delivery/3djapp) · [office](https://tablif.com/town/33a80ef5-8ffb-4fef-a184-2d701a523653)
@@ -28,6 +28,8 @@
   [facts](../products/image-describer.md) · [answers](https://answers.delivery/image-describer) · [office](https://tablif.com/town/a17405c5-e72c-4a9c-aa46-ecd00e82db4d)
 - **[InviteVia](https://inviteviaapp.com/)**: Modern, interactive digital invitations for any event  
   [facts](../products/invitevia.md) · [answers](https://answers.delivery/invitevia) · [office](https://tablif.com/town/f93a920a-a545-4149-a0a0-b9bc292150ec)
+- **[Kahvi Tarjous](https://kahvitarjous.com/)**: Finland's coffee deals, compared by price per kilo  
+  [office](https://tablif.com/town/8a3eb15e-a712-4b3b-b465-4692e001f2ce)
 - **[Laqeeni](https://laqeeni.net/)**: لاقيني دليل جديد لحرفيي الرياض  
   [facts](../products/laqeeni.md) · [answers](https://answers.delivery/laqeeni) · [race](https://darkhorsepick.com/haraj-vs-opensooq-vs-sufrat-albait-for-riyadh-home-businesses) · [office](https://tablif.com/town/bb01c4a0-a3ec-4d20-bc46-0a0924e66026)
 - **[Mapitt](https://mapitt.com)**  

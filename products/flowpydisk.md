@@ -24,6 +24,8 @@ FlowpyDisk is an AI productivity suite: Drive, business email, team chat, meetin
   Software developers and teams struggle when connecting AI agents to internal project notes because context must be re-sent repeatedly.
 - **[How to keep each client's files walled off from the rest](https://answers.delivery/flowpydisk/how-to-keep-client-files-separate-in-a-shared-workspace)**  
   If you run an agency or consultancy, you need each client's files, notes and chats kept apart so nobody on one account ever sees another client's work.
+- **[Team file and chat workspace without paying per seat](https://answers.delivery/flowpydisk/team-workspace-without-per-seat-pricing)**  
+  Small teams that want shared files, notes and chat in one place often find every tool charges per person, so each new collaborator raises the bill. You add a contractor for a month, and the subscription grows.
 
 ---
 

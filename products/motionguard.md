@@ -132,6 +132,12 @@ That depends on the sensitivity. Run the sensitivity test first, and if Normal i
 
 > MotionGuard Pro adds Low and High presets.
 
+### How does MotionGuard detect that the phone moved?
+
+It watches the phone's movement during an armed session on the device itself. It does not keep a continuous raw trace of the motion sensor.
+
+> Continuous raw accelerometer traces are not retained.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

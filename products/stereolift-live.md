@@ -222,6 +222,12 @@ Yes. 2D will stay free, and 3D is planned to move to a subscription later.
 
 > 2D will stay free, 3D will be subscription based in the future
 
+### What exactly does StereoLift Live capture from my PC?
+
+What is on your PC screen. There are no files to export or upload.
+
+> StereoLift Live captures what’s on your PC screen. No files to export or upload.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

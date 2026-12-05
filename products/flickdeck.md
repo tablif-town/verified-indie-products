@@ -18,6 +18,12 @@ No. It is an independent app and is not affiliated with or endorsed by Home Assi
 
 > FlickDeck is independent and is not affiliated with or endorsed by Google, Wear OS, Home Assistant, Open Home Foundation, n8n, Tasker, Samsung, or any other third-party service.
 
+### Will it work on a Galaxy Watch?
+
+It needs a compatible Wear OS watch paired with an Android phone. Galaxy watches that run Wear OS are in that group, but check compatibility on Google Play for your model.
+
+> FlickDeck requires a compatible Android phone and Wear OS watch.
+
 ## Longer reads
 
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)

@@ -210,6 +210,12 @@ Yes. Government and nonprofit institutions are one of the groups RIZER makes rec
 
 > Institutions dedicated to leading by example in environmental stewardship, by adopting recycled PET bottle apparel
 
+### Do they make shirts for NGO awareness campaigns?
+
+Yes. Brands, NGOs and event planners order campaign and conference apparel from RIZER.
+
+> Brands, NGOs, and event planners seeking unique, sustainable apparel for awareness campaigns, conferences, and brand promotions.
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.

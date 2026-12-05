@@ -132,6 +132,12 @@ An open IETF draft for portable AI work receipts, which Zambo uses so a receipt 
 
 > AER-1 is an open IETF draft for portable AI work receipts.
 
+### When does the free daily allowance reset?
+
+At 00:00 UTC. Your saved work stays available either way.
+
+> Free access resets at 00:00 UTC; your saved work stays available either way.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

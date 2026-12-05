@@ -78,6 +78,12 @@ Yes. Question 01 has an episode of about an hour, made with NotebookLM and split
 
 > POWERED BY NOTEBOOKLM
 
+### Can I answer in Polish while reading the site in English?
+
+Yes. You can answer in any language, and answers in the arena are shown in their original language without automatic translation.
+
+> Yes, visitors can answer in any language (e.g., Polish) regardless of UI language; arena answers display in their original language without auto-translation.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-04",
-  "count": 217,
+  "updated": "2026-12-05",
+  "count": 219,
   "products": [
     {
       "id": "219875",
@@ -1366,6 +1366,19 @@
       "office": "https://tablif.com/town/b45b36d4-2dce-47b7-8745-480c63d2e36d"
     },
     {
+      "id": "422698",
+      "name": "Kahvi Tarjous",
+      "url": "https://kahvitarjous.com/",
+      "tagline": "Finland's coffee deals, compared by price per kilo",
+      "topic": "Industry",
+      "firstSeen": "2026-11-30",
+      "verifiedAt": "2026-12-04",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/8a3eb15e-a712-4b3b-b465-4692e001f2ce"
+    },
+    {
       "id": "324402",
       "name": "KaraDesk",
       "url": "https://karadesk.com/",
@@ -1590,6 +1603,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4"
+    },
+    {
+      "id": "446579",
+      "name": "Menlo Business Insurance Cost Calculator",
+      "url": "https://menloinsurance.com",
+      "tagline": null,
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/22163cd6-a2cb-4f11-ac6c-5f3c62a671e7"
     },
     {
       "id": "185793",

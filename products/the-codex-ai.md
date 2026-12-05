@@ -222,6 +222,12 @@ Yes. The official Discord server has a space to showcase character cards, branch
 
 > Showcase your custom character cards, branching stories, AI generations, and lore codices.
 
+### Can I use DeepSeek R1 for roleplay?
+
+Yes, with your own key. DeepSeek R1 and V3 are among the models you can connect, along with Claude, GPT-4o and Gemini.
+
+> Connect to OpenRouter, Claude 3.5, GPT-4o, DeepSeek R1/V3, or Gemini with client-encrypted API keys.
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.

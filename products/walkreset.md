@@ -18,6 +18,12 @@ Yes. It is a standalone Wear OS app, so reminders, settings, progress and even t
 
 > WalkReset is designed as a standalone Wear OS app, so reminders, controls, progress, settings, purchase and restore work without a phone companion.
 
+### What counts as a completed walking break?
+
+A standard break needs both five minutes and at least 300 steps. Dismissing the reminder does not count.
+
+> A standard WalkReset challenge requires both five minutes and 300 steps, so simply dismissing a timer does not mark the break complete.
+
 ## Longer reads
 
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)

@@ -18,6 +18,12 @@ Yes. Core tennis scoring, touch controls, Undo and Point Commands are free.
 
 > Core tennis scoring is free.
 
+### What does RallyCue Pro add?
+
+Pro is a one-time lifetime purchase that unlocks Natural Score, where you call the full score, on watches that support it.
+
+> RallyCue Pro is an optional one-time lifetime purchase that unlocks Natural Score on watches and speech runtimes where that mode is supported.
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)

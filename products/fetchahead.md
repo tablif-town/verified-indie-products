@@ -132,6 +132,12 @@ It covers saving links and files on Android to read later offline, grouped into 
 
 > Core use does not require a FetchAhead account or cloud service.
 
+### Is there a Pocket import tool?
+
+The listing does not describe an import tool. You add items by sharing links, text or files into the app, or by adding them inside it.
+
+> Share supported links, text and files directly into FetchAhead or add content from inside the app.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

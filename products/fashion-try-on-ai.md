@@ -84,6 +84,12 @@ Two images: the outfit on its own and the same outfit on the person in your phot
 
 > Receive both a standalone outfit and an outfit-on-person result
 
+### Can I export a design as a PDF?
+
+Yes. Fashion PDF Export creates structured documents for reference, presentation and tailoring.
+
+> Create structured PDF documents for reference, presentation and tailoring.
+
 ## What it does not do
 
 - It doesn't guarantee the real garment will match the preview. Color, fit, drape and construction can all come out differently.

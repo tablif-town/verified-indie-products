@@ -10,6 +10,8 @@ An automated website accessibility scanner and monitor enables organizations to 
 
 ## Longer reads
 
+- **[Checking accessibility across several client sites](https://answers.delivery/skynetaccessibility-scanner/accessibility-audit-tool-for-agencies-with-multiple-client-websites)**  
+  Web agencies and freelancers who look after several client websites want one way to check them all for accessibility and send each client a clear report.
 - **[How to keep a website accessible after every update](https://answers.delivery/skynetaccessibility-scanner/automate-website-accessibility-testing-for-ada-compliance)**  
   Compliance managers and site owners who passed an accessibility check once want new pages and edits checked again without booking a manual audit each time. The site was in decent shape after the last review.
 - **[How to scan a website for WCAG violations](https://answers.delivery/skynetaccessibility-scanner/how-to-scan-a-website-for-wcag-violations)**  

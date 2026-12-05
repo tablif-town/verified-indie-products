@@ -174,6 +174,12 @@ Riyadh, Jeddah, Dammam, Khobar, Dhahran, Makkah, Taif, Madinah, Al Ahsa, Abha, K
 
 > Riyadh, Jeddah, Dammam, Khobar and Dhahran, Makkah, Taif, Madinah, Al Ahsa, Abha, Khamis Mushait, Buraydah and Unaizah.
 
+### Can I find henna artists and kosha decorators?
+
+Yes. The occasions section covers kosha stages, henna and event giveaways.
+
+> كوشات، حناء، توزيعات
+
 ## What it does not do
 
 - It doesn't offer services to customers outside of Riyadh, Jeddah, Dammam, Khobar, and Dhahran yet.

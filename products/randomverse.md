@@ -257,6 +257,12 @@ For people who want unexpected posts from around the world, and for creators who
 
 > Randomverse is an algorithm-free social platform where users discover unexpected content from around the world and creators share their work with a chance of being seen
 
+### What do people mostly use Randomverse for?
+
+Discovering unexpected posts from around the world, sharing photos, videos and text, and exploring perspectives outside their usual interests.
+
+> Randomverse lets people discover unexpected content from around the world, share photos, videos, and text, and explore perspectives beyond their usual interests.
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

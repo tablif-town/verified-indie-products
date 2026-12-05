@@ -286,6 +286,7 @@ No. WristLux runs on the watch on its own, with no phone companion app or accoun
 - [How to tell if a spot is bright enough for a houseplant](https://answers.delivery/wristlux/is-this-spot-bright-enough-for-my-plant)
 - [Light checklist for viewing a flat before you rent](https://answers.delivery/wristlux/light-checklist-for-viewing-a-flat-before-you-rent)
 - [How to check if your desk is bright enough to work](https://answers.delivery/wristlux/light-meter-app-for-wear-os-watch)
+- [How to match a plant light chart to real lux readings](https://answers.delivery/wristlux/light-meter-for-plants-chart)
 - [How to get a foot-candle reading without a meter](https://answers.delivery/wristlux/measure-lux-and-foot-candles-without-a-meter)
 - [How to use your watch as a light meter with no phone app](https://answers.delivery/wristlux/wear-os-ambient-light-meter-app)
 

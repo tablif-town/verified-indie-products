@@ -252,6 +252,12 @@ It starts at $4,500 for a 3 to 4 week engagement. No upper range is published.
 
 > From $4,500 (3–4 weeks); no upper range is published.
 
+### What does the Custom AI Architecture package cover?
+
+Mixed environments, migration decisions, platform hardening, or projects where the architecture direction is still unclear.
+
+> Custom-scoped delivery for mixed environments, migration decisions, platform hardening, or unclear architecture direction.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.
