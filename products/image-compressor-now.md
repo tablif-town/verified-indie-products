@@ -18,6 +18,12 @@ No. Compression runs in your browser, and none of your image data is sent to a s
 
 > 0 bytes of your images are ever sent to a server. Everything runs locally.
 
+### Which formats can I save to?
+
+WebP, JPEG, PNG and AVIF, and you can also open HEIC photos.
+
+> 4 formats to export: WebP, JPEG, PNG and AVIF, plus HEIC as input.
+
 ## Longer reads
 
 - [How to compress private images without uploading files](https://answers.delivery/image-compressor-now/how-to-compress-images-without-uploading)

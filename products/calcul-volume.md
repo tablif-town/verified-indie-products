@@ -18,6 +18,12 @@ Each answer comes with the sentence it is based on, quoted from the product's ow
 
 > Le site regroupe 47 calculateurs : 15 formes géométriques, 8 convertisseurs d’unités, 9 outils pour l’eau et les cuves, 9 outils de construction et 6 calculs pratiques.
 
+### How do I turn cubic metres into litres?
+
+Multiply by 1,000. One cubic metre is 1,000 litres.
+
+> 1 m³ = 1 000 litres = 1 000 000 cm³
+
 ## Longer reads
 
 - [How to work out the volume of a cylinder in liters](https://answers.delivery/calcul-volume/how-to-calculate-cylinder-volume-in-liters)

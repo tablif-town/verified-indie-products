@@ -30,6 +30,12 @@ AIOHM allows teams to plan and schedule posts across Facebook, Instagram, Linked
 
 > Plan Facebook, Instagram, LinkedIn, and other channel posts with approvals before anything goes live.
 
+### How much does the AIOHM white-label licence cost?
+
+The standard licence is €2,500, paid once, with no per-seat fees.
+
+> White-label licence: €2,500 one time, your domain, no per-seat fees.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

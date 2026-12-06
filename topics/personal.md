@@ -67,7 +67,7 @@
 ## J
 
 - **[Jot 2.0](https://sayjot.xyz/)**: Select text, tap Shift twice, it's a markdown file  
-  [facts](../products/jot-20.md) · [answers](https://answers.delivery/jot-20) · [office](https://tablif.com/town/2e3e885c-5c10-46e9-9379-472401d2b26c)
+  [facts](../products/jot-20.md) · [answers](https://answers.delivery/jot-20) · [race](https://darkhorsepick.com/voiceink-vs-superwhisper-vs-macwhisper-for-capturing-notes-for-coding-agents) · [office](https://tablif.com/town/2e3e885c-5c10-46e9-9379-472401d2b26c)
 
 ## K
 

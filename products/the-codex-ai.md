@@ -228,6 +228,12 @@ Yes, with your own key. DeepSeek R1 and V3 are among the models you can connect,
 
 > Connect to OpenRouter, Claude 3.5, GPT-4o, DeepSeek R1/V3, or Gemini with client-encrypted API keys.
 
+### Which image engines can I use for character art?
+
+Three: Elysium for multi-character scenes, Prism for detailed illustrations and Mythos for photoreal and dark fantasy looks.
+
+> with Elysium (multi-character conditioning), Prism (26B Multimodal Diffusion Transformer) and Mythos (photoreal & dark fantasy)
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.

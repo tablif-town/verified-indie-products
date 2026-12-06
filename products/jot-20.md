@@ -15,6 +15,10 @@ Jot is a capture inbox for macOS. Select anything, tap Shift twice, and it becom
 - **[How to hand your notes and snippets to a coding agent](https://answers.delivery/jot-20/how-to-give-claude-code-access-to-my-notes)**  
   Developers who save stack traces, file paths and prompt ideas want a quick way to pass them to Claude Code, Codex or Cursor without copy and paste.
 
+## Raced against well-known names
+
+- [VoiceInk vs Superwhisper vs MacWhisper for catching text, voice and screenshots into notes you own and handing them to coding agents, and the dark horse](https://darkhorsepick.com/voiceink-vs-superwhisper-vs-macwhisper-for-capturing-notes-for-coding-agents)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/2e3e885c-5c10-46e9-9379-472401d2b26c)

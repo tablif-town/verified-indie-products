@@ -59,6 +59,7 @@ It is deleted right after processing, and never later than one hour. The connect
 - [How to make a scanned PDF searchable and copyable](https://answers.delivery/donepdf-free-pdf-tools/how-to-convert-scanned-pdf-to-searchable-text-online)
 - [How to reduce PDF file size for email attachments](https://answers.delivery/donepdf-free-pdf-tools/how-to-reduce-pdf-file-size-for-email-attachment)
 - [How to combine several PDFs without uploading them](https://answers.delivery/donepdf-free-pdf-tools/merge-pdf-files-without-uploading-to-server)
+- [How to strip hidden data from a PDF before sharing](https://answers.delivery/donepdf-free-pdf-tools/remove-hidden-data-metadata-from-pdf-before-sending)
 
 ---
 

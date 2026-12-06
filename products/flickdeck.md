@@ -24,6 +24,12 @@ It needs a compatible Wear OS watch paired with an Android phone. Galaxy watches
 
 > FlickDeck requires a compatible Android phone and Wear OS watch.
 
+### Can I turn lights on and off with a flick?
+
+Yes, if you set up a Home Assistant webhook automation that controls the lights. FlickDeck sends the webhook when you make the mapped gesture.
+
+> Home Assistant webhook shortcuts
+
 ## Longer reads
 
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)

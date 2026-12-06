@@ -18,6 +18,12 @@ It samples answers from ChatGPT and Google AI Mode through Bright Data.
 
 > Optimator uses Bright Data to sample answers from ChatGPT and Google AI Mode.
 
+### How many free audits can I run?
+
+One free audit a month, with no credit card needed.
+
+> One free audit per month. No credit card.
+
 ## Longer reads
 
 - [How to see if AI tools recommend your product](https://answers.delivery/optimator/how-to-see-if-ai-recommends-my-product)

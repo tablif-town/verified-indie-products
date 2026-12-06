@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-05",
-  "count": 219,
+  "updated": "2026-12-06",
+  "count": 220,
   "products": [
     {
       "id": "219875",
@@ -1335,6 +1335,19 @@
       "office": "https://tablif.com/town/45f795ef-1f4a-4f3a-a887-8386ed5d9dbd"
     },
     {
+      "id": "297867",
+      "name": "itsfootball.club",
+      "url": "https://itsfootball.club/",
+      "tagline": "Free Football & Soccer Club Management",
+      "topic": "Startup",
+      "firstSeen": "2026-11-10",
+      "verifiedAt": "2026-12-05",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/e408510d-5682-4ef8-bc92-1ac553bd4245"
+    },
+    {
       "id": "303773",
       "name": "Jot 2.0",
       "url": "https://sayjot.xyz/",
@@ -1344,7 +1357,12 @@
       "verifiedAt": "2026-11-13",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/jot-20.md",
       "answers": "https://answers.delivery/jot-20",
-      "races": [],
+      "races": [
+        {
+          "title": "VoiceInk vs Superwhisper vs MacWhisper for catching text, voice and screenshots into notes you own and handing them to coding agents, and the dark horse",
+          "url": "https://darkhorsepick.com/voiceink-vs-superwhisper-vs-macwhisper-for-capturing-notes-for-coding-agents"
+        }
+      ],
       "office": "https://tablif.com/town/2e3e885c-5c10-46e9-9379-472401d2b26c"
     },
     {
@@ -3027,7 +3045,12 @@
       "verifiedAt": "2026-10-21",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/wristrevive.md",
       "answers": "https://answers.delivery/wristrevive",
-      "races": [],
+      "races": [
+        {
+          "title": "AccuBattery vs GSam Battery Monitor vs Battery Guru for finding out why your Wear OS watch battery drains, and the dark horse",
+          "url": "https://darkhorsepick.com/accubattery-vs-gsam-vs-battery-guru-for-wear-os-battery-drain"
+        }
+      ],
       "office": "https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b"
     },
     {

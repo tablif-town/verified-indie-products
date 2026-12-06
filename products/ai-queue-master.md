@@ -18,6 +18,12 @@ No. It works in your signed-in chat tabs. A key is optional and adds step chaini
 
 > No. It works in your signed-in tabs. A key is optional and adds step chaining and cost estimates.
 
+### Do queued prompts keep running if I close Chrome?
+
+No. Jobs run only while the browser is open, but finished answers are kept.
+
+> Jobs run only while the browser is open, and finished answers are kept.
+
 ## Longer reads
 
 - [How to batch multiple prompts in ChatGPT](https://answers.delivery/ai-queue-master/how-to-batch-prompts-in-chatgpt)

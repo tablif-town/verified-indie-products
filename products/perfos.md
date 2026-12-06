@@ -8,12 +8,20 @@ AI that creates, launches and optimizes your Meta Ads 24/7.
 
 PerfOS turns a short brief into ready-to-run Meta ads: images, copy and ad sets for Facebook and Instagram. It publishes them, watches results every day, pauses ads that don't work and collects leads. For small businesses and agencies. Fire your agency. Hire PerfOS.
 
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### How much ad budget do I need with PerfOS?
+
+The minimum is 1,000 zł a month, and 2,000 zł or more (about 67 zł a day) is recommended. You pay it directly on your own ad account.
+
+> Minimum to 1 000 zł miesięcznie, a polecamy 2 000 zł i więcej (ok. 67 zł dziennie).
+
 ## Longer reads
 
-- **[How to stop paying for Facebook ads that do not work](https://answers.delivery/perfos/automatically-pause-facebook-ads-that-are-not-working)**  
-  You have Facebook and Instagram ads running, but you only open Ads Manager once a week, and by then a weak ad has eaten a good part of the budget. You know you should check every day.
-- **[How to run Facebook ads without hiring an agency](https://answers.delivery/perfos/run-facebook-ads-without-a-marketing-agency)**  
-  You run a small business, an agency takes a share of your ad budget every month, and you want to run Facebook and Instagram ads on your own. The catch is time.
+- [How to stop paying for Facebook ads that do not work](https://answers.delivery/perfos/automatically-pause-facebook-ads-that-are-not-working)
+- [How to run Facebook ads without hiring an agency](https://answers.delivery/perfos/run-facebook-ads-without-a-marketing-agency)
 
 ---
 

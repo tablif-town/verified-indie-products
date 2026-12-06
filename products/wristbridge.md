@@ -42,6 +42,12 @@ On the phone. You create and manage sources in the Android app, sync them to the
 
 > Create and manage sources on your Android phone, sync them to your Wear OS watch
 
+### Are my REST credentials stored on the watch?
+
+No. Credentials stay on the phone, and only the data needed for display is synced to the watch.
+
+> WristBridge syncs the data needed for display to Wear OS while keeping REST credentials on the phone.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)

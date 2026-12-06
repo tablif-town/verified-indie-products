@@ -323,6 +323,10 @@ Yes. The app is listed as free on Google Play, and Pro is an optional one-time p
 - [How to find the hours when your watch drains fastest](https://answers.delivery/wristrevive/what-time-of-day-does-my-watch-battery-drain-fastest)
 - [How to test if a setting really saves watch battery](https://answers.delivery/wristrevive/why-is-my-smartwatch-battery-draining-so-fast)
 
+## Raced against well-known names
+
+- [AccuBattery vs GSam Battery Monitor vs Battery Guru for finding out why your Wear OS watch battery drains, and the dark horse](https://darkhorsepick.com/accubattery-vs-gsam-vs-battery-guru-for-wear-os-battery-drain)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b)

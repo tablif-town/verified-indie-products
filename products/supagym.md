@@ -18,6 +18,12 @@ The Standard Plan includes only the web admin dashboard. The Growth Plan provide
 
 > Admin dashboard သီးသန့်သုံးမလား၊ trainer နဲ့ member mobile app ပါ လိုချင်လား ရွေးချယ်နိုင်ပါတယ်။
 
+### Does SupaGym help with initial system setup?
+
+Yes, SupaGym assists gym owners with setting up the platform based on their current operational workflows and provides staff training.
+
+> Gym ရဲ့ လက်ရှိလုပ်ငန်းစဉ်ကို နားလည်ပြီး setup ကနေ training အထိ ကူညီပေးနိုင်ပါတယ်။
+
 ## Longer reads
 
 - [How to track gym membership renewals effectively](https://answers.delivery/supagym/how-to-track-gym-membership-renewals)

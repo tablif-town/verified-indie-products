@@ -1,12 +1,12 @@
 # Verified indie products
 
-A list of **219** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
+A list of **220** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
 
 Each entry has the product, its one-line description, and where to read more about it:
 
 - **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (191 products)
 - **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (191 products)
-- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (42 products)
+- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (44 products)
 - **office**: its office in Tablif Town
 
 The whole list as data: [`products.json`](products.json).
@@ -24,13 +24,15 @@ The whole list as data: [`products.json`](products.json).
 | [Industry](topics/industry.md) | 32 | Kahvi Tarjous, Duet, runs.space |
 | [Marketing and sales](topics/marketing-and-sales.md) | 29 | AuraLoop, Olympus Coder, Tablif |
 | [Personal](topics/personal.md) | 42 | TextFromReel, Canopy Arabian Astrology, Mars Rally Championship |
-| [Startup](topics/startup.md) | 7 | ChessGPT, AIOHM White Label, SpinBuild |
+| [Startup](topics/startup.md) | 8 | itsfootball.club, ChessGPT, AIOHM White Label |
 | [Visual and media](topics/visual-and-media.md) | 15 | AI Tattoo Creator, aiMakeVideo, southparkmaker |
 | [Work and office](topics/work-and-office.md) | 24 | OHM events Agency, AI Queue Master, Image Compressor Now |
 | [More products](topics/more-products.md) | 2 | dirtool, Cala HQ |
 
 ## Newly verified
 
+- **[itsfootball.club](https://itsfootball.club/)**: Free Football & Soccer Club Management  
+  [Startup](topics/startup.md) · [office](https://tablif.com/town/e408510d-5682-4ef8-bc92-1ac553bd4245)
 - **[Menlo Business Insurance Cost Calculator](https://menloinsurance.com)**  
   [Desktop and utilities](topics/desktop-and-utilities.md) · [office](https://tablif.com/town/22163cd6-a2cb-4f11-ac6c-5f3c62a671e7)
 - **[ListHelm](https://listhelm.com)**: AI crosslisting and inventory software for resellers and warehouses  
@@ -49,8 +51,6 @@ The whole list as data: [`products.json`](products.json).
   [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b)
 - **[Duet](https://duet.lat/)**: Frontier intelligence, right inside your terminal.  
   [Industry](topics/industry.md) · [office](https://tablif.com/town/c7a36a6f-cf36-4bf9-b544-46469ce05db5)
-- **[AI Tattoo Creator](https://aitattoocreator.com/)**: Turn your words into a tattoo concept  
-  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468)
 
 ## Add your product
 

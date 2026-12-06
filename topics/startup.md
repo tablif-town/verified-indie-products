@@ -1,6 +1,6 @@
 # Startup
 
-7 verified products. Part of [Verified indie products](../README.md).
+8 verified products. Part of [Verified indie products](../README.md).
 
 - **[AIOHM White Label](https://aiohm.org/white-label)**: White-label AI marketing platform for agencies and consultants  
   [facts](../products/aiohm-white-label.md) · [answers](https://answers.delivery/aiohm-white-label) · [office](https://tablif.com/town/326181bd-56b5-411d-992b-2caa23d335e8)
@@ -14,5 +14,7 @@
   [facts](../products/freveo.md) · [answers](https://answers.delivery/freveo) · [race](https://darkhorsepick.com/indy-vs-moxie-vs-plutio-for-getting-paid-before-work-starts) · [office](https://tablif.com/town/09b87829-8829-413d-bbbe-b68e0e666573)
 - **[Gitfolio 2.0](https://gitfolio.in/)**: Turn your GitHub into a personal portfolio in seconds.  
   [facts](../products/gitfolio-20.md) · [answers](https://answers.delivery/gitfolio-20) · [office](https://tablif.com/town/6b51cdb5-9dc9-4736-8f45-8bf524850449)
+- **[itsfootball.club](https://itsfootball.club/)**: Free Football & Soccer Club Management  
+  [office](https://tablif.com/town/e408510d-5682-4ef8-bc92-1ac553bd4245)
 - **[SpinBuild](https://spinbuild.ai/)**: Turn your ideas into full-stack apps with AI  
   [facts](../products/spinbuild.md) · [answers](https://answers.delivery/spinbuild) · [office](https://tablif.com/town/a27b2836-8096-4ab2-bdc8-b4f594f662b0)

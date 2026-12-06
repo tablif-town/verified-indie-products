@@ -18,6 +18,12 @@ You can switch between Kling, Seedance, Veo, MiniMax H3 and others in the same s
 
 > Switch across Kling, Seedance, Veo, MiniMax H3 and more in one place.
 
+### How long do purchased credits last?
+
+Credit packs are one-time purchases and expire 180 days after they are added to your account.
+
+> Credit packs are one-time and expire 180 days after grant.
+
 ## Longer reads
 
 - [How to convert text prompts into video online](https://answers.delivery/aimakevideo/how-to-convert-text-to-video-online)

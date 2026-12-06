@@ -10,6 +10,8 @@ Patch takes over your Omarchy audio: volume, outputs, a mixer and headphone EQ o
 
 ## Longer reads
 
+- **[How to DJ from your own music library on Linux](https://answers.delivery/patch/free-dj-software-for-linux)**  
+  You keep your music as files on a Linux machine and want to mix it like a DJ, with two decks, a crossfader and headphone cueing, without leaving Linux. Most of the well-known DJ apps are made for Mac and Windows.
 - **[How to route application audio on Omarchy Linux](https://answers.delivery/patch/how-to-route-application-audio-on-omarchy-linux)**  
   Linux desktop users running Omarchy need an easy way to control application volume, manage microphone inputs, and route sound.
 - **[How to record a podcast call with guests on Linux](https://answers.delivery/patch/record-podcast-with-remote-guest-call-audio-on-linux)**  

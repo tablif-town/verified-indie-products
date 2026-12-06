@@ -43,6 +43,7 @@ No, all alarms and location information remain stored locally on your device. Ge
 ## Longer reads
 
 - [How to get an alarm if someone picks up your phone](https://answers.delivery/geoalarm/alarm-if-someone-picks-up-my-phone-android)
+- [Arrival alarm for overnight trains with no signal](https://answers.delivery/geoalarm/gps-location-alarm-app-for-sleeping-on-train)
 - [How to wake up at your bus stop reliably](https://answers.delivery/geoalarm/how-to-wake-up-at-bus-stop)
 
 ---

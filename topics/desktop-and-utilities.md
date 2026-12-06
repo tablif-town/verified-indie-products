@@ -39,4 +39,4 @@
 - **[WristLux](https://play.google.com/store/apps/details?id=com.quazmoz.wristlux)**: A light meter for quick lux checks from your Wear OS watch  
   [facts](../products/wristlux.md) · [answers](https://answers.delivery/wristlux) · [race](https://darkhorsepick.com/photone-vs-photometer-pro-vs-light-meter-for-wear-os-light-checks) · [office](https://tablif.com/town/c9266ab2-5c78-4662-8115-e9302ca21242)
 - **[WristRevive](https://play.google.com/store/apps/details?id=com.quazmoz.wristrevive)**: Test why your Wear OS watch battery drains so fast  
-  [facts](../products/wristrevive.md) · [answers](https://answers.delivery/wristrevive) · [office](https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b)
+  [facts](../products/wristrevive.md) · [answers](https://answers.delivery/wristrevive) · [race](https://darkhorsepick.com/accubattery-vs-gsam-vs-battery-guru-for-wear-os-battery-drain) · [office](https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b)

@@ -138,6 +138,12 @@ The listing does not describe an import tool. You add items by sharing links, te
 
 > Share supported links, text and files directly into FetchAhead or add content from inside the app.
 
+### Does my library sync to another device?
+
+No sync is described. The library is stored locally on your phone, and you can delete items one by one or clear it.
+
+> Your captured library is stored locally and can be deleted item by item or cleared from the app.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

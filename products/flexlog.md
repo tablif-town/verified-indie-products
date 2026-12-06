@@ -179,6 +179,12 @@ Only if you want the optional connection. With FlexLog on both a paired Wear OS 
 
 > Install FlexLog on both a paired Wear OS watch and Android phone to view recent watch workout summaries and watch template names in the phone app.
 
+### Does it work on an iPhone or Apple Watch?
+
+No. It runs on Wear OS watches and Android phones.
+
+> Log exercises, sets, reps and weight on your Wear OS watch or Android phone.
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

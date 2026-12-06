@@ -24,6 +24,12 @@ No. CursorFlow automatically removes your webcam background on-device without re
 
 > Drop your real background — no green screen needed, runs on-device.
 
+### Can the mouse cursor size be enlarged after recording?
+
+Yes. You can scale up the pointer size after finishing a recording so it remains clear and readable at any video size.
+
+> Scale the pointer up after recording so it stays readable on every output size.
+
 ## Longer reads
 
 - [How to auto zoom on clicks during screen recording](https://answers.delivery/cursorflow/how-to-auto-zoom-on-clicks-during-screen-recording)

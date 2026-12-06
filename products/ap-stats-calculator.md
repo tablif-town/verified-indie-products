@@ -30,6 +30,12 @@ Yes, the results include step-by-step explanations and formulas. This helps stud
 
 > each with step-by-step explanations, formulas and worked examples. No sign-up needed.
 
+### Do the results match a TI-84?
+
+Yes. Outputs match the TI-84 Plus to at least six decimal places.
+
+> It matches TI-84 Plus outputs to at least 6 decimal places
+
 ## What it does not do
 
 - It doesn't allow students to use the website during the actual AP Statistics exam.

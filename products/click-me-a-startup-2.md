@@ -42,6 +42,12 @@ Just you and a solo coding gig. No team and no company yet.
 
 > turn a solo coding gig into a software company
 
+### Is it a clicker game?
+
+Yes. You grow the startup one click at a time, starting by writing code yourself.
+
+> Can you build a Startup in 365 days one click at a time?
+
 ## What it does not do
 
 - It doesn't provide a way to continue playing once the 365-day timer expires.

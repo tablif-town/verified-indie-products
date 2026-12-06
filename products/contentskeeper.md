@@ -18,6 +18,12 @@ Yes, you can secure the app using Face ID, Touch ID, or a device passcode.
 
 > Optional App Lock with Face ID, Touch ID or your passcode.
 
+### Does Premium include Family Sharing?
+
+Yes, both Yearly and Lifetime Premium plans support Apple Family Sharing so family members can use Premium on their own devices.
+
+> Family Sharing gives everyone in your Apple family Premium on their own devices.
+
 ## Longer reads
 
 - [How to create a home inventory for insurance](https://answers.delivery/contentskeeper/how-to-make-a-home-inventory-for-insurance)

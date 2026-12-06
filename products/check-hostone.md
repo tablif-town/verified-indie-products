@@ -83,6 +83,7 @@ Yes. You choose the record type (A, AAAA, MX, TXT, NS, CNAME, SOA, PTR or ANY) a
 ## Longer reads
 
 - [How to check DNS propagation in different countries](https://answers.delivery/check-hostone/check-dns-propagation-across-regions)
+- [Check if a server port is open from outside your network](https://answers.delivery/check-hostone/check-if-port-is-open-from-outside)
 - [How to check if a website is down worldwide](https://answers.delivery/check-hostone/check-if-website-is-down-worldwide)
 - [How to measure your server's ping from other countries](https://answers.delivery/check-hostone/test-server-ping-from-different-countries)
 
