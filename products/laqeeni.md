@@ -180,6 +180,12 @@ Yes. The occasions section covers kosha stages, henna and event giveaways.
 
 > كوشات، حناء، توزيعات
 
+### Can I find tents or halls for an outdoor occasion?
+
+Yes. Tents and halls are listed under occasions, for events outdoors and at home.
+
+> خيام وقاعات
+
 ## What it does not do
 
 - It doesn't offer services to customers outside of Riyadh, Jeddah, Dammam, Khobar, and Dhahran yet.

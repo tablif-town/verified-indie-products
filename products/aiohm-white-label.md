@@ -36,6 +36,12 @@ The standard licence is €2,500, paid once, with no per-seat fees.
 
 > White-label licence: €2,500 one time, your domain, no per-seat fees.
 
+### Do I get the source code?
+
+Yes. The licence includes source access, setup and handover, plus one year of private GitHub updates.
+
+> Run AIOHM on your own domain with your branding, source access, setup, handover and one year of private GitHub updates.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

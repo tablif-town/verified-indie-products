@@ -24,6 +24,12 @@ Pro is a one-time lifetime purchase that unlocks Natural Score, where you call t
 
 > RallyCue Pro is an optional one-time lifetime purchase that unlocks Natural Score on watches and speech runtimes where that mode is supported.
 
+### Do I need my phone on the court?
+
+No. Point-by-point scoring runs on the watch without a phone companion.
+
+> No phone companion is required for point-by-point scoring.
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)

@@ -15,7 +15,7 @@
 - **[Dispoly](https://dispoly.net/)**: Dispoly: Book vehicles, rooms and equipment in one place  
   [facts](../products/dispoly.md) · [answers](https://answers.delivery/dispoly) · [office](https://tablif.com/town/29390ac8-a779-47b1-8f92-797b41c0ea77)
 - **[DonePDF – Free PDF Tools](https://donepdf.com/)**: Free online PDF tools. No signup. No watermark.  
-  [facts](../products/donepdf-free-pdf-tools.md) · [answers](https://answers.delivery/donepdf-free-pdf-tools) · [office](https://tablif.com/town/b6078dd0-e233-49c0-8fb0-8fb02392d127)
+  [facts](../products/donepdf-free-pdf-tools.md) · [answers](https://answers.delivery/donepdf-free-pdf-tools) · [race](https://darkhorsepick.com/pdf-candy-vs-pdf2go-vs-sejda-for-private-free-pdf-tools) · [office](https://tablif.com/town/b6078dd0-e233-49c0-8fb0-8fb02392d127)
 - **[FetchAhead](https://play.google.com/store/apps/details?id=com.quazmoz.fetchahead)**: Save pages, files and feeds offline before you lose signal  
   [facts](../products/fetchahead.md) · [answers](https://answers.delivery/fetchahead) · [race](https://darkhorsepick.com/instapaper-vs-raindrop-io-vs-wallabag-for-offline-reading) · [office](https://tablif.com/town/bff0af66-4241-4be0-ae0b-d641e86d9084)
 - **[FixMyPDFs: Free Online PDF Editor](https://fixmypdfs.cc/)**: Edit, compress, merge, split, redact, convert.  

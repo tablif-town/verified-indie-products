@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-06",
-  "count": 220,
+  "updated": "2026-12-07",
+  "count": 224,
   "products": [
     {
       "id": "219875",
@@ -742,7 +742,12 @@
       "verifiedAt": "2026-11-16",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/donepdf-free-pdf-tools.md",
       "answers": "https://answers.delivery/donepdf-free-pdf-tools",
-      "races": [],
+      "races": [
+        {
+          "title": "PDF Candy vs PDF2Go vs Sejda for editing, converting or merging a PDF for free without uploading it or signing up, and the dark horse",
+          "url": "https://darkhorsepick.com/pdf-candy-vs-pdf2go-vs-sejda-for-private-free-pdf-tools"
+        }
+      ],
       "office": "https://tablif.com/town/b6078dd0-e233-49c0-8fb0-8fb02392d127"
     },
     {
@@ -1072,8 +1077,8 @@
       "topic": "Developer",
       "firstSeen": "2026-11-11",
       "verifiedAt": "2026-11-27",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freetoolwise.md",
+      "answers": "https://answers.delivery/freetoolwise",
       "races": [],
       "office": "https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9"
     },
@@ -1927,7 +1932,7 @@
       "id": "280864",
       "name": "PavoAI",
       "url": "https://pavoai.net/",
-      "tagline": "One idea, every model, one finished video",
+      "tagline": "Create polished videos with every leading AI model in one wo",
       "topic": "Visual and media",
       "firstSeen": "2026-11-04",
       "verifiedAt": "2026-11-12",
@@ -2723,6 +2728,19 @@
       "office": "https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24"
     },
     {
+      "id": "306605",
+      "name": "ThoughtFerry",
+      "url": "https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry",
+      "tagline": "Capture a thought now, send it where it belongs later",
+      "topic": "Personal",
+      "firstSeen": "2026-11-13",
+      "verifiedAt": "2026-12-06",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda"
+    },
+    {
       "id": "245569",
       "name": "ToolsBench",
       "url": "https://toolsbench.net/",
@@ -2931,9 +2949,9 @@
     },
     {
       "id": "294721",
-      "name": "Who's Calling + SPAM Guard",
+      "name": "Who's Calling - SPAM Guard",
       "url": "https://wcsg.app/",
-      "tagline": "Read what unknown callers say while your phone rings",
+      "tagline": "Android call screening and spam blocker for unknown callers",
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-08",
       "verifiedAt": "2026-11-09",
@@ -3000,6 +3018,19 @@
       "office": "https://tablif.com/town/a3a42903-206e-4df0-98a8-74376a37ed3e"
     },
     {
+      "id": "325553",
+      "name": "WristConvert",
+      "url": "https://play.google.com/store/apps/details?id=com.quazmoz.wristconvert",
+      "tagline": "81 units in 11 categories, converted on your Wear OS watch",
+      "topic": "Developer",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-06",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/dd1fd3c2-8e58-4b40-9099-f620484d5c47"
+    },
+    {
       "id": "209881",
       "name": "WristLux",
       "url": "https://play.google.com/store/apps/details?id=com.quazmoz.wristlux",
@@ -3036,6 +3067,19 @@
       "office": "https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288"
     },
     {
+      "id": "354222",
+      "name": "WristRandom",
+      "url": "https://play.google.com/store/apps/details?id=com.quazmoz.wristrandom",
+      "tagline": "Dice, coin flips and team picks on your Wear OS watch",
+      "topic": "Visual and media",
+      "firstSeen": "2026-11-21",
+      "verifiedAt": "2026-12-06",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/b69f2cc2-cfd3-42c5-9171-29b747921a04"
+    },
+    {
       "id": "225012",
       "name": "WristRevive",
       "url": "https://play.google.com/store/apps/details?id=com.quazmoz.wristrevive",
@@ -3052,6 +3096,19 @@
         }
       ],
       "office": "https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b"
+    },
+    {
+      "id": "328737",
+      "name": "WristSense",
+      "url": "https://play.google.com/store/apps/details?id=com.quazmoz.wristsense",
+      "tagline": "See which sensors your Wear OS watch has, then use them",
+      "topic": "Personal",
+      "firstSeen": "2026-11-20",
+      "verifiedAt": "2026-12-06",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190"
     },
     {
       "id": "298124",

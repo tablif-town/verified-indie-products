@@ -138,6 +138,12 @@ Yes. It works out bars, linear feet and weight of rebar for a slab grid.
 
 > Bars, linear feet and weight of rebar for a slab grid.
 
+### Can it work out a metal roof?
+
+Yes. The metal roofing calculator gives panels, panel length, ridge cap and trim.
+
+> Panels, panel length, ridge cap and trim for a metal roof.
+
 ## What it does not do
 
 - It doesn't provide guaranteed final engineering calculations or local code compliance checks.

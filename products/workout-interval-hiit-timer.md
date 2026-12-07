@@ -24,6 +24,12 @@ HIIT, Tabata, AMRAP, EMOM, boxing rounds, circuits, stretching, warmups and simp
 
 > Use it for HIIT, Tabata, AMRAP, EMOM, boxing rounds, calisthenics, conditioning circuits, stretching blocks, warmups, and simple work/rest intervals.
 
+### Can I set my own work and rest times?
+
+Yes. Work time, rest time, rounds and duration are all configurable.
+
+> Configurable work time, rest time, rounds, and duration
+
 ## Longer reads
 
 - [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)

@@ -138,6 +138,12 @@ It watches the phone's movement during an armed session on the device itself. It
 
 > Continuous raw accelerometer traces are not retained.
 
+### Can I see how strongly the phone was moved?
+
+The history records coarse movement evidence for each trigger, along with the time and sensitivity used.
+
+> coarse movement evidence
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

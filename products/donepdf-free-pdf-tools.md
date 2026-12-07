@@ -61,6 +61,10 @@ It is deleted right after processing, and never later than one hour. The connect
 - [How to combine several PDFs without uploading them](https://answers.delivery/donepdf-free-pdf-tools/merge-pdf-files-without-uploading-to-server)
 - [How to strip hidden data from a PDF before sharing](https://answers.delivery/donepdf-free-pdf-tools/remove-hidden-data-metadata-from-pdf-before-sending)
 
+## Raced against well-known names
+
+- [PDF Candy vs PDF2Go vs Sejda for editing, converting or merging a PDF for free without uploading it or signing up, and the dark horse](https://darkhorsepick.com/pdf-candy-vs-pdf2go-vs-sejda-for-private-free-pdf-tools)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/b6078dd0-e233-49c0-8fb0-8fb02392d127)

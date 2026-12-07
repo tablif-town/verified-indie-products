@@ -1,6 +1,6 @@
 # Visual and media
 
-15 verified products. Part of [Verified indie products](../README.md).
+16 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -16,7 +16,7 @@
   [facts](../products/grainform.md) · [answers](https://answers.delivery/grainform) · [office](https://tablif.com/town/26c4d635-b7a4-4bfb-a5dc-d08031304428)
 - **[Mixify](https://github.com/scisims12/Mixify)**: Your music, your vibe — open source Android music player  
   [facts](../products/mixify.md) · [answers](https://answers.delivery/mixify) · [office](https://tablif.com/town/c742eaaf-9d7d-4fcd-9a8a-f53bc4570a9d)
-- **[PavoAI](https://pavoai.net/)**: One idea, every model, one finished video  
+- **[PavoAI](https://pavoai.net/)**: Create polished videos with every leading AI model in one wo  
   [facts](../products/pavoai.md) · [answers](https://answers.delivery/pavoai) · [race](https://darkhorsepick.com/vidful-vs-goenhance-vs-vadoo-for-pay-once-ai-video-clips) · [office](https://tablif.com/town/52202f4d-e3e3-41d2-9c82-bfc7b9113e3e)
 - **[picttool](https://picttool.com)**  
   [facts](../products/picttool.md) · [answers](https://answers.delivery/picttool) · [office](https://tablif.com/town/975cb92e-2146-4070-9a00-bd90815661e4)
@@ -32,3 +32,5 @@
   [facts](../products/triverse-ai.md) · [answers](https://answers.delivery/triverse-ai) · [office](https://tablif.com/town/73bf2e15-d446-499a-aad5-391a91902779)
 - **[Tunenoodle](https://tunenoodle.com/)**: Create AI music from text, lyrics, images or humming. Preview styles, extend or remix songs, and use free BPM, chord, speed, pitch and reverb tools.  
   [facts](../products/tunenoodle.md) · [answers](https://answers.delivery/tunenoodle) · [office](https://tablif.com/town/20e870f7-c631-45d0-a10f-26c08a8abe56)
+- **[WristRandom](https://play.google.com/store/apps/details?id=com.quazmoz.wristrandom)**: Dice, coin flips and team picks on your Wear OS watch  
+  [office](https://tablif.com/town/b69f2cc2-cfd3-42c5-9171-29b747921a04)

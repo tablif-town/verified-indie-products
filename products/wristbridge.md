@@ -48,6 +48,12 @@ No. Credentials stay on the phone, and only the data needed for display is synce
 
 > WristBridge syncs the data needed for display to Wear OS while keeping REST credentials on the phone.
 
+### What does the watch show if my phone disconnects?
+
+It keeps the last synced value, so a short disconnect does not wipe the data off your watch face.
+
+> Your watch keeps the most recently synced value locally, so a temporary phone or network disconnect does not immediately remove the last known data.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)

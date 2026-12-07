@@ -1,12 +1,12 @@
 # Verified indie products
 
-A list of **220** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
+A list of **224** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
 
 Each entry has the product, its one-line description, and where to read more about it:
 
-- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (191 products)
-- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (191 products)
-- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (44 products)
+- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (192 products)
+- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (192 products)
+- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (45 products)
 - **office**: its office in Tablif Town
 
 The whole list as data: [`products.json`](products.json).
@@ -19,18 +19,26 @@ The whole list as data: [`products.json`](products.json).
 | [Constraints and privacy](topics/constraints-and-privacy.md) | 2 | Particle Gateway, Nullun |
 | [Data](topics/data.md) | 3 | GeoAlarm, Provetale, TrackMedia |
 | [Desktop and utilities](topics/desktop-and-utilities.md) | 19 | Menlo Business Insurance Cost Calculator, Calculadora de Alicia, AP Stats Calculator |
-| [Developer](topics/developer.md) | 17 | SaaS Emailer, FreeToolWise, Muchhad Quiz |
+| [Developer](topics/developer.md) | 18 | WristConvert, SaaS Emailer, FreeToolWise |
 | [Education](topics/education.md) | 6 | ListHelm, CursorFlow, MasterAI Now |
 | [Industry](topics/industry.md) | 32 | Kahvi Tarjous, Duet, runs.space |
 | [Marketing and sales](topics/marketing-and-sales.md) | 29 | AuraLoop, Olympus Coder, Tablif |
-| [Personal](topics/personal.md) | 42 | TextFromReel, Canopy Arabian Astrology, Mars Rally Championship |
+| [Personal](topics/personal.md) | 44 | WristSense, ThoughtFerry, TextFromReel |
 | [Startup](topics/startup.md) | 8 | itsfootball.club, ChessGPT, AIOHM White Label |
-| [Visual and media](topics/visual-and-media.md) | 15 | AI Tattoo Creator, aiMakeVideo, southparkmaker |
+| [Visual and media](topics/visual-and-media.md) | 16 | WristRandom, AI Tattoo Creator, aiMakeVideo |
 | [Work and office](topics/work-and-office.md) | 24 | OHM events Agency, AI Queue Master, Image Compressor Now |
 | [More products](topics/more-products.md) | 2 | dirtool, Cala HQ |
 
 ## Newly verified
 
+- **[WristRandom](https://play.google.com/store/apps/details?id=com.quazmoz.wristrandom)**: Dice, coin flips and team picks on your Wear OS watch  
+  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/b69f2cc2-cfd3-42c5-9171-29b747921a04)
+- **[WristSense](https://play.google.com/store/apps/details?id=com.quazmoz.wristsense)**: See which sensors your Wear OS watch has, then use them  
+  [Personal](topics/personal.md) · [office](https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190)
+- **[WristConvert](https://play.google.com/store/apps/details?id=com.quazmoz.wristconvert)**: 81 units in 11 categories, converted on your Wear OS watch  
+  [Developer](topics/developer.md) · [office](https://tablif.com/town/dd1fd3c2-8e58-4b40-9099-f620484d5c47)
+- **[ThoughtFerry](https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry)**: Capture a thought now, send it where it belongs later  
+  [Personal](topics/personal.md) · [office](https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda)
 - **[itsfootball.club](https://itsfootball.club/)**: Free Football & Soccer Club Management  
   [Startup](topics/startup.md) · [office](https://tablif.com/town/e408510d-5682-4ef8-bc92-1ac553bd4245)
 - **[Menlo Business Insurance Cost Calculator](https://menloinsurance.com)**  
@@ -43,14 +51,6 @@ The whole list as data: [`products.json`](products.json).
   [Industry](topics/industry.md) · [office](https://tablif.com/town/8a3eb15e-a712-4b3b-b465-4692e001f2ce)
 - **[Memoe](https://memoe.app/)**: No chat box. Talk from any app, and it talks back.  
   [AI and agents](topics/ai-and-agents.md) · [office](https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4)
-- **[Original free browser games (Warship Workshop, Bridge Stress](https://antgames.ai)**: Free original browser games (Warship Workshop, Bridge Stress Test, Scarecrow Smasher, Star Against the Dark) — no pay-to-win, no sign-up, plays in the browser.  
-  [AI and agents](topics/ai-and-agents.md) · [office](https://tablif.com/town/876aeaaf-4cdb-4957-927e-d44cf87aa284)
-- **[Calculadora de Alicia](https://calculadoradealiciaonline.com/)**: Free step-by-step math calculator for students and teachers  
-  [Desktop and utilities](topics/desktop-and-utilities.md) · [office](https://tablif.com/town/02c92c15-210d-4998-8e34-344e1aca059f)
-- **[OHM events Agency](https://ohm.events)**  
-  [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b)
-- **[Duet](https://duet.lat/)**: Frontier intelligence, right inside your terminal.  
-  [Industry](topics/industry.md) · [office](https://tablif.com/town/c7a36a6f-cf36-4bf9-b544-46469ce05db5)
 
 ## Add your product
 

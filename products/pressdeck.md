@@ -299,6 +299,7 @@ Play or pause, app launch, camera, flashlight and Android's screenshot action, o
 - [How to check which phone buttons can be remapped](https://answers.delivery/pressdeck/how-to-check-which-phone-buttons-can-be-remapped)
 - [How to choose the one shortcut to keep on the free plan](https://answers.delivery/pressdeck/how-to-choose-the-one-shortcut-to-keep-on-the-free-plan)
 - [How to open an app with a double press of volume up](https://answers.delivery/pressdeck/how-to-open-an-app-with-a-double-press-of-volume-up)
+- [How to pick a button mapper for Android](https://answers.delivery/pressdeck/how-to-pick-a-button-mapper-for-android)
 - [How to set up more than one volume button shortcut](https://answers.delivery/pressdeck/how-to-set-up-more-than-one-volume-button-shortcut)
 - [How to open a settings screen with a phone button](https://answers.delivery/pressdeck/open-android-settings-with-volume-button)
 - [How to open the camera faster with a volume button](https://answers.delivery/pressdeck/open-camera-with-volume-button-android)

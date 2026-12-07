@@ -54,6 +54,12 @@ No. Claude Code is detected with no setup. For the other agents Night Crew adds 
 
 > Claude Code works with no setup at all.
 
+### How many Macs can I use one licence on?
+
+Two. You can move the key to another Mac by deactivating one from Settings › Licence.
+
+> One key activates two Macs.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

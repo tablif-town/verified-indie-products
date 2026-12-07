@@ -24,6 +24,12 @@ A standard break needs both five minutes and at least 300 steps. Dismissing the 
 
 > A standard WalkReset challenge requires both five minutes and 300 steps, so simply dismissing a timer does not mark the break complete.
 
+### Do I need to sign up or see ads?
+
+No. There is no WalkReset account and no ads or behavioral analytics.
+
+> WalkReset does not require a WalkReset account and does not include ads, behavioral analytics or a developer backend.
+
 ## Longer reads
 
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)

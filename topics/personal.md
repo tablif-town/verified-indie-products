@@ -1,6 +1,6 @@
 # Personal
 
-42 verified products. Part of [Verified indie products](../README.md).
+44 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w)
 
@@ -129,6 +129,8 @@
   [facts](../products/tcg-machine.md) · [answers](https://answers.delivery/tcg-machine) · [office](https://tablif.com/town/0379eb3b-b01f-4d5d-bfeb-f03a5507d9df)
 - **[TextFromReel](https://textfromreel.com)**: Instagram transcript generator: paste a public Reel link and get the full text with timestamps in seconds.  
   [office](https://tablif.com/town/9f14c4c6-074c-4764-bfcc-c9c40f11136c)
+- **[ThoughtFerry](https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry)**: Capture a thought now, send it where it belongs later  
+  [office](https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda)
 
 ## V
 
@@ -147,3 +149,5 @@
   [facts](../products/workout-interval-hiit-timer.md) · [answers](https://answers.delivery/workout-interval-hiit-timer) · [office](https://tablif.com/town/f9f7fecd-e63c-429a-a812-008f32a2ce69)
 - **[WristPet](https://play.google.com/store/apps/details?id=com.quazmoz.wristpet)**: A habit tracker where your streaks grow a virtual pet  
   [race](https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits) · [office](https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288)
+- **[WristSense](https://play.google.com/store/apps/details?id=com.quazmoz.wristsense)**: See which sensors your Wear OS watch has, then use them  
+  [office](https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190)

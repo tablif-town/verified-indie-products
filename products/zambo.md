@@ -138,6 +138,12 @@ At 00:00 UTC. Your saved work stays available either way.
 
 > Free access resets at 00:00 UTC; your saved work stays available either way.
 
+### Does picking up a handover in another AI cost anything?
+
+No. Picking up saved work is free; the free plan includes one wrap-up handover per UTC day.
+
+> A saved handover keeps the job’s goal, steps, and receipts together; picking it up in another AI is free.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

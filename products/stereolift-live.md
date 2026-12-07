@@ -228,6 +228,12 @@ What is on your PC screen. There are no files to export or upload.
 
 > StereoLift Live captures what’s on your PC screen. No files to export or upload.
 
+### Where does the 3D processing happen?
+
+On your PC. Capture, depth estimation and encoding run there, and the picture streams to your Quest over your local network.
+
+> Capture and 3D conversion run on your PC. The picture streams to your Quest over your local network.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

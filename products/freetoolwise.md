@@ -1,0 +1,39 @@
+# FreeToolWise
+
+259+ free, private browser utilities & AI writing tools
+
+- **Site:** [freetoolwise.com](https://www.freetoolwise.com/)
+- **Topic:** [Developer](../topics/developer.md)
+- **Ownership verified:** 2026-11-27
+
+An open, privacy-first suite of 259+ client-side web utilities, 16 task hubs, and AI writing assistants. All tools including the HD Background Remover, PDF tools, and AI Cliché Detector run 100% locally in your browser with zero server data retention. Free forever, no signup required.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Are prompt inputs stored or used to train AI models?
+
+Server-backed AI tools process text in transient memory and discard requests immediately. FreeToolWise does not track users or use prompt data to train models.
+
+> No account walls, no trackers, and no prompt training. Server-backed AI utilities process requests in transient memory and discard them instantly.
+
+### How can I verify the formulas used by financial and health calculators?
+
+Every calculator displays its underlying mathematical equation and data sources directly on the page. Users can inspect the exact logic behind their results.
+
+> every calculator exposes its exact mathematical formula and data sources.
+
+### Is there a premium plan or paid tier for any of the tools?
+
+FreeToolWise has no paid tiers, subscriptions, or items for sale. All tools on the site are completely free to use.
+
+> Nothing on this site is for sale and there is no premium tier.
+
+## Longer reads
+
+- [How to format JSON payloads safely without an account](https://answers.delivery/freetoolwise/how-to-format-json-without-logging-in)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)

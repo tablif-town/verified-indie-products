@@ -24,6 +24,12 @@ Yes, SupaGym assists gym owners with setting up the platform based on their curr
 
 > Gym ရဲ့ လက်ရှိလုပ်ငန်းစဉ်ကို နားလည်ပြီး setup ကနေ training အထိ ကူညီပေးနိုင်ပါတယ်။
 
+### How does SupaGym manage member attendance?
+
+Gym staff can log member check-ins directly into the system to verify membership status and track active gym usage.
+
+> Member attendance ကို လွယ်လွယ်ကူကူ မှတ်တမ်းတင်ပြီး active usage ကို သိနိုင်ပါတယ်။
+
 ## Longer reads
 
 - [How to track gym membership renewals effectively](https://answers.delivery/supagym/how-to-track-gym-membership-renewals)

@@ -282,6 +282,12 @@ Yes. The app is listed as free on Google Play, and Pro is an optional one-time p
 
 > Category: TOOLS · Price: Free
 
+### Does it work on a Galaxy Watch or other brands?
+
+The developer says it generally works on most Wear OS models. You need a supported Wear OS watch for the measurements.
+
+> generally works for most models
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

@@ -24,6 +24,12 @@ Multiply by 1,000. One cubic metre is 1,000 litres.
 
 > 1 m³ = 1 000 litres = 1 000 000 cm³
 
+### Is the site only in French?
+
+No. It is in French and 18 other languages.
+
+> in French and 18 other languages
+
 ## Longer reads
 
 - [How to work out the volume of a cylinder in liters](https://answers.delivery/calcul-volume/how-to-calculate-cylinder-volume-in-liters)

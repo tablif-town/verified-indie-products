@@ -273,6 +273,12 @@ Five each on Free, 20 on Start, 100 on Business and 300 on Profi.
 
 > Up to 300 products. Vehicles, real estate and services: 20 each.
 
+### Do classifieds shoppers also see products from shops?
+
+Yes. Buyers who come for private listings also come across products from professional shops.
+
+> Buyers come looking for private listings and also find products from professional shops.
+
 ## What it does not do
 
 - It doesn't include online payments on the Free and Start plans. They start with Business.

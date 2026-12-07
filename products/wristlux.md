@@ -282,6 +282,7 @@ No. WristLux runs on the watch on its own, with no phone companion app or accoun
 - [How to find the darkest corner of a room with a watch](https://answers.delivery/wristlux/how-to-find-the-darkest-corner-of-a-room-with-a-watch)
 - [How to keep a saved lux reading one glance away](https://answers.delivery/wristlux/how-to-keep-a-saved-lux-reading-one-glance-away)
 - [How to measure light in spots where you can't see the screen](https://answers.delivery/wristlux/how-to-measure-light-under-a-cabinet-or-inside-a-shelf)
+- [How to switch a light meter to foot-candles and log a room](https://answers.delivery/wristlux/how-to-switch-a-light-meter-to-foot-candles-and-log-a-room)
 - [How to tell if dim lamp light is tiring your eyes](https://answers.delivery/wristlux/is-my-desk-lighting-bright-enough-for-reading)
 - [How to tell if a spot is bright enough for a houseplant](https://answers.delivery/wristlux/is-this-spot-bright-enough-for-my-plant)
 - [Light checklist for viewing a flat before you rent](https://answers.delivery/wristlux/light-checklist-for-viewing-a-flat-before-you-rent)

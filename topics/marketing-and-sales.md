@@ -58,5 +58,5 @@
   [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
 - **[Vyne](https://vyne.si/)**: A network for founders where your SI Avatar meets theirs.  
   [facts](../products/vyne.md) · [answers](https://answers.delivery/vyne) · [office](https://tablif.com/town/3bf41479-8f0c-4f51-9a2e-6655871c122c)
-- **[Who's Calling + SPAM Guard](https://wcsg.app/)**: Read what unknown callers say while your phone rings  
+- **[Who's Calling - SPAM Guard](https://wcsg.app/)**: Android call screening and spam blocker for unknown callers  
   [facts](../products/whos-calling-spam-guard.md) · [answers](https://answers.delivery/whos-calling-spam-guard) · [office](https://tablif.com/town/11a5a4d7-7156-4e64-9f63-66b4d71af307)

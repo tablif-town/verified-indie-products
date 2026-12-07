@@ -258,6 +258,12 @@ Mixed environments, migration decisions, platform hardening, or projects where t
 
 > Custom-scoped delivery for mixed environments, migration decisions, platform hardening, or unclear architecture direction.
 
+### Can a private LLM start on a single GPU server?
+
+Yes. Private and hybrid deployments range from a single GPU box up to a Kubernetes cluster.
+
+> Private and hybrid LLM deployments, from a single GPU box to a Kubernetes cluster.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

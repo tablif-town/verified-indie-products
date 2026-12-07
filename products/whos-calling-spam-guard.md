@@ -1,6 +1,6 @@
-# Who's Calling + SPAM Guard
+# Who's Calling - SPAM Guard
 
-Read what unknown callers say while your phone rings
+Android call screening and spam blocker for unknown callers
 
 - **Site:** [wcsg.app](https://wcsg.app/)
 - **Topic:** [Marketing and sales](../topics/marketing-and-sales.md)

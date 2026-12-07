@@ -84,6 +84,12 @@ Yes. You can answer in any language, and answers in the arena are shown in their
 
 > Yes, visitors can answer in any language (e.g., Polish) regardless of UI language; arena answers display in their original language without auto-translation.
 
+### How many curated questions does AdiSaan have?
+
+Six main curated questions are open, the series is growing toward 12, and there are daily Signal Questions as well.
+
+> Six main curated questions (Q1–Q6) are currently open in the archive, with the curated series expanding toward 12.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

@@ -234,6 +234,12 @@ Yes. The Google Business Profile module looks at the listing's categories, revie
 
 > Vérifier les catégories, les avis, les posts et la cohérence locale demande de nombreuses vérifications manuelles.
 
+### Can it show traffic that comes from AI assistants?
+
+Yes. The Search Console and Google Analytics connection includes traffic from AI assistants.
+
+> Search Console et Google Analytics (trafic, assistants IA)
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

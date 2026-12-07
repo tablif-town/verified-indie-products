@@ -90,6 +90,12 @@ Yes. Fashion PDF Export creates structured documents for reference, presentation
 
 > Create structured PDF documents for reference, presentation and tailoring.
 
+### Can I find my older outfits again?
+
+Yes. Generation History keeps your earlier outfits and try-on results, and you can group them in Collections.
+
+> Access previously created outfits, try-on outputs and fashion experiments.
+
 ## What it does not do
 
 - It doesn't guarantee the real garment will match the preview. Color, fit, drape and construction can all come out differently.

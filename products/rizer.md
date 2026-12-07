@@ -216,6 +216,12 @@ Yes. Brands, NGOs and event planners order campaign and conference apparel from 
 
 > Brands, NGOs, and event planners seeking unique, sustainable apparel for awareness campaigns, conferences, and brand promotions.
 
+### Where can I check their fabric and sustainability claims?
+
+RIZER points buyers to the Textile Exchange resource hub to review fabric and sustainability claims.
+
+> Fabric and sustainability claims can be reviewed through the Textile Exchange resource hub.
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.

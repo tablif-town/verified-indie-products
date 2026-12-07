@@ -96,6 +96,12 @@ Only one. The optional AI audit is the exception, and every other tool processes
 
 > Files are processed in your browser rather than uploaded to ToolsGrid servers (the optional AI audit is the one exception).
 
+### Is there a cover letter builder too?
+
+Yes. It writes ATS-friendly cover letters with a live preview, direct editing and a PDF download.
+
+> Generate tailored, ATS-friendly cover letters with live preview, direct paper editing, and instant PDF download.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

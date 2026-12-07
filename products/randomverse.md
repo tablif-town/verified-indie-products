@@ -263,6 +263,12 @@ Discovering unexpected posts from around the world, sharing photos, videos and t
 
 > Randomverse lets people discover unexpected content from around the world, share photos, videos, and text, and explore perspectives beyond their usual interests.
 
+### What does Randomverse do with the data it collects?
+
+It uses it to run the platform and to understand how it is used, including where people find it from.
+
+> We collect and use information that helps us operate Randomverse and understand how the platform is being used, including where our community is discovering it from.
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

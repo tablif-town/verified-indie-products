@@ -18,6 +18,12 @@ The app is offered in English, Arabic and Turkish, and the App Store also lists 
 
 > ENGLISH, ARABIC & TURKISH
 
+### Is Canopy free?
+
+It is free to download with a 7-day free trial where offered, and then it needs a subscription.
+
+> Free to download · 7-day free trial where offered · then a subscription
+
 ## Longer reads
 
 - [How to pick an astrologically good date to begin](https://answers.delivery/canopy-arabian-astrology/electional-astrology-best-date-for-signing-a-contract)

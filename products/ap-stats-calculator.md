@@ -36,6 +36,12 @@ Yes. Outputs match the TI-84 Plus to at least six decimal places.
 
 > It matches TI-84 Plus outputs to at least 6 decimal places
 
+### Is any of my data sent to a server?
+
+No. All calculations run in your browser on a static site with no backend or accounts.
+
+> All calculations run locally in the visitor's browser with JavaScript on a static site — there is no server backend or account system, so entered numbers are never sent or stored anywhere.
+
 ## What it does not do
 
 - It doesn't allow students to use the website during the actual AP Statistics exam.

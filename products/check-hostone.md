@@ -66,6 +66,12 @@ Yes. You choose the record type (A, AAAA, MX, TXT, NS, CNAME, SOA, PTR or ANY) a
 
 > optionally a custom resolver such as 1.1.1.1
 
+### How long are shared result links kept?
+
+90 days. After that the link says it has expired instead of showing old data.
+
+> Saved results are kept for 90 days.
+
 ## What it does not do
 
 - It doesn't keep saved result links active after 90 days.

@@ -18,6 +18,12 @@ The minimum is 1,000 zł a month, and 2,000 zł or more (about 67 zł a day) is 
 
 > Minimum to 1 000 zł miesięcznie, a polecamy 2 000 zł i więcej (ok. 67 zł dziennie).
 
+### Does PerfOS take a commission on my ad budget?
+
+No. The plan is 599 zł net a month with no commission, up to an ad budget of 15,000 zł.
+
+> Ta sama cena przy budżecie do 15 000 zł. Zero prowizji.
+
 ## Longer reads
 
 - [How to stop paying for Facebook ads that do not work](https://answers.delivery/perfos/automatically-pause-facebook-ads-that-are-not-working)

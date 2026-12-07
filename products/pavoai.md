@@ -1,6 +1,6 @@
 # PavoAI
 
-One idea, every model, one finished video
+Create polished videos with every leading AI model in one wo
 
 - **Site:** [pavoai.net](https://pavoai.net/)
 - **Topic:** [Visual and media](../topics/visual-and-media.md)
