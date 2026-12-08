@@ -295,6 +295,7 @@ Play or pause, app launch, camera, flashlight and Android's screenshot action, o
 - [How to remap buttons without an app reading your screen](https://answers.delivery/pressdeck/button-remapper-that-does-not-read-screen)
 - [How to find a button remapper with no ads or sign-up](https://answers.delivery/pressdeck/button-remapper-without-ads-or-account-android)
 - [How to pause music with a button on your Android phone](https://answers.delivery/pressdeck/control-music-with-volume-buttons-android)
+- [Getting to push to talk faster with a volume button](https://answers.delivery/pressdeck/getting-to-push-to-talk-faster-with-a-volume-button)
 - [How to take a screenshot one-handed on Android](https://answers.delivery/pressdeck/hardware-button-screenshot-shortcut-android)
 - [How to check which phone buttons can be remapped](https://answers.delivery/pressdeck/how-to-check-which-phone-buttons-can-be-remapped)
 - [How to choose the one shortcut to keep on the free plan](https://answers.delivery/pressdeck/how-to-choose-the-one-shortcut-to-keep-on-the-free-plan)

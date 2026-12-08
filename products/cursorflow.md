@@ -1,6 +1,6 @@
 # CursorFlow
 
-Mac screen recorder that zooms into your clicks for you
+Mac screen recorder with auto zoom. $70 once, no sub
 
 - **Site:** [cursorflow.studio](https://cursorflow.studio/)
 - **Topic:** [Education](../topics/education.md)
@@ -29,6 +29,16 @@ No. CursorFlow automatically removes your webcam background on-device without re
 Yes. You can scale up the pointer size after finishing a recording so it remains clear and readable at any video size.
 
 > Scale the pointer up after recording so it stays readable on every output size.
+
+## What it does not do
+
+- It doesn't work on Windows or Linux computers.
+
+  > Built native for macOS, with smooth animations — for product demos, tutorials and social videos.
+
+- It doesn't support versions of macOS older than macOS 15 Sequoia.
+
+  > macOS 15 Sequoia+
 
 ## Longer reads
 

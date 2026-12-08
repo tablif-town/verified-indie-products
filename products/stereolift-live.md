@@ -251,6 +251,7 @@ On your PC. Capture, depth estimation and encoding run there, and the picture st
 ## Longer reads
 
 - [How to get 3D desktop viewing from an 8GB graphics card](https://answers.delivery/stereolift-live/3d-desktop-on-quest-with-an-8gb-graphics-card)
+- [Can you watch movies in 3D on a Meta Quest 3](https://answers.delivery/stereolift-live/can-you-watch-movies-in-3d-on-meta-quest-3)
 - [Checklist before your first 3D session on a Quest](https://answers.delivery/stereolift-live/checklist-before-your-first-3d-session-on-a-quest)
 - [How to choose between live 3D and converting a video](https://answers.delivery/stereolift-live/convert-pc-screen-stream-to-3d-vr)
 - [Deciding whether live 3D is worth paying for later](https://answers.delivery/stereolift-live/deciding-whether-live-3d-is-worth-paying-for-later)

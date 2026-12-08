@@ -1,8 +1,8 @@
 # Cala HQ
 
-Time off tracking for small, global teams
+Simple time-off tracking for small teams
 
-- **Site:** [calahq.com](https://www.calahq.com/)
+- **Site:** [calahq.com](https://calahq.com/)
 - **Topic:** [More products](../topics/more-products.md)
 - **Ownership verified:** 2026-11-09
 

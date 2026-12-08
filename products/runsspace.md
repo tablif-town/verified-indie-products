@@ -1,0 +1,45 @@
+# runs.space
+
+The endless space race for products
+
+- **Site:** [runs.space](https://runs.space/)
+- **Topic:** [Industry](../topics/industry.md)
+- **Ownership verified:** 2026-11-30
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Can I schedule a launch for the future?
+
+Yes, you can schedule a launch for free. These rockets launch automatically on Monday at the rollover on a first-come, first-served basis.
+
+> Scheduled launches are free and have their own slots, separate from the live ones. They launch automatically on Monday at the rollover
+
+### How many free launch spots are available each week?
+
+There are 20 free launch pads open every week for the entire community to share. If these are full, you can schedule a launch for the following Monday (10 scheduled slots available per week). For a total of 30 free launches per week. If all slots are full a launch now option at 5usd is available.
+
+> 20 free launches open every week, shared by everyone; a Runner is never held back by a full week.
+
+## What it does not do
+
+- It doesn't count fuel earned from the mini-game toward the weekly competition.
+
+  > Flown fuel counts for height and Orbit, is shown apart from votes and never counts in the weekly sprint.
+
+- It doesn't provide a followed backlink until you verify a badge or reach Orbit.
+
+  > The link is followed once you put the live badge on your own site and verify it, or if your rocket reaches Orbit. Until then it carries nofollow.
+
+- It doesn't allow a Hangar Pass purchase to count as reaching Orbit.
+
+  > Can't be crowned winner the week you buy it, no Hall of Fame — Orbit stays something you earn, not buy
+
+## Longer reads
+
+- [How to launch a side project for free without ads](https://answers.delivery/runsspace/how-to-launch-a-side-project-for-free)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b)

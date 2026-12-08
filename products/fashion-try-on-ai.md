@@ -116,6 +116,7 @@ Yes. Generation History keeps your earlier outfits and try-on results, and you c
 
 ## Longer reads
 
+- [How to use an AI outfit generator with my clothes](https://answers.delivery/fashion-try-on-ai/ai-outfit-generator-with-my-clothes)
 - [How to explain the dress you want to your tailor](https://answers.delivery/fashion-try-on-ai/how-to-explain-a-dress-design-to-a-tailor)
 - [How to preview fabric pattern as a finished outfit](https://answers.delivery/fashion-try-on-ai/how-to-preview-fabric-as-a-finished-outfit)
 

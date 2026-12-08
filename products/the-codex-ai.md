@@ -234,6 +234,12 @@ Three: Elysium for multi-character scenes, Prism for detailed illustrations and 
 
 > with Elysium (multi-character conditioning), Prism (26B Multimodal Diffusion Transformer) and Mythos (photoreal & dark fantasy)
 
+### Can I play in a world someone else built?
+
+Yes. Creators bundle characters and lore into story universes that you can adopt in one click, with spoilers kept hidden.
+
+> Bundle characters and lore into shareable story universes with granular spoiler shields and 1-click community adoption.
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.

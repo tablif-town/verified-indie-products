@@ -24,6 +24,12 @@ WebP, JPEG, PNG and AVIF, and you can also open HEIC photos.
 
 > 4 formats to export: WebP, JPEG, PNG and AVIF, plus HEIC as input.
 
+### Does it remove location data from photos?
+
+Yes. Camera model and GPS position are dropped when the image is re-encoded.
+
+> Camera model and GPS position are dropped during re-encoding, which also trims a few extra bytes.
+
 ## Longer reads
 
 - [How to compress private images without uploading files](https://answers.delivery/image-compressor-now/how-to-compress-images-without-uploading)

@@ -24,6 +24,12 @@ No. Jobs run only while the browser is open, but finished answers are kept.
 
 > Jobs run only while the browser is open, and finished answers are kept.
 
+### How much does Pro cost?
+
+$6.99 a month or $49 for lifetime, after a 7-day free trial.
+
+> Pro ($6.99/month or $49 lifetime):
+
 ## Longer reads
 
 - [How to batch multiple prompts in ChatGPT](https://answers.delivery/ai-queue-master/how-to-batch-prompts-in-chatgpt)

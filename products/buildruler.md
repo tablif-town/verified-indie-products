@@ -144,6 +144,12 @@ Yes. The metal roofing calculator gives panels, panel length, ridge cap and trim
 
 > Panels, panel length, ridge cap and trim for a metal roof.
 
+### Will it count tiles and grout for a floor?
+
+Yes. The tile calculator gives tiles, boxes and grout for floors and walls.
+
+> Tiles, boxes and grout for floors and walls.
+
 ## What it does not do
 
 - It doesn't provide guaranteed final engineering calculations or local code compliance checks.

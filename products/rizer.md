@@ -222,6 +222,12 @@ RIZER points buyers to the Textile Exchange resource hub to review fabric and su
 
 > Fabric and sustainability claims can be reviewed through the Textile Exchange resource hub.
 
+### Is the teamwear made for hard use?
+
+Yes. Their teamwear for schools, universities and sports clubs is described as durable.
+
+> Schools, universities, and sports clubs requiring durable, stylish, and environmentally responsible teamwear.
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.

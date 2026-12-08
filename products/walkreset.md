@@ -30,6 +30,12 @@ No. There is no WalkReset account and no ads or behavioral analytics.
 
 > WalkReset does not require a WalkReset account and does not include ads, behavioral analytics or a developer backend.
 
+### Which permission does it need?
+
+Walking verification needs Activity Recognition permission and a watch with a compatible step-counter sensor.
+
+> Walking verification requires a compatible step-counter sensor and Activity Recognition permission.
+
 ## Longer reads
 
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)

@@ -185,6 +185,12 @@ No. It runs on Wear OS watches and Android phones.
 
 > Log exercises, sets, reps and weight on your Wear OS watch or Android phone.
 
+### Can I use it to log runs or cardio?
+
+It is made for strength training. Exercises are logged as sets, reps and weight, so it fits lifting sessions rather than distance or pace.
+
+> FlexLog is built for strength-training workout logging
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

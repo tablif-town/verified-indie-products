@@ -144,6 +144,12 @@ The history records coarse movement evidence for each trigger, along with the ti
 
 > coarse movement evidence
 
+### Does the 8-hour pass include the charger removal alert?
+
+Yes. The pass unlocks the Pro features for 8 hours, and charger removal monitoring is one of them.
+
+> to unlock Pro features for 8 hours
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

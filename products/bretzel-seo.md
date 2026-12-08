@@ -240,6 +240,12 @@ Yes. The Search Console and Google Analytics connection includes traffic from AI
 
 > Search Console et Google Analytics (trafic, assistants IA)
 
+### Can I use it to prepare before a sales call?
+
+Yes. A pre-audit picks up indexing errors and blocking issues before you meet the prospect.
+
+> Pré-audit avant rendez-vous client : erreurs d’indexation et points bloquants détectés avant l’appel.
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

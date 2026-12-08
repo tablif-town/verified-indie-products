@@ -24,6 +24,12 @@ One free audit a month, with no credit card needed.
 
 > One free audit per month. No credit card.
 
+### Does it promise better rankings?
+
+No. It reports real checks and findings and makes no ranking promises.
+
+> No ranking promises
+
 ## Longer reads
 
 - [How to see if AI tools recommend your product](https://answers.delivery/optimator/how-to-see-if-ai-recommends-my-product)

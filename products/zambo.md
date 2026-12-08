@@ -144,6 +144,12 @@ No. Picking up saved work is free; the free plan includes one wrap-up handover p
 
 > A saved handover keeps the job’s goal, steps, and receipts together; picking it up in another AI is free.
 
+### Can my AI check whether a link or email is a scam?
+
+Yes. A workflow checks an email, link or wallet for warning signs and gives a risk assessment with a receipt.
+
+> Check this email, link or wallet for warning signs.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

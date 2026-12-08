@@ -1,6 +1,6 @@
 # Industry
 
-32 verified products. Part of [Verified indie products](../README.md).
+34 verified products. Part of [Verified indie products](../README.md).
 
 - **[3DJ.app](https://www.3dj.app/)**: AI-assisted CAD and 3D creation for makers and agents  
   [facts](../products/3djapp.md) · [answers](https://answers.delivery/3djapp) · [office](https://tablif.com/town/33a80ef5-8ffb-4fef-a184-2d701a523653)
@@ -17,11 +17,13 @@
 - **[EV Plug Finder](https://evplugfinder.com/)**: Find the right EV charger. Fast.  
   [facts](../products/ev-plug-finder.md) · [answers](https://answers.delivery/ev-plug-finder) · [office](https://tablif.com/town/b6a7ab59-535e-49aa-8fb3-365f2418bd66)
 - **[Evergen AI](https://evergenai.app)**  
-  [office](https://tablif.com/town/37052799-9f3b-4431-a7a7-d9db84cca0dc)
+  [facts](../products/evergen-ai.md) · [answers](https://answers.delivery/evergen-ai) · [office](https://tablif.com/town/37052799-9f3b-4431-a7a7-d9db84cca0dc)
 - **[Facebook Marketplace](https://facebook-usa-marketplace.blogspot.com/)**: Search Products by Location on Facebook Marketplace  
   [facts](../products/facebook-marketplace.md) · [answers](https://answers.delivery/facebook-marketplace) · [office](https://tablif.com/town/3993c38d-5e0c-4994-89a0-308ea886539c)
 - **[Fashion Try-On AI](https://fashiontryon.vishnexa.com/)**: Turn fabric into outfits, explore AI-generated fashion designs, and virtually try them on before bringing them to life.  
   [facts](../products/fashion-try-on-ai.md) · [answers](https://answers.delivery/fashion-try-on-ai) · [race](https://darkhorsepick.com/fashn-vs-botika-vs-doji-for-designing-outfits-from-fabric) · [office](https://tablif.com/town/48ec248d-0050-4a7c-9cbf-781004b8238a)
+- **[GoChinaTrip](https://gochinatrip.app)**: China travel preparation platform with a free readiness test, interactive travel rehearsals and practical decision support.  
+  [office](https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107)
 - **[Hoppvia](https://hoppvia.com/)**: Launch your own branded taxi platform  
   [facts](../products/hoppvia.md) · [answers](https://answers.delivery/hoppvia) · [office](https://tablif.com/town/c7069c0e-20be-407b-a174-4243af8c6474)
 - **[Image Describer](https://image-describer.app)**  
@@ -34,6 +36,8 @@
   [facts](../products/laqeeni.md) · [answers](https://answers.delivery/laqeeni) · [race](https://darkhorsepick.com/haraj-vs-opensooq-vs-sufrat-albait-for-riyadh-home-businesses) · [office](https://tablif.com/town/bb01c4a0-a3ec-4d20-bc46-0a0924e66026)
 - **[Mapitt](https://mapitt.com)**  
   [facts](../products/mapitt.md) · [answers](https://answers.delivery/mapitt) · [office](https://tablif.com/town/b550c134-1fec-4b6c-b847-5d219bac25cd)
+- **[Mianjingku (面经库)](https://mianjingku.com)**: 按公司和岗位整理的校招、实习面经和面试题，覆盖互联网、银行、央国企、快消、四大等。  
+  [office](https://tablif.com/town/22edd448-303b-4be2-8794-5a7af976868b)
 - **[MingList](https://minglist.top/)**: Free local classifieds. Your email stays private.  
   [facts](../products/minglist.md) · [answers](https://answers.delivery/minglist) · [office](https://tablif.com/town/2b546529-ebc3-45e6-916b-178066406c72)
 - **[Patch](https://patchaudio.app/)**: A complete pro audio suite for Omarchy  
@@ -51,7 +55,7 @@
 - **[RIZER](https://rizer.lk/)**: Sri Lanka's 1st Sustainable Fashion & rPET Fabric Brand  
   [facts](../products/rizer.md) · [answers](https://answers.delivery/rizer) · [race](https://darkhorsepick.com/custom-ink-vs-vistaprint-vs-printful-for-staff-t-shirts-in-sri-lanka) · [office](https://tablif.com/town/66fa58d0-660f-43f5-b242-316f1d017a33)
 - **[runs.space](https://runs.space/)**: The endless space race for products  
-  [office](https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b)
+  [facts](../products/runsspace.md) · [answers](https://answers.delivery/runsspace) · [office](https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b)
 - **[Shoptimist](https://shoptimist.co/)**: Shoptimist is curated Amazon. Amazon is a great place to shop. It is not a great place to browse. Find the best products.  
   [facts](../products/shoptimist.md) · [answers](https://answers.delivery/shoptimist) · [office](https://tablif.com/town/b02dcacc-6538-4e79-8c53-36785c8884dc)
 - **[SmartApp.az](https://smartapp.az/en)**: All-in-one platform for POS, inventory, and CRM  

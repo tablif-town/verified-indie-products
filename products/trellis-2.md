@@ -22,6 +22,12 @@ Yes. There is a full refund for unused credits within 7 days of purchase.
 
 > Unused credits? Full refund within 7 days of purchase.
 
+### Do I need a GPU to use it?
+
+No. Generation runs in the cloud, and you export a GLB file.
+
+> No GPU required · Export GLB instantly · Cloud storage included
+
 ## Longer reads
 
 - [How to convert single images into 3D meshes with PBR](https://answers.delivery/trellis-2/convert-image-to-3d-mesh-with-pbr)

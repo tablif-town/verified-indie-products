@@ -1,13 +1,11 @@
 # Marketing and sales
 
-29 verified products. Part of [Verified indie products](../README.md).
+28 verified products. Part of [Verified indie products](../README.md).
 
 - **[AdiSaan](https://adisaan.com/)**: An open observatory where people and AI models answer honest questions side by side  
   [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
 - **[AuraLoop](https://www.aura.net.za/)**: Review discovery platform for genuine business reviews  
-  [office](https://tablif.com/town/5d079c0a-f157-4023-b115-fa3fa0c651cd)
-- **[Biofy](https://biofy-micro-saas-pla-lsxx.bolt.host/)**  
-  [facts](../products/biofy.md) · [answers](https://answers.delivery/biofy) · [office](https://tablif.com/town/d4eead48-cfbf-4e8e-b8f2-ae278fc8ab8e)
+  [facts](../products/auraloop.md) · [answers](https://answers.delivery/auraloop) · [office](https://tablif.com/town/5d079c0a-f157-4023-b115-fa3fa0c651cd)
 - **[Campaignity](https://campaignityai.com/)**: Campaignity \| Stop ad-loss today, and make your ads explode!  
   [facts](../products/campaignity.md) · [answers](https://answers.delivery/campaignity) · [office](https://tablif.com/town/7094deb9-76fb-4dbb-a8fe-ac02756059f8)
 - **[COOUP](https://cooup.co/)**: Creator-powered commerce for Shopify brands  
@@ -39,7 +37,7 @@
 - **[MIZAN SEO](https://www.mizanseo.com/)**: All In one SEO Tools and intellegence  
   [facts](../products/mizan-seo.md) · [answers](https://answers.delivery/mizan-seo) · [office](https://tablif.com/town/6260a1ac-7c1a-4b62-831d-db7f319d2e32)
 - **[Olympus Coder](https://github.com/martianacademy/olympus-coder)**: Open-source desktop & VPS workbench for 18+ AI coding agents  
-  [office](https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93)
+  [facts](../products/olympus-coder.md) · [answers](https://answers.delivery/olympus-coder) · [office](https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93)
 - **[overads.io](https://overads.io/)**: Marketing and GTM that run while you sleep  
   [facts](../products/overadsio.md) · [answers](https://answers.delivery/overadsio) · [office](https://tablif.com/town/e9d979df-8311-43a3-88f9-13e628d55231)
 - **[Rowsend](https://rowsend.com/)**: Marketing emails from your database  
@@ -54,7 +52,7 @@
   [facts](../products/serionflow.md) · [answers](https://answers.delivery/serionflow) · [office](https://tablif.com/town/9674de48-0157-4a8c-b191-a43de397d126)
 - **[Tablif](https://tablif.com/)**: Every new product launch gets a 3D office in Tablif Town. Founders claim theirs, publish pages and climb a weekly Season 1 ranking.  
   [office](https://tablif.com/town/eb2611a1-007f-48b3-8325-6ce864bc2eb9)
-- **[Upbiddr](https://www.upbiddr.com/)**: Showcase your work, products and projects for free  
+- **[Upbiddr](https://www.upbiddr.com/)**: Showcase your project. Join Upbiddr and get discovered.  
   [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
 - **[Vyne](https://vyne.si/)**: A network for founders where your SI Avatar meets theirs.  
   [facts](../products/vyne.md) · [answers](https://answers.delivery/vyne) · [office](https://tablif.com/town/3bf41479-8f0c-4f51-9a2e-6655871c122c)

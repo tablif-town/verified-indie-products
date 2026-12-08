@@ -307,6 +307,7 @@ Alerts are off by default. When you turn them on, the default is a 3 hPa change 
 - [How to put air pressure on your watch face and Tile](https://answers.delivery/baroguard/how-to-put-air-pressure-on-your-watch-face-and-tile)
 - [How to read your watch barometer in inches of mercury](https://answers.delivery/baroguard/how-to-read-your-watch-barometer-in-inches-of-mercury)
 - [How to set up a barometer app on a new Wear OS watch](https://answers.delivery/baroguard/how-to-set-up-a-barometer-app-on-a-new-wear-os-watch)
+- [How to use a Wear OS barometric altimeter on a hike](https://answers.delivery/baroguard/how-to-use-a-wear-os-barometric-altimeter-on-a-hike)
 - [Keeping an eye on pressure during a cabin weekend](https://answers.delivery/baroguard/keeping-an-eye-on-pressure-during-a-cabin-weekend)
 - [How to keep a pressure log you can open in a spreadsheet](https://answers.delivery/baroguard/log-barometric-pressure-history-and-export-csv)
 - [How to see how fast you are climbing on a trail](https://answers.delivery/baroguard/measure-climb-rate-on-smartwatch)

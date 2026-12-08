@@ -24,6 +24,12 @@ Yes, both Yearly and Lifetime Premium plans support Apple Family Sharing so fami
 
 > Family Sharing gives everyone in your Apple family Premium on their own devices.
 
+### How do AI value estimates work?
+
+On supported devices, AI suggests values as draft estimates that only enter your claim export after you confirm or change them.
+
+> Estimates never go into a claim export until you confirm or edit them.
+
 ## Longer reads
 
 - [How to create a home inventory for insurance](https://answers.delivery/contentskeeper/how-to-make-a-home-inventory-for-insurance)

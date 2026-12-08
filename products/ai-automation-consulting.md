@@ -297,6 +297,7 @@ Yes. Private and hybrid deployments range from a single GPU box up to a Kubernet
 - [How to make an AI demo safe enough for real users](https://answers.delivery/ai-automation-consulting/move-ai-prototype-to-production)
 - [How to choose between a private LLM and a frontier API](https://answers.delivery/ai-automation-consulting/private-llm-vs-frontier-api-cost-compliance)
 - [How to keep proprietary data out of AI APIs](https://answers.delivery/ai-automation-consulting/private-llm-vs-openai-api-for-compliance)
+- [Questions to ask an AI consultant before you sign](https://answers.delivery/ai-automation-consulting/questions-to-ask-an-ai-consultant-before-you-sign)
 - [Readiness checklist before you self-host an LLM](https://answers.delivery/ai-automation-consulting/readiness-checklist-before-you-self-host-an-llm)
 - [How to lower LLM costs when API bills keep growing](https://answers.delivery/ai-automation-consulting/reduce-enterprise-llm-inference-costs)
 - [How to ship AI updates without breaking what works](https://answers.delivery/ai-automation-consulting/release-ai-updates-safely-with-eval-gates)

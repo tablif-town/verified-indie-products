@@ -24,6 +24,12 @@ Credit packs are one-time purchases and expire 180 days after they are added to 
 
 > Credit packs are one-time and expire 180 days after grant.
 
+### Can I try it without creating an account?
+
+Yes. The first run is free and needs no account.
+
+> Bring your ideas into motion. No sign-up needed — try it free.
+
 ## Longer reads
 
 - [How to convert text prompts into video online](https://answers.delivery/aimakevideo/how-to-convert-text-to-video-online)

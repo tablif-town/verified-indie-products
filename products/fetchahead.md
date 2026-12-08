@@ -144,6 +144,12 @@ No sync is described. The library is stored locally on your phone, and you can d
 
 > Your captured library is stored locally and can be deleted item by item or cleared from the app.
 
+### Is there a desktop or web version?
+
+Only the Android app on Google Play is described. There is no desktop or web version in the listing.
+
+> FetchAhead: Offline Reader - Google Play
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

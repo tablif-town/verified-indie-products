@@ -279,6 +279,12 @@ Yes. Buyers who come for private listings also come across products from profess
 
 > Buyers come looking for private listings and also find products from professional shops.
 
+### How many informational pages can I publish?
+
+Five on Free, 20 on Start, 50 on Business and 100 on Profi.
+
+> Up to 1000 products. Vehicles, real estate and services: 100 each. Up to 50 informational pages.
+
 ## What it does not do
 
 - It doesn't include online payments on the Free and Start plans. They start with Business.

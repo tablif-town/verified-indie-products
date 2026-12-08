@@ -65,6 +65,7 @@ Yes. You grow the startup one click at a time, starting by writing code yourself
 ## Longer reads
 
 - [How to simulate growing a tech startup from scratch](https://answers.delivery/click-me-a-startup-2/how-to-simulate-building-a-tech-startup)
+- [How to find a short game about hiring and tech debt](https://answers.delivery/click-me-a-startup-2/startup-management-game-for-developers)
 
 ## Raced against well-known names
 

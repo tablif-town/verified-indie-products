@@ -1,0 +1,39 @@
+# Olympus Coder
+
+Open-source desktop & VPS workbench for 18+ AI coding agents
+
+- **Site:** [github.com/martianacademy/olympus-coder](https://github.com/martianacademy/olympus-coder)
+- **Topic:** [Marketing and sales](../topics/marketing-and-sales.md)
+- **Ownership verified:** 2026-11-29
+
+Olympus Coder is a free, Apache-2.0 desktop workbench and zero-Electron headless VPS server that unifies Claude Code, Codex, Antigravity, Ollama, and 18+ ACP coding agents in one workspace. Switch agents mid-project with shared memory, delegate tasks to parallel sub-sessions in isolated Git worktrees, review per-hunk diffs with 1-click Undo, reset bloated sessions via Fresh Context Carryover, and control runs or live terminals from your phone over local LAN or an E2E-encrypted relay.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Is Olympus Coder free?
+
+Yes. It is free, open source under Apache-2.0, and has no login wall.
+
+> 100% Free · Zero Login Wall
+
+### Which agents can I use in it?
+
+Claude Code plus 18 free-tier coding CLIs and local Ollama, and more agents from the ACP Registry.
+
+> Install, authenticate, and rotate across Claude Code, 18 free-tier coding CLIs, and Local Ollama
+
+### Can I control it from my phone?
+
+Yes. Both the desktop app and the headless server open in your phone's browser: on the same Wi-Fi, or from anywhere over an end-to-end encrypted relay. You pair by scanning a QR code.
+
+> Headless Linux / macOS VPS Server (Zero Electron, Control from Phone or Browser)
+
+## Longer reads
+
+- [How to run Claude Code in a desktop app on Linux](https://answers.delivery/olympus-coder/claude-code-desktop-app-linux)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93)

@@ -30,6 +30,12 @@ Yes. Work time, rest time, rounds and duration are all configurable.
 
 > Configurable work time, rest time, rounds, and duration
 
+### Can I build a custom circuit in the free version?
+
+No. Custom circuits and longer, more flexible flows are part of the Pro upgrade.
+
+> Build custom workout circuits
+
 ## Longer reads
 
 - [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)

@@ -1,6 +1,6 @@
 # Personal
 
-44 verified products. Part of [Verified indie products](../README.md).
+45 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w)
 
@@ -134,6 +134,8 @@
 
 ## V
 
+- **[v1be marketing](https://v1be.io)**: v1be.io is an AI-native marketing platform that helps teams grow across search and AI answers.  
+  [office](https://tablif.com/town/b5554769-87a6-419e-8338-e8c66b2f568c)
 - **[Valeri](https://valeri.tech/)**: Indie games & apps, ranked by players, not budgets  
   [facts](../products/valeri.md) · [answers](https://answers.delivery/valeri) · [office](https://tablif.com/town/d384e734-805e-4369-a3df-2ba16dcdd083)
 

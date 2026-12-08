@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-07",
-  "count": 224,
+  "updated": "2026-12-08",
+  "count": 227,
   "products": [
     {
       "id": "219875",
@@ -227,8 +227,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-09-05",
       "verifiedAt": "2026-11-30",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/auraloop.md",
+      "answers": "https://answers.delivery/auraloop",
       "races": [],
       "office": "https://tablif.com/town/5d079c0a-f157-4023-b115-fa3fa0c651cd"
     },
@@ -262,19 +262,6 @@
         }
       ],
       "office": "https://tablif.com/town/52666727-439f-4ead-875e-aa6769a570b0"
-    },
-    {
-      "id": "274573",
-      "name": "Biofy",
-      "url": "https://biofy-micro-saas-pla-lsxx.bolt.host/",
-      "tagline": null,
-      "topic": "Marketing and sales",
-      "firstSeen": "2026-11-01",
-      "verifiedAt": "2026-11-05",
-      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/biofy.md",
-      "answers": "https://answers.delivery/biofy",
-      "races": [],
-      "office": "https://tablif.com/town/d4eead48-cfbf-4e8e-b8f2-ae278fc8ab8e"
     },
     {
       "id": "259699",
@@ -372,8 +359,8 @@
     {
       "id": "289319",
       "name": "Cala HQ",
-      "url": "https://www.calahq.com/",
-      "tagline": "Time off tracking for small, global teams",
+      "url": "https://calahq.com/",
+      "tagline": "Simple time-off tracking for small teams",
       "topic": "More products",
       "firstSeen": "2026-11-06",
       "verifiedAt": "2026-11-09",
@@ -622,7 +609,7 @@
       "id": "354357",
       "name": "CursorFlow",
       "url": "https://cursorflow.studio/",
-      "tagline": "Mac screen recorder that zooms into your clicks for you",
+      "tagline": "Mac screen recorder with auto zoom. $70 once, no sub",
       "topic": "Education",
       "firstSeen": "2026-11-21",
       "verifiedAt": "2026-11-22",
@@ -823,8 +810,8 @@
       "topic": "Industry",
       "firstSeen": "2026-11-26",
       "verifiedAt": "2026-11-26",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/evergen-ai.md",
+      "answers": "https://answers.delivery/evergen-ai",
       "races": [],
       "office": "https://tablif.com/town/37052799-9f3b-4431-a7a7-d9db84cca0dc"
     },
@@ -1156,6 +1143,19 @@
         }
       ],
       "office": "https://tablif.com/town/d672a6d6-b362-4c32-b462-4fe101b6e7a5"
+    },
+    {
+      "id": "463237",
+      "name": "GoChinaTrip",
+      "url": "https://gochinatrip.app",
+      "tagline": "China travel preparation platform with a free readiness test, interactive travel rehearsals and practical decision support.",
+      "topic": "Industry",
+      "firstSeen": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107"
     },
     {
       "id": "234246",
@@ -1641,6 +1641,37 @@
       "office": "https://tablif.com/town/22163cd6-a2cb-4f11-ac6c-5f3c62a671e7"
     },
     {
+      "id": "462803",
+      "name": "Mianjingku (面经库)",
+      "url": "https://mianjingku.com",
+      "tagline": "按公司和岗位整理的校招、实习面经和面试题，覆盖互联网、银行、央国企、快消、四大等。",
+      "topic": "Industry",
+      "firstSeen": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/22edd448-303b-4be2-8794-5a7af976868b"
+    },
+    {
+      "id": "202602",
+      "name": "MicutVault",
+      "url": "https://tsidevstudio.com/apps/micutvault",
+      "tagline": "Hide private files behind 9 disguises. Free on Android.",
+      "topic": "Constraints and privacy",
+      "firstSeen": "2026-10-04",
+      "verifiedAt": "2026-10-26",
+      "facts": null,
+      "answers": null,
+      "races": [
+        {
+          "title": "SystemUI Tuner vs Demo Mode Settings vs Clean Status Bar for getting a clean, controlled status bar on Android store screenshots, and the dark horse",
+          "url": "https://darkhorsepick.com/systemui-tuner-vs-demo-mode-settings-vs-clean-status-bar-for-store-screenshots"
+        }
+      ],
+      "office": "https://tablif.com/town/895d214d-4d97-4308-b5aa-104502741ad1"
+    },
+    {
       "id": "185793",
       "name": "Milvago AI",
       "url": "https://www.milvago.ai/",
@@ -1781,24 +1812,6 @@
       "office": "https://tablif.com/town/f65bcc63-2ab0-479c-8f58-ab389dca4a60"
     },
     {
-      "id": "202602",
-      "name": "Nullun",
-      "url": "https://tsidevstudio.com/apps/nullun",
-      "tagline": "Custom battery screens with configurable status bars",
-      "topic": "Constraints and privacy",
-      "firstSeen": "2026-10-04",
-      "verifiedAt": "2026-10-26",
-      "facts": null,
-      "answers": null,
-      "races": [
-        {
-          "title": "SystemUI Tuner vs Demo Mode Settings vs Clean Status Bar for getting a clean, controlled status bar on Android store screenshots, and the dark horse",
-          "url": "https://darkhorsepick.com/systemui-tuner-vs-demo-mode-settings-vs-clean-status-bar-for-store-screenshots"
-        }
-      ],
-      "office": "https://tablif.com/town/895d214d-4d97-4308-b5aa-104502741ad1"
-    },
-    {
       "id": "437776",
       "name": "OHM events Agency",
       "url": "https://ohm.events",
@@ -1832,8 +1845,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-25",
       "verifiedAt": "2026-11-29",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/olympus-coder.md",
+      "answers": "https://answers.delivery/olympus-coder",
       "races": [],
       "office": "https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93"
     },
@@ -1849,6 +1862,19 @@
       "answers": "https://answers.delivery/opencourts",
       "races": [],
       "office": "https://tablif.com/town/da728658-f2cb-485c-b8b9-4cf34bc37378"
+    },
+    {
+      "id": "464321",
+      "name": "Oplema",
+      "url": "https://oplema.com",
+      "tagline": "We make sense of your data",
+      "topic": "Education",
+      "firstSeen": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/106e15f1-1b8c-444c-bb9d-9e167e085c42"
     },
     {
       "id": "321659",
@@ -2273,16 +2299,16 @@
       "topic": "Industry",
       "firstSeen": "2026-11-27",
       "verifiedAt": "2026-11-30",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/runsspace.md",
+      "answers": "https://answers.delivery/runsspace",
       "races": [],
       "office": "https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b"
     },
     {
       "id": "407869",
       "name": "SaaS Emailer",
-      "url": "https://saasemailer.com",
-      "tagline": null,
+      "url": "https://saasemailer.com/",
+      "tagline": "Simple email marketing for your SaaS",
       "topic": "Developer",
       "firstSeen": "2026-11-27",
       "verifiedAt": "2026-11-27",
@@ -2850,7 +2876,7 @@
       "id": "278936",
       "name": "Upbiddr",
       "url": "https://www.upbiddr.com/",
-      "tagline": "Showcase your work, products and projects for free",
+      "tagline": "Showcase your project. Join Upbiddr and get discovered.",
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-03",
       "verifiedAt": "2026-11-27",
@@ -2858,6 +2884,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755"
+    },
+    {
+      "id": "463236",
+      "name": "v1be marketing",
+      "url": "https://v1be.io",
+      "tagline": "v1be.io is an AI-native marketing platform that helps teams grow across search and AI answers.",
+      "topic": "Personal",
+      "firstSeen": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/b5554769-87a6-419e-8338-e8c66b2f568c"
     },
     {
       "id": "255505",

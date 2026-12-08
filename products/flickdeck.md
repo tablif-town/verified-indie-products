@@ -30,6 +30,12 @@ Yes, if you set up a Home Assistant webhook automation that controls the lights.
 
 > Home Assistant webhook shortcuts
 
+### Can it call n8n or my own server?
+
+Yes. Besides Home Assistant, it can send generic webhook requests to any endpoint you configure, such as an n8n workflow or a homelab service.
+
+> Generic webhook requests
+
 ## Longer reads
 
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)
