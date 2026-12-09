@@ -1,6 +1,6 @@
 # Developer
 
-18 verified products. Part of [Verified indie products](../README.md).
+19 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI & Automation Consulting](https://consultant.quinnfavo.com/)**: AI infrastructure, DevOps automation, and LLM workflow consulting.  
   [facts](../products/ai-automation-consulting.md) · [answers](https://answers.delivery/ai-automation-consulting) · [race](https://darkhorsepick.com/alpacked-vs-acosom-vs-kevin-leary-for-ai-infrastructure-handoff) · [office](https://tablif.com/town/7ac422a9-3005-444e-8b5c-717410d25b6d)
@@ -16,6 +16,8 @@
   [facts](../products/kafkaesque.md) · [answers](https://answers.delivery/kafkaesque) · [race](https://darkhorsepick.com/kafdrop-vs-akhq-vs-burrow-for-read-only-kafka-monitoring) · [office](https://tablif.com/town/b45b36d4-2dce-47b7-8745-480c63d2e36d)
 - **[Muchhad Quiz](https://muchhad-quiz.cc.cd/)**: Kahoot killer: Free, no-signup live quizzes for 150+ players  
   [office](https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b)
+- **[Palette Studio: Color Maker](https://play.google.com/store/apps/details?id=com.palettestudioo.app)**: Your creative studio for colours, gradients & wallpapers  
+  [office](https://tablif.com/town/110d0761-6f3c-4ebc-a018-9e117b9c7e66)
 - **[PerfOS](https://perfos.pl/)**: AI that creates, launches and optimizes your Meta Ads 24/7.  
   [facts](../products/perfos.md) · [answers](https://answers.delivery/perfos) · [office](https://tablif.com/town/8a79e875-c23c-445f-ab58-8bf6b168469f)
 - **[Prodfix AI](https://prodfixai.com)**  

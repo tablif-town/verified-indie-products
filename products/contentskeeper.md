@@ -30,6 +30,20 @@ On supported devices, AI suggests values as draft estimates that only enter your
 
 > Estimates never go into a claim export until you confirm or edit them.
 
+## What it does not do
+
+- It doesn't allow exporting PDF or CSV claim files on the free tier.
+
+  > Export is Premium; preview is free.
+
+- It doesn't provide professional appraisal services, legal advice, or official insurance policies.
+
+  > It is not insurance, a valuation service or legal advice, and it is not affiliated with or endorsed by any insurer.
+
+- It doesn't guarantee insurance claim approvals or payout amounts.
+
+  > It does not guarantee any claim outcome or payout.
+
 ## Longer reads
 
 - [How to create a home inventory for insurance](https://answers.delivery/contentskeeper/how-to-make-a-home-inventory-for-insurance)

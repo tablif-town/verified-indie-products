@@ -32,6 +32,7 @@ No. It reports real checks and findings and makes no ranking promises.
 
 ## Longer reads
 
+- [How to try AI visibility tools for free](https://answers.delivery/optimator/ai-visibility-tools-free)
 - [How to see if AI tools recommend your product](https://answers.delivery/optimator/how-to-see-if-ai-recommends-my-product)
 
 ---

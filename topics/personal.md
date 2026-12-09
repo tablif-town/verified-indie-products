@@ -1,6 +1,6 @@
 # Personal
 
-45 verified products. Part of [Verified indie products](../README.md).
+46 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w)
 
@@ -10,6 +10,8 @@
   [facts](../products/aion-2-pets.md) · [answers](https://answers.delivery/aion-2-pets) · [office](https://tablif.com/town/900df8b3-7236-4493-9511-c15d10874a54)
 - **[AIPICKS.CA](https://aipicks.ca/)**: AI Sports Picks & AI Betting Predictions for UFC, NHL. more  
   [race](https://darkhorsepick.com/rithmm-vs-edge-ai-vs-ai-tennis-predictions-for-pay-per-pick-table-tennis) · [office](https://tablif.com/town/bd685820-e79a-4e74-bde2-834d573c8f4c)
+- **[Arthavi](https://app.arthavi.com/)**: Family portfolio tracker: now NPS, PMS/AIF, ULIPs & more  
+  [office](https://tablif.com/town/86e8f79b-011e-4654-806a-813a77212809)
 
 ## B
 
@@ -128,7 +130,7 @@
 - **[TCG Machine](https://tcgmachine.app)**  
   [facts](../products/tcg-machine.md) · [answers](https://answers.delivery/tcg-machine) · [office](https://tablif.com/town/0379eb3b-b01f-4d5d-bfeb-f03a5507d9df)
 - **[TextFromReel](https://textfromreel.com)**: Instagram transcript generator: paste a public Reel link and get the full text with timestamps in seconds.  
-  [office](https://tablif.com/town/9f14c4c6-074c-4764-bfcc-c9c40f11136c)
+  [facts](../products/textfromreel.md) · [answers](https://answers.delivery/textfromreel) · [office](https://tablif.com/town/9f14c4c6-074c-4764-bfcc-c9c40f11136c)
 - **[ThoughtFerry](https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry)**: Capture a thought now, send it where it belongs later  
   [office](https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda)
 

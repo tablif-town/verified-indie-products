@@ -32,6 +32,7 @@ $6.99 a month or $49 for lifetime, after a 7-day free trial.
 
 ## Longer reads
 
+- [How to queue messages in ChatGPT and walk away](https://answers.delivery/ai-queue-master/chatgpt-queue-messages)
 - [How to batch multiple prompts in ChatGPT](https://answers.delivery/ai-queue-master/how-to-batch-prompts-in-chatgpt)
 
 ---

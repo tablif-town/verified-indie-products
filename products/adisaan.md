@@ -90,6 +90,12 @@ Six main curated questions are open, the series is growing toward 12, and there 
 
 > Six main curated questions (Q1–Q6) are currently open in the archive, with the curated series expanding toward 12.
 
+### Where do donations go?
+
+To the partner NGO Asociația Inotech, which pays for the hardware, not to the founder personally.
+
+> Donations go to our partner NGO, Asociația Inotech
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

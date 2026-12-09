@@ -30,6 +30,12 @@ Gym staff can log member check-ins directly into the system to verify membership
 
 > Member attendance ကို လွယ်လွယ်ကူကူ မှတ်တမ်းတင်ပြီး active usage ကို သိနိုင်ပါတယ်။
 
+## What it does not do
+
+- It doesn't include mobile apps for trainers or members in the Standard Plan.
+
+  > Admin dashboard only
+
 ## Longer reads
 
 - [How to track gym membership renewals effectively](https://answers.delivery/supagym/how-to-track-gym-membership-renewals)

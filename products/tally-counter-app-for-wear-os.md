@@ -294,6 +294,7 @@ No. It is a standalone Wear OS app, and it runs without a phone connection.
 - [A setup checklist for counters on your Wear OS watch](https://answers.delivery/tally-counter-app-for-wear-os/a-setup-checklist-for-counters-on-your-wear-os-watch)
 - [A template for planning your eight counter slots](https://answers.delivery/tally-counter-app-for-wear-os/a-template-for-planning-your-eight-counter-slots)
 - [How to keep count of birds during a field count](https://answers.delivery/tally-counter-app-for-wear-os/bird-count-app-on-watch)
+- [Click counter checklist for a busy event entrance](https://answers.delivery/tally-counter-app-for-wear-os/click-counter-checklist-for-a-busy-event-entrance)
 - [How to count boxed stock by the case on your watch](https://answers.delivery/tally-counter-app-for-wear-os/click-counter-for-inventory-and-headcount)
 - [How to keep track of swim sets and lengths together](https://answers.delivery/tally-counter-app-for-wear-os/count-swimming-laps-on-smartwatch)
 - [Counting rejects on a shift when phones stay in lockers](https://answers.delivery/tally-counter-app-for-wear-os/counting-rejects-on-a-shift-when-phones-stay-in-lockers)

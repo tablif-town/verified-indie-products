@@ -31,6 +31,7 @@ No. Generation runs in the cloud, and you export a GLB file.
 ## Longer reads
 
 - [How to convert single images into 3D meshes with PBR](https://answers.delivery/trellis-2/convert-image-to-3d-mesh-with-pbr)
+- [How to choose between TRELLIS 2 and Hunyuan3D](https://answers.delivery/trellis-2/trellis-2-vs-hunyuan-3d)
 
 ---
 

@@ -1,6 +1,6 @@
 # Marketing and sales
 
-28 verified products. Part of [Verified indie products](../README.md).
+29 verified products. Part of [Verified indie products](../README.md).
 
 - **[AdiSaan](https://adisaan.com/)**: An open observatory where people and AI models answer honest questions side by side  
   [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
@@ -32,6 +32,8 @@
   [facts](../products/launchese.md) · [answers](https://answers.delivery/launchese) · [office](https://tablif.com/town/61cb2547-7fc4-49bf-abe5-431d409d121d)
 - **[Lead Pipeline Pro](https://leads.integrators.cc/)**: Turn raw business data into ready-to-contact leads  
   [facts](../products/lead-pipeline-pro.md) · [answers](https://answers.delivery/lead-pipeline-pro) · [office](https://tablif.com/town/972c2911-5b5a-4af5-a19f-657bfed09338)
+- **[Linkduk](https://linkduk.com/)**: Whatsapp first link in bio for freelancers  
+  [office](https://tablif.com/town/664c84c7-24ab-4e24-987f-8a3687b22bc3)
 - **[loclay](https://loclay.cc/)**: Turn Google Maps into your lead generation engine  
   [facts](../products/loclay.md) · [answers](https://answers.delivery/loclay) · [office](https://tablif.com/town/963061a4-39d9-43f9-9b69-80aaceca2d3e)
 - **[MIZAN SEO](https://www.mizanseo.com/)**: All In one SEO Tools and intellegence  
@@ -53,7 +55,7 @@
 - **[Tablif](https://tablif.com/)**: Every new product launch gets a 3D office in Tablif Town. Founders claim theirs, publish pages and climb a weekly Season 1 ranking.  
   [office](https://tablif.com/town/eb2611a1-007f-48b3-8325-6ce864bc2eb9)
 - **[Upbiddr](https://www.upbiddr.com/)**: Showcase your project. Join Upbiddr and get discovered.  
-  [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
+  [facts](../products/upbiddr.md) · [answers](https://answers.delivery/upbiddr) · [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
 - **[Vyne](https://vyne.si/)**: A network for founders where your SI Avatar meets theirs.  
   [facts](../products/vyne.md) · [answers](https://answers.delivery/vyne) · [office](https://tablif.com/town/3bf41479-8f0c-4f51-9a2e-6655871c122c)
 - **[Who's Calling - SPAM Guard](https://wcsg.app/)**: Android call screening and spam blocker for unknown callers  

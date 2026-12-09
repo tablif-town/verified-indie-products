@@ -60,6 +60,12 @@ Two. You can move the key to another Mac by deactivating one from Settings › L
 
 > One key activates two Macs.
 
+### Does it keep my Mac awake when an agent is open but idle?
+
+No. The hold follows the agent, and after it finishes there is a 60-second grace you can set from 0 to 10 minutes.
+
+> A 60-second grace, adjustable from 0 to 10 minutes.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

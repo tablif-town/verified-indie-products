@@ -32,6 +32,7 @@ Yes. The first run is free and needs no account.
 
 ## Longer reads
 
+- [How to try an AI dance video generator for free](https://answers.delivery/aimakevideo/ai-dance-video-generator-free)
 - [How to convert text prompts into video online](https://answers.delivery/aimakevideo/how-to-convert-text-to-video-online)
 
 ---

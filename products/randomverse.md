@@ -269,6 +269,12 @@ It uses it to run the platform and to understand how it is used, including where
 
 > We collect and use information that helps us operate Randomverse and understand how the platform is being used, including where our community is discovering it from.
 
+### Do other people still see a post I reported?
+
+Yes, while moderators review it. It is hidden only for you.
+
+> Other users can still view it normally.
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

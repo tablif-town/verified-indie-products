@@ -42,6 +42,12 @@ No. All calculations run in your browser on a static site with no backend or acc
 
 > All calculations run locally in the visitor's browser with JavaScript on a static site — there is no server backend or account system, so entered numbers are never sent or stored anywhere.
 
+### What composite score do I need for a 5?
+
+On this estimator, 70 or higher converts to a 5, 57 to 69 to a 4 and 44 to 56 to a 3.
+
+> Cutoffs are 70 for a 5, 57 for a 4, 44 for a 3, and 33 for a 2.
+
 ## What it does not do
 
 - It doesn't allow students to use the website during the actual AP Statistics exam.

@@ -1,0 +1,45 @@
+# Upbiddr
+
+Showcase your project. Join Upbiddr and get discovered.
+
+- **Site:** [upbiddr.com](https://www.upbiddr.com/)
+- **Topic:** [Marketing and sales](../topics/marketing-and-sales.md)
+- **Ownership verified:** 2026-11-27
+
+Upbiddr helps founders and creators showcase websites, apps, and projects with a free profile and ranking card. Discover projects by platform and category, earn points toward ranking value, and share your card.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Does a high card ranking guarantee that a project is safe or trustworthy?
+
+No, card positions are based on paid or points-based increases. A top ranking does not imply endorsement, safety, quality, or guaranteed web traffic.
+
+> It does not guarantee quality, safety, ownership, traffic, customers or search-engine results.
+
+### Who is allowed to register and publish ranking cards on Upbiddr?
+
+Upbiddr is open to adult individuals and business accounts globally. Access is subject to applicable rules and regional service availability.
+
+> The service welcomes adult individual and business users internationally, subject to applicable availability and rules.
+
+### How can users browse and discover external projects on the platform?
+
+Visitors can filter and explore projects using multiple criteria. Options include filtering by platform, category, industry, country, or language.
+
+> Explore projects, creators and brands by platform, category, industry, country or language.
+
+## What it does not do
+
+- It doesn't handle sales or manage commercial offers for listed projects.
+
+  > it does not take over the project, sell its offers or verify its operator.
+
+## Longer reads
+
+- [How to showcase a new project online](https://answers.delivery/upbiddr/how-to-showcase-my-new-project-online)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)

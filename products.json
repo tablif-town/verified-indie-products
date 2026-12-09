@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-08",
-  "count": 227,
+  "updated": "2026-12-09",
+  "count": 234,
   "products": [
     {
       "id": "219875",
@@ -100,8 +100,8 @@
       "topic": "Visual and media",
       "firstSeen": "2026-10-31",
       "verifiedAt": "2026-12-02",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/ai-tattoo-creator.md",
+      "answers": "https://answers.delivery/ai-tattoo-creator",
       "races": [],
       "office": "https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468"
     },
@@ -200,6 +200,19 @@
       "answers": "https://answers.delivery/ariftly",
       "races": [],
       "office": "https://tablif.com/town/cdaea6e9-893f-48af-b0b0-520b6847a6ea"
+    },
+    {
+      "id": "469020",
+      "name": "Arthavi",
+      "url": "https://app.arthavi.com/",
+      "tagline": "Family portfolio tracker: now NPS, PMS/AIF, ULIPs & more",
+      "topic": "Personal",
+      "firstSeen": "2026-12-08",
+      "verifiedAt": "2026-12-09",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/86e8f79b-011e-4654-806a-813a77212809"
     },
     {
       "id": "133556",
@@ -1197,6 +1210,19 @@
       "office": "https://tablif.com/town/0921eddc-2742-4716-9c60-109732ae13f8"
     },
     {
+      "id": "405433",
+      "name": "Haphazard Martians",
+      "url": "https://martians.playlandnam.space/",
+      "tagline": "Build rovers. Crash rovers. Rovers are your friends now",
+      "topic": "Visual and media",
+      "firstSeen": "2026-11-27",
+      "verifiedAt": "2026-12-08",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/d0ad101b-4b8c-485b-896c-60c5734abfa7"
+    },
+    {
       "id": "274593",
       "name": "Heigin",
       "url": "https://heigin.com/",
@@ -1483,6 +1509,19 @@
       "answers": "https://answers.delivery/lead-pipeline-pro",
       "races": [],
       "office": "https://tablif.com/town/972c2911-5b5a-4af5-a19f-657bfed09338"
+    },
+    {
+      "id": "158156",
+      "name": "Linkduk",
+      "url": "https://linkduk.com/",
+      "tagline": "Whatsapp first link in bio for freelancers",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-09-17",
+      "verifiedAt": "2026-12-08",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/664c84c7-24ab-4e24-987f-8a3687b22bc3"
     },
     {
       "id": "444126",
@@ -1799,6 +1838,19 @@
       "office": "https://tablif.com/town/960913f3-1fda-4e07-bb5f-8e54c91de4f3"
     },
     {
+      "id": "405793",
+      "name": "NotchClippy",
+      "url": "https://www.notchclippy.com/",
+      "tagline": "Clipboard, screenshots, notes and files in your Mac's notch",
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-11-27",
+      "verifiedAt": "2026-12-09",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/0e78d3f9-b25c-41d1-aebb-93af45342159"
+    },
+    {
       "id": "260158",
       "name": "Notra",
       "url": "https://www.usenotra.com/",
@@ -1914,6 +1966,19 @@
       "answers": "https://answers.delivery/overadsio",
       "races": [],
       "office": "https://tablif.com/town/e9d979df-8311-43a3-88f9-13e628d55231"
+    },
+    {
+      "id": "467439",
+      "name": "Palette Studio: Color Maker",
+      "url": "https://play.google.com/store/apps/details?id=com.palettestudioo.app",
+      "tagline": "Your creative studio for colours, gradients & wallpapers",
+      "topic": "Developer",
+      "firstSeen": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/110d0761-6f3c-4ebc-a018-9e117b9c7e66"
     },
     {
       "id": "228692",
@@ -2710,6 +2775,19 @@
       "office": "https://tablif.com/town/b2e048ea-f240-406b-8005-075ac23946cd"
     },
     {
+      "id": "466863",
+      "name": "Tapwell",
+      "url": "https://tapwell.tavqor.studio/",
+      "tagline": "A quiet Android keyboard. No ads, no tracking, no lag.",
+      "topic": "Industry",
+      "firstSeen": "2026-12-08",
+      "verifiedAt": "2026-12-09",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/c6a3628d-b1e7-4a14-8577-232018fe9baf"
+    },
+    {
       "id": "255159",
       "name": "TCG Machine",
       "url": "https://tcgmachine.app",
@@ -2730,8 +2808,8 @@
       "topic": "Personal",
       "firstSeen": "2026-12-04",
       "verifiedAt": "2026-12-04",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/textfromreel.md",
+      "answers": "https://answers.delivery/textfromreel",
       "races": [],
       "office": "https://tablif.com/town/9f14c4c6-074c-4764-bfcc-c9c40f11136c"
     },
@@ -2880,8 +2958,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-03",
       "verifiedAt": "2026-11-27",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/upbiddr.md",
+      "answers": "https://answers.delivery/upbiddr",
       "races": [],
       "office": "https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755"
     },
@@ -2897,6 +2975,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/b5554769-87a6-419e-8338-e8c66b2f568c"
+    },
+    {
+      "id": "468571",
+      "name": "ValentineAsk",
+      "url": "https://valentineask.com/",
+      "tagline": "Free Will You Be My Valentine link & wax-seal letter maker",
+      "topic": "Industry",
+      "firstSeen": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2952d26a-c082-40d6-ad70-f0dc8835cd03"
     },
     {
       "id": "255505",

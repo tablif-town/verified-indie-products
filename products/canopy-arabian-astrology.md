@@ -24,6 +24,12 @@ It is free to download with a 7-day free trial where offered, and then it needs 
 
 > Free to download · 7-day free trial where offered · then a subscription
 
+### Are the readings written by AI?
+
+No. Readings are cast from your own chart and drawn from classical astrology sources.
+
+> No AI-generated horoscopes. Real astrology, past your sun sign: a tradition, not an algorithm.
+
 ## Longer reads
 
 - [How to pick an astrologically good date to begin](https://answers.delivery/canopy-arabian-astrology/electional-astrology-best-date-for-signing-a-contract)

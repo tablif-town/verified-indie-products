@@ -54,6 +54,12 @@ It keeps the last synced value, so a short disconnect does not wipe the data off
 
 > Your watch keeps the most recently synced value locally, so a temporary phone or network disconnect does not immediately remove the last known data.
 
+### Does WristBridge display advertisements on the Wear OS watch face?
+
+No, WristBridge does not display any ads on Wear OS surfaces. Optional rewarded ads are only shown on the phone if you request temporary Pro access.
+
+> WristBridge does not use banner, interstitial, app-open, or Wear OS ads.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)

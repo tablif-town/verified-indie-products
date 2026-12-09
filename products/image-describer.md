@@ -14,6 +14,12 @@ JPG, PNG or WebP, up to 10 MB and 25 megapixels.
 
 > JPG, PNG or WebP · Up to 10 MB · 25 megapixels
 
+### Is there a limit on how many images I can describe?
+
+No. It is free with unlimited uses, no login and no ads.
+
+> Unlimited uses
+
 ## Longer reads
 
 - [How to copy text out of a screenshot](https://answers.delivery/image-describer/extract-text-from-a-screenshot)

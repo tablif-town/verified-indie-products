@@ -32,6 +32,7 @@ No. It is in French and 18 other languages.
 
 ## Longer reads
 
+- [How to work out a round pool's volume in litres](https://answers.delivery/calcul-volume/calcul-volume-piscine-ronde)
 - [How to work out the volume of a cylinder in liters](https://answers.delivery/calcul-volume/how-to-calculate-cylinder-volume-in-liters)
 
 ---

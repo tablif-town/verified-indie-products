@@ -102,6 +102,12 @@ Yes. It writes ATS-friendly cover letters with a live preview, direct editing an
 
 > Generate tailored, ATS-friendly cover letters with live preview, direct paper editing, and instant PDF download.
 
+### Can I turn photos into a PDF?
+
+Yes. Image to PDF converts JPG, PNG and WebP images into PDF files in your browser.
+
+> Convert JPG, PNG, and WebP images to structured PDF files instantly in your browser.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

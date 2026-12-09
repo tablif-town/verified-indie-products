@@ -288,6 +288,12 @@ The developer says it generally works on most Wear OS models. You need a support
 
 > generally works for most models
 
+### What does a Revive Scan look at?
+
+It watches battery behavior for 12 or 24 hours and takes charging, reboots and software changes into account.
+
+> WristRevive accounts for interruptions such as charging, reboots and software changes.
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

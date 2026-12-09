@@ -18,6 +18,12 @@ Yes. Patch, the Mixer, the decks, the library and Mini Booth are free; Auto Mix 
 
 > Patch, the Mixer, the decks, the library and Mini Booth cost nothing.
 
+### Does it only run on Omarchy?
+
+No. It is made for Omarchy and also runs on Ubuntu, Fedora and other distributions, on x86-64 and ARM.
+
+> Free · Made for Omarchy, also runs on Ubuntu, Fedora and more · x86-64 and ARM · Auto Mix is the one paid add-on
+
 ## Longer reads
 
 - [How to DJ from your own music library on Linux](https://answers.delivery/patch/free-dj-software-for-linux)

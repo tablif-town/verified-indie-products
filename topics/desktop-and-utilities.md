@@ -1,6 +1,6 @@
 # Desktop and utilities
 
-19 verified products. Part of [Verified indie products](../README.md).
+20 verified products. Part of [Verified indie products](../README.md).
 
 - **[AP Stats Calculator](https://www.apstatscalculator.com/)**: Free AP Statistics calculators with step-by-step solutions  
   [facts](../products/ap-stats-calculator.md) · [answers](https://answers.delivery/ap-stats-calculator) · [office](https://tablif.com/town/314d3f98-61c2-4561-a9eb-456207a5fd75)
@@ -26,6 +26,8 @@
   [office](https://tablif.com/town/22163cd6-a2cb-4f11-ac6c-5f3c62a671e7)
 - **[MotionGuard](https://play.google.com/store/apps/details?id=com.quazmoz.motionguard)**: A motion alarm for your phone when you step away  
   [facts](../products/motionguard.md) · [answers](https://answers.delivery/motionguard) · [race](https://darkhorsepick.com/anti-theft-phone-alarm-vs-dont-touch-my-phone-vs-hands-off-my-phone-for-desk-alarms) · [office](https://tablif.com/town/01f2fcdd-2bec-477e-b658-28875a6cb736)
+- **[NotchClippy](https://www.notchclippy.com/)**: Clipboard, screenshots, notes and files in your Mac's notch  
+  [office](https://tablif.com/town/0e78d3f9-b25c-41d1-aebb-93af45342159)
 - **[PressDeck](https://play.google.com/store/apps/details?id=com.quazmoz.pressdeck)**: Turn Android volume buttons into useful shortcuts  
   [facts](../products/pressdeck.md) · [answers](https://answers.delivery/pressdeck) · [office](https://tablif.com/town/91f13245-1aa2-40d3-a131-f29269fdf618)
 - **[Small Text Generator](https://smalltextgenerator.live)**  

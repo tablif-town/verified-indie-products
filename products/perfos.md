@@ -24,6 +24,12 @@ No. The plan is 599 zł net a month with no commission, up to an ad budget of 15
 
 > Ta sama cena przy budżecie do 15 000 zł. Zero prowizji.
 
+### Do the ads run on my own account?
+
+Yes. Ads run on your ad account, so the budget, payments and history stay with you.
+
+> Reklamy działają na Twoim koncie reklamowym, nie na naszym, więc budżet, płatności i historia zostają u Ciebie
+
 ## Longer reads
 
 - [How to stop paying for Facebook ads that do not work](https://answers.delivery/perfos/automatically-pause-facebook-ads-that-are-not-working)

@@ -1,11 +1,11 @@
 # Visual and media
 
-16 verified products. Part of [Verified indie products](../README.md).
+17 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
 - **[AI Tattoo Creator](https://aitattoocreator.com/)**: Turn your words into a tattoo concept  
-  [office](https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468)
+  [facts](../products/ai-tattoo-creator.md) · [answers](https://answers.delivery/ai-tattoo-creator) · [office](https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468)
 - **[aiMakeVideo](https://aimakevideo.com/)**: Free AI video & image studio: Text/Image to video  
   [facts](../products/aimakevideo.md) · [answers](https://answers.delivery/aimakevideo) · [office](https://tablif.com/town/44b4226a-1823-45d2-aa84-c9564b5452d7)
 - **[Clipzula](https://www.clipzula.com/)**: AI turns live streams and long videos into viral shorts  
@@ -14,6 +14,8 @@
   [facts](../products/freecreate.md) · [answers](https://answers.delivery/freecreate) · [office](https://tablif.com/town/bd81d04d-34c5-4d4a-b6d8-08acd8d42335)
 - **[Grainform](https://grainform.app/)**: Turn still images into living grain art  
   [facts](../products/grainform.md) · [answers](https://answers.delivery/grainform) · [office](https://tablif.com/town/26c4d635-b7a4-4bfb-a5dc-d08031304428)
+- **[Haphazard Martians](https://martians.playlandnam.space/)**: Build rovers. Crash rovers. Rovers are your friends now  
+  [office](https://tablif.com/town/d0ad101b-4b8c-485b-896c-60c5734abfa7)
 - **[Mixify](https://github.com/scisims12/Mixify)**: Your music, your vibe — open source Android music player  
   [facts](../products/mixify.md) · [answers](https://answers.delivery/mixify) · [office](https://tablif.com/town/c742eaaf-9d7d-4fcd-9a8a-f53bc4570a9d)
 - **[PavoAI](https://pavoai.net/)**: Create polished videos with every leading AI model in one wo  

@@ -18,6 +18,12 @@ Up to 8 pilots can race the same stage live, in a private invite room or the pub
 
 > Up to 8 pilots race the same stage live. Private invite rooms or the public lobby — one link and your friends are in.
 
+### Can I play on a phone or with a gamepad?
+
+Yes. It works on desktop and mobile, with touch, keyboard and gamepad controls.
+
+> WORKS ON DESKTOP · MOBILE · GAMEPAD
+
 ## Longer reads
 
 - [How to play 3D rally racing games in a browser](https://answers.delivery/mars-rally-championship/free-browser-rally-racing-game-no-download)

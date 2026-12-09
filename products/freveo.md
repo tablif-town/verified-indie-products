@@ -60,6 +60,12 @@ Yes. NDAs, service agreements and statements of work are filled in from a form a
 
 > NDAs, service agreements and statements of work, filled in from a form and sent as a PDF.
 
+### Which currencies can I invoice in?
+
+30 of them, including USD, EUR, GBP, INR, AUD, CAD and JPY. You set the currency once on the client record and new invoices pick it up.
+
+> Invoices can be issued in 30 currencies
+
 ## What it does not do
 
 - It doesn't process or hold money transferred between freelancers and their clients.

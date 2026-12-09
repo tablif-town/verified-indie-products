@@ -32,6 +32,7 @@ Yes. Camera model and GPS position are dropped when the image is re-encoded.
 
 ## Longer reads
 
+- [How to compress an image for an email signature](https://answers.delivery/image-compressor-now/compress-image-for-email-signature)
 - [How to compress private images without uploading files](https://answers.delivery/image-compressor-now/how-to-compress-images-without-uploading)
 
 ---

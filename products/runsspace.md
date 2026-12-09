@@ -22,6 +22,12 @@ There are 20 free launch pads open every week for the entire community to share.
 
 > 20 free launches open every week, shared by everyone; a Runner is never held back by a full week.
 
+### What is fuel on runs.space?
+
+A vote from a signed-in person. You can give each rocket one fuel a week and never fuel your own.
+
+> Fuel is a vote from a signed-in person. You can give a rocket one fuel per week and never fuel your own.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

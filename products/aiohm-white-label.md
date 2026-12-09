@@ -42,6 +42,12 @@ Yes. The licence includes source access, setup and handover, plus one year of pr
 
 > Run AIOHM on your own domain with your branding, source access, setup, handover and one year of private GitHub updates.
 
+### What costs come on top of the licence?
+
+Your server, domain, AI model usage, email delivery and other paid services are separate and depend on the providers you choose.
+
+> Hosting, domains, AI usage and connected services are separate operating costs.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

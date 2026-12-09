@@ -30,6 +30,12 @@ FreeToolWise has no paid tiers, subscriptions, or items for sale. All tools on t
 
 > Nothing on this site is for sale and there is no premium tier.
 
+### Do I need to sign up to use the tools?
+
+No. There is no signup, no payment and no credit card.
+
+> No signup, no payment, no credit card.
+
 ## Longer reads
 
 - [How to format JSON payloads safely without an account](https://answers.delivery/freetoolwise/how-to-format-json-without-logging-in)

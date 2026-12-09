@@ -72,6 +72,12 @@ Yes. You choose the record type (A, AAAA, MX, TXT, NS, CNAME, SOA, PTR or ANY) a
 
 > Saved results are kept for 90 days.
 
+### Are there limits on how many checks I can run?
+
+Yes. About 20 checks a minute and 200 a day per client, and 30 a minute against one target.
+
+> The site lists about 20 checks a minute and 200 a day per client, plus 30 a minute against one target.
+
 ## What it does not do
 
 - It doesn't keep saved result links active after 90 days.

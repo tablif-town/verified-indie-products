@@ -191,6 +191,12 @@ It is made for strength training. Exercises are logged as sets, reps and weight,
 
 > FlexLog is built for strength-training workout logging
 
+### Does the Pro purchase change the phone app?
+
+The store listing describes Pro as a Wear OS upgrade. It adds more custom templates, custom exercises and older history on the watch.
+
+> An optional one-time FlexLog Pro purchase unlocks additional custom templates, custom exercises and older workout and exercise history on the watch.
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.
