@@ -264,6 +264,12 @@ Yes. Private and hybrid deployments range from a single GPU box up to a Kubernet
 
 > Private and hybrid LLM deployments, from a single GPU box to a Kubernetes cluster.
 
+### Can you build an agent that writes and reviews code?
+
+Yes. One of the build videos walks through an AI DevOps agent that writes, reviews and merges code in a real workflow.
+
+> Building an autonomous AI DevOps agent that handles code writing, review, and merge operations across a real development workflow.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

@@ -1,6 +1,8 @@
 # Supervisor
 
-- **Site:** [supervisor.gg](https://supervisor.gg)
+AI-powered content moderation API for Discord and web apps
+
+- **Site:** [supervisor.gg](https://supervisor.gg/)
 - **Topic:** [Developer](../topics/developer.md)
 - **Ownership verified:** 2026-10-20
 

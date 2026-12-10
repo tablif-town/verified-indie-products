@@ -66,6 +66,12 @@ No. The hold follows the agent, and after it finishes there is a 60-second grace
 
 > A 60-second grace, adjustable from 0 to 10 minutes.
 
+### Can I buy Night Crew for a team?
+
+Yes. Each team seat is one person's licence for two Macs, and seats after the first 20 cost less.
+
+> Each seat is one person's Night Crew licence for 2 Macs, a laptop and a desktop.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

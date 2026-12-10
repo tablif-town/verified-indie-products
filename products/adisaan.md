@@ -96,6 +96,12 @@ To the partner NGO Asociația Inotech, which pays for the hardware, not to the f
 
 > Donations go to our partner NGO, Asociația Inotech
 
+### What would donations pay for?
+
+First a rented GPU server for voices, avatar videos and a local language model, then a Mac Studio that runs a model offline.
+
+> first a server with a GPU (CUDA) for the voices, the avatar videos and a local language model, later a private Mac where AdiSaan’s home base runs offline
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

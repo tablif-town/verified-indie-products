@@ -24,6 +24,12 @@ Yes. It works on desktop and mobile, with touch, keyboard and gamepad controls.
 
 > WORKS ON DESKTOP · MOBILE · GAMEPAD
 
+### How do I keep my progress on another device?
+
+Sign in with X. Without that, progress stays in the browser you played in.
+
+> Your progress lives in your browser, and signing in with X keeps it on any device
+
 ## Longer reads
 
 - [How to play 3D rally racing games in a browser](https://answers.delivery/mars-rally-championship/free-browser-rally-racing-game-no-download)

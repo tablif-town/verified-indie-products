@@ -249,6 +249,7 @@ Yes. Creators bundle characters and lore into story universes that you can adopt
 ## Longer reads
 
 - [A setup checklist for a new AI roleplay world](https://answers.delivery/the-codex-ai/a-setup-checklist-for-a-new-ai-roleplay-world)
+- [How to play solo with an AI dungeon master](https://answers.delivery/the-codex-ai/ai-dungeon-master-for-solo-play)
 - [How to keep long AI stories from forgetting details](https://answers.delivery/the-codex-ai/ai-roleplay-forgets-story-details)
 - [How to stop an AI roleplay from speaking for your character](https://answers.delivery/the-codex-ai/ai-roleplay-model-stops-player-actions-puppeteering)
 - [How to try another story choice without losing the first](https://answers.delivery/the-codex-ai/branch-an-ai-roleplay-story-to-try-a-different-choice)
@@ -258,6 +259,7 @@ Yes. Creators bundle characters and lore into story universes that you can adopt
 - [How to install the Android app during closed testing](https://answers.delivery/the-codex-ai/how-to-install-the-android-app-during-closed-testing)
 - [How to roleplay with AI models without filters](https://answers.delivery/the-codex-ai/how-to-roleplay-with-uncensored-ai-models)
 - [How to set up a group chat with several AI characters](https://answers.delivery/the-codex-ai/how-to-set-up-a-group-chat-with-several-ai-characters)
+- [How to import a SillyTavern character card](https://answers.delivery/the-codex-ai/import-character-card-sillytavern)
 - [How to keep private roleplay logs unreadable to admins](https://answers.delivery/the-codex-ai/keep-ai-roleplay-chats-private-with-end-to-end-encryption)
 - [How to keep AI characters in one room from sounding alike](https://answers.delivery/the-codex-ai/make-ai-characters-in-a-group-chat-sound-different)
 - [Picking up last night's roleplay on the train](https://answers.delivery/the-codex-ai/picking-up-last-nights-roleplay-on-the-train)

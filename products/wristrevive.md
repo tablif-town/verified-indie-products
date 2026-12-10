@@ -294,6 +294,12 @@ It watches battery behavior for 12 or 24 hours and takes charging, reboots and s
 
 > WristRevive accounts for interruptions such as charging, reboots and software changes.
 
+### Can I change two settings in one comparison?
+
+The Idle Drain Test is built around one change at a time: measure a baseline, change one setting or behavior, then run the matched hour.
+
+> change one setting or behavior, then run a matched one-hour comparison
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

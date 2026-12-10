@@ -270,6 +270,12 @@ No. It is a standalone Wear OS app, and it runs without a phone connection.
 
 > Tally Counter is a standalone Wear OS counter
 
+### Can I count in rounds, like sets of ten?
+
+Yes. You can set a counter to count in rounds anywhere from 2 to 9,999.
+
+> set a target or count in rounds of 2 to 9,999
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

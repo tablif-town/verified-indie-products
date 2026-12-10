@@ -285,6 +285,12 @@ Five on Free, 20 on Start, 50 on Business and 100 on Profi.
 
 > Up to 1000 products. Vehicles, real estate and services: 100 each. Up to 50 informational pages.
 
+### Where do I manage products and channels?
+
+In the shop workspace at app.towami.com, which handles products, channels and the regional catalog from one panel.
+
+> Shop workspace - products, channels, and the regional catalog from one panel.
+
 ## What it does not do
 
 - It doesn't include online payments on the Free and Start plans. They start with Business.
@@ -323,6 +329,7 @@ Five on Free, 20 on Start, 50 on Business and 100 on Profi.
 - [How to run an online store without a pile of plugins](https://answers.delivery/towami/online-store-builder-without-plugins)
 - [How to sell online without paying sales commissions](https://answers.delivery/towami/online-store-without-sales-commission)
 - [How to sell on your own site and a marketplace at once](https://answers.delivery/towami/sell-on-my-own-website-and-a-marketplace)
+- [How to pick a Shopify alternative for a small business](https://answers.delivery/towami/shopify-alternatives-for-small-business)
 
 ## Raced against well-known names
 

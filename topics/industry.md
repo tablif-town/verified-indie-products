@@ -13,7 +13,7 @@
 - **[Duet](https://duet.lat/)**: Frontier intelligence, right inside your terminal.  
   [office](https://tablif.com/town/c7a36a6f-cf36-4bf9-b544-46469ce05db5)
 - **[Estackly](https://estackly.com/)**: Your own online store, set up in an afternoon  
-  [facts](../products/estackly.md) · [answers](https://answers.delivery/estackly) · [office](https://tablif.com/town/922936c1-2192-410a-b9fb-7de315be3a11)
+  [facts](../products/estackly.md) · [answers](https://answers.delivery/estackly) · [race](https://darkhorsepick.com/dukaan-vs-instamojo-vs-zoho-commerce-for-selling-in-india-us-and-uk) · [office](https://tablif.com/town/922936c1-2192-410a-b9fb-7de315be3a11)
 - **[EV Plug Finder](https://evplugfinder.com/)**: Find the right EV charger. Fast.  
   [facts](../products/ev-plug-finder.md) · [answers](https://answers.delivery/ev-plug-finder) · [office](https://tablif.com/town/b6a7ab59-535e-49aa-8fb3-365f2418bd66)
 - **[Evergen AI](https://evergenai.app)**  

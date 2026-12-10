@@ -96,6 +96,12 @@ Yes. Generation History keeps your earlier outfits and try-on results, and you c
 
 > Access previously created outfits, try-on outputs and fashion experiments.
 
+### Can it draft a sewing pattern from my outfit?
+
+Yes, inside Outfit Lab. After the try-on you can continue there for fit evaluation, production guidance and CAD pattern drafting.
+
+> Continue into Outfit Lab for deeper fit evaluation, production guidance and CAD pattern drafting.
+
 ## What it does not do
 
 - It doesn't guarantee the real garment will match the preview. Color, fit, drape and construction can all come out differently.

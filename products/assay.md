@@ -144,6 +144,12 @@ Yes. The three tiers are billed monthly and you can cancel any time.
 
 > Monthly. Cancel any time.
 
+### Can the agent talk to callers in Spanish?
+
+Not yet. English plus Spanish is listed on the roadmap for the Enterprise plan, so today calls run in English.
+
+> English + Spanish (roadmap)
+
 ## What it does not do
 
 - It doesn't include automated inbound call answering on the Starter tier.

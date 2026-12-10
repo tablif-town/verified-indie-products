@@ -30,6 +30,12 @@ Yes. Both the desktop app and the headless server open in your phone's browser: 
 
 > Headless Linux / macOS VPS Server (Zero Electron, Control from Phone or Browser)
 
+### Which operating systems does it run on?
+
+macOS, Windows and Linux as a desktop app. There are installers for Apple Silicon and Intel Macs, Windows 10/11 x64, and Debian/Ubuntu or any distro through an AppImage.
+
+> Desktop App (macOS · Windows · Linux)
+
 ## Longer reads
 
 - [How to run Claude Code in a desktop app on Linux](https://answers.delivery/olympus-coder/claude-code-desktop-app-linux)

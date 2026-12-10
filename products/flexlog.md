@@ -197,6 +197,12 @@ The store listing describes Pro as a Wear OS upgrade. It adds more custom templa
 
 > An optional one-time FlexLog Pro purchase unlocks additional custom templates, custom exercises and older workout and exercise history on the watch.
 
+### What happens to my watch logs if I lose the watch?
+
+They go with it. Logs live on the device that created them and there is no automatic cross-device backup, so keep that in mind for your watch history.
+
+> FlexLog does not provide a developer-hosted workout cloud or automatic cross-device history backup.
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

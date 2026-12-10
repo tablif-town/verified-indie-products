@@ -17,7 +17,7 @@
 - **[Formulate AI](https://www.formulateai.in/)**: An AI workspace where people and agents run work together  
   [facts](../products/formulate-ai.md) · [answers](https://answers.delivery/formulate-ai) · [office](https://tablif.com/town/bb23605b-963a-48e0-bb70-4cef3002240b)
 - **[Memoe](https://memoe.app/)**: No chat box. Talk from any app, and it talks back.  
-  [office](https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4)
+  [facts](../products/memoe.md) · [answers](https://answers.delivery/memoe) · [office](https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4)
 - **[Milvago AI](https://www.milvago.ai/)**: Open-core - AI usage and Shadow AI control for Endpoint  
   [facts](../products/milvago-ai.md) · [answers](https://answers.delivery/milvago-ai) · [office](https://tablif.com/town/039bec6f-ed9f-4589-b8e2-93eb0be00bc7)
 - **[Night Crew](https://nightcrewapp.com/)**: Keep your Mac awake only while coding agents work lid closed  

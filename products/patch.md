@@ -24,6 +24,12 @@ No. It is made for Omarchy and also runs on Ubuntu, Fedora and other distributio
 
 > Free · Made for Omarchy, also runs on Ubuntu, Fedora and more · x86-64 and ARM · Auto Mix is the one paid add-on
 
+### Does closing a window stop the sound?
+
+No. Audio runs in Patch's service, so closing a window, switching layouts or updating keeps the music playing.
+
+> The sound runs in Patch’s audio service, not in the windows. Close a Unit, switch a layout or update Patch, and the music keeps playing.
+
 ## Longer reads
 
 - [How to DJ from your own music library on Linux](https://answers.delivery/patch/free-dj-software-for-linux)

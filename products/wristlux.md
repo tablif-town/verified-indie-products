@@ -252,6 +252,12 @@ No. WristLux runs on the watch on its own, with no phone companion app or accoun
 
 > Standalone Wear OS app with no account or phone companion required
 
+### Can I export my session stats to a file?
+
+No. Readings and settings stay on the watch, and the founder confirms session stats cannot be exported.
+
+> does that mean session stats cannot be exported? A (founder): Yes
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

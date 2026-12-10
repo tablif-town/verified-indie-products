@@ -36,6 +36,18 @@ Walking verification needs Activity Recognition permission and a watch with a co
 
 > Walking verification requires a compatible step-counter sensor and Activity Recognition permission.
 
+### Does WalkReset collect location or heart rate data?
+
+WalkReset does not track location, route history, heart rate, microphone, or camera data. Sensor activity is restricted to step counting during active walk sessions.
+
+> It does not use location, route tracking, heart rate, microphone or camera data.
+
+### Is Lifetime Pro a recurring subscription?
+
+No, Lifetime Pro is available as a single one-time purchase via Google Play. It does not require any recurring subscription payments.
+
+> Lifetime Pro is an optional one-time Google Play purchase with no subscription.
+
 ## Longer reads
 
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)

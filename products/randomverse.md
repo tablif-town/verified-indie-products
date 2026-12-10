@@ -275,6 +275,12 @@ Yes, while moderators review it. It is hidden only for you.
 
 > Other users can still view it normally.
 
+### How is Randomverse different from Instagram?
+
+There is no personalised feed and no ranking by popularity, so every post gets a chance to be discovered.
+
+> without popularity contests or personalized feeds
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

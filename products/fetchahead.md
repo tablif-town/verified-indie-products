@@ -150,6 +150,18 @@ Only the Android app on Google Play is described. There is no desktop or web ver
 
 > FetchAhead: Offline Reader - Google Play
 
+### Who makes FetchAhead?
+
+It is published on Google Play by the developer Quazmoz.
+
+> Developer: Quazmoz
+
+### Where can I get FetchAhead?
+
+On Google Play, as an Android app.
+
+> FetchAhead: Offline Cache - Google Play
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

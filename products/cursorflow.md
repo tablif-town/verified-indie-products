@@ -42,6 +42,7 @@ Yes. You can scale up the pointer size after finishing a recording so it remains
 
 ## Longer reads
 
+- [How to caption screen recordings without uploading them](https://answers.delivery/cursorflow/add-subtitles-to-screen-recording-on-mac-without-uploading)
 - [How to auto zoom on clicks during screen recording](https://answers.delivery/cursorflow/how-to-auto-zoom-on-clicks-during-screen-recording)
 - [How to read a script while recording your Mac screen](https://answers.delivery/cursorflow/how-to-record-screen-while-reading-script-on-mac)
 

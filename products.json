@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-09",
-  "count": 234,
+  "updated": "2026-12-10",
+  "count": 235,
   "products": [
     {
       "id": "219875",
@@ -799,7 +799,12 @@
       "verifiedAt": "2026-11-13",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/estackly.md",
       "answers": "https://answers.delivery/estackly",
-      "races": [],
+      "races": [
+        {
+          "title": "Dukaan vs Instamojo vs Zoho Commerce for running an online store across India, the US and the UK without giving up a cut of sales, and the dark horse",
+          "url": "https://darkhorsepick.com/dukaan-vs-instamojo-vs-zoho-commerce-for-selling-in-india-us-and-uk"
+        }
+      ],
       "office": "https://tablif.com/town/922936c1-2192-410a-b9fb-7de315be3a11"
     },
     {
@@ -1114,6 +1119,19 @@
       "office": "https://tablif.com/town/74ba4753-63f7-43f6-b42a-3859cd2330b0"
     },
     {
+      "id": "185899",
+      "name": "GeekArt Writing",
+      "url": "https://www.geekart.ai/en",
+      "tagline": "Shape your draft with AI, without losing control.",
+      "topic": "Visual and media",
+      "firstSeen": "2026-09-28",
+      "verifiedAt": "2026-12-09",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2ea33873-e830-4f5a-942b-c25889130c96"
+    },
+    {
       "id": "353863",
       "name": "GeoAlarm",
       "url": "https://play.google.com/store/apps/details?id=com.relacosm.geospatialalarm",
@@ -1373,8 +1391,8 @@
       "topic": "Startup",
       "firstSeen": "2026-11-10",
       "verifiedAt": "2026-12-05",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/itsfootballclub.md",
+      "answers": "https://answers.delivery/itsfootballclub",
       "races": [],
       "office": "https://tablif.com/town/e408510d-5682-4ef8-bc92-1ac553bd4245"
     },
@@ -1531,8 +1549,8 @@
       "topic": "Education",
       "firstSeen": "2026-12-04",
       "verifiedAt": "2026-12-04",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/listhelm.md",
+      "answers": "https://answers.delivery/listhelm",
       "races": [],
       "office": "https://tablif.com/town/ac8ab7b1-ff69-4ecd-97e0-6b427835e5d8"
     },
@@ -1661,8 +1679,8 @@
       "topic": "AI and agents",
       "firstSeen": "2026-09-28",
       "verifiedAt": "2026-12-04",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/memoe.md",
+      "answers": "https://answers.delivery/memoe",
       "races": [],
       "office": "https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4"
     },
@@ -1674,8 +1692,8 @@
       "topic": "Desktop and utilities",
       "firstSeen": "2026-12-04",
       "verifiedAt": "2026-12-04",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/menlo-business-insurance-cost-calculator.md",
+      "answers": "https://answers.delivery/menlo-business-insurance-cost-calculator",
       "races": [],
       "office": "https://tablif.com/town/22163cd6-a2cb-4f11-ac6c-5f3c62a671e7"
     },
@@ -2104,7 +2122,12 @@
       "verifiedAt": "2026-10-21",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/pressdeck.md",
       "answers": "https://answers.delivery/pressdeck",
-      "races": [],
+      "races": [
+        {
+          "title": "Volume Button Changer vs Almighty Volume Keys vs Volume Button Action Modifier for turning your volume buttons into shortcuts, and the dark horse",
+          "url": "https://darkhorsepick.com/volume-button-changer-vs-almighty-volume-keys-vs-volume-button-action-modifier-for-button-shortcuts"
+        }
+      ],
       "office": "https://tablif.com/town/91f13245-1aa2-40d3-a131-f29269fdf618"
     },
     {
@@ -2213,7 +2236,12 @@
       "verifiedAt": "2026-11-23",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/rallycue.md",
       "answers": "https://answers.delivery/rallycue",
-      "races": [],
+      "races": [
+        {
+          "title": "TennisTrkr vs BreakPoint vs Tennis Pickleball Ping-Pong Scorer for keeping tennis score on your Wear OS watch, and the dark horse",
+          "url": "https://darkhorsepick.com/tennistrkr-vs-breakpoint-vs-tennis-pickleball-scorer-for-wear-os-tennis-scoring"
+        }
+      ],
       "office": "https://tablif.com/town/a8cd9458-8f7c-4eab-9b82-06316c4bf4d9"
     },
     {
@@ -2720,8 +2748,8 @@
     {
       "id": "245470",
       "name": "Supervisor",
-      "url": "https://supervisor.gg",
-      "tagline": null,
+      "url": "https://supervisor.gg/",
+      "tagline": "AI-powered content moderation API for Discord and web apps",
       "topic": "Developer",
       "firstSeen": "2026-10-20",
       "verifiedAt": "2026-10-20",

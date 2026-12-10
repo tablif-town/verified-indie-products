@@ -186,11 +186,13 @@ Yes. Tents and halls are listed under occasions, for events outdoors and at home
 
 > خيام وقاعات
 
+### What does a website from Laqeeni Web cost?
+
+The standard price is 1500 SAR, and you ask for it through WhatsApp.
+
+> Through WhatsApp and standard price is 1500 SAR
+
 ## What it does not do
-
-- It doesn't offer services to customers outside of Riyadh, Jeddah, Dammam, Khobar, and Dhahran yet.
-
-  > لاقيني متوفر للعملاء الحين في الرياض وجدة والدمام والخبر والظهران، ونفتح مدن ثانية قريب.
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.
 

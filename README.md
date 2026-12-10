@@ -1,12 +1,12 @@
 # Verified indie products
 
-A list of **234** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
+A list of **235** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
 
 Each entry has the product, its one-line description, and where to read more about it:
 
-- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (198 products)
-- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (198 products)
-- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (45 products)
+- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (202 products)
+- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (202 products)
+- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (48 products)
 - **office**: its office in Tablif Town
 
 The whole list as data: [`products.json`](products.json).
@@ -25,7 +25,7 @@ The whole list as data: [`products.json`](products.json).
 | [Marketing and sales](topics/marketing-and-sales.md) | 29 | Linkduk, AuraLoop, Olympus Coder |
 | [Personal](topics/personal.md) | 46 | Arthavi, v1be marketing, WristSense |
 | [Startup](topics/startup.md) | 8 | itsfootball.club, ChessGPT, AIOHM White Label |
-| [Visual and media](topics/visual-and-media.md) | 17 | Haphazard Martians, WristRandom, AI Tattoo Creator |
+| [Visual and media](topics/visual-and-media.md) | 18 | GeekArt Writing, Haphazard Martians, WristRandom |
 | [Work and office](topics/work-and-office.md) | 24 | OHM events Agency, AI Queue Master, Image Compressor Now |
 | [More products](topics/more-products.md) | 2 | dirtool, Cala HQ |
 
@@ -37,6 +37,8 @@ The whole list as data: [`products.json`](products.json).
   [Industry](topics/industry.md) · [office](https://tablif.com/town/c6a3628d-b1e7-4a14-8577-232018fe9baf)
 - **[NotchClippy](https://www.notchclippy.com/)**: Clipboard, screenshots, notes and files in your Mac's notch  
   [Desktop and utilities](topics/desktop-and-utilities.md) · [office](https://tablif.com/town/0e78d3f9-b25c-41d1-aebb-93af45342159)
+- **[GeekArt Writing](https://www.geekart.ai/en)**: Shape your draft with AI, without losing control.  
+  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/2ea33873-e830-4f5a-942b-c25889130c96)
 - **[ValentineAsk](https://valentineask.com/)**: Free Will You Be My Valentine link & wax-seal letter maker  
   [Industry](topics/industry.md) · [office](https://tablif.com/town/2952d26a-c082-40d6-ad70-f0dc8835cd03)
 - **[Palette Studio: Color Maker](https://play.google.com/store/apps/details?id=com.palettestudioo.app)**: Your creative studio for colours, gradients & wallpapers  
@@ -49,8 +51,6 @@ The whole list as data: [`products.json`](products.json).
   [Education](topics/education.md) · [office](https://tablif.com/town/106e15f1-1b8c-444c-bb9d-9e167e085c42)
 - **[GoChinaTrip](https://gochinatrip.app)**: China travel preparation platform with a free readiness test, interactive travel rehearsals and practical decision support.  
   [Industry](topics/industry.md) · [office](https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107)
-- **[v1be marketing](https://v1be.io)**: v1be.io is an AI-native marketing platform that helps teams grow across search and AI answers.  
-  [Personal](topics/personal.md) · [office](https://tablif.com/town/b5554769-87a6-419e-8338-e8c66b2f568c)
 
 ## Add your product
 

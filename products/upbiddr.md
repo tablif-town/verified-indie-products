@@ -30,6 +30,12 @@ Visitors can filter and explore projects using multiple criteria. Options includ
 
 > Explore projects, creators and brands by platform, category, industry, country or language.
 
+### Is it free to publish a ranking card?
+
+Yes. You can create a free profile and publish your first card for free.
+
+> Explore public Ranking Cards, bring your links together in a free profile, and publish your first card for free.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

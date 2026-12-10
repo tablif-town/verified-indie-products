@@ -36,6 +36,18 @@ No. Custom circuits and longer, more flexible flows are part of the Pro upgrade.
 
 > Build custom workout circuits
 
+### Does using the timer require creating an account?
+
+No, the app operates completely without creating or signing into an account.
+
+> The app does not require an account.
+
+### How many presets does Pro let me save?
+
+Up to 20, compared with 1 in the free version.
+
+> Save up to 20 presets
+
 ## Longer reads
 
 - [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)

@@ -134,6 +134,7 @@ Yes. Next to retro palettes like Game Boy or Master System you can use your own,
 
 ## Longer reads
 
+- [How to choose an Aseprite alternative for Android](https://answers.delivery/pixel-pak/aseprite-alternative-for-android)
 - [How to open Aseprite files on a phone or tablet](https://answers.delivery/pixel-pak/how-to-open-aseprite-files-on-a-phone)
 - [How to make pixel art and sprite animations on your phone](https://answers.delivery/pixel-pak/pixel-art-editor-for-phone)
 - [How to recolour sprites in a retro console palette](https://answers.delivery/pixel-pak/recolor-pixel-art-to-game-boy-palette)

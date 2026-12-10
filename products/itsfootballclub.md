@@ -1,0 +1,39 @@
+# itsfootball.club
+
+Free Football & Soccer Club Management
+
+- **Site:** [itsfootball.club](https://itsfootball.club/)
+- **Topic:** [Startup](../topics/startup.md)
+- **Ownership verified:** 2026-12-05
+
+A free platform for grassroots and community football and soccer clubs: club websites, live match centres, lineups, digital member passes, club merch shops and sponsor showcases.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Can a club connect its own custom domain name?
+
+Yes, clubs can connect custom domains such as .club, .com.au, or .org.au to their club website.
+
+> Your colours, crest and banner, and you can connect your own domain (.club, .com.au, .org.au).
+
+### How are member registrations and payment fees processed?
+
+Registrations and fees go directly into the club's Stripe account, and the transaction ledger can be downloaded as a CSV.
+
+> Season registrations and fees go straight into your club's Stripe account, and you can download the ledger as a CSV.
+
+### Are there limits on how many teams or players a club can manage?
+
+No, clubs can add unlimited teams, players, and administrators across all age groups and roles.
+
+> Every club gets unlimited teams, a public website with no third-party ads, a live match centre that opens in the browser, digital member passes and a club shop.
+
+## Longer reads
+
+- [How to build a free website for your football club](https://answers.delivery/itsfootballclub/how-to-make-a-free-football-club-website)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/e408510d-5682-4ef8-bc92-1ac553bd4245)

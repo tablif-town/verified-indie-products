@@ -36,6 +36,18 @@ Yes. Besides Home Assistant, it can send generic webhook requests to any endpoin
 
 > Generic webhook requests
 
+### Is Pro a subscription?
+
+No. Pro Lifetime is a one-time Google Play purchase that unlocks unlimited profiles, actions and gesture mappings.
+
+> FlickDeck Pro Lifetime is an optional one-time Google Play purchase that unlocks unlimited profiles, actions, and gesture mappings.
+
+### Does it show ads or collect analytics?
+
+No. There are no ads, no analytics and no account to create.
+
+> No account, ads, analytics or cloud.
+
 ## Longer reads
 
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)

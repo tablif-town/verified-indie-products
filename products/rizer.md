@@ -228,6 +228,12 @@ Yes. Their teamwear for schools, universities and sports clubs is described as d
 
 > Schools, universities, and sports clubs requiring durable, stylish, and environmentally responsible teamwear.
 
+### Can I see photos of real orders they made?
+
+Yes. Client project pages, such as the HNB corporate polo, show photos of finished orders.
+
+> Client project example · corporate polo shirt for HNB
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.

@@ -150,6 +150,12 @@ Yes. The tile calculator gives tiles, boxes and grout for floors and walls.
 
 > Tiles, boxes and grout for floors and walls.
 
+### Is there a sod calculator?
+
+Yes. It gives square feet, pallets, slabs and rolls of sod.
+
+> Square feet, pallets, slabs and rolls of sod.
+
 ## What it does not do
 
 - It doesn't provide guaranteed final engineering calculations or local code compliance checks.

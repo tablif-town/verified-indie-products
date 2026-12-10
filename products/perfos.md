@@ -33,6 +33,7 @@ Yes. Ads run on your ad account, so the budget, payments and history stay with y
 ## Longer reads
 
 - [How to stop paying for Facebook ads that do not work](https://answers.delivery/perfos/automatically-pause-facebook-ads-that-are-not-working)
+- [How to set a Facebook ads budget for a small business](https://answers.delivery/perfos/facebook-ads-budget-for-small-business)
 - [How to run Facebook ads without hiring an agency](https://answers.delivery/perfos/run-facebook-ads-without-a-marketing-agency)
 
 ---

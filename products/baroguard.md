@@ -320,6 +320,7 @@ Alerts are off by default. When you turn them on, the default is a 3 hPa change 
 - [How to track air pressure trends from your Wear OS watch](https://answers.delivery/baroguard/track-barometric-pressure-on-wear-os)
 - [Watching air pressure from your wrist on a day sail](https://answers.delivery/baroguard/watching-air-pressure-from-your-wrist-on-a-day-sail)
 - [How to deal with altitude drift on a barometer watch](https://answers.delivery/baroguard/why-does-my-watch-altitude-change-when-im-not-moving)
+- [Why pressure drops before a storm, seen on a watch](https://answers.delivery/baroguard/why-pressure-drops-before-a-storm-seen-on-a-watch)
 
 ## Raced against well-known names
 

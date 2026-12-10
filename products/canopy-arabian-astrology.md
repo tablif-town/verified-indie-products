@@ -33,6 +33,7 @@ No. Readings are cast from your own chart and drawn from classical astrology sou
 ## Longer reads
 
 - [How to pick an astrologically good date to begin](https://answers.delivery/canopy-arabian-astrology/electional-astrology-best-date-for-signing-a-contract)
+- [How to use a planetary hours calculator for your day](https://answers.delivery/canopy-arabian-astrology/planetary-hours-calculator)
 - [Finding a traditional astrology app that is not AI](https://answers.delivery/canopy-arabian-astrology/traditional-arabic-astrology-app-for-mobile)
 
 ---

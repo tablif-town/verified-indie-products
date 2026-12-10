@@ -36,6 +36,12 @@ No. There is no signup, no payment and no credit card.
 
 > No signup, no payment, no credit card.
 
+### Are my files uploaded when I compress an image or edit a PDF?
+
+No. Image, PDF and text tools run entirely in your browser.
+
+> image, PDF and text tools run entirely in your browser
+
 ## Longer reads
 
 - [How to format JSON payloads safely without an account](https://answers.delivery/freetoolwise/how-to-format-json-without-logging-in)

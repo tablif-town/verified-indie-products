@@ -30,6 +30,12 @@ On supported devices, AI suggests values as draft estimates that only enter your
 
 > Estimates never go into a claim export until you confirm or edit them.
 
+### What does the free plan include?
+
+One place and up to 20 items, with a watermarked claim preview.
+
+> Free: 1 place and up to 20 items, with a watermarked claim preview.
+
 ## What it does not do
 
 - It doesn't allow exporting PDF or CSV claim files on the free tier.

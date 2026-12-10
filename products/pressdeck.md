@@ -294,6 +294,7 @@ Play or pause, app launch, camera, flashlight and Android's screenshot action, o
 - [A setup checklist for your first button shortcut](https://answers.delivery/pressdeck/a-setup-checklist-for-your-first-button-shortcut)
 - [How to remap buttons without an app reading your screen](https://answers.delivery/pressdeck/button-remapper-that-does-not-read-screen)
 - [How to find a button remapper with no ads or sign-up](https://answers.delivery/pressdeck/button-remapper-without-ads-or-account-android)
+- [Checklist before you remap buttons on Android](https://answers.delivery/pressdeck/checklist-before-you-remap-buttons-on-android)
 - [How to pause music with a button on your Android phone](https://answers.delivery/pressdeck/control-music-with-volume-buttons-android)
 - [Getting to push to talk faster with a volume button](https://answers.delivery/pressdeck/getting-to-push-to-talk-faster-with-a-volume-button)
 - [How to take a screenshot one-handed on Android](https://answers.delivery/pressdeck/hardware-button-screenshot-shortcut-android)
@@ -315,6 +316,10 @@ Play or pause, app launch, camera, flashlight and Android's screenshot action, o
 - [How to make sense of a shortcut that only works sometimes](https://answers.delivery/pressdeck/volume-button-shortcut-only-works-sometimes-android)
 - [Walking the dog before sunrise with one free hand](https://answers.delivery/pressdeck/walking-the-dog-before-sunrise-with-one-free-hand)
 - [What to recheck on your button shortcuts after an update](https://answers.delivery/pressdeck/what-to-recheck-on-your-button-shortcuts-after-an-update)
+
+## Raced against well-known names
+
+- [Volume Button Changer vs Almighty Volume Keys vs Volume Button Action Modifier for turning your volume buttons into shortcuts, and the dark horse](https://darkhorsepick.com/volume-button-changer-vs-almighty-volume-keys-vs-volume-button-action-modifier-for-button-shortcuts)
 
 ---
 

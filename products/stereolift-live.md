@@ -250,6 +250,7 @@ On your PC. Capture, depth estimation and encoding run there, and the picture st
 
 ## Longer reads
 
+- [How to pick an AI 2D to 3D converter for live screens](https://answers.delivery/stereolift-live/2d-to-3d-converter-ai)
 - [How to get 3D desktop viewing from an 8GB graphics card](https://answers.delivery/stereolift-live/3d-desktop-on-quest-with-an-8gb-graphics-card)
 - [Can you watch movies in 3D on a Meta Quest 3](https://answers.delivery/stereolift-live/can-you-watch-movies-in-3d-on-meta-quest-3)
 - [Checklist before your first 3D session on a Quest](https://answers.delivery/stereolift-live/checklist-before-your-first-3d-session-on-a-quest)

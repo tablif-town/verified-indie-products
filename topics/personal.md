@@ -108,7 +108,7 @@
 ## R
 
 - **[RallyCue](https://play.google.com/store/apps/details?id=com.quazmoz.rallycue)**: Tennis scorekeeping on your Wear OS watch, by voice or tap  
-  [facts](../products/rallycue.md) · [answers](https://answers.delivery/rallycue) · [office](https://tablif.com/town/a8cd9458-8f7c-4eab-9b82-06316c4bf4d9)
+  [facts](../products/rallycue.md) · [answers](https://answers.delivery/rallycue) · [race](https://darkhorsepick.com/tennistrkr-vs-breakpoint-vs-tennis-pickleball-scorer-for-wear-os-tennis-scoring) · [office](https://tablif.com/town/a8cd9458-8f7c-4eab-9b82-06316c4bf4d9)
 - **[Randomverse](https://randomverse-social.vercel.app)**: Social, without expectations.  
   [facts](../products/randomverse.md) · [answers](https://answers.delivery/randomverse) · [race](https://darkhorsepick.com/mastodon-vs-glass-vs-pixelfed-for-algorithm-free-discovery) · [office](https://tablif.com/town/dffb757c-0a76-4c0e-a575-217d0f8f17f5)
 - **[ROB RUN Wiki](https://robrunwiki.net)**  

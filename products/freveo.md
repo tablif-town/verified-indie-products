@@ -66,6 +66,12 @@ Yes. NDAs, service agreements and statements of work are filled in from a form a
 
 > Invoices can be issued in 30 currencies
 
+### How many chat messages can I send a client each day?
+
+5 a day per client on Free and 50 on Pro, and Max adds file sharing. Your clients can reply as much as they like.
+
+> Free sends 5, Pro sends 50 messages a day to each client. Max adds files. Clients are never capped.
+
 ## What it does not do
 
 - It doesn't process or hold money transferred between freelancers and their clients.

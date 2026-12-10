@@ -1,6 +1,6 @@
 # Visual and media
 
-17 verified products. Part of [Verified indie products](../README.md).
+18 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -12,6 +12,8 @@
   [facts](../products/clipzula.md) · [answers](https://answers.delivery/clipzula) · [office](https://tablif.com/town/2379d436-033b-48eb-8d29-984eacfee2d4)
 - **[FreeCreate](https://freecreate.app)**  
   [facts](../products/freecreate.md) · [answers](https://answers.delivery/freecreate) · [office](https://tablif.com/town/bd81d04d-34c5-4d4a-b6d8-08acd8d42335)
+- **[GeekArt Writing](https://www.geekart.ai/en)**: Shape your draft with AI, without losing control.  
+  [office](https://tablif.com/town/2ea33873-e830-4f5a-942b-c25889130c96)
 - **[Grainform](https://grainform.app/)**: Turn still images into living grain art  
   [facts](../products/grainform.md) · [answers](https://answers.delivery/grainform) · [office](https://tablif.com/town/26c4d635-b7a4-4bfb-a5dc-d08031304428)
 - **[Haphazard Martians](https://martians.playlandnam.space/)**: Build rovers. Crash rovers. Rovers are your friends now  

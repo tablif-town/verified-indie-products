@@ -108,6 +108,12 @@ Yes. Image to PDF converts JPG, PNG and WebP images into PDF files in your brows
 
 > Convert JPG, PNG, and WebP images to structured PDF files instantly in your browser.
 
+### Can I take pages out of a PDF?
+
+Yes. Split and Remove PDF extracts single pages or removes unwanted ones, with visual previews.
+
+> Extract individual pages or remove unwanted sheets with visual previews.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

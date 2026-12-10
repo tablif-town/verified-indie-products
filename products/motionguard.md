@@ -150,6 +150,18 @@ Yes. The pass unlocks the Pro features for 8 hours, and charger removal monitori
 
 > to unlock Pro features for 8 hours
 
+### Is the one-time price the same in every country?
+
+Not always. It is US $2.99 in the US, and Google Play sets the regional price elsewhere.
+
+> US $2.99 one-time (Google Play sets regional prices in other countries).
+
+### How many sensitivity levels are there?
+
+Three. Normal is free, and Pro adds Low and High.
+
+> MotionGuard Pro adds Low and High presets.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

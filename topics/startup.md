@@ -15,6 +15,6 @@
 - **[Gitfolio 2.0](https://gitfolio.in/)**: Turn your GitHub into a personal portfolio in seconds.  
   [facts](../products/gitfolio-20.md) · [answers](https://answers.delivery/gitfolio-20) · [office](https://tablif.com/town/6b51cdb5-9dc9-4736-8f45-8bf524850449)
 - **[itsfootball.club](https://itsfootball.club/)**: Free Football & Soccer Club Management  
-  [office](https://tablif.com/town/e408510d-5682-4ef8-bc92-1ac553bd4245)
+  [facts](../products/itsfootballclub.md) · [answers](https://answers.delivery/itsfootballclub) · [office](https://tablif.com/town/e408510d-5682-4ef8-bc92-1ac553bd4245)
 - **[SpinBuild](https://spinbuild.ai/)**: Turn your ideas into full-stack apps with AI  
   [facts](../products/spinbuild.md) · [answers](https://answers.delivery/spinbuild) · [office](https://tablif.com/town/a27b2836-8096-4ab2-bdc8-b4f594f662b0)

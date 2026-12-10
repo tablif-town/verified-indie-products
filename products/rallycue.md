@@ -30,9 +30,25 @@ No. Point-by-point scoring runs on the watch without a phone companion.
 
 > No phone companion is required for point-by-point scoring.
 
+### Does RallyCue require a user account to keep match scores?
+
+No, RallyCue does not require an account or cloud server to record scores. All match state is stored locally on your Wear OS watch.
+
+> RallyCue does not require an account or RallyCue backend for scoring.
+
+### Does RallyCue display advertisements or track user analytics?
+
+No, RallyCue does not show ads or track user data. It operates locally without any third-party analytics or speech SDKs.
+
+> The current app does not include ads, analytics, or a third-party speech SDK.
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)
+
+## Raced against well-known names
+
+- [TennisTrkr vs BreakPoint vs Tennis Pickleball Ping-Pong Scorer for keeping tennis score on your Wear OS watch, and the dark horse](https://darkhorsepick.com/tennistrkr-vs-breakpoint-vs-tennis-pickleball-scorer-for-wear-os-tennis-scoring)
 
 ---
 

@@ -7,7 +7,7 @@
 - **[FrontendGeek](https://frontendgeek.com/)**: Curated preparation hub for frontend interviews  
   [facts](../products/frontendgeek.md) · [answers](https://answers.delivery/frontendgeek) · [office](https://tablif.com/town/74ba4753-63f7-43f6-b42a-3859cd2330b0)
 - **[ListHelm](https://listhelm.com)**: AI crosslisting and inventory software for resellers and warehouses  
-  [office](https://tablif.com/town/ac8ab7b1-ff69-4ecd-97e0-6b427835e5d8)
+  [facts](../products/listhelm.md) · [answers](https://answers.delivery/listhelm) · [office](https://tablif.com/town/ac8ab7b1-ff69-4ecd-97e0-6b427835e5d8)
 - **[MasterAI Now](https://masterainow.com/)**: Learn ML and LLMs with bite-size lessons and interactive simulations  
   [facts](../products/masterai-now.md) · [answers](https://answers.delivery/masterai-now) · [office](https://tablif.com/town/683ac2d0-c2cc-469b-a0cc-9f9a374e00ce)
 - **[Math AI](https://mathai.chat)**: AI math solver with step-by-step explanations  

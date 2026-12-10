@@ -30,7 +30,7 @@
   [office](https://tablif.com/town/22670a73-8701-4c91-8c48-1125466b863c)
 - **[Spicrawl](https://spicrawl.com/)**  
   [facts](../products/spicrawl.md) · [answers](https://answers.delivery/spicrawl) · [office](https://tablif.com/town/62843118-3a27-4db3-9658-aade5cdb6ad5)
-- **[Supervisor](https://supervisor.gg)**  
+- **[Supervisor](https://supervisor.gg/)**: AI-powered content moderation API for Discord and web apps  
   [facts](../products/supervisor.md) · [answers](https://answers.delivery/supervisor) · [office](https://tablif.com/town/bc76c4bc-45d3-4a94-8307-a47c4efec3d5)
 - **[Tactile UI](https://tactileui.dev/)**: UI components that work like real hardware  
   [facts](../products/tactile-ui.md) · [answers](https://answers.delivery/tactile-ui) · [office](https://tablif.com/town/716f4b60-09aa-4c13-8dc1-00b1c422b1e9)

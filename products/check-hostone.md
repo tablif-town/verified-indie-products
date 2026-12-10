@@ -78,6 +78,12 @@ Yes. About 20 checks a minute and 200 a day per client, and 30 a minute against 
 
 > The site lists about 20 checks a minute and 200 a day per client, plus 30 a minute against one target.
 
+### Is there a Discord or Telegram bot?
+
+Yes. check-host.one has both a Telegram bot and a Discord bot.
+
+> Telegram bot
+
 ## What it does not do
 
 - It doesn't keep saved result links active after 90 days.

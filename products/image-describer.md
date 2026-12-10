@@ -20,6 +20,12 @@ No. It is free with unlimited uses, no login and no ads.
 
 > Unlimited uses
 
+### Can I choose how long the description is?
+
+Yes. You can pick short, standard or detailed.
+
+> Description length
+
 ## Longer reads
 
 - [How to copy text out of a screenshot](https://answers.delivery/image-describer/extract-text-from-a-screenshot)

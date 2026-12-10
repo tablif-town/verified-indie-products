@@ -60,6 +60,12 @@ No, WristBridge does not display any ads on Wear OS surfaces. Optional rewarded 
 
 > WristBridge does not use banner, interstitial, app-open, or Wear OS ads.
 
+### Do I need a WristBridge account?
+
+No. Core use works without an account, and your source values do not go through a WristBridge cloud.
+
+> No WristBridge account is required for core use.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)

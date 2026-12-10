@@ -48,6 +48,12 @@ Your server, domain, AI model usage, email delivery and other paid services are 
 
 > Hosting, domains, AI usage and connected services are separate operating costs.
 
+### Is there a hosted option if I do not want my own server?
+
+Yes. A hosted workspace costs €100 per month with a €100 activation fee, or €1,000 per year.
+
+> €100 one-time activation. Standard support.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

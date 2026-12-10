@@ -66,6 +66,7 @@ On this estimator, 70 or higher converts to a 5, 57 to 69 to a 4 and 44 to 56 to
 
 - [How to check stats homework without a graphing calculator](https://answers.delivery/ap-stats-calculator/check-ap-stats-homework-without-a-graphing-calculator)
 - [How to estimate your AP Statistics exam score](https://answers.delivery/ap-stats-calculator/how-to-calculate-predicted-ap-statistics-exam-score)
+- [How to build a TI-84 cheat sheet for AP Stats](https://answers.delivery/ap-stats-calculator/ti-84-ap-stats-cheat-sheet)
 
 ---
 

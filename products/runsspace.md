@@ -28,6 +28,12 @@ A vote from a signed-in person. You can give each rocket one fuel a week and nev
 
 > Fuel is a vote from a signed-in person. You can give a rocket one fuel per week and never fuel your own.
 
+### Can I buy my way to Orbit?
+
+No. Orbit at 500 fuel earns a permanent Hall of Fame page and cannot be bought; a paid boost adds a gold halo but never height.
+
+> Orbit is earned and cannot be bought.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

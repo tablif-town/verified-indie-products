@@ -150,6 +150,12 @@ Yes. A workflow checks an email, link or wallet for warning signs and gives a ri
 
 > Check this email, link or wallet for warning signs.
 
+### Can it review code and write a changelog?
+
+Yes. One workflow reviews your code, suggests fixes and drafts a changelog, with receipts for each step.
+
+> Review my code, suggest fixes and draft a changelog.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

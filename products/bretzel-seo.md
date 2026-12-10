@@ -246,6 +246,12 @@ Yes. A pre-audit picks up indexing errors and blocking issues before you meet th
 
 > Pré-audit avant rendez-vous client : erreurs d’indexation et points bloquants détectés avant l’appel.
 
+### Can my whole agency team follow the same audit method?
+
+Yes. It is built to give a team one shared method so audits look the same whoever runs them.
+
+> Déployez une méthode commune dans toute l’équipe pour garantir des audits homogènes et professionnels.
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

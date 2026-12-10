@@ -17,6 +17,10 @@ Estackly gives you a proper online store without the setup headache. Pick a them
 - **[How to sell digital files with download links that expire](https://answers.delivery/estackly/how-to-sell-digital-downloads-with-expiring-links)**  
   Creators selling ebooks or templates want each buyer to get a private download link that stops working after a while, so files are not passed around.
 
+## Raced against well-known names
+
+- [Dukaan vs Instamojo vs Zoho Commerce for running an online store across India, the US and the UK without giving up a cut of sales, and the dark horse](https://darkhorsepick.com/dukaan-vs-instamojo-vs-zoho-commerce-for-selling-in-india-us-and-uk)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/922936c1-2192-410a-b9fb-7de315be3a11)
