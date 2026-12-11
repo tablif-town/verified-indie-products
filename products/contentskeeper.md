@@ -36,6 +36,18 @@ One place and up to 20 items, with a watermarked claim preview.
 
 > Free: 1 place and up to 20 items, with a watermarked claim preview.
 
+### Does it work on a Mac?
+
+Yes. It runs on iPhone, iPad and Mac, and you can drop photos onto the Mac app.
+
+> ContentsKeeper helps you catalog your home and home contents on iPhone, iPad and Mac.
+
+### How much is Premium?
+
+$9.99 a year, or $24.99 once for Lifetime, which never renews.
+
+> Choose Premium Yearly (auto-renewing subscription) or Premium Lifetime (pay once, yours forever; never renews).
+
 ## What it does not do
 
 - It doesn't allow exporting PDF or CSV claim files on the free tier.

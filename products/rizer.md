@@ -234,6 +234,18 @@ Yes. Client project pages, such as the HNB corporate polo, show photos of finish
 
 > Client project example · corporate polo shirt for HNB
 
+### Is the clothing produced in Sri Lanka?
+
+Yes. A Panadura-based team handles fabric guidance, branding and Sri Lankan production.
+
+> Our team combines product selection, fabric guidance, branding, and Sri Lankan production support
+
+### Can one supplier cover polos, caps and ties for the same programme?
+
+Yes. RIZER supplies the whole range so a uniform programme can come from one source.
+
+> so customers can plan consistent apparel from one reliable source
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.

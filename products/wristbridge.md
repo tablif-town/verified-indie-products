@@ -66,6 +66,18 @@ No. Core use works without an account, and your source values do not go through 
 
 > No WristBridge account is required for core use.
 
+### How do I know if a value on my watch is out of date?
+
+WristBridge marks data as current, stale, unavailable or last known, instead of pretending every update is real time.
+
+> Freshness state: distinguish current, stale, unavailable, and last-known data without pretending every update is real time.
+
+### Can I show my own text or number?
+
+Yes. You can create a custom text or numeric source and show it in a complication.
+
+> Custom values: create your own text or numeric source.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)

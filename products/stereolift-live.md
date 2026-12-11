@@ -259,6 +259,7 @@ On your PC. Capture, depth estimation and encoding run there, and the picture st
 - [For Ubuntu users who want their desktop in 3D on Quest](https://answers.delivery/stereolift-live/for-linux-desktop-users-on-ubuntu-who-want-live-3d-scr)
 - [For Quest owners with an NVIDIA gaming PC](https://answers.delivery/stereolift-live/for-pc-users-with-a-meta-quest-headset-who-want-to-vie)
 - [How to convert your PC desktop to 3D on Meta Quest](https://answers.delivery/stereolift-live/how-to-convert-pc-desktop-to-3d-on-meta-quest)
+- [How to get a Quest 3 ready for desktop viewing](https://answers.delivery/stereolift-live/how-to-get-a-quest-3-ready-for-desktop-viewing)
 - [How to link your Quest headset to your account and PC](https://answers.delivery/stereolift-live/how-to-link-your-quest-headset-to-your-account-and-pc)
 - [How to report a PC to Quest streaming problem](https://answers.delivery/stereolift-live/how-to-report-a-pc-to-quest-streaming-problem)
 - [How to switch between 2D control and 3D viewing](https://answers.delivery/stereolift-live/how-to-switch-between-2d-control-and-3d-viewing)
@@ -266,6 +267,7 @@ On your PC. Capture, depth estimation and encoding run there, and the picture st
 - [Seeing old holiday photos with depth in a headset](https://answers.delivery/stereolift-live/seeing-old-holiday-photos-with-depth-in-a-headset)
 - [How to stream your PC to a Quest without the cloud](https://answers.delivery/stereolift-live/stream-pc-desktop-to-meta-quest-over-local-network)
 - [How to use a large virtual PC screen in your Quest](https://answers.delivery/stereolift-live/view-pc-screen-in-3d-vr-headset)
+- [Virtual Desktop alternative checklist for Linux PCs](https://answers.delivery/stereolift-live/virtual-desktop-alternative-checklist-for-linux-pcs)
 - [When the living room TV is taken for the evening](https://answers.delivery/stereolift-live/when-the-living-room-tv-is-taken-for-the-evening)
 
 ## Raced against well-known names

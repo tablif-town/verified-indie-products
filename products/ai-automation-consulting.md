@@ -270,6 +270,18 @@ Yes. One of the build videos walks through an AI DevOps agent that writes, revie
 
 > Building an autonomous AI DevOps agent that handles code writing, review, and merge operations across a real development workflow.
 
+### Can agent work pass an eval step before it ships?
+
+Yes. Agent teams are built with owners, budgets, eval gates and human approval.
+
+> Agent teams with owners, budgets, eval gates and human approval, built to be handed over.
+
+### Do you publish technical articles?
+
+Yes. Articles cover topics such as running Llama 3 8B on consumer hardware and RAG architecture patterns for enterprise.
+
+> Deploying Llama 3 8B on Consumer Hardware
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

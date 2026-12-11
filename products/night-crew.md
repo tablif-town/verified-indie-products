@@ -72,6 +72,18 @@ Yes. Each team seat is one person's licence for two Macs, and seats after the fi
 
 > Each seat is one person's Night Crew licence for 2 Macs, a laptop and a desktop.
 
+### What happens if my Mac is offline for a while?
+
+Nothing changes for 30 days. After that Night Crew pauses until the Mac checks in once.
+
+> The licence is checked about weekly. Offline for a stretch? Nothing changes for 30 days.
+
+### Is there a refund if it does not suit me?
+
+Yes. There is a 30-day refund with no questions asked.
+
+> 30-day refund, no questions asked
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

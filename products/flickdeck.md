@@ -48,6 +48,12 @@ No. There are no ads, no analytics and no account to create.
 
 > No account, ads, analytics or cloud.
 
+### Can I use it to change slides in a presentation?
+
+Presentations are one of the listed uses. The gesture calls a webhook you set up, so you need something on your side that turns that request into a slide change.
+
+> presentation workflows
+
 ## Longer reads
 
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)

@@ -256,6 +256,7 @@ Yes. Creators bundle characters and lore into story universes that you can adopt
 - [For writers who want to turn AI scenes into a manuscript](https://answers.delivery/the-codex-ai/for-fiction-writers-who-want-to-turn-ai-assisted-scene)
 - [For SillyTavern users who want a browser-based setup](https://answers.delivery/the-codex-ai/for-sillytavern-users-who-want-their-characters-and-lo)
 - [How to connect your own API key for AI roleplay](https://answers.delivery/the-codex-ai/how-to-connect-your-own-api-key-for-ai-roleplay)
+- [How to hear AI characters talk in a voice chat](https://answers.delivery/the-codex-ai/how-to-hear-ai-characters-talk-in-a-voice-chat)
 - [How to install the Android app during closed testing](https://answers.delivery/the-codex-ai/how-to-install-the-android-app-during-closed-testing)
 - [How to roleplay with AI models without filters](https://answers.delivery/the-codex-ai/how-to-roleplay-with-uncensored-ai-models)
 - [How to set up a group chat with several AI characters](https://answers.delivery/the-codex-ai/how-to-set-up-a-group-chat-with-several-ai-characters)

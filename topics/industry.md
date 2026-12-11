@@ -1,6 +1,6 @@
 # Industry
 
-36 verified products. Part of [Verified indie products](../README.md).
+38 verified products. Part of [Verified indie products](../README.md).
 
 - **[3DJ.app](https://www.3dj.app/)**: AI-assisted CAD and 3D creation for makers and agents  
   [facts](../products/3djapp.md) · [answers](https://answers.delivery/3djapp) · [office](https://tablif.com/town/33a80ef5-8ffb-4fef-a184-2d701a523653)
@@ -32,7 +32,7 @@
   [facts](../products/invitevia.md) · [answers](https://answers.delivery/invitevia) · [office](https://tablif.com/town/f93a920a-a545-4149-a0a0-b9bc292150ec)
 - **[Kahvi Tarjous](https://kahvitarjous.com/)**: Finland's coffee deals, compared by price per kilo  
   [office](https://tablif.com/town/8a3eb15e-a712-4b3b-b465-4692e001f2ce)
-- **[Laqeeni](https://laqeeni.net/)**: لاقيني دليل جديد لحرفيي الرياض  
+- **[Laqeeni](https://laqeeni.sa/)**: Laqeeni connects you with home cooks, event stylists, designers, trainers and local businesses. Message them directly on WhatsApp. Free, no commission.  
   [facts](../products/laqeeni.md) · [answers](https://answers.delivery/laqeeni) · [race](https://darkhorsepick.com/haraj-vs-opensooq-vs-sufrat-albait-for-riyadh-home-businesses) · [office](https://tablif.com/town/bb01c4a0-a3ec-4d20-bc46-0a0924e66026)
 - **[Mapitt](https://mapitt.com)**  
   [facts](../products/mapitt.md) · [answers](https://answers.delivery/mapitt) · [office](https://tablif.com/town/b550c134-1fec-4b6c-b847-5d219bac25cd)
@@ -40,12 +40,14 @@
   [office](https://tablif.com/town/22edd448-303b-4be2-8794-5a7af976868b)
 - **[MingList](https://minglist.top/)**: Free local classifieds. Your email stays private.  
   [facts](../products/minglist.md) · [answers](https://answers.delivery/minglist) · [office](https://tablif.com/town/2b546529-ebc3-45e6-916b-178066406c72)
+- **[OTHERA](https://othera.vercel.app/)**: AI Business & Contract Risk Consultant  
+  [office](https://tablif.com/town/7bc905a2-4d4e-4b8d-a65a-9acbd4a8537e)
 - **[Patch](https://patchaudio.app/)**: A complete pro audio suite for Omarchy  
   [facts](../products/patch.md) · [answers](https://answers.delivery/patch) · [office](https://tablif.com/town/d207356a-22bc-4ce7-bd62-ecafeef5c289)
 - **[PSL Scale](https://pslscale.com/)**: PSL Scale is an AI-powered facial attractiveness evaluation tool.  
   [facts](../products/psl-scale.md) · [answers](https://answers.delivery/psl-scale) · [office](https://tablif.com/town/8c2c3563-5b4a-47b6-8ba1-24609a7cb331)
 - **[Reado](https://www.reado.lol/)**: Remember what you read  
-  [facts](../products/reado.md) · [answers](https://answers.delivery/reado) · [office](https://tablif.com/town/9e3443ba-db6d-480e-b8f4-d4ebbbe9e95d)
+  [facts](../products/reado.md) · [answers](https://answers.delivery/reado) · [race](https://darkhorsepick.com/readwise-vs-clippings-io-vs-matter-for-kindle-highlights-without-a-subscription) · [office](https://tablif.com/town/9e3443ba-db6d-480e-b8f4-d4ebbbe9e95d)
 - **[Real Estate Agency](https://nmdpropertiesvizag.com)**  
   [facts](../products/real-estate-agency.md) · [answers](https://answers.delivery/real-estate-agency) · [office](https://tablif.com/town/8ae77302-0818-4c95-aace-aad7fbe93983)
 - **[RestroGrow](https://restrogrow.com/)**: AI-Powered Restaurant Management Software  
@@ -60,6 +62,8 @@
   [facts](../products/shoptimist.md) · [answers](https://answers.delivery/shoptimist) · [office](https://tablif.com/town/b02dcacc-6538-4e79-8c53-36785c8884dc)
 - **[SmartApp.az](https://smartapp.az/en)**: All-in-one platform for POS, inventory, and CRM  
   [facts](../products/smartappaz.md) · [answers](https://answers.delivery/smartappaz) · [race](https://darkhorsepick.com/ggleap-vs-senet-vs-gizmo-for-console-lounges-with-food) · [office](https://tablif.com/town/e2a6f522-f12a-4cc1-994d-67242d97b599)
+- **[Spring Prompt](https://springprompt.com/)**: Self-improving prompt evals: score, rewrite & cut model costs (MCP, CI, SDK)  
+  [facts](../products/spring-prompt.md) · [answers](https://answers.delivery/spring-prompt) · [office](https://tablif.com/town/25e7ee71-03fb-498a-955e-774cf24f9107)
 - **[Stylino GR](https://stylino.gr/)**: One search, every fashion store shipping to Greece  
   [facts](../products/stylino-gr.md) · [answers](https://answers.delivery/stylino-gr) · [office](https://tablif.com/town/296a7680-41d5-478d-8e76-36a75eda7d41)
 - **[SupaGym](https://supagym.app/)**: Gym management system for member and payment control  

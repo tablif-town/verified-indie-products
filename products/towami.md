@@ -325,6 +325,7 @@ In the shop workspace at app.towami.com, which handles products, channels and th
 - [How to start a shop blog that brings in search visitors](https://answers.delivery/towami/how-to-start-a-shop-blog-that-brings-in-search-visitors)
 - [How to track stock for each size and color you sell](https://answers.delivery/towami/how-to-track-stock-for-each-size-and-color-in-an-online-store)
 - [Launching a new collection with a weekend promo code](https://answers.delivery/towami/launching-a-new-collection-with-a-weekend-promo-code)
+- [Marketplace vs online store checklist for each product](https://answers.delivery/towami/marketplace-vs-online-store-checklist-for-each-product)
 - [Moving a store from a free subdomain to your own domain](https://answers.delivery/towami/moving-a-store-from-a-free-subdomain-to-your-own-domain)
 - [How to run an online store without a pile of plugins](https://answers.delivery/towami/online-store-builder-without-plugins)
 - [How to sell online without paying sales commissions](https://answers.delivery/towami/online-store-without-sales-commission)

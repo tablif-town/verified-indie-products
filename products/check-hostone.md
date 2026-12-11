@@ -84,6 +84,12 @@ Yes. check-host.one has both a Telegram bot and a Discord bot.
 
 > Telegram bot
 
+### How many servers can run one check?
+
+Up to 25. You set Max servers from 1 to 25, and picking more countries than that raises the cap so each country is covered.
+
+> Max servers caps how many run the check, from 1 to 25.
+
 ## What it does not do
 
 - It doesn't keep saved result links active after 90 days.
@@ -103,6 +109,7 @@ Yes. check-host.one has both a Telegram bot and a Discord bot.
 - [How to check DNS propagation in different countries](https://answers.delivery/check-hostone/check-dns-propagation-across-regions)
 - [Check if a server port is open from outside your network](https://answers.delivery/check-hostone/check-if-port-is-open-from-outside)
 - [How to check if a website is down worldwide](https://answers.delivery/check-hostone/check-if-website-is-down-worldwide)
+- [How to see why friends cannot join your Minecraft server](https://answers.delivery/check-hostone/port-checker-minecraft)
 - [How to measure your server's ping from other countries](https://answers.delivery/check-hostone/test-server-ping-from-different-countries)
 
 ## Raced against well-known names

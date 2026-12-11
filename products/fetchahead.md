@@ -162,6 +162,12 @@ On Google Play, as an Android app.
 
 > FetchAhead: Offline Cache - Google Play
 
+### What age rating does the app have?
+
+Everyone. That is the content rating on its Google Play listing.
+
+> Content rating: Everyone
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

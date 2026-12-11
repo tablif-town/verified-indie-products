@@ -36,6 +36,18 @@ macOS, Windows and Linux as a desktop app. There are installers for Apple Silico
 
 > Desktop App (macOS · Windows · Linux)
 
+### Can I run it on a server with no desktop?
+
+Yes. A headless server for Linux or macOS runs without Electron, and you control it from a phone or a browser.
+
+> Headless Linux / macOS VPS Server (Zero Electron, Control from Phone or Browser)
+
+### Do I need a separate login for Claude Code?
+
+No. Olympus reuses the login of the claude CLI you already have, with a Pro, Max or API plan.
+
+> Reuses existing claude CLI login
+
 ## Longer reads
 
 - [How to run Claude Code in a desktop app on Linux](https://answers.delivery/olympus-coder/claude-code-desktop-app-linux)

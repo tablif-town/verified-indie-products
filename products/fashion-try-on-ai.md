@@ -102,6 +102,18 @@ Yes, inside Outfit Lab. After the try-on you can continue there for fit evaluati
 
 > Continue into Outfit Lab for deeper fit evaluation, production guidance and CAD pattern drafting.
 
+### Can it check the fit before I have the outfit made?
+
+Yes. Outfit Lab evaluates the generated outfit and suggests fit and styling changes, though the real garment can still differ.
+
+> helps you evaluate an outfit, improve fit and styling
+
+### Can I compare several try-on results side by side?
+
+Yes. You can save results into collections and compare and reuse them there.
+
+> Save, organize, compare and reuse fashion results across your collections.
+
 ## What it does not do
 
 - It doesn't guarantee the real garment will match the preview. Color, fit, drape and construction can all come out differently.

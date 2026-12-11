@@ -1,8 +1,8 @@
 # Laqeeni
 
-لاقيني دليل جديد لحرفيي الرياض
+Laqeeni connects you with home cooks, event stylists, designers, trainers and local businesses. Message them directly on WhatsApp. Free, no commission.
 
-- **Site:** [laqeeni.net](https://laqeeni.net/)
+- **Site:** [laqeeni.sa](https://laqeeni.sa/)
 - **Topic:** [Industry](../topics/industry.md)
 - **Ownership verified:** 2026-11-03
 
@@ -191,6 +191,18 @@ Yes. Tents and halls are listed under occasions, for events outdoors and at home
 The standard price is 1500 SAR, and you ask for it through WhatsApp.
 
 > Through WhatsApp and standard price is 1500 SAR
+
+### Can I find someone to reupholster a sofa or majlis?
+
+Yes. Sofa and majlis upholstery and restoration are among the listed services, next to curtains and interior designers.
+
+> تنجيد وترميم الكنب والمجالس
+
+### Does it list commercial refrigeration services?
+
+Yes. Cold rooms and commercial refrigeration have their own category.
+
+> غرف التبريد والتبريد التجاري
 
 ## What it does not do
 

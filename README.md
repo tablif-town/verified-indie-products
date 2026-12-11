@@ -1,12 +1,12 @@
 # Verified indie products
 
-A list of **235** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
+A list of **244** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
 
 Each entry has the product, its one-line description, and where to read more about it:
 
-- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (202 products)
-- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (202 products)
-- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (48 products)
+- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (204 products)
+- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (204 products)
+- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (53 products)
 - **office**: its office in Tablif Town
 
 The whole list as data: [`products.json`](products.json).
@@ -20,37 +20,37 @@ The whole list as data: [`products.json`](products.json).
 | [Data](topics/data.md) | 3 | GeoAlarm, Provetale, TrackMedia |
 | [Desktop and utilities](topics/desktop-and-utilities.md) | 20 | NotchClippy, Menlo Business Insurance Cost Calculator, Calculadora de Alicia |
 | [Developer](topics/developer.md) | 19 | Palette Studio: Color Maker, WristConvert, SaaS Emailer |
-| [Education](topics/education.md) | 7 | Oplema, ListHelm, CursorFlow |
-| [Industry](topics/industry.md) | 36 | Tapwell, ValentineAsk, GoChinaTrip |
-| [Marketing and sales](topics/marketing-and-sales.md) | 29 | Linkduk, AuraLoop, Olympus Coder |
+| [Education](topics/education.md) | 8 | notchpulse, Oplema, ListHelm |
+| [Industry](topics/industry.md) | 38 | Spring Prompt, OTHERA, Tapwell |
+| [Marketing and sales](topics/marketing-and-sales.md) | 31 | Santa Visit Video, Keyframery, Linkduk |
 | [Personal](topics/personal.md) | 46 | Arthavi, v1be marketing, WristSense |
 | [Startup](topics/startup.md) | 8 | itsfootball.club, ChessGPT, AIOHM White Label |
-| [Visual and media](topics/visual-and-media.md) | 18 | GeekArt Writing, Haphazard Martians, WristRandom |
-| [Work and office](topics/work-and-office.md) | 24 | OHM events Agency, AI Queue Master, Image Compressor Now |
-| [More products](topics/more-products.md) | 2 | dirtool, Cala HQ |
+| [Visual and media](topics/visual-and-media.md) | 19 | Vibe Ranked, GeekArt Writing, Haphazard Martians |
+| [Work and office](topics/work-and-office.md) | 26 | Glacier Rush, CloudDisk, OHM events Agency |
+| [More products](topics/more-products.md) | 3 | postersize ai, dirtool, Cala HQ |
 
 ## Newly verified
 
+- **[Santa Visit Video](https://santavisitvideo.com)**  
+  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/e1a3a80c-df51-482a-a4ad-07ec42fc7beb)
+- **[notchpulse](https://github.com/rahul-adhikari-dev/notchpulse)**: Live CPU, RAM and your coding agents in your Mac's notch  
+  [Education](topics/education.md) · [office](https://tablif.com/town/a4f21f39-954f-4eb1-964f-63be669ecfc3)
+- **[Glacier Rush](https://glacierrush3d.com/)**: Free 3D snow-tube racing game with no energy timers  
+  [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/763286ba-9e3c-4278-8b3a-e2cf267a43a5)
+- **[Spring Prompt](https://springprompt.com/)**: Self-improving prompt evals: score, rewrite & cut model costs (MCP, CI, SDK)  
+  [Industry](topics/industry.md) · [facts](products/spring-prompt.md) · [answers](https://answers.delivery/spring-prompt) · [office](https://tablif.com/town/25e7ee71-03fb-498a-955e-774cf24f9107)
+- **[Vibe Ranked](https://viberanked.com/)**: Opinionated AI tool rankings for vibe coders  
+  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/3902e9a1-df4c-4257-8120-19678224887a)
+- **[CloudDisk](https://getclouddisk.com/)**: Stream all your cloud drives right in Finder  
+  [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/9da9f55f-89a6-499d-bda8-e81079c52d53)
+- **[postersize ai](https://postersize.org)**  
+  [More products](topics/more-products.md) · [office](https://tablif.com/town/8a2ba875-190e-4aec-bd36-612a32b26569)
+- **[OTHERA](https://othera.vercel.app/)**: AI Business & Contract Risk Consultant  
+  [Industry](topics/industry.md) · [office](https://tablif.com/town/7bc905a2-4d4e-4b8d-a65a-9acbd4a8537e)
+- **[Keyframery](https://keyframery.com/)**: Free animated components for UI SDK, built for agents  
+  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/2091ff19-144b-4d9a-ae2f-c7467d9e16dc)
 - **[Arthavi](https://app.arthavi.com/)**: Family portfolio tracker: now NPS, PMS/AIF, ULIPs & more  
   [Personal](topics/personal.md) · [office](https://tablif.com/town/86e8f79b-011e-4654-806a-813a77212809)
-- **[Tapwell](https://tapwell.tavqor.studio/)**: A quiet Android keyboard. No ads, no tracking, no lag.  
-  [Industry](topics/industry.md) · [office](https://tablif.com/town/c6a3628d-b1e7-4a14-8577-232018fe9baf)
-- **[NotchClippy](https://www.notchclippy.com/)**: Clipboard, screenshots, notes and files in your Mac's notch  
-  [Desktop and utilities](topics/desktop-and-utilities.md) · [office](https://tablif.com/town/0e78d3f9-b25c-41d1-aebb-93af45342159)
-- **[GeekArt Writing](https://www.geekart.ai/en)**: Shape your draft with AI, without losing control.  
-  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/2ea33873-e830-4f5a-942b-c25889130c96)
-- **[ValentineAsk](https://valentineask.com/)**: Free Will You Be My Valentine link & wax-seal letter maker  
-  [Industry](topics/industry.md) · [office](https://tablif.com/town/2952d26a-c082-40d6-ad70-f0dc8835cd03)
-- **[Palette Studio: Color Maker](https://play.google.com/store/apps/details?id=com.palettestudioo.app)**: Your creative studio for colours, gradients & wallpapers  
-  [Developer](topics/developer.md) · [office](https://tablif.com/town/110d0761-6f3c-4ebc-a018-9e117b9c7e66)
-- **[Haphazard Martians](https://martians.playlandnam.space/)**: Build rovers. Crash rovers. Rovers are your friends now  
-  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/d0ad101b-4b8c-485b-896c-60c5734abfa7)
-- **[Linkduk](https://linkduk.com/)**: Whatsapp first link in bio for freelancers  
-  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/664c84c7-24ab-4e24-987f-8a3687b22bc3)
-- **[Oplema](https://oplema.com)**: We make sense of your data  
-  [Education](topics/education.md) · [office](https://tablif.com/town/106e15f1-1b8c-444c-bb9d-9e167e085c42)
-- **[GoChinaTrip](https://gochinatrip.app)**: China travel preparation platform with a free readiness test, interactive travel rehearsals and practical decision support.  
-  [Industry](topics/industry.md) · [office](https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107)
 
 ## Add your product
 

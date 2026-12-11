@@ -276,6 +276,18 @@ Yes. You can set a counter to count in rounds anywhere from 2 to 9,999.
 
 > set a target or count in rounds of 2 to 9,999
 
+### What is full-screen tap mode?
+
+It turns the whole screen into one big button. Tap anywhere to add one, so you do not have to aim at a small target.
+
+> In full-screen tap mode, tap anywhere to count up and hold to open Options.
+
+### How do I get to the settings while in tap mode?
+
+Hold your finger on the screen. A long press opens Options instead of adding to the count.
+
+> tap anywhere to count up and hold to open Options
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

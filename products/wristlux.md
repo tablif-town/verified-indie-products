@@ -258,6 +258,18 @@ No. Readings and settings stay on the watch, and the founder confirms session st
 
 > does that mean session stats cannot be exported? A (founder): Yes
 
+### Are my readings sent to a server?
+
+No. Readings and settings stay local to the watch, with no developer backend.
+
+> readings and settings stay local to the watch with no developer backend
+
+### Does Plant mode change the number on screen?
+
+No. Plant or Desk mode only changes the guidance shown for that situation; the lux reading stays the same.
+
+> it doesn't change the lux reading
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

@@ -15,6 +15,10 @@ KaraDesk unifies AI-powered customer support with a shared inbox, website messen
 - **[How to handle support email and live chat in one place](https://answers.delivery/karadesk/shared-inbox-for-support-email-and-live-chat)**  
   Your support questions arrive through a shared email address and a chat widget on your site, and your small team keeps losing track of who answered what.
 
+## Raced against well-known names
+
+- [Crisp vs Chatwoot vs Tidio for AI-first customer support with a shared inbox on a small budget, and the dark horse](https://darkhorsepick.com/crisp-vs-chatwoot-vs-tidio-for-ai-support-on-a-small-budget)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/c0e86dc5-788b-48db-8653-d22d115be846)

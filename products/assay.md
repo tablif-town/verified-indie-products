@@ -150,6 +150,18 @@ Not yet. English plus Spanish is listed on the roadmap for the Enterprise plan, 
 
 > English + Spanish (roadmap)
 
+### Can a dental or medical office use it with patient data?
+
+Not for HIPAA-covered work yet. A Business Associate Agreement is not available until the HIPAA Enterprise workflow ships.
+
+> A Business Associate Agreement is not available until the HIPAA Enterprise workflow ships.
+
+### Does it check do-not-call lists before dialing my leads?
+
+Yes. Federal and state do-not-call lists are checked on every outbound dial.
+
+> Federal & state DNC checked on every dial.
+
 ## What it does not do
 
 - It doesn't include automated inbound call answering on the Starter tier.

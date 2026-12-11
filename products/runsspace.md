@@ -34,6 +34,12 @@ No. Orbit at 500 fuel earns a permanent Hall of Fame page and cannot be bought; 
 
 > Orbit is earned and cannot be bought.
 
+### How do I get a followed backlink?
+
+Verify the live badge on your site, get fuel from 5 different people, or reach Orbit. Until then the link is nofollow.
+
+> The link is followed once you put the live badge on your own site and verify it, once 5 different people fuel your rocket (Liftoff), or once your rocket reaches Orbit.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

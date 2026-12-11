@@ -1,6 +1,6 @@
 # Marketing and sales
 
-29 verified products. Part of [Verified indie products](../README.md).
+31 verified products. Part of [Verified indie products](../README.md).
 
 - **[AdiSaan](https://adisaan.com/)**: An open observatory where people and AI models answer honest questions side by side  
   [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
@@ -11,7 +11,7 @@
 - **[COOUP](https://cooup.co/)**: Creator-powered commerce for Shopify brands  
   [facts](../products/cooup.md) · [answers](https://answers.delivery/cooup) · [office](https://tablif.com/town/4a60e0e0-05c5-46ae-a1a9-02763e6fd638)
 - **[Empire Content Vault](https://empire-content-vault.vercel.app/)**: AI Voice Note & Text Repurposing for Founders  
-  [facts](../products/empire-content-vault.md) · [answers](https://answers.delivery/empire-content-vault) · [office](https://tablif.com/town/96e70ed2-2275-4c0d-9fc2-09d3f0312da9)
+  [facts](../products/empire-content-vault.md) · [answers](https://answers.delivery/empire-content-vault) · [race](https://darkhorsepick.com/castmagic-vs-audiopen-vs-voicenotes-for-voice-notes-to-linkedin-posts) · [office](https://tablif.com/town/96e70ed2-2275-4c0d-9fc2-09d3f0312da9)
 - **[Fismbot](https://fismbot.com/)**: AI-powered social content and email marketing platform  
   [facts](../products/fismbot.md) · [answers](https://answers.delivery/fismbot) · [office](https://tablif.com/town/0ef8d91c-5506-4a89-b059-f97f896294b0)
 - **[Flexlio 3.0](https://flexlio.co.uk/)**: Build, sync and export editable banner campaigns in Figma  
@@ -27,13 +27,15 @@
 - **[iBlueText](https://ibluetext.com/)**: iMessage Marketing & iPhone Number Lookup SMS - Whatsapp  
   [facts](../products/ibluetext.md) · [answers](https://answers.delivery/ibluetext) · [office](https://tablif.com/town/0414c9e2-0947-4b70-83bf-632df9cc990e)
 - **[KaraDesk](https://karadesk.com/)**: One place, every customer conversation, faster replies together.  
-  [facts](../products/karadesk.md) · [answers](https://answers.delivery/karadesk) · [office](https://tablif.com/town/c0e86dc5-788b-48db-8653-d22d115be846)
+  [facts](../products/karadesk.md) · [answers](https://answers.delivery/karadesk) · [race](https://darkhorsepick.com/crisp-vs-chatwoot-vs-tidio-for-ai-support-on-a-small-budget) · [office](https://tablif.com/town/c0e86dc5-788b-48db-8653-d22d115be846)
+- **[Keyframery](https://keyframery.com/)**: Free animated components for UI SDK, built for agents  
+  [office](https://tablif.com/town/2091ff19-144b-4d9a-ae2f-c7467d9e16dc)
 - **[launchese](https://launchese.com)**  
   [facts](../products/launchese.md) · [answers](https://answers.delivery/launchese) · [office](https://tablif.com/town/61cb2547-7fc4-49bf-abe5-431d409d121d)
 - **[Lead Pipeline Pro](https://leads.integrators.cc/)**: Turn raw business data into ready-to-contact leads  
   [facts](../products/lead-pipeline-pro.md) · [answers](https://answers.delivery/lead-pipeline-pro) · [office](https://tablif.com/town/972c2911-5b5a-4af5-a19f-657bfed09338)
 - **[Linkduk](https://linkduk.com/)**: Whatsapp first link in bio for freelancers  
-  [office](https://tablif.com/town/664c84c7-24ab-4e24-987f-8a3687b22bc3)
+  [facts](../products/linkduk.md) · [answers](https://answers.delivery/linkduk) · [office](https://tablif.com/town/664c84c7-24ab-4e24-987f-8a3687b22bc3)
 - **[loclay](https://loclay.cc/)**: Turn Google Maps into your lead generation engine  
   [facts](../products/loclay.md) · [answers](https://answers.delivery/loclay) · [office](https://tablif.com/town/963061a4-39d9-43f9-9b69-80aaceca2d3e)
 - **[MIZAN SEO](https://www.mizanseo.com/)**: All In one SEO Tools and intellegence  
@@ -48,6 +50,8 @@
   [facts](../products/saashunter.md) · [answers](https://answers.delivery/saashunter) · [office](https://tablif.com/town/483ce410-73cc-4033-aa55-cd0e1d8b6737)
 - **[Sales Coach](https://refreshqueue.com/)**: Open-source Gong alternative for sales call coaching  
   [facts](../products/sales-coach.md) · [answers](https://answers.delivery/sales-coach) · [office](https://tablif.com/town/e938dbe3-0f29-464b-852f-d4b4b39ed755)
+- **[Santa Visit Video](https://santavisitvideo.com)**  
+  [office](https://tablif.com/town/e1a3a80c-df51-482a-a4ad-07ec42fc7beb)
 - **[Sellio](https://sellio.chat/)**: All your customer support, handled in one inbox  
   [facts](../products/sellio.md) · [answers](https://answers.delivery/sellio) · [office](https://tablif.com/town/4ccf429a-bc40-4c14-9efa-084e1988f38d)
 - **[SerionFlow](https://serionflow.com/)**: SerionFlow turns your domain into an SEO engine for Google, Bing, and AI  

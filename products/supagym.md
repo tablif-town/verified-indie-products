@@ -36,6 +36,18 @@ Yes. Gym owners can try SupaGym free for one week.
 
 > 1-week free trial စမ်းသုံးမယ်
 
+### Is there a discount for paying yearly?
+
+Yes. Paying annually means you pay for 10 months and get 2 months free.
+
+> နှစ်စဉ်ပေးချေပါက 10 လစာသာပေးရပြီး 2 လ အခမဲ့ရရှိပါတယ်။
+
+### Is staff training included?
+
+Yes. Owners, admins and staff get scheduled online training during onboarding.
+
+> Owner, admin နဲ့ staff တွေ နေ့စဉ်သုံးနိုင်အောင် scheduled online training ပေးနိုင်ပါတယ်။
+
 ## What it does not do
 
 - It doesn't include mobile apps for trainers or members in the Standard Plan.

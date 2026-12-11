@@ -30,6 +30,18 @@ No, clubs can add unlimited teams, players, and administrators across all age gr
 
 > Every club gets unlimited teams, a public website with no third-party ads, a live match centre that opens in the browser, digital member passes and a club shop.
 
+### Is it really free for a grassroots club?
+
+Yes. The club plan is $0 a month, free forever, with the website and live match centre included.
+
+> $0 a month, free forever
+
+### Do fans need to download an app to follow live scores?
+
+No. Fans follow along in the phone browser, with nothing to install.
+
+> fans follow along in the browser without an app.
+
 ## Longer reads
 
 - [How to build a free website for your football club](https://answers.delivery/itsfootballclub/how-to-make-a-free-football-club-website)

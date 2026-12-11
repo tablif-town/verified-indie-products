@@ -42,9 +42,16 @@ No. Image, PDF and text tools run entirely in your browser.
 
 > image, PDF and text tools run entirely in your browser
 
+### Who builds the tools?
+
+Software engineer Tanbir Ahamed builds every tool and writes every guide on the site.
+
+> Writes every guide on this site and ships every tool.
+
 ## Longer reads
 
 - [How to format JSON payloads safely without an account](https://answers.delivery/freetoolwise/how-to-format-json-without-logging-in)
+- [How to use a Unix timestamp converter for Discord](https://answers.delivery/freetoolwise/unix-timestamp-converter-discord)
 
 ---
 

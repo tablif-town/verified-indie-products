@@ -114,6 +114,18 @@ Yes. Split and Remove PDF extracts single pages or removes unwanted ones, with v
 
 > Extract individual pages or remove unwanted sheets with visual previews.
 
+### Is there a password generator?
+
+Yes. It creates random passwords with a cryptographic random generator that runs on your device.
+
+> Generate high-entropy random passwords using client-side cryptographic CSPRNG.
+
+### Can I format and validate JSON?
+
+Yes. The JSON formatter prettifies, minifies, validates and colour-codes JSON in your browser.
+
+> Prettify, minify, validate, and color-code JSON payloads in real-time in your browser.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

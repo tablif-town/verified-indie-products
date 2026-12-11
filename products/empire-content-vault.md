@@ -17,6 +17,10 @@ Turn raw voice notes, audio files, and rough text into structured LinkedIn posts
 - **[How to turn a podcast episode into written posts](https://answers.delivery/empire-content-vault/turn-podcast-episode-into-linkedin-posts-and-newsletter)**  
   You record a podcast or sit for long YouTube interviews, and the sharpest lines in them never make it into a LinkedIn post, an X thread or your newsletter.
 
+## Raced against well-known names
+
+- [Castmagic vs AudioPen vs Voicenotes for turning a quick voice note into LinkedIn posts, X threads and newsletters in your own words, and the dark horse](https://darkhorsepick.com/castmagic-vs-audiopen-vs-voicenotes-for-voice-notes-to-linkedin-posts)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/96e70ed2-2275-4c0d-9fc2-09d3f0312da9)

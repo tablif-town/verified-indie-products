@@ -276,6 +276,12 @@ Alerts are off by default. When you turn them on, the default is a 3 hPa change 
 
 > Default threshold 3 hPa, 3-hour trend window, 3-hour cooldown, alerts off by default.
 
+### Which Android version does BaroGuard need?
+
+Android 11 and up, per the founder. The watch also needs a built-in barometer.
+
+> Requires Android 11 and up.
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.
@@ -319,6 +325,7 @@ Alerts are off by default. When you turn them on, the default is a 3 hPa change 
 - [How to follow local air pressure without a weather app](https://answers.delivery/baroguard/track-atmospheric-pressure-on-wear-os)
 - [How to track air pressure trends from your Wear OS watch](https://answers.delivery/baroguard/track-barometric-pressure-on-wear-os)
 - [Watching air pressure from your wrist on a day sail](https://answers.delivery/baroguard/watching-air-pressure-from-your-wrist-on-a-day-sail)
+- [What to check in an altimeter app for Android](https://answers.delivery/baroguard/what-to-check-in-an-altimeter-app-for-android)
 - [How to deal with altitude drift on a barometer watch](https://answers.delivery/baroguard/why-does-my-watch-altitude-change-when-im-not-moving)
 - [Why pressure drops before a storm, seen on a watch](https://answers.delivery/baroguard/why-pressure-drops-before-a-storm-seen-on-a-watch)
 

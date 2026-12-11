@@ -1,6 +1,6 @@
 # Visual and media
 
-18 verified products. Part of [Verified indie products](../README.md).
+19 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -36,5 +36,7 @@
   [facts](../products/triverse-ai.md) · [answers](https://answers.delivery/triverse-ai) · [office](https://tablif.com/town/73bf2e15-d446-499a-aad5-391a91902779)
 - **[Tunenoodle](https://tunenoodle.com/)**: Create AI music from text, lyrics, images or humming. Preview styles, extend or remix songs, and use free BPM, chord, speed, pitch and reverb tools.  
   [facts](../products/tunenoodle.md) · [answers](https://answers.delivery/tunenoodle) · [office](https://tablif.com/town/20e870f7-c631-45d0-a10f-26c08a8abe56)
+- **[Vibe Ranked](https://viberanked.com/)**: Opinionated AI tool rankings for vibe coders  
+  [office](https://tablif.com/town/3902e9a1-df4c-4257-8120-19678224887a)
 - **[WristRandom](https://play.google.com/store/apps/details?id=com.quazmoz.wristrandom)**: Dice, coin flips and team picks on your Wear OS watch  
   [office](https://tablif.com/town/b69f2cc2-cfd3-42c5-9171-29b747921a04)

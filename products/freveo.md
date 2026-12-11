@@ -72,6 +72,18 @@ Yes. NDAs, service agreements and statements of work are filled in from a form a
 
 > Free sends 5, Pro sends 50 messages a day to each client. Max adds files. Clients are never capped.
 
+### Can I hide a bad review from a client?
+
+No. Reviews stay up. You can reply to a review, and if one breaks the rules you can challenge it so the Freveo team checks it.
+
+> They stay up; you can reply once, or ask us to check one that breaks the rules.
+
+### How much is the deposit invoice on a new project?
+
+25% by default. Every new paid project opens with a deposit invoice, and you can change the percentage.
+
+> Every new paid project opens with a deposit invoice, 25% unless you change it.
+
 ## What it does not do
 
 - It doesn't process or hold money transferred between freelancers and their clients.

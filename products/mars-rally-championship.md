@@ -35,6 +35,7 @@ Sign in with X. Without that, progress stays in the browser you played in.
 - [How to play 3D rally racing games in a browser](https://answers.delivery/mars-rally-championship/free-browser-rally-racing-game-no-download)
 - [How to race friends online without installing a game](https://answers.delivery/mars-rally-championship/multiplayer-web-rally-game-with-friends)
 - [How to cut your stage times by racing your own ghost](https://answers.delivery/mars-rally-championship/racing-game-where-you-race-your-own-ghost)
+- [How to top a rally leaderboard on your first day](https://answers.delivery/mars-rally-championship/rally-car-game-browser)
 
 ---
 

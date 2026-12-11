@@ -156,6 +156,18 @@ Yes. It gives square feet, pallets, slabs and rolls of sod.
 
 > Square feet, pallets, slabs and rolls of sod.
 
+### Is BuildRuler related to any other sites?
+
+Yes. It belongs to the same family as CarRuler and PolicyRuler.
+
+> BuildRuler is part of the same family as CarRuler and PolicyRuler.
+
+### Should I still check local building codes?
+
+Yes. Results are planning estimates, so check measurements, local codes and supplier figures before you buy or build.
+
+> Results are estimates for planning. Check measurements, local codes and supplier figures before you buy or build.
+
 ## What it does not do
 
 - It doesn't provide guaranteed final engineering calculations or local code compliance checks.

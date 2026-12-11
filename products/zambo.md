@@ -156,6 +156,18 @@ Yes. One workflow reviews your code, suggests fixes and drafts a changelog, with
 
 > Review my code, suggest fixes and draft a changelog.
 
+### Does a Zambo pass include my ChatGPT or Claude subscription?
+
+No. A pass covers Zambo only, not third-party AI subscriptions or provider compute.
+
+> A Zambo pass does not cover third-party AI subscriptions or provider compute.
+
+### Can Grok bots use Zambo?
+
+Yes. Receipt Bot can join a Grok team and file each bot's work as checkable receipts.
+
+> Every bot's work, filed and checkable.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

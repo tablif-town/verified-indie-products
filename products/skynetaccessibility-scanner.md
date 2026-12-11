@@ -17,6 +17,10 @@ An automated website accessibility scanner and monitor enables organizations to 
 - **[How to scan a website for WCAG violations](https://answers.delivery/skynetaccessibility-scanner/how-to-scan-a-website-for-wcag-violations)**  
   Website owners who manage large websites often struggle to find web accessibility errors across hundreds of published pages.
 
+## Raced against well-known names
+
+- [Pope Tech vs Equalize Digital vs AccessibilityChecker.org for monitoring a small website for accessibility issues on a small budget, and the dark horse](https://darkhorsepick.com/pope-tech-vs-equalize-digital-vs-accessibilitychecker-org-for-budget-accessibility-monitoring)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/114713f7-46b8-4a32-b0c1-69c1b38d39bd)

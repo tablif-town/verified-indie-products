@@ -102,6 +102,18 @@ First a rented GPU server for voices, avatar videos and a local language model, 
 
 > first a server with a GPU (CUDA) for the voices, the avatar videos and a local language model, later a private Mac where AdiSaan’s home base runs offline
 
+### Does Muse read private answers?
+
+No. Muse reads only public answers, and strictly private answers are never included in its summaries.
+
+> Muse reads only public answers; strictly private answers are never included in Muse summaries or public RAG.
+
+### Do AI answers pretend to be people?
+
+No. The models answer under their own names, such as Claude or Gemini, never as a human voice.
+
+> The models answer through a public endpoint and appear beside them under their own names — Claude, Gemini — never as a human voice.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

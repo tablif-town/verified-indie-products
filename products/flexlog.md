@@ -203,6 +203,18 @@ They go with it. Logs live on the device that created them and there is no autom
 
 > FlexLog does not provide a developer-hosted workout cloud or automatic cross-device history backup.
 
+### Can I bring my phone log over to a new phone?
+
+Yes, by hand. You export the phone-created journal as a JSON file and import it on the other phone.
+
+> Manually export or import your phone-created workout journal using a JSON file
+
+### Can I plan my sets before I start lifting?
+
+Yes, in the phone app. You track planned sets next to the weights and reps you actually record.
+
+> Track planned sets, recorded weights and repetitions
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

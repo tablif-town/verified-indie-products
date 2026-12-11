@@ -46,6 +46,10 @@ Yes. You can scale up the pointer size after finishing a recording so it remains
 - [How to auto zoom on clicks during screen recording](https://answers.delivery/cursorflow/how-to-auto-zoom-on-clicks-during-screen-recording)
 - [How to read a script while recording your Mac screen](https://answers.delivery/cursorflow/how-to-record-screen-while-reading-script-on-mac)
 
+## Raced against well-known names
+
+- [Screen Studio vs FocuSee vs Cap for recording polished demo videos with automatic zoom on a Mac, paying once, and the dark horse](https://darkhorsepick.com/screen-studio-vs-focusee-vs-cap-for-pay-once-mac-demo-videos)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/13bd168e-51b8-494e-b87c-1a42e31a8667)

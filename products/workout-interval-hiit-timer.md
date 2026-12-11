@@ -48,6 +48,12 @@ Up to 20, compared with 1 in the free version.
 
 > Save up to 20 presets
 
+### Is the Pro upgrade a subscription?
+
+No. It is a one-time purchase.
+
+> One-time purchase, no subscription
+
 ## Longer reads
 
 - [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)

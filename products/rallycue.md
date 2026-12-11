@@ -42,6 +42,12 @@ No, RallyCue does not show ads or track user data. It operates locally without a
 
 > The current app does not include ads, analytics, or a third-party speech SDK.
 
+### What if the app closes in the middle of a match?
+
+You can recover the active match after the app is recreated, and that is free.
+
+> Recover an active match after the app is recreated
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)

@@ -34,6 +34,7 @@ No. Audio runs in Patch's service, so closing a window, switching layouts or upd
 
 - [How to DJ from your own music library on Linux](https://answers.delivery/patch/free-dj-software-for-linux)
 - [How to route application audio on Omarchy Linux](https://answers.delivery/patch/how-to-route-application-audio-on-omarchy-linux)
+- [How to set up a Linux equalizer on PipeWire](https://answers.delivery/patch/linux-equalizer-pipewire)
 - [How to record a podcast call with guests on Linux](https://answers.delivery/patch/record-podcast-with-remote-guest-call-audio-on-linux)
 
 ---

@@ -281,6 +281,18 @@ There is no personalised feed and no ranking by popularity, so every post gets a
 
 > without popularity contests or personalized feeds
 
+### Can I post in a language other than English or Arabic?
+
+English and Arabic are the main languages, and signed-in readers can translate text posts into the language they prefer.
+
+> The platform supports English and Arabic as the main languages, but users can translate text posts to any other language of their liking.
+
+### Can I scroll back to a post I just passed?
+
+Yes. The only exception is a post you reported, which stays hidden for you when you scroll back.
+
+> The reported post is hidden from the user who reported it to not encounter it again if they scroll back.
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

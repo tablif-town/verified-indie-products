@@ -300,6 +300,18 @@ The Idle Drain Test is built around one change at a time: measure a baseline, ch
 
 > change one setting or behavior, then run a matched one-hour comparison
 
+### How sure is the app about a comparison result?
+
+Each comparison shows the drain rates, how big the difference is and how confident the result is, so you can judge it yourself.
+
+> Review the observed drain rates, size of the difference and confidence in the result.
+
+### What does it mean when a change is marked unhelpful?
+
+It means the matched test did not show the change helping your drain. Results can be helpful, unhelpful or inconclusive.
+
+> Find out whether a change appears helpful, unhelpful or inconclusive without relying on guesswork.
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

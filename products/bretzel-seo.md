@@ -273,6 +273,7 @@ Yes. It is built to give a team one shared method so audits look the same whoeve
 - [How to keep a client's SEO data in one place](https://answers.delivery/bretzel-seo/donnees-seo-dispersees)
 - [Fixing audits that differ between consultants on a team](https://answers.delivery/bretzel-seo/fixing-audits-that-differ-between-consultants-on-a-team)
 - [Local SEO help for owners who do it themselves](https://answers.delivery/bretzel-seo/for-local-business-owners-who-handle-their-own-seo)
+- [How to use a Google Business Profile audit checklist](https://answers.delivery/bretzel-seo/google-business-profile-audit-checklist)
 - [How to check a business's details match across directories](https://answers.delivery/bretzel-seo/how-to-check-nap-consistency-across-local-directories)
 - [How to find indexing and crawl errors on a client site](https://answers.delivery/bretzel-seo/how-to-find-indexing-and-crawl-errors-on-a-client-site)
 - [How to find what slows down a local business website](https://answers.delivery/bretzel-seo/how-to-find-what-slows-down-a-small-business-website)
@@ -281,6 +282,7 @@ Yes. It is built to give a team one shared method so audits look the same whoeve
 - [How to send a client a white label local SEO report](https://answers.delivery/bretzel-seo/how-to-send-a-client-a-white-label-local-seo-report)
 - [How to prepare a local SEO pre-audit before a sales call](https://answers.delivery/bretzel-seo/local-seo-audit-tool-for-agencies)
 - [Local SEO onboarding checklist for a new client](https://answers.delivery/bretzel-seo/local-seo-onboarding-checklist-for-a-new-client)
+- [Local SEO report template for client hand-offs](https://answers.delivery/bretzel-seo/local-seo-report-template-for-client-hand-offs)
 - [Monthly local SEO check-in checklist for one client](https://answers.delivery/bretzel-seo/monthly-local-seo-check-in-checklist-for-one-client)
 - [Why a local bakery's Google listing brings few calls](https://answers.delivery/bretzel-seo/why-a-local-bakerys-google-listing-brings-few-calls)
 

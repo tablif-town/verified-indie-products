@@ -28,6 +28,7 @@ Yes. You can pick short, standard or detailed.
 
 ## Longer reads
 
+- [How to write alt text for product photos in a store](https://answers.delivery/image-describer/alt-text-for-product-images)
 - [How to copy text out of a screenshot](https://answers.delivery/image-describer/extract-text-from-a-screenshot)
 - [How to turn a reference image into an AI art prompt](https://answers.delivery/image-describer/generate-ai-prompt-from-image)
 - [How to write concise alt text for website images](https://answers.delivery/image-describer/how-to-write-alt-text-for-images)

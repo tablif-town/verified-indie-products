@@ -48,6 +48,12 @@ No, Lifetime Pro is available as a single one-time purchase via Google Play. It 
 
 > Lifetime Pro is an optional one-time Google Play purchase with no subscription.
 
+### Can I see how many breaks I took this week?
+
+Yes. The watch shows today's activity and a rolling seven-day summary.
+
+> Review today’s activity and a rolling seven-day summary directly on the watch.
+
 ## Longer reads
 
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)

@@ -162,6 +162,12 @@ Three. Normal is free, and Pro adds Low and High.
 
 > MotionGuard Pro adds Low and High presets.
 
+### Can I arm it overnight on a hotel nightstand?
+
+Yes, a hotel nightstand is one of the places it is made for. If the phone is plugged in when you arm it, Pro can also watch for the charger being pulled.
+
+> Leave your phone on a desk, charger, hotel nightstand, or shared workspace and arm MotionGuard before you step away.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

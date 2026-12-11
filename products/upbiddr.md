@@ -36,6 +36,18 @@ Yes. You can create a free profile and publish your first card for free.
 
 > Explore public Ranking Cards, bring your links together in a free profile, and publish your first card for free.
 
+### What is the difference between a Free and a Sponsored card?
+
+A Sponsored card has received a paid increase from its owner or another member. Points-only increases keep a card labelled Free.
+
+> A Free card has no applied cash contribution. A Sponsored card has received an applied paid increase, whether from its owner or another member.
+
+### Can someone else boost my card?
+
+Yes. Members can buy an increase for any eligible card, including another member's.
+
+> You can use eligible points to increase your own active cards or purchase an increase for an eligible card, including another member’s.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

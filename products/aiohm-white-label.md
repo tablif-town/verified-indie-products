@@ -54,6 +54,12 @@ Yes. A hosted workspace costs €100 per month with a €100 activation fee, or 
 
 > €100 one-time activation. Standard support.
 
+### What does the guided implementation include?
+
+For €5,490, or three payments of €1,997, you get the licence, 90 days of Academy guidance and three months of AI Concierge.
+
+> Or three payments of €1,997 (€5,991 total). Includes the licence, 90 days of Academy guidance and three months of AI Concierge.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

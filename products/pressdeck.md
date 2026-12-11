@@ -270,6 +270,18 @@ Play or pause, app launch, camera, flashlight and Android's screenshot action, o
 
 > Free includes one active shortcut plus actions such as Play / Pause, app launch, camera launch, flashlight toggle, and Android’s screenshot action.
 
+### Which Android version does PressDeck need?
+
+Android 9 and up, according to the founder. The compatibility test then checks what your phone's buttons actually deliver.
+
+> Android 9 and up.
+
+### Is PressDeck a Tasker alternative?
+
+Not really. It is built for simple, predictable button shortcuts, not automation flows or macros.
+
+> PressDeck is built for simple, predictable hardware button shortcuts rather than complex automation or macro workflows.
+
 ## What it does not do
 
 - It doesn't remap the power button.

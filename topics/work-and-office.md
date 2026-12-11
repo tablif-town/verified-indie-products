@@ -1,6 +1,6 @@
 # Work and office
 
-24 verified products. Part of [Verified indie products](../README.md).
+26 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Queue Master](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)**: Batch CSVs & queue prompts in your AI tabs or own API  
   [facts](../products/ai-queue-master.md) · [answers](https://answers.delivery/ai-queue-master) · [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
@@ -12,6 +12,8 @@
   [facts](../products/bookingmachine.md) · [answers](https://answers.delivery/bookingmachine) · [office](https://tablif.com/town/d236d431-56ab-41b7-8f83-2a23a5522ad4)
 - **[CloakAI](https://cloakai.me/)**: The invisible AI copilot for live job interviews.  
   [race](https://darkhorsepick.com/final-round-ai-vs-parakeet-ai-vs-interview-coder-for-short-job-hunts) · [office](https://tablif.com/town/549ea53b-7f3c-4ace-ac00-4545e8cb08a8)
+- **[CloudDisk](https://getclouddisk.com/)**: Stream all your cloud drives right in Finder  
+  [office](https://tablif.com/town/9da9f55f-89a6-499d-bda8-e81079c52d53)
 - **[Dispoly](https://dispoly.net/)**: Dispoly: Book vehicles, rooms and equipment in one place  
   [facts](../products/dispoly.md) · [answers](https://answers.delivery/dispoly) · [office](https://tablif.com/town/29390ac8-a779-47b1-8f92-797b41c0ea77)
 - **[DonePDF – Free PDF Tools](https://donepdf.com/)**: Free online PDF tools. No signup. No watermark.  
@@ -22,6 +24,8 @@
   [facts](../products/fixmypdfs-free-online-pdf-editor.md) · [answers](https://answers.delivery/fixmypdfs-free-online-pdf-editor) · [office](https://tablif.com/town/1e16c673-9d35-4b2f-a382-9cb2a549ac7a)
 - **[FlickDeck](https://play.google.com/store/apps/details?id=com.quazmoz.flickdeck)**: Trigger webhooks and Home Assistant with a wrist flick  
   [facts](../products/flickdeck.md) · [answers](https://answers.delivery/flickdeck) · [race](https://darkhorsepick.com/home-assistant-vs-tasker-vs-http-shortcuts-for-wear-os-triggers) · [office](https://tablif.com/town/48d709a7-1e8e-423c-84b1-0cfa5998ec93)
+- **[Glacier Rush](https://glacierrush3d.com/)**: Free 3D snow-tube racing game with no energy timers  
+  [office](https://tablif.com/town/763286ba-9e3c-4278-8b3a-e2cf267a43a5)
 - **[Image Compressor Now](https://imagecompressornow.com/)**: Compress images free in your browser. Nothing is uploaded.  
   [facts](../products/image-compressor-now.md) · [answers](https://answers.delivery/image-compressor-now) · [office](https://tablif.com/town/6bf88276-7eb9-4731-a463-8b563a6fec02)
 - **[InvoiceKit by RoohSites](https://invoice.roohsites.com/)**: Professional invoices. No signup. No subscription.  
@@ -39,7 +43,7 @@
 - **[SiteFolio](https://sitefolio.app/)**: Your CV as a page people actually open.  
   [facts](../products/sitefolio.md) · [answers](https://answers.delivery/sitefolio) · [office](https://tablif.com/town/f49a2cdd-1389-4534-8860-c2960ab7f22b)
 - **[SkynetAccessibility Scanner](https://www.skynettechnologies.com/accessibility-scanning-and-monitoring)**: WCAG Auto Accessibility Audit with AI Remediation  
-  [facts](../products/skynetaccessibility-scanner.md) · [answers](https://answers.delivery/skynetaccessibility-scanner) · [office](https://tablif.com/town/114713f7-46b8-4a32-b0c1-69c1b38d39bd)
+  [facts](../products/skynetaccessibility-scanner.md) · [answers](https://answers.delivery/skynetaccessibility-scanner) · [race](https://darkhorsepick.com/pope-tech-vs-equalize-digital-vs-accessibilitychecker-org-for-budget-accessibility-monitoring) · [office](https://tablif.com/town/114713f7-46b8-4a32-b0c1-69c1b38d39bd)
 - **[Strac Comply](https://comply.strac.io/)**: Get SOC 2 without the sales call  
   [facts](../products/strac-comply.md) · [answers](https://answers.delivery/strac-comply) · [office](https://tablif.com/town/09f8cbba-e508-4cd6-b640-b21c8d503e96)
 - **[ToolsGrid](https://toolsgrid.online/)**: Free browser tools for PDFs, images, file compression, resumes and QR codes.  
