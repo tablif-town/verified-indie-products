@@ -1,6 +1,6 @@
 # AI and agents
 
-21 verified products. Part of [Verified indie products](../README.md).
+23 verified products. Part of [Verified indie products](../README.md).
 
 - **[AELDER](https://aelder.dev)**  
   [facts](../products/aelder.md) · [answers](https://answers.delivery/aelder) · [office](https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4)
@@ -16,6 +16,10 @@
   [facts](../products/foldif.md) · [answers](https://answers.delivery/foldif) · [office](https://tablif.com/town/31e3d248-9273-4904-91d8-7f7a186d2232)
 - **[Formulate AI](https://www.formulateai.in/)**: An AI workspace where people and agents run work together  
   [facts](../products/formulate-ai.md) · [answers](https://answers.delivery/formulate-ai) · [office](https://tablif.com/town/bb23605b-963a-48e0-bb70-4cef3002240b)
+- **[getclip](https://getclip.app/)**: Generate high quality faceless videos with ease  
+  [office](https://tablif.com/town/14b4de79-9fdf-4a29-8f00-26111bf5d81c)
+- **[Kvizar](https://kvizar.com/)**: Live quizzes the whole room plays  
+  [office](https://tablif.com/town/0c1aaaab-4f22-46bd-bda7-4d7057814eb6)
 - **[Memoe](https://memoe.app/)**: No chat box. Talk from any app, and it talks back.  
   [facts](../products/memoe.md) · [answers](https://answers.delivery/memoe) · [office](https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4)
 - **[Milvago AI](https://www.milvago.ai/)**: Open-core - AI usage and Shadow AI control for Endpoint  
@@ -41,6 +45,6 @@
 - **[Somnus](https://somnus.world/)**: Claude, GPT, Gemini and more in one desktop AI agent  
   [facts](../products/somnus.md) · [answers](https://answers.delivery/somnus) · [office](https://tablif.com/town/0714c7de-c625-46cc-9e62-e7b6b0104661)
 - **[The Codex AI](https://thecodexai.com/)**: Immersive multimodal AI storytelling & roleplay sandbox  
-  [facts](../products/the-codex-ai.md) · [answers](https://answers.delivery/the-codex-ai) · [race](https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay) · [office](https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24)
+  [facts](../products/the-codex-ai.md) · [answers](https://answers.delivery/the-codex-ai) · [race](https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay) · [race](https://darkhorsepick.com/sillytavern-vs-agnai-vs-risuai-for-roleplay-in-the-browser) · [office](https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24)
 - **[Zambo: The verifiable work layer for AI](https://zambo.dev/)**: Zambo, by Brennan Zambo: the verifiable work layer for AI. AER-1 receipts.  
-  [facts](../products/zambo.md) · [answers](https://answers.delivery/zambo) · [race](https://darkhorsepick.com/langsmith-vs-langfuse-vs-helicone-for-client-proof) · [office](https://tablif.com/town/9c321314-f71a-453a-ab69-71c3387ecdd8)
+  [facts](../products/zambo.md) · [answers](https://answers.delivery/zambo) · [race](https://darkhorsepick.com/langsmith-vs-langfuse-vs-helicone-for-client-proof) · [race](https://darkhorsepick.com/zapier-mcp-vs-composio-vs-pipedream-for-one-time-ai-tool-access) · [office](https://tablif.com/town/9c321314-f71a-453a-ab69-71c3387ecdd8)

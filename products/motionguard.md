@@ -168,6 +168,18 @@ Yes, a hotel nightstand is one of the places it is made for. If the phone is plu
 
 > Leave your phone on a desk, charger, hotel nightstand, or shared workspace and arm MotionGuard before you step away.
 
+### Does the alarm sound on the phone or on the watch?
+
+The alarm sounds on the phone itself. With Pro, a paired Wear OS watch can also get a wrist alert, depending on the connection.
+
+> can sound a local alarm if the phone is moved
+
+### Who makes MotionGuard?
+
+It is made by Quazmoz, the developer named on its Google Play listing.
+
+> Developer: Quazmoz
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

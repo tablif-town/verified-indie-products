@@ -56,6 +56,7 @@ Yes. Owners, admins and staff get scheduled online training during onboarding.
 
 ## Longer reads
 
+- [How to compare gym management software prices](https://answers.delivery/supagym/gym-management-software-price)
 - [How to track gym membership renewals effectively](https://answers.delivery/supagym/how-to-track-gym-membership-renewals)
 
 ---

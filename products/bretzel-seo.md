@@ -252,6 +252,18 @@ Yes. It is built to give a team one shared method so audits look the same whoeve
 
 > Déployez une méthode commune dans toute l’équipe pour garantir des audits homogènes et professionnels.
 
+### Is there a reseller program?
+
+Yes, the site links to a reseller page. Contact the team through it if you want to offer Bretzel SEO to your own clients.
+
+> Devenir revendeur
+
+### What does the AI assistant do with the audit findings?
+
+It turns the findings into a step-by-step action plan written so your client can follow it, instead of a list of raw scores.
+
+> The AI assistant turns findings into a step-by-step action plan your client can actually follow.
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.
@@ -289,6 +301,7 @@ Yes. It is built to give a team one shared method so audits look the same whoeve
 ## Raced against well-known names
 
 - [BrightLocal vs Local Falcon vs Site Analyzer for producing local SEO audits for clients, and the dark horse](https://darkhorsepick.com/brightlocal-vs-local-falcon-vs-site-analyzer-for-local-seo-client-audits)
+- [Semrush vs Ahrefs vs SE Ranking for auditing many small local clients on a freelancer budget, and the dark horse](https://darkhorsepick.com/semrush-vs-ahrefs-vs-se-ranking-for-freelancers-with-many-local-clients)
 
 ---
 

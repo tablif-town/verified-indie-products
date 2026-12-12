@@ -78,6 +78,12 @@ Yes. You can create a custom text or numeric source and show it in a complicatio
 
 > Custom values: create your own text or numeric source.
 
+### Does it work without an Android phone?
+
+No. It is not a standalone watch app; the Android companion handles setup and gathers the data.
+
+> WristBridge is a non-standalone Wear OS app and uses its Android companion app for setup and source acquisition.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)

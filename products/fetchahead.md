@@ -168,6 +168,18 @@ Everyone. That is the content rating on its Google Play listing.
 
 > Content rating: Everyone
 
+### Can I save a page that needs JavaScript to load?
+
+Sometimes only partly. Some JavaScript-heavy sites may fall back to a limited version of the page.
+
+> Some modern JavaScript-heavy, authenticated or streaming sites may not be fully capturable and can fall back to a limited representation.
+
+### Is there a limit on packs or items in the free version?
+
+The exact limits are not listed. The developer says some scale and automation features are part of optional Pro access.
+
+> Some scale and automation features are available through optional Pro access.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

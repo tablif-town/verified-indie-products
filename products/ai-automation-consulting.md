@@ -282,6 +282,18 @@ Yes. Articles cover topics such as running Llama 3 8B on consumer hardware and R
 
 > Deploying Llama 3 8B on Consumer Hardware
 
+### Can I look at your own lab setup?
+
+Yes. There is a public map of the hybrid GitOps homelab, including private AI tools, agent infrastructure and observability.
+
+> Explore the public architecture of my hybrid GitOps lab, including private AI tools, agent infrastructure, observability, and automation.
+
+### What principles guide your architecture advice?
+
+Three rules: performance is a feature, own your infrastructure, and build in public.
+
+> Three rules I don't bend.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

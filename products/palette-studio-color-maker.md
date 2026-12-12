@@ -1,0 +1,45 @@
+# Palette Studio: Color Maker
+
+Your creative studio for colours, gradients & wallpapers
+
+- **Site:** [play.google.com/store/apps/details?id=com.palettestudioo.app](https://play.google.com/store/apps/details?id=com.palettestudioo.app)
+- **Topic:** [Developer](../topics/developer.md)
+- **Ownership verified:** 2026-12-08
+
+Palette Studio is an all-in-one creative toolkit for designers, artists, and colour enthusiasts. Discover curated colour palettes, generate harmonious combinations, extract colours from photos, and create custom gradients, mesh wallpapers, refractive glass designs, and shareable palette posters. Whether you're designing your next project or personalizing your homescreen, Palette Studio makes exploring and creating with colour effortless.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Is Palette Studio free to download?
+
+Yes, Palette Studio is available as a free application.
+
+> Developer: Raj Arya Designs · Category: ART\_AND\_DESIGN · Price: Free
+
+### Can Palette Studio create device wallpapers?
+
+Yes, you can generate custom gradients and export them as high-resolution wallpapers for your device.
+
+> Export high-resolution backgrounds for your device.
+
+### What types of gradients can I design in the app?
+
+Palette Studio allows you to design custom blended gradients and fluid mesh gradients.
+
+> Create vibrant, fluid mesh gradients.
+
+### Can I pull a color palette from my own photo?
+
+Yes. You can extract colors straight from an image and then adjust each shade.
+
+> Extract colors directly from images.
+
+## Longer reads
+
+- [How to extract color palettes from images](https://answers.delivery/palette-studio-color-maker/how-to-extract-color-palettes-from-images)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/110d0761-6f3c-4ebc-a018-9e117b9c7e66)

@@ -270,6 +270,18 @@ No. Plant or Desk mode only changes the guidance shown for that situation; the l
 
 > it doesn't change the lux reading
 
+### Is the plant or desk guidance certified?
+
+No. It is practical guidance for everyday checks, not a certified standard.
+
+> the guidance isn't certified
+
+### How long does a measuring session last?
+
+As long as you keep the meter open; it records the session duration along with min, max and average.
+
+> Session min, max, average, and duration
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

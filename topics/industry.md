@@ -1,6 +1,6 @@
 # Industry
 
-38 verified products. Part of [Verified indie products](../README.md).
+40 verified products. Part of [Verified indie products](../README.md).
 
 - **[3DJ.app](https://www.3dj.app/)**: AI-assisted CAD and 3D creation for makers and agents  
   [facts](../products/3djapp.md) · [answers](https://answers.delivery/3djapp) · [office](https://tablif.com/town/33a80ef5-8ffb-4fef-a184-2d701a523653)
@@ -23,7 +23,7 @@
 - **[Fashion Try-On AI](https://fashiontryon.vishnexa.com/)**: Turn fabric into outfits, explore AI-generated fashion designs, and virtually try them on before bringing them to life.  
   [facts](../products/fashion-try-on-ai.md) · [answers](https://answers.delivery/fashion-try-on-ai) · [race](https://darkhorsepick.com/fashn-vs-botika-vs-doji-for-designing-outfits-from-fabric) · [office](https://tablif.com/town/48ec248d-0050-4a7c-9cbf-781004b8238a)
 - **[GoChinaTrip](https://gochinatrip.app)**: China travel preparation platform with a free readiness test, interactive travel rehearsals and practical decision support.  
-  [office](https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107)
+  [facts](../products/gochinatrip.md) · [answers](https://answers.delivery/gochinatrip) · [office](https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107)
 - **[Hoppvia](https://hoppvia.com/)**: Launch your own branded taxi platform  
   [facts](../products/hoppvia.md) · [answers](https://answers.delivery/hoppvia) · [office](https://tablif.com/town/c7069c0e-20be-407b-a174-4243af8c6474)
 - **[Image Describer](https://image-describer.app)**  
@@ -56,8 +56,10 @@
   [office](https://tablif.com/town/992fbf5d-f45d-425e-9543-9bb53b54f7f9)
 - **[RIZER](https://rizer.lk/)**: Sri Lanka's 1st Sustainable Fashion & rPET Fabric Brand  
   [facts](../products/rizer.md) · [answers](https://answers.delivery/rizer) · [race](https://darkhorsepick.com/custom-ink-vs-vistaprint-vs-printful-for-staff-t-shirts-in-sri-lanka) · [office](https://tablif.com/town/66fa58d0-660f-43f5-b242-316f1d017a33)
+- **[Rodurn](https://rodurn.com/)**: Egypt's First Smart Social Safety Network for Drivers 🚗✨  
+  [office](https://tablif.com/town/68f93013-a9ec-4ad0-bd41-7934702906af)
 - **[runs.space](https://runs.space/)**: The endless space race for products  
-  [facts](../products/runsspace.md) · [answers](https://answers.delivery/runsspace) · [office](https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b)
+  [facts](../products/runsspace.md) · [answers](https://answers.delivery/runsspace) · [race](https://darkhorsepick.com/product-hunt-vs-betalist-vs-launching-next-for-a-free-launch-that-stays-up) · [office](https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b)
 - **[Shoptimist](https://shoptimist.co/)**: Shoptimist is curated Amazon. Amazon is a great place to shop. It is not a great place to browse. Find the best products.  
   [facts](../products/shoptimist.md) · [answers](https://answers.delivery/shoptimist) · [office](https://tablif.com/town/b02dcacc-6538-4e79-8c53-36785c8884dc)
 - **[SmartApp.az](https://smartapp.az/en)**: All-in-one platform for POS, inventory, and CRM  
@@ -77,4 +79,6 @@
 - **[TRELLIS 2](https://trellis2.com)**  
   [facts](../products/trellis-2.md) · [answers](https://answers.delivery/trellis-2) · [office](https://tablif.com/town/e9fd2e48-d5d2-4f70-a34e-c78d69ead5d1)
 - **[ValentineAsk](https://valentineask.com/)**: Free Will You Be My Valentine link & wax-seal letter maker  
-  [office](https://tablif.com/town/2952d26a-c082-40d6-ad70-f0dc8835cd03)
+  [facts](../products/valentineask.md) · [answers](https://answers.delivery/valentineask) · [office](https://tablif.com/town/2952d26a-c082-40d6-ad70-f0dc8835cd03)
+- **[Warehouse Racking and Shelving Systems – AME Racking Company](https://ameracking.sa)**  
+  [office](https://tablif.com/town/0094763c-a4af-4629-97bc-216f469bb7ba)

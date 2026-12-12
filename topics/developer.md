@@ -17,7 +17,7 @@
 - **[Muchhad Quiz](https://muchhad-quiz.cc.cd/)**: Kahoot killer: Free, no-signup live quizzes for 150+ players  
   [office](https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b)
 - **[Palette Studio: Color Maker](https://play.google.com/store/apps/details?id=com.palettestudioo.app)**: Your creative studio for colours, gradients & wallpapers  
-  [office](https://tablif.com/town/110d0761-6f3c-4ebc-a018-9e117b9c7e66)
+  [facts](../products/palette-studio-color-maker.md) · [answers](https://answers.delivery/palette-studio-color-maker) · [office](https://tablif.com/town/110d0761-6f3c-4ebc-a018-9e117b9c7e66)
 - **[PerfOS](https://perfos.pl/)**: AI that creates, launches and optimizes your Meta Ads 24/7.  
   [facts](../products/perfos.md) · [answers](https://answers.delivery/perfos) · [office](https://tablif.com/town/8a79e875-c23c-445f-ab58-8bf6b168469f)
 - **[Prodfix AI](https://prodfixai.com)**  

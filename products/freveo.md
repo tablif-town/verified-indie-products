@@ -84,6 +84,18 @@ No. Reviews stay up. You can reply to a review, and if one breaks the rules you 
 
 > Every new paid project opens with a deposit invoice, 25% unless you change it.
 
+### Does Freveo take a cut of client payments?
+
+No. Clients pay you directly, and Freveo never handles that money.
+
+> They pay you directly; Freveo never handles that money.
+
+### What happens to my data if I cancel a paid plan?
+
+Nothing is deleted. Your plan runs to the end of the period you paid for, then the account returns to the free plan's limits.
+
+> Your plan runs to the end of the period you already paid for, then the account returns to the free plan's limits.
+
 ## What it does not do
 
 - It doesn't process or hold money transferred between freelancers and their clients.

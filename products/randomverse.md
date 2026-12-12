@@ -293,6 +293,12 @@ Yes. The only exception is a post you reported, which stays hidden for you when 
 
 > The reported post is hidden from the user who reported it to not encounter it again if they scroll back.
 
+### Is there pressure to build an audience?
+
+No. The platform is built so you can share without chasing followers or shaping posts around what performs.
+
+> You don't have to go viral. You don't have to build a following.
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.
@@ -322,6 +328,7 @@ Yes. The only exception is a post you reported, which stays hidden for you when 
 - [How to keep the discovered posts you want to see again](https://answers.delivery/randomverse/how-to-keep-the-random-posts-you-want-to-see-again)
 - [How to read everyday posts from people in other countries](https://answers.delivery/randomverse/how-to-see-everyday-posts-from-people-in-other-countries)
 - [How to see which countries your posts reached](https://answers.delivery/randomverse/how-to-see-which-countries-your-posts-reached)
+- [What to expect from a new algorithm-free social app](https://answers.delivery/randomverse/new-social-media-without-algorithm)
 - [Preparing a video post when there is no length limit](https://answers.delivery/randomverse/preparing-a-video-post-when-there-is-no-length-limit)
 - [Privacy checklist before you sign up for a social app](https://answers.delivery/randomverse/privacy-checklist-before-you-sign-up-for-a-social-app)
 - [Reporting an upsetting post and getting back to browsing](https://answers.delivery/randomverse/reporting-an-upsetting-post-and-getting-back-to-browsing)

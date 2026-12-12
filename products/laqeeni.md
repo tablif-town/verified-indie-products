@@ -204,6 +204,18 @@ Yes. Cold rooms and commercial refrigeration have their own category.
 
 > غرف التبريد والتبريد التجاري
 
+### Can I book a traditional band for a wedding?
+
+Yes. Traditional tagaga groups, folk bands and wedding musicians are listed for weddings and occasions.
+
+> طقاقات وفرق شعبية وعازفين زواجات ومناسبات
+
+### Can I find crochet, pottery or traditional crafts?
+
+Yes. The arts and handmade section covers heritage crafts, paintings, crochet and pottery.
+
+> حرف تراثية، لوحات، كروشيه، فخار
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.

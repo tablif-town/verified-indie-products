@@ -54,6 +54,18 @@ Yes. The watch shows today's activity and a rolling seven-day summary.
 
 > Review today’s activity and a rolling seven-day summary directly on the watch.
 
+### Can I delete my break history?
+
+Yes. You can delete today's history or clear all history in the app, and it is stored only on the watch.
+
+> lets you delete today’s history or clear all history from the app
+
+### Can I use it on night shifts?
+
+With Lifetime Pro you can create a custom schedule that runs overnight, ending on the following day.
+
+> Custom schedules can run overnight when the end time falls on the following day.
+
 ## Longer reads
 
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)

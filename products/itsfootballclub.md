@@ -42,6 +42,12 @@ No. Fans follow along in the phone browser, with nothing to install.
 
 > fans follow along in the browser without an app.
 
+### Can my team move over from Teamer?
+
+Yes. Teamer closed on 5 October 2026, and teams that used it for availability and match days can move over for free and get a full club site.
+
+> Teamer closed on 5 October 2026. If your team used it for availability and match days, you can move to itsfootball.club for free and get a full club site too.
+
 ## Longer reads
 
 - [How to build a free website for your football club](https://answers.delivery/itsfootballclub/how-to-make-a-free-football-club-website)

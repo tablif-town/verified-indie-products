@@ -84,6 +84,12 @@ Yes. There is a 30-day refund with no questions asked.
 
 > 30-day refund, no questions asked
 
+### What stops working when the trial ends?
+
+Without a licence Night Crew stops keeping the Mac awake, and the Mac sleeps on its normal schedule again.
+
+> Without one, Night Crew stops keeping your Mac awake, and it sleeps on its normal schedule again.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.
@@ -100,6 +106,7 @@ Yes. There is a 30-day refund with no questions asked.
 
 ## Longer reads
 
+- [How to keep a MacBook awake on battery](https://answers.delivery/night-crew/keep-macbook-awake-on-battery)
 - [How to close your MacBook while Claude Code is running](https://answers.delivery/night-crew/keep-macbook-awake-with-lid-closed-claude-code)
 
 ## Raced against well-known names

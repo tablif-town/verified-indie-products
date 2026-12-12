@@ -17,4 +17,4 @@
 - **[notchpulse](https://github.com/rahul-adhikari-dev/notchpulse)**: Live CPU, RAM and your coding agents in your Mac's notch  
   [office](https://tablif.com/town/a4f21f39-954f-4eb1-964f-63be669ecfc3)
 - **[Oplema](https://oplema.com)**: We make sense of your data  
-  [office](https://tablif.com/town/106e15f1-1b8c-444c-bb9d-9e167e085c42)
+  [facts](../products/oplema.md) · [answers](https://answers.delivery/oplema) · [office](https://tablif.com/town/106e15f1-1b8c-444c-bb9d-9e167e085c42)

@@ -41,7 +41,7 @@
 - **[MIZAN SEO](https://www.mizanseo.com/)**: All In one SEO Tools and intellegence  
   [facts](../products/mizan-seo.md) · [answers](https://answers.delivery/mizan-seo) · [office](https://tablif.com/town/6260a1ac-7c1a-4b62-831d-db7f319d2e32)
 - **[Olympus Coder](https://github.com/martianacademy/olympus-coder)**: Open-source desktop & VPS workbench for 18+ AI coding agents  
-  [facts](../products/olympus-coder.md) · [answers](https://answers.delivery/olympus-coder) · [office](https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93)
+  [facts](../products/olympus-coder.md) · [answers](https://answers.delivery/olympus-coder) · [race](https://darkhorsepick.com/conductor-vs-zed-vs-warp-for-running-several-coding-agents) · [office](https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93)
 - **[overads.io](https://overads.io/)**: Marketing and GTM that run while you sleep  
   [facts](../products/overadsio.md) · [answers](https://answers.delivery/overadsio) · [office](https://tablif.com/town/e9d979df-8311-43a3-88f9-13e628d55231)
 - **[Rowsend](https://rowsend.com/)**: Marketing emails from your database  
@@ -58,8 +58,8 @@
   [facts](../products/serionflow.md) · [answers](https://answers.delivery/serionflow) · [office](https://tablif.com/town/9674de48-0157-4a8c-b191-a43de397d126)
 - **[Tablif](https://tablif.com/)**: Every new product launch gets a 3D office in Tablif Town. Founders claim theirs, publish pages and climb a weekly Season 1 ranking.  
   [office](https://tablif.com/town/eb2611a1-007f-48b3-8325-6ce864bc2eb9)
-- **[Upbiddr](https://www.upbiddr.com/)**: Showcase your project. Join Upbiddr and get discovered.  
-  [facts](../products/upbiddr.md) · [answers](https://answers.delivery/upbiddr) · [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
+- **[Upbiddr](https://www.upbiddr.com/)**: Showcase your project with a free profile and Ranking Card  
+  [facts](../products/upbiddr.md) · [answers](https://answers.delivery/upbiddr) · [race](https://darkhorsepick.com/devhunt-vs-betalist-vs-launching-next-for-free-dofollow-backlinks) · [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
 - **[Vyne](https://vyne.si/)**: A network for founders where your SI Avatar meets theirs.  
   [facts](../products/vyne.md) · [answers](https://answers.delivery/vyne) · [office](https://tablif.com/town/3bf41479-8f0c-4f51-9a2e-6655871c122c)
 - **[Who's Calling - SPAM Guard](https://wcsg.app/)**: Android call screening and spam blocker for unknown callers  

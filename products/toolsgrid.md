@@ -126,6 +126,18 @@ Yes. The JSON formatter prettifies, minifies, validates and colour-codes JSON in
 
 > Prettify, minify, validate, and color-code JSON payloads in real-time in your browser.
 
+### Who makes ToolsGrid?
+
+Muhammad Javid, a software engineer in Lahore, Pakistan, who builds and maintains it independently.
+
+> ToolsGrid is founded and independently maintained by Muhammad Javid, a software engineer based in Lahore, Pakistan.
+
+### Can it count words and estimate reading time?
+
+Yes. The word counter shows words, characters, sentences, reading time and keyword density as you type.
+
+> Count words, characters, sentences, reading duration, and keyword density in real-time.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

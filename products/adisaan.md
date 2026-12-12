@@ -114,6 +114,18 @@ No. The models answer under their own names, such as Claude or Gemini, never as 
 
 > The models answer through a public endpoint and appear beside them under their own names — Claude, Gemini — never as a human voice.
 
+### Can I see where answers come from?
+
+Yes. A living map shows where each answer came from.
+
+> A living map shows where each answer came from.
+
+### What does &#35;TBWIM stand for?
+
+It is the project's tag for the question behind every question: how you would imagine doing it.
+
+> The best way I imagine.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

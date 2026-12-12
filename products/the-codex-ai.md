@@ -261,7 +261,9 @@ Yes. Creators bundle characters and lore into story universes that you can adopt
 - [How to roleplay with AI models without filters](https://answers.delivery/the-codex-ai/how-to-roleplay-with-uncensored-ai-models)
 - [How to set up a group chat with several AI characters](https://answers.delivery/the-codex-ai/how-to-set-up-a-group-chat-with-several-ai-characters)
 - [How to import a SillyTavern character card](https://answers.delivery/the-codex-ai/import-character-card-sillytavern)
+- [Janitor AI alternatives for roleplay with no filter](https://answers.delivery/the-codex-ai/janitor-ai-alternatives-for-roleplay-with-no-filter)
 - [How to keep private roleplay logs unreadable to admins](https://answers.delivery/the-codex-ai/keep-ai-roleplay-chats-private-with-end-to-end-encryption)
+- [Keeping a DnD party's grudges straight with AI](https://answers.delivery/the-codex-ai/keeping-a-dnd-partys-grudges-straight-with-ai)
 - [How to keep AI characters in one room from sounding alike](https://answers.delivery/the-codex-ai/make-ai-characters-in-a-group-chat-sound-different)
 - [Picking up last night's roleplay on the train](https://answers.delivery/the-codex-ai/picking-up-last-nights-roleplay-on-the-train)
 - [Questions to answer before you pay for a roleplay plan](https://answers.delivery/the-codex-ai/questions-to-answer-before-you-pay-for-a-roleplay-plan)
@@ -271,6 +273,7 @@ Yes. Creators bundle characters and lore into story universes that you can adopt
 ## Raced against well-known names
 
 - [Character.AI vs AI Dungeon vs NovelAI for AI roleplay and storytelling with your own API key, and the dark horse](https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay)
+- [SillyTavern vs Agnaistic vs RisuAI for running character roleplay from a browser tab instead of a local install, and the dark horse](https://darkhorsepick.com/sillytavern-vs-agnai-vs-risuai-for-roleplay-in-the-browser)
 
 ---
 

@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-11",
-  "count": 244,
+  "updated": "2026-12-12",
+  "count": 250,
   "products": [
     {
       "id": "219875",
@@ -205,7 +205,7 @@
       "id": "469020",
       "name": "Arthavi",
       "url": "https://app.arthavi.com/",
-      "tagline": "Family portfolio tracker: now NPS, PMS/AIF, ULIPs & more",
+      "tagline": "Arthavi is a free, privacy-first portfolio tracker built for Indian families to monitor investments and net worth in one dashboard. I NPS, PMS/AIF, ULIPs & more",
       "topic": "Personal",
       "firstSeen": "2026-12-08",
       "verifiedAt": "2026-12-09",
@@ -334,6 +334,10 @@
         {
           "title": "BrightLocal vs Local Falcon vs Site Analyzer for producing local SEO audits for clients, and the dark horse",
           "url": "https://darkhorsepick.com/brightlocal-vs-local-falcon-vs-site-analyzer-for-local-seo-client-audits"
+        },
+        {
+          "title": "Semrush vs Ahrefs vs SE Ranking for auditing many small local clients on a freelancer budget, and the dark horse",
+          "url": "https://darkhorsepick.com/semrush-vs-ahrefs-vs-se-ranking-for-freelancers-with-many-local-clients"
         }
       ],
       "office": "https://tablif.com/town/dc109927-2c84-4657-8798-23a2fc0fc225"
@@ -446,6 +450,19 @@
       "answers": "https://answers.delivery/canopy-arabian-astrology",
       "races": [],
       "office": "https://tablif.com/town/03bf54e0-c8b4-4698-979b-acc2021155c0"
+    },
+    {
+      "id": "440493",
+      "name": "ChatMakky",
+      "url": "https://www.chatmakky.com/",
+      "tagline": "All-in-one AI platform: AI agents, broadcasts, booking, websites, shop, CRM and voice AI",
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-03",
+      "verifiedAt": "2026-12-11",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/29c85577-1b67-46ad-b355-cb564b6663f3"
     },
     {
       "id": "309647",
@@ -666,6 +683,19 @@
         }
       ],
       "office": "https://tablif.com/town/1e95c810-d7ef-4e21-be6a-6e45cffba7f5"
+    },
+    {
+      "id": "389685",
+      "name": "CVBurst",
+      "url": "https://cvburst.com/",
+      "tagline": "Free CV & resume builder, no sign-up, no paywall",
+      "topic": "Work and office",
+      "firstSeen": "2026-11-24",
+      "verifiedAt": "2026-12-11",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/cd3aa964-d092-43ff-b91d-9e46d5a01845"
     },
     {
       "id": "297563",
@@ -1149,8 +1179,8 @@
       "topic": "Visual and media",
       "firstSeen": "2026-09-28",
       "verifiedAt": "2026-12-09",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/geekart-writing.md",
+      "answers": "https://answers.delivery/geekart-writing",
       "races": [],
       "office": "https://tablif.com/town/2ea33873-e830-4f5a-942b-c25889130c96"
     },
@@ -1166,6 +1196,19 @@
       "answers": "https://answers.delivery/geoalarm",
       "races": [],
       "office": "https://tablif.com/town/375f56b4-1f47-439e-adfb-1558070aa60a"
+    },
+    {
+      "id": "518425",
+      "name": "getclip",
+      "url": "https://getclip.app/",
+      "tagline": "Generate high quality faceless videos with ease",
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-11",
+      "verifiedAt": "2026-12-12",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/14b4de79-9fdf-4a29-8f00-26111bf5d81c"
     },
     {
       "id": "241299",
@@ -1219,8 +1262,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-07",
       "verifiedAt": "2026-12-07",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/gochinatrip.md",
+      "answers": "https://answers.delivery/gochinatrip",
       "races": [],
       "office": "https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107"
     },
@@ -1539,6 +1582,19 @@
       "office": "https://tablif.com/town/459b24ae-efcc-4cbf-a23a-d5fda0480f49"
     },
     {
+      "id": "518108",
+      "name": "Kvizar",
+      "url": "https://kvizar.com/",
+      "tagline": "Live quizzes the whole room plays",
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-11",
+      "verifiedAt": "2026-12-11",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/0c1aaaab-4f22-46bd-bda7-4d7057814eb6"
+    },
+    {
       "id": "257961",
       "name": "Laqeeni",
       "url": "https://laqeeni.sa/",
@@ -1772,8 +1828,8 @@
       "topic": "Constraints and privacy",
       "firstSeen": "2026-10-04",
       "verifiedAt": "2026-10-26",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/nullun.md",
+      "answers": "https://answers.delivery/nullun",
       "races": [
         {
           "title": "SystemUI Tuner vs Demo Mode Settings vs Clean Status Bar for getting a clean, controlled status bar on Android store screenshots, and the dark horse",
@@ -1917,8 +1973,8 @@
       "topic": "Desktop and utilities",
       "firstSeen": "2026-11-27",
       "verifiedAt": "2026-12-09",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/notchclippy.md",
+      "answers": "https://answers.delivery/notchclippy",
       "races": [],
       "office": "https://tablif.com/town/0e78d3f9-b25c-41d1-aebb-93af45342159"
     },
@@ -1984,7 +2040,12 @@
       "verifiedAt": "2026-11-29",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/olympus-coder.md",
       "answers": "https://answers.delivery/olympus-coder",
-      "races": [],
+      "races": [
+        {
+          "title": "Conductor vs Zed vs Warp for running Claude Code, Codex and other coding agents side by side from one app, and the dark horse",
+          "url": "https://darkhorsepick.com/conductor-vs-zed-vs-warp-for-running-several-coding-agents"
+        }
+      ],
       "office": "https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93"
     },
     {
@@ -2008,8 +2069,8 @@
       "topic": "Education",
       "firstSeen": "2026-12-07",
       "verifiedAt": "2026-12-07",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/oplema.md",
+      "answers": "https://answers.delivery/oplema",
       "races": [],
       "office": "https://tablif.com/town/106e15f1-1b8c-444c-bb9d-9e167e085c42"
     },
@@ -2073,8 +2134,8 @@
       "topic": "Developer",
       "firstSeen": "2026-12-08",
       "verifiedAt": "2026-12-08",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/palette-studio-color-maker.md",
+      "answers": "https://answers.delivery/palette-studio-color-maker",
       "races": [],
       "office": "https://tablif.com/town/110d0761-6f3c-4ebc-a018-9e117b9c7e66"
     },
@@ -2470,6 +2531,19 @@
       "office": "https://tablif.com/town/3f76be3e-b7a9-4654-a9e5-7ac87c62c3cf"
     },
     {
+      "id": "203477",
+      "name": "Rodurn",
+      "url": "https://rodurn.com/",
+      "tagline": "Egypt's First Smart Social Safety Network for Drivers 🚗✨",
+      "topic": "Industry",
+      "firstSeen": "2026-10-05",
+      "verifiedAt": "2026-12-11",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/68f93013-a9ec-4ad0-bd41-7934702906af"
+    },
+    {
       "id": "246562",
       "name": "Rowsend",
       "url": "https://rowsend.com/",
@@ -2492,7 +2566,12 @@
       "verifiedAt": "2026-11-30",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/runsspace.md",
       "answers": "https://answers.delivery/runsspace",
-      "races": [],
+      "races": [
+        {
+          "title": "Product Hunt vs BetaList vs Launching Next for launching a side project for free somewhere it does not disappear after one day, and the dark horse",
+          "url": "https://darkhorsepick.com/product-hunt-vs-betalist-vs-launching-next-for-a-free-launch-that-stays-up"
+        }
+      ],
       "office": "https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b"
     },
     {
@@ -2984,6 +3063,10 @@
         {
           "title": "Character.AI vs AI Dungeon vs NovelAI for AI roleplay and storytelling with your own API key, and the dark horse",
           "url": "https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay"
+        },
+        {
+          "title": "SillyTavern vs Agnaistic vs RisuAI for running character roleplay from a browser tab instead of a local install, and the dark horse",
+          "url": "https://darkhorsepick.com/sillytavern-vs-agnai-vs-risuai-for-roleplay-in-the-browser"
         }
       ],
       "office": "https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24"
@@ -2998,7 +3081,12 @@
       "verifiedAt": "2026-12-06",
       "facts": null,
       "answers": null,
-      "races": [],
+      "races": [
+        {
+          "title": "Google Keep vs Obsidian vs Todoist for saving a thought on your Android phone fast and sending it where it belongs later, and the dark horse",
+          "url": "https://darkhorsepick.com/google-keep-vs-obsidian-vs-todoist-for-quick-capture-on-android"
+        }
+      ],
       "office": "https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda"
     },
     {
@@ -3111,13 +3199,18 @@
       "id": "278936",
       "name": "Upbiddr",
       "url": "https://www.upbiddr.com/",
-      "tagline": "Showcase your project. Join Upbiddr and get discovered.",
+      "tagline": "Showcase your project with a free profile and Ranking Card",
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-03",
       "verifiedAt": "2026-11-27",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/upbiddr.md",
       "answers": "https://answers.delivery/upbiddr",
-      "races": [],
+      "races": [
+        {
+          "title": "DevHunt vs BetaList vs Launching Next for listing a website or project somewhere that gives a followed link without paying, and the dark horse",
+          "url": "https://darkhorsepick.com/devhunt-vs-betalist-vs-launching-next-for-free-dofollow-backlinks"
+        }
+      ],
       "office": "https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755"
     },
     {
@@ -3141,8 +3234,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-08",
       "verifiedAt": "2026-12-08",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/valentineask.md",
+      "answers": "https://answers.delivery/valentineask",
       "races": [],
       "office": "https://tablif.com/town/2952d26a-c082-40d6-ad70-f0dc8835cd03"
     },
@@ -3233,6 +3326,19 @@
         }
       ],
       "office": "https://tablif.com/town/00962416-bb20-430d-b5b6-1fc4985a9100"
+    },
+    {
+      "id": "530910",
+      "name": "Warehouse Racking and Shelving Systems – AME Racking Company",
+      "url": "https://ameracking.sa",
+      "tagline": null,
+      "topic": "Industry",
+      "firstSeen": "2026-12-12",
+      "verifiedAt": "2026-12-12",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/0094763c-a4af-4629-97bc-216f469bb7ba"
     },
     {
       "id": "133413",
@@ -3407,7 +3513,12 @@
       "verifiedAt": "2026-12-06",
       "facts": null,
       "answers": null,
-      "races": [],
+      "races": [
+        {
+          "title": "Compass for Wear OS watches vs Sound Meter for Watch vs Sensors Info (Wear OS) for checking direction, noise and the sensors inside your Wear OS watch, and the dark horse",
+          "url": "https://darkhorsepick.com/appfour-compass-vs-arges-sound-meter-vs-sensors-info-for-a-wear-os-sensor-toolkit"
+        }
+      ],
       "office": "https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190"
     },
     {
@@ -3424,6 +3535,10 @@
         {
           "title": "LangSmith vs Langfuse vs Helicone for proving AI work to a client, and the dark horse",
           "url": "https://darkhorsepick.com/langsmith-vs-langfuse-vs-helicone-for-client-proof"
+        },
+        {
+          "title": "Zapier MCP vs Composio vs Pipedream for giving your AI chat tools without a monthly plan, and the dark horse",
+          "url": "https://darkhorsepick.com/zapier-mcp-vs-composio-vs-pipedream-for-one-time-ai-tool-access"
         }
       ],
       "office": "https://tablif.com/town/9c321314-f71a-453a-ab69-71c3387ecdd8"

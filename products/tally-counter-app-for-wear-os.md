@@ -288,6 +288,12 @@ Hold your finger on the screen. A long press opens Options instead of adding to 
 
 > tap anywhere to count up and hold to open Options
 
+### Does the rotating bezel on a Galaxy Watch work?
+
+Yes. You can turn the watch crown or the bezel to change the count.
+
+> Tap to count up or down, or turn the watch crown or bezel.
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

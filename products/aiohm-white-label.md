@@ -60,6 +60,18 @@ For €5,490, or three payments of €1,997, you get the licence, 90 days of Aca
 
 > Or three payments of €1,997 (€5,991 total). Includes the licence, 90 days of Academy guidance and three months of AI Concierge.
 
+### What does AIOHM run on?
+
+It runs as a Laravel 12, MariaDB and Redis stack on a private Linux VPS sized to your number of tenants.
+
+> AIOHM runs as a Laravel 12, MariaDB, and Redis stack on a private Linux VPS sized to tenant count.
+
+### Which AI model does M.U.S.E. use?
+
+It runs on your own ShareAI account, on the model you pick, with a monthly request and token cap checked before each call.
+
+> Muse runs on your own ShareAI account, on the model you pick, under a monthly request and token ceiling checked before every call.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

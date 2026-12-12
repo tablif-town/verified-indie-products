@@ -10,7 +10,7 @@
   [facts](../products/aion-2-pets.md) · [answers](https://answers.delivery/aion-2-pets) · [office](https://tablif.com/town/900df8b3-7236-4493-9511-c15d10874a54)
 - **[AIPICKS.CA](https://aipicks.ca/)**: AI Sports Picks & AI Betting Predictions for UFC, NHL. more  
   [race](https://darkhorsepick.com/rithmm-vs-edge-ai-vs-ai-tennis-predictions-for-pay-per-pick-table-tennis) · [office](https://tablif.com/town/bd685820-e79a-4e74-bde2-834d573c8f4c)
-- **[Arthavi](https://app.arthavi.com/)**: Family portfolio tracker: now NPS, PMS/AIF, ULIPs & more  
+- **[Arthavi](https://app.arthavi.com/)**: Arthavi is a free, privacy-first portfolio tracker built for Indian families to monitor investments and net worth in one dashboard. I NPS, PMS/AIF, ULIPs & more  
   [office](https://tablif.com/town/86e8f79b-011e-4654-806a-813a77212809)
 
 ## B
@@ -132,7 +132,7 @@
 - **[TextFromReel](https://textfromreel.com)**: Instagram transcript generator: paste a public Reel link and get the full text with timestamps in seconds.  
   [facts](../products/textfromreel.md) · [answers](https://answers.delivery/textfromreel) · [office](https://tablif.com/town/9f14c4c6-074c-4764-bfcc-c9c40f11136c)
 - **[ThoughtFerry](https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry)**: Capture a thought now, send it where it belongs later  
-  [office](https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda)
+  [race](https://darkhorsepick.com/google-keep-vs-obsidian-vs-todoist-for-quick-capture-on-android) · [office](https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda)
 
 ## V
 
@@ -154,4 +154,4 @@
 - **[WristPet](https://play.google.com/store/apps/details?id=com.quazmoz.wristpet)**: A habit tracker where your streaks grow a virtual pet  
   [race](https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits) · [office](https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288)
 - **[WristSense](https://play.google.com/store/apps/details?id=com.quazmoz.wristsense)**: See which sensors your Wear OS watch has, then use them  
-  [office](https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190)
+  [race](https://darkhorsepick.com/appfour-compass-vs-arges-sound-meter-vs-sensors-info-for-a-wear-os-sensor-toolkit) · [office](https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190)

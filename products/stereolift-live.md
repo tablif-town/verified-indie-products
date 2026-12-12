@@ -234,6 +234,18 @@ On your PC. Capture, depth estimation and encoding run there, and the picture st
 
 > Capture and 3D conversion run on your PC. The picture streams to your Quest over your local network.
 
+### Can I switch between 2D and 3D without taking the headset off?
+
+Yes. You switch modes inside the headset whenever you need to.
+
+> Switch modes in the headset whenever you need to.
+
+### Can I watch YouTube in 3D with it?
+
+Yes, if it plays on your PC screen. StereoLift Live converts whatever is on the screen, with a few seconds of delay in 3D mode.
+
+> StereoLift Live captures what’s on your PC screen. No files to export or upload.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

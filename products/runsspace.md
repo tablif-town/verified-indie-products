@@ -40,6 +40,12 @@ Verify the live badge on your site, get fuel from 5 different people, or reach O
 
 > The link is followed once you put the live badge on your own site and verify it, once 5 different people fuel your rocket (Liftoff), or once your rocket reaches Orbit.
 
+### Can I vote for my own product?
+
+No. Fuelling your own rocket is blocked. You can earn it a little flown fuel in The Climb, which never counts in the weekly sprint.
+
+> Giving your own rocket a vote is blocked in the database as well as in the interface.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.
@@ -57,6 +63,11 @@ Verify the live badge on your site, get fuel from 5 different people, or reach O
 ## Longer reads
 
 - [How to launch a side project for free without ads](https://answers.delivery/runsspace/how-to-launch-a-side-project-for-free)
+- [How to use a startup directories list in 2026](https://answers.delivery/runsspace/startup-directories-list-2026)
+
+## Raced against well-known names
+
+- [Product Hunt vs BetaList vs Launching Next for launching a side project for free somewhere it does not disappear after one day, and the dark horse](https://darkhorsepick.com/product-hunt-vs-betalist-vs-launching-next-for-a-free-launch-that-stays-up)
 
 ---
 

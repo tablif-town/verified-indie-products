@@ -1,0 +1,43 @@
+# GoChinaTrip
+
+China travel preparation platform with a free readiness test, interactive travel rehearsals and practical decision support.
+
+- **Site:** [gochinatrip.app](https://gochinatrip.app)
+- **Topic:** [Industry](../topics/industry.md)
+- **Ownership verified:** 2026-12-07
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### What free tools are available on GoChinaTrip?
+
+GoChinaTrip offers free self-assessment tools including the China Travel Readiness Test, the Travel Rehearsal scenario simulator, and the Shanghai Playbook.
+
+> Start with either free tool; the complete guide is optional.
+
+### How much does the full GoChinaTrip guide cost?
+
+The All-Access Pass costs $9.99 and includes complete preparation blueprints and rescue scripts.
+
+> The $9.99 All-Access Pass gives you the complete blueprint to travel with clarity, dignity, and fewer surprises.
+
+### Does completing the readiness assessment guarantee visa or entry eligibility?
+
+No. The Readiness Test tracks your self-reported preparation progress against the checklist. It does not assess visa eligibility, determine immigration decisions, or guarantee entry into China or personal safety. Always check current visa and entry requirements with the relevant official authorities.
+
+> The score reflects your own checklist progress, not a guarantee of safety or entry eligibility.
+
+### Does the checklist help me pick an eSIM for China?
+
+Yes. GoChinaTrip helps you check the key things before choosing an eSIM for China: whether it is data-only or includes a phone number and SMS, whether your phone supports eSIM, and whether the plan provides suitable coverage. It also reminds you to check access to essential apps and prepare a backup connection. GoChinaTrip does not sell eSIMs or guarantee any provider's service.
+
+> Check whether the plan is data-only or includes a phone number and SMS, confirm device compatibility and coverage
+
+## Longer reads
+
+- [How to prepare for traveling to China](https://answers.delivery/gochinatrip/how-to-prepare-for-traveling-to-china)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107)

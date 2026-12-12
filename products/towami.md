@@ -291,6 +291,18 @@ In the shop workspace at app.towami.com, which handles products, channels and th
 
 > Shop workspace - products, channels, and the regional catalog from one panel.
 
+### Can I connect Google Search Console?
+
+Yes, from the Start plan up. It is part of Advanced SEO, together with search preview and 301 redirects.
+
+> Advanced SEO: Search preview, 301 redirects, Search Console
+
+### Can I see how a product page will look in Google before I publish?
+
+Yes, on the Start plan and above. Advanced SEO includes a search preview.
+
+> Advanced SEO: Search preview, 301 redirects, Search Console
+
 ## What it does not do
 
 - It doesn't include online payments on the Free and Start plans. They start with Business.

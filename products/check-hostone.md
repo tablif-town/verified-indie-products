@@ -90,6 +90,12 @@ Up to 25. You set Max servers from 1 to 25, and picking more countries than that
 
 > Max servers caps how many run the check, from 1 to 25.
 
+### Which HTTP methods and protocols can the HTTP check use?
+
+HEAD, GET or OPTIONS, over HTTP, HTTPS or HTTP2. You can also set the path and port, or paste a full URL to fill them in.
+
+> Options are the request method (HEAD, GET, OPTIONS), protocol (HTTP, HTTPS, HTTP2), path and port.
+
 ## What it does not do
 
 - It doesn't keep saved result links active after 90 days.

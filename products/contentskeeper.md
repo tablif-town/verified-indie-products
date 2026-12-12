@@ -64,6 +64,7 @@ $9.99 a year, or $24.99 once for Lifetime, which never renews.
 
 ## Longer reads
 
+- [Which columns an insurance inventory template needs](https://answers.delivery/contentskeeper/home-inventory-list-for-insurance-template)
 - [How to create a home inventory for insurance](https://answers.delivery/contentskeeper/how-to-make-a-home-inventory-for-insurance)
 
 ---

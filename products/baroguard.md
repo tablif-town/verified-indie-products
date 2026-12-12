@@ -282,6 +282,18 @@ Android 11 and up, per the founder. The watch also needs a built-in barometer.
 
 > Requires Android 11 and up.
 
+### Is there a 48-hour chart window?
+
+No. The chart offers 24-hour, 7-day and 30-day windows.
+
+> No. The chart offers 24-hour, 7-day and 30-day windows; there is no 48-hour window.
+
+### Can the climb rate show in feet per minute?
+
+Yes. Vertical speed can be shown in m/s or ft/min.
+
+> See current, 5-second, and 30-second rates in m/s or ft/min.
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.

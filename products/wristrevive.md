@@ -312,6 +312,12 @@ It means the matched test did not show the change helping your drain. Results ca
 
 > Find out whether a change appears helpful, unhelpful or inconclusive without relying on guesswork.
 
+### Does my battery data leave the watch?
+
+Measurements are taken on the watch. If you install the optional phone app, data syncs to your paired phone through Wear OS Data Layer, and you export files only when you choose.
+
+> synchronizes with your paired watch through Wear OS Data Layer
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.
@@ -343,6 +349,7 @@ It means the matched test did not show the change helping your drain. Results ca
 - [How to get a conclusive result from a battery scan](https://answers.delivery/wristrevive/how-to-get-a-conclusive-result-from-a-battery-scan)
 - [How to review your watch battery history on a phone](https://answers.delivery/wristrevive/how-to-review-your-watch-battery-history-on-a-phone)
 - [How to tell a worn watch battery from a settings problem](https://answers.delivery/wristrevive/is-my-smartwatch-battery-worn-out-or-is-it-my-settings)
+- [How to track down Pixel Watch battery drain](https://answers.delivery/wristrevive/pixel-watch-battery-drain)
 - [Check the evidence before you factory reset your watch](https://answers.delivery/wristrevive/should-i-factory-reset-my-smartwatch-to-fix-battery-drain)
 - [How to check if your watch loses battery overnight](https://answers.delivery/wristrevive/smartwatch-battery-drains-overnight)
 - [Testing whether a busy group chat costs watch battery](https://answers.delivery/wristrevive/testing-whether-a-busy-group-chat-costs-watch-battery)

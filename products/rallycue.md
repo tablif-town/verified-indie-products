@@ -48,6 +48,18 @@ You can recover the active match after the app is recreated, and that is free.
 
 > Recover an active match after the app is recreated
 
+### Is the microphone listening the whole match?
+
+No. It only listens after you tap Listen, each session is short and visible, and raw audio is not stored.
+
+> Voice input is explicitly user-started. RallyCue does not continuously or passively listen.
+
+### Can I undo a point I gave to the wrong player?
+
+Yes. Undo restores the exact previous accepted score.
+
+> Exact Undo of the previous accepted state
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)

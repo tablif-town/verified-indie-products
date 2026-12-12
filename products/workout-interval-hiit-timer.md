@@ -54,6 +54,18 @@ No. It is a one-time purchase.
 
 > One-time purchase, no subscription
 
+### Can I see the timer on my watch face?
+
+Yes. A watch face complication shows the timer status.
+
+> Watch face complication for timer status
+
+### Where are my saved routines kept?
+
+On the watch itself. There is no account, so nothing needs to sync to a server.
+
+> Saved routines stored locally on your watch
+
 ## Longer reads
 
 - [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)

@@ -264,8 +264,10 @@ Yes. RIZER supplies the whole range so a uniform programme can come from one sou
 - [How to order matching jerseys for a school sports team](https://answers.delivery/rizer/custom-sports-jerseys-for-school-teams-in-sri-lanka)
 - [How to order branded uniforms made from recycled plastic](https://answers.delivery/rizer/eco-friendly-bulk-uniforms-from-recycled-plastic)
 - [How to choose the fabric weight for custom T-shirts](https://answers.delivery/rizer/how-to-choose-the-fabric-weight-for-custom-t-shirts)
+- [How to work out what custom T-shirts cost](https://answers.delivery/rizer/how-to-work-out-what-custom-t-shirts-cost)
 - [Logo checklist before ordering branded apparel](https://answers.delivery/rizer/logo-checklist-before-ordering-branded-apparel)
 - [Quote request template for a custom apparel order](https://answers.delivery/rizer/quote-request-template-for-a-custom-apparel-order)
+- [What wetlook fabric GSM works for team jerseys](https://answers.delivery/rizer/wetlook-fabric-gsm)
 
 ## Raced against well-known names
 

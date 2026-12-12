@@ -48,9 +48,25 @@ No. Olympus reuses the login of the claude CLI you already have, with a Pro, Max
 
 > Reuses existing claude CLI login
 
+### Can several agents work at the same time without clashing?
+
+Yes. Tasks can be handed to parallel sub-sessions, each in its own isolated Git worktree.
+
+> delegate tasks to parallel sub-sessions in isolated Git worktrees
+
+### What do the agents share with each other?
+
+A common \~/.olympus folder: MEMORY.md, INSTRUCTIONS.md, BUGS.md, AGENTS.md, skills and cross-agent session transcripts, instead of a separate folder per vendor.
+
+> Every agent shares MEMORY.md, INSTRUCTIONS.md, BUGS.md, AGENTS.md, skills, and cross-agent session transcripts
+
 ## Longer reads
 
 - [How to run Claude Code in a desktop app on Linux](https://answers.delivery/olympus-coder/claude-code-desktop-app-linux)
+
+## Raced against well-known names
+
+- [Conductor vs Zed vs Warp for running Claude Code, Codex and other coding agents side by side from one app, and the dark horse](https://darkhorsepick.com/conductor-vs-zed-vs-warp-for-running-several-coding-agents)
 
 ---
 

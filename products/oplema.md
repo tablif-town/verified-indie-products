@@ -1,0 +1,57 @@
+# Oplema
+
+We make sense of your data
+
+- **Site:** [oplema.com](https://oplema.com)
+- **Topic:** [Education](../topics/education.md)
+- **Ownership verified:** 2026-12-07
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Do new users get free cloud credits upon email verification?
+
+Yes, verifying your email provides $10 of cloud credits once, which remain valid for 3 months.
+
+> Verify your email and you also get $10 of cloud usage once, for 3 months
+
+### How much does data transfer cost after the initial free amount?
+
+Connector transfers are free up to 50 MB per run, after which usage costs $0.01 per GB.
+
+> Each read or write through a connector is free up to 50 MB, then $0.01 per GB.
+
+### Are local files uploaded to external servers when processing data?
+
+No, data files processed locally on your computer stay on your machine and are not sent to cloud servers.
+
+> Local files never leave you
+
+### Can I share a dashboard with people who have no account?
+
+Yes. You publish a dashboard at its own link, and people who open that link do not need an account or a paid seat.
+
+> Publish a dashboard at its own link. Link viewers don't need an account.
+
+## What it does not do
+
+- It doesn't allow cloud execution runs to exceed 5 minutes per run.
+
+  > Up to 5 minutes a run; boot time and failed runs count.
+
+- It doesn't write back output data to business applications like HubSpot, Notion, or Stripe.
+
+  > Oplema reads from 20 sources and writes results back to 13 of them.
+
+- It doesn't make connector transfers free beyond 50 MB per transfer.
+
+  > Connector reads and writes over 50 MB per transfer use cloud usage, even in a local run.
+
+## Longer reads
+
+- [How to trace raw data numbers back to source](https://answers.delivery/oplema/how-to-trace-raw-data-numbers-back-to-source)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/106e15f1-1b8c-444c-bb9d-9e167e085c42)

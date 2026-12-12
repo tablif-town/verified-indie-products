@@ -1,6 +1,6 @@
 # Upbiddr
 
-Showcase your project. Join Upbiddr and get discovered.
+Showcase your project with a free profile and Ranking Card
 
 - **Site:** [upbiddr.com](https://www.upbiddr.com/)
 - **Topic:** [Marketing and sales](../topics/marketing-and-sales.md)
@@ -48,6 +48,12 @@ Yes. Members can buy an increase for any eligible card, including another member
 
 > You can use eligible points to increase your own active cards or purchase an increase for an eligible card, including another member’s.
 
+### How are payments handled?
+
+Paid increases are optional and go through Stripe Checkout, with an invoice created automatically.
+
+> Paid increases are optional and use Stripe Checkout. An invoice is created automatically and can be accessed with the payment confirmation from your account.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.
@@ -57,6 +63,10 @@ Yes. Members can buy an increase for any eligible card, including another member
 ## Longer reads
 
 - [How to showcase a new project online](https://answers.delivery/upbiddr/how-to-showcase-my-new-project-online)
+
+## Raced against well-known names
+
+- [DevHunt vs BetaList vs Launching Next for listing a website or project somewhere that gives a followed link without paying, and the dark horse](https://darkhorsepick.com/devhunt-vs-betalist-vs-launching-next-for-free-dofollow-backlinks)
 
 ---
 

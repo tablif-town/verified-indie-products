@@ -13,7 +13,7 @@
 - **[FreeCreate](https://freecreate.app)**  
   [facts](../products/freecreate.md) · [answers](https://answers.delivery/freecreate) · [office](https://tablif.com/town/bd81d04d-34c5-4d4a-b6d8-08acd8d42335)
 - **[GeekArt Writing](https://www.geekart.ai/en)**: Shape your draft with AI, without losing control.  
-  [office](https://tablif.com/town/2ea33873-e830-4f5a-942b-c25889130c96)
+  [facts](../products/geekart-writing.md) · [answers](https://answers.delivery/geekart-writing) · [office](https://tablif.com/town/2ea33873-e830-4f5a-942b-c25889130c96)
 - **[Grainform](https://grainform.app/)**: Turn still images into living grain art  
   [facts](../products/grainform.md) · [answers](https://answers.delivery/grainform) · [office](https://tablif.com/town/26c4d635-b7a4-4bfb-a5dc-d08031304428)
 - **[Haphazard Martians](https://martians.playlandnam.space/)**: Build rovers. Crash rovers. Rovers are your friends now  

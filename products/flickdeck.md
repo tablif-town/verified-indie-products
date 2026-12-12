@@ -54,6 +54,18 @@ Presentations are one of the listed uses. The gesture calls a webhook you set up
 
 > presentation workflows
 
+### Can I use a public Home Assistant URL when I am away from home?
+
+Yes, as long as the URL uses HTTPS. Plain HTTP only works for validated targets on your local network.
+
+> Public webhook URLs must use HTTPS.
+
+### Are secret headers copied to the watch?
+
+No. In the current release, secret header values stay off the watch.
+
+> Secret header values are not synced to the watch in this release.
+
 ## Longer reads
 
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)

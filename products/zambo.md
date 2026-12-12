@@ -168,6 +168,12 @@ Yes. Receipt Bot can join a Grok team and file each bot's work as checkable rece
 
 > Every bot's work, filed and checkable.
 
+### Do I need an API key to connect it?
+
+No. You add one URL to your AI and there is no key.
+
+> ONE URL. NO KEY.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.
@@ -188,6 +194,7 @@ Yes. Receipt Bot can join a Grok team and file each bot's work as checkable rece
 
 ## Longer reads
 
+- [Can you transfer ChatGPT chat history to Claude](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/transfer-chatgpt-chat-history-to-claude)
 - [AI code reviews and changelogs for solo developers](https://answers.delivery/zambo/for-developers-conducting-repository-audits-and-code-r)
 - [Showing clients the steps behind AI-made work](https://answers.delivery/zambo/for-freelancers-and-agencies-who-deliver-ai-made-work-)
 - [How to move work between AI chats without starting over](https://answers.delivery/zambo/how-to-move-work-between-ai-models-without-losing-context)
@@ -200,6 +207,7 @@ Yes. Receipt Bot can join a Grok team and file each bot's work as checkable rece
 ## Raced against well-known names
 
 - [LangSmith vs Langfuse vs Helicone for proving AI work to a client, and the dark horse](https://darkhorsepick.com/langsmith-vs-langfuse-vs-helicone-for-client-proof)
+- [Zapier MCP vs Composio vs Pipedream for giving your AI chat tools without a monthly plan, and the dark horse](https://darkhorsepick.com/zapier-mcp-vs-composio-vs-pipedream-for-one-time-ai-tool-access)
 
 ---
 

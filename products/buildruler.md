@@ -168,6 +168,12 @@ Yes. Results are planning estimates, so check measurements, local codes and supp
 
 > Results are estimates for planning. Check measurements, local codes and supplier figures before you buy or build.
 
+### Can it calculate epoxy for a table pour?
+
+Yes. The epoxy calculator gives ounces and gallons of resin for a pour or a coating.
+
+> Ounces and gallons of epoxy resin for a pour or coating.
+
 ## What it does not do
 
 - It doesn't provide guaranteed final engineering calculations or local code compliance checks.
@@ -178,6 +184,7 @@ Yes. Results are planning estimates, so check measurements, local codes and supp
 
 - [How to calculate building materials for DIY projects](https://answers.delivery/buildruler-free-material-calculators/how-to-calculate-materials-for-home-projects)
 - [How to work out stair stringers for deck steps](https://answers.delivery/buildruler-free-material-calculators/how-to-lay-out-stair-stringers-for-deck-steps)
+- [How to budget around building material price increases](https://answers.delivery/buildruler/building-material-price-increases-2026)
 - [How much mulch to buy for your garden beds](https://answers.delivery/buildruler/calculate-how-much-mulch-is-needed-for-a-garden)
 - [How many bags of concrete or tons of gravel to buy](https://answers.delivery/buildruler/how-to-estimate-concrete-and-gravel-quantities)
 

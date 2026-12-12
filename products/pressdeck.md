@@ -282,6 +282,18 @@ Not really. It is built for simple, predictable button shortcuts, not automation
 
 > PressDeck is built for simple, predictable hardware button shortcuts rather than complex automation or macro workflows.
 
+### Can I turn pages in an e-reader with the volume buttons?
+
+No. PressDeck does not tap or swipe the screen, so it cannot act as a page turner inside another app.
+
+> PressDeck does not use AccessibilityService to read screen content, read typed text, tap or swipe the interface
+
+### Where do shortcut screenshots get saved?
+
+Wherever your phone saves its normal screenshots. PressDeck asks Android to take it and never handles the image.
+
+> PressDeck asks Android to perform the screenshot and does not receive, inspect, store, or process the screenshot pixels.
+
 ## What it does not do
 
 - It doesn't remap the power button.

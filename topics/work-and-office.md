@@ -1,6 +1,6 @@
 # Work and office
 
-26 verified products. Part of [Verified indie products](../README.md).
+27 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Queue Master](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)**: Batch CSVs & queue prompts in your AI tabs or own API  
   [facts](../products/ai-queue-master.md) · [answers](https://answers.delivery/ai-queue-master) · [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
@@ -14,6 +14,8 @@
   [race](https://darkhorsepick.com/final-round-ai-vs-parakeet-ai-vs-interview-coder-for-short-job-hunts) · [office](https://tablif.com/town/549ea53b-7f3c-4ace-ac00-4545e8cb08a8)
 - **[CloudDisk](https://getclouddisk.com/)**: Stream all your cloud drives right in Finder  
   [office](https://tablif.com/town/9da9f55f-89a6-499d-bda8-e81079c52d53)
+- **[CVBurst](https://cvburst.com/)**: Free CV & resume builder, no sign-up, no paywall  
+  [office](https://tablif.com/town/cd3aa964-d092-43ff-b91d-9e46d5a01845)
 - **[Dispoly](https://dispoly.net/)**: Dispoly: Book vehicles, rooms and equipment in one place  
   [facts](../products/dispoly.md) · [answers](https://answers.delivery/dispoly) · [office](https://tablif.com/town/29390ac8-a779-47b1-8f92-797b41c0ea77)
 - **[DonePDF – Free PDF Tools](https://donepdf.com/)**: Free online PDF tools. No signup. No watermark.  

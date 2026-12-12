@@ -215,6 +215,12 @@ Yes, in the phone app. You track planned sets next to the weights and reps you a
 
 > Track planned sets, recorded weights and repetitions
 
+### Can I see a summary once a watch workout ends?
+
+Yes. On the watch you can review what you completed in the session, and look back at workout and exercise history later.
+
+> Keep track of your active session, switch exercises, pause or resume, and review what you completed.
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.
