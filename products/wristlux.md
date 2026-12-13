@@ -318,6 +318,7 @@ As long as you keep the meter open; it records the session duration along with m
 - [Light checklist for viewing a flat before you rent](https://answers.delivery/wristlux/light-checklist-for-viewing-a-flat-before-you-rent)
 - [How to check if your desk is bright enough to work](https://answers.delivery/wristlux/light-meter-app-for-wear-os-watch)
 - [How to match a plant light chart to real lux readings](https://answers.delivery/wristlux/light-meter-for-plants-chart)
+- [How accurate is a lux meter app on a watch](https://answers.delivery/wristlux/lux-meter-app-accuracy)
 - [How to get a foot-candle reading without a meter](https://answers.delivery/wristlux/measure-lux-and-foot-candles-without-a-meter)
 - [How to use your watch as a light meter with no phone app](https://answers.delivery/wristlux/wear-os-ambient-light-meter-app)
 - [What to look for in a lux meter app for Android](https://answers.delivery/wristlux/what-to-look-for-in-a-lux-meter-app-for-android)

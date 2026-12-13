@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-12",
-  "count": 250,
+  "updated": "2026-12-13",
+  "count": 258,
   "products": [
     {
       "id": "219875",
@@ -1172,6 +1172,19 @@
       "office": "https://tablif.com/town/74ba4753-63f7-43f6-b42a-3859cd2330b0"
     },
     {
+      "id": "518183",
+      "name": "G'Day Xpress",
+      "url": "https://gdayx.press/",
+      "tagline": "3D flower bouquet e-cards, also from your AI assistant",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-12-11",
+      "verifiedAt": "2026-12-12",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/07a4880b-87f2-4239-9a4b-33af4efa2c9e"
+    },
+    {
       "id": "185899",
       "name": "GeekArt Writing",
       "url": "https://www.geekart.ai/en",
@@ -1563,8 +1576,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-12-09",
       "verifiedAt": "2026-12-10",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/keyframery.md",
+      "answers": "https://answers.delivery/keyframery",
       "races": [],
       "office": "https://tablif.com/town/2091ff19-144b-4d9a-ae2f-c7467d9e16dc"
     },
@@ -1605,6 +1618,10 @@
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/laqeeni.md",
       "answers": "https://answers.delivery/laqeeni",
       "races": [
+        {
+          "title": "Google Business Profile vs Zid vs Haraj for getting customers to find and contact a home business in Saudi Arabia, and the dark horse",
+          "url": "https://darkhorsepick.com/google-business-profile-vs-zid-vs-haraj-for-a-saudi-home-business"
+        },
         {
           "title": "Haraj vs OpenSooq vs Sufrat Albait for finding home cooks, occasion vendors and local pros you can message directly, and the dark horse",
           "url": "https://darkhorsepick.com/haraj-vs-opensooq-vs-sufrat-albait-for-riyadh-home-businesses"
@@ -2108,8 +2125,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-09",
       "verifiedAt": "2026-12-10",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/othera.md",
+      "answers": "https://answers.delivery/othera",
       "races": [],
       "office": "https://tablif.com/town/7bc905a2-4d4e-4b8d-a65a-9acbd4a8537e"
     },
@@ -2210,6 +2227,19 @@
       "office": "https://tablif.com/town/8a79e875-c23c-445f-ab58-8bf6b168469f"
     },
     {
+      "id": "546742",
+      "name": "Petit Wiki",
+      "url": "https://petitwiki.com",
+      "tagline": null,
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-13",
+      "verifiedAt": "2026-12-13",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/11631fe1-8703-4f84-a84a-4b45928037f6"
+    },
+    {
       "id": "262863",
       "name": "picttool",
       "url": "https://picttool.com",
@@ -2261,8 +2291,8 @@
       "topic": "More products",
       "firstSeen": "2026-12-10",
       "verifiedAt": "2026-12-10",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/postersize-ai.md",
+      "answers": "https://answers.delivery/postersize-ai",
       "races": [],
       "office": "https://tablif.com/town/8a2ba875-190e-4aec-bd36-612a32b26569"
     },
@@ -2513,9 +2543,26 @@
         {
           "title": "Custom Ink vs Vistaprint vs Printful for ordering custom staff and event T-shirts in Sri Lanka, and the dark horse",
           "url": "https://darkhorsepick.com/custom-ink-vs-vistaprint-vs-printful-for-staff-t-shirts-in-sri-lanka"
+        },
+        {
+          "title": "owayo vs spized vs Kukri Sports for ordering a custom team kit, and the dark horse",
+          "url": "https://darkhorsepick.com/owayo-vs-spized-vs-kukri-for-a-club-kit-order-in-sri-lanka"
         }
       ],
       "office": "https://tablif.com/town/66fa58d0-660f-43f5-b242-316f1d017a33"
+    },
+    {
+      "id": "546743",
+      "name": "Road to Area 51 Wiki",
+      "url": "https://roadtoarea51.net",
+      "tagline": null,
+      "topic": "Work and office",
+      "firstSeen": "2026-12-13",
+      "verifiedAt": "2026-12-13",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/10378009-bb51-437b-8820-08a2aae749a4"
     },
     {
       "id": "317971",
@@ -2634,8 +2681,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-12-11",
       "verifiedAt": "2026-12-11",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/santa-visit-video.md",
+      "answers": "https://answers.delivery/santa-visit-video",
       "races": [],
       "office": "https://tablif.com/town/e1a3a80c-df51-482a-a4ad-07ec42fc7beb"
     },
@@ -2884,6 +2931,19 @@
       "office": "https://tablif.com/town/897e34a6-1344-428b-9530-eca9e15f2997"
     },
     {
+      "id": "297946",
+      "name": "StartsNest",
+      "url": "https://startsnest.site/",
+      "tagline": "Finance & Business Ideas for Startups",
+      "topic": "Industry",
+      "firstSeen": "2026-11-10",
+      "verifiedAt": "2026-12-13",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/ce4592e2-48bc-47d1-9fef-42b81cb85e02"
+    },
+    {
       "id": "268424",
       "name": "StereoLift Live",
       "url": "https://stereolift.live/",
@@ -2894,6 +2954,10 @@
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/stereolift-live.md",
       "answers": "https://answers.delivery/stereolift-live",
       "races": [
+        {
+          "title": "Virtual Desktop vs Immersed vs ALVR for getting the desktop of a Linux PC into a Meta Quest headset, and the dark horse",
+          "url": "https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-alvr-for-a-linux-pc-and-quest-3"
+        },
         {
           "title": "Virtual Desktop vs Immersed vs Owl3D for watching your PC screen in live 3D on a Quest, and the dark horse",
           "url": "https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-owl3d-for-live-3d-desktop-on-quest"
@@ -3037,6 +3101,32 @@
       "office": "https://tablif.com/town/0379eb3b-b01f-4d5d-bfeb-f03a5507d9df"
     },
     {
+      "id": "532196",
+      "name": "Temp Mail",
+      "url": "https://temp-mail.app",
+      "tagline": null,
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-12",
+      "verifiedAt": "2026-12-12",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/45cd907a-7b53-48bc-ae7a-ca96d140716b"
+    },
+    {
+      "id": "508397",
+      "name": "Terndesk",
+      "url": "https://terndesk.com/hello/producthunt",
+      "tagline": "Fast keyboard-first email with a CLI. Your mail stays local.",
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-10",
+      "verifiedAt": "2026-12-12",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/aefe4cc2-51b3-4cc2-a7e8-f2263d491b2f"
+    },
+    {
       "id": "443867",
       "name": "TextFromReel",
       "url": "https://textfromreel.com",
@@ -3079,8 +3169,8 @@
       "topic": "Personal",
       "firstSeen": "2026-11-13",
       "verifiedAt": "2026-12-06",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/thoughtferry.md",
+      "answers": "https://answers.delivery/thoughtferry",
       "races": [
         {
           "title": "Google Keep vs Obsidian vs Todoist for saving a thought on your Android phone fast and sending it where it belongs later, and the dark horse",
@@ -3253,6 +3343,19 @@
       "office": "https://tablif.com/town/d384e734-805e-4369-a3df-2ba16dcdd083"
     },
     {
+      "id": "546744",
+      "name": "VaultShield",
+      "url": "https://vaultshield.app",
+      "tagline": "Encrypted photo and video vault for iPhone and iPad. No account.",
+      "topic": "Personal",
+      "firstSeen": "2026-12-13",
+      "verifiedAt": "2026-12-13",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/f057fde4-70a0-4ea1-a60c-b90df9049687"
+    },
+    {
       "id": "422183",
       "name": "Vibe Ranked",
       "url": "https://viberanked.com/",
@@ -3323,6 +3426,10 @@
         {
           "title": "Fitbit vs Garmin vs Samsung Health for walking breaks when you sit too long, and the dark horse",
           "url": "https://darkhorsepick.com/fitbit-vs-garmin-vs-samsung-health-for-walking-breaks"
+        },
+        {
+          "title": "Stretchly vs Workrave vs Time Out for getting up from the desk and walking during your breaks, not just closing a reminder, and the dark horse",
+          "url": "https://darkhorsepick.com/stretchly-vs-workrave-vs-time-out-for-breaks-you-actually-walk"
         }
       ],
       "office": "https://tablif.com/town/00962416-bb20-430d-b5b6-1fc4985a9100"
@@ -3431,8 +3538,8 @@
       "topic": "Developer",
       "firstSeen": "2026-11-19",
       "verifiedAt": "2026-12-06",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/wristconvert.md",
+      "answers": "https://answers.delivery/wristconvert",
       "races": [],
       "office": "https://tablif.com/town/dd1fd3c2-8e58-4b40-9099-f620484d5c47"
     },
@@ -3462,8 +3569,8 @@
       "topic": "Personal",
       "firstSeen": "2026-11-12",
       "verifiedAt": "2026-11-23",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/wristpet.md",
+      "answers": "https://answers.delivery/wristpet",
       "races": [
         {
           "title": "Finch vs TickTick vs Loop Habit Tracker for tracking habits from your Wear OS watch, and the dark horse",
@@ -3480,9 +3587,14 @@
       "topic": "Visual and media",
       "firstSeen": "2026-11-21",
       "verifiedAt": "2026-12-06",
-      "facts": null,
-      "answers": null,
-      "races": [],
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/wristrandom.md",
+      "answers": "https://answers.delivery/wristrandom",
+      "races": [
+        {
+          "title": "Wheel of Names vs Picker Wheel vs RANDOM.ORG for making a quick random pick from a Wear OS watch, and the dark horse",
+          "url": "https://darkhorsepick.com/wheel-of-names-vs-picker-wheel-vs-random-org-for-quick-picks-on-a-wear-os-watch"
+        }
+      ],
       "office": "https://tablif.com/town/b69f2cc2-cfd3-42c5-9171-29b747921a04"
     },
     {
@@ -3511,8 +3623,8 @@
       "topic": "Personal",
       "firstSeen": "2026-11-20",
       "verifiedAt": "2026-12-06",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/wristsense.md",
+      "answers": "https://answers.delivery/wristsense",
       "races": [
         {
           "title": "Compass for Wear OS watches vs Sound Meter for Watch vs Sensors Info (Wear OS) for checking direction, noise and the sensors inside your Wear OS watch, and the dark horse",
@@ -3542,6 +3654,19 @@
         }
       ],
       "office": "https://tablif.com/town/9c321314-f71a-453a-ab69-71c3387ecdd8"
+    },
+    {
+      "id": "508263",
+      "name": "Zillinity",
+      "url": "https://spaces.zillinity.app/",
+      "tagline": "Turn your mood into a personalized wellness space",
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-10",
+      "verifiedAt": "2026-12-13",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/c6d4661a-8309-44f3-88e7-d88638d3e931"
     },
     {
       "id": "236876",

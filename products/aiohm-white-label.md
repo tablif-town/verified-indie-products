@@ -72,6 +72,12 @@ It runs on your own ShareAI account, on the model you pick, with a monthly reque
 
 > Muse runs on your own ShareAI account, on the model you pick, under a monthly request and token ceiling checked before every call.
 
+### Can I buy AIOHM from outside Romania?
+
+Yes. AIOHM sells hosted workspaces and white-label licences to customers worldwide.
+
+> AIOHM accepts customers worldwide for both hosted workspaces and white-label licences.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.
@@ -86,6 +92,7 @@ It runs on your own ShareAI account, on the model you pick, with a monthly reque
 
 - [How to keep AI content on brand for every client](https://answers.delivery/aiohm-white-label/how-to-keep-ai-content-on-brand-for-multiple-clients)
 - [How to white label an agency operating system](https://answers.delivery/aiohm-white-label/how-to-white-label-an-agency-operating-system)
+- [How to fix redirect\_uri\_mismatch in Google OAuth](https://answers.delivery/aiohm-white-label/redirect-uri-mismatch-google-oauth)
 
 ---
 

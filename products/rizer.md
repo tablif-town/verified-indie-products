@@ -263,6 +263,8 @@ Yes. RIZER supplies the whole range so a uniform programme can come from one sou
 - [How to order T-shirts for a school or charity event](https://answers.delivery/rizer/custom-eco-friendly-event-t-shirts)
 - [How to order matching jerseys for a school sports team](https://answers.delivery/rizer/custom-sports-jerseys-for-school-teams-in-sri-lanka)
 - [How to order branded uniforms made from recycled plastic](https://answers.delivery/rizer/eco-friendly-bulk-uniforms-from-recycled-plastic)
+- [Is recycled polyester good for uniforms](https://answers.delivery/rizer/for-buyers-asking-whether-recycled-polyester-is-good-e)
+- [Getting customized polo T-shirts made in Sri Lanka](https://answers.delivery/rizer/getting-customized-polo-t-shirts-made-in-sri-lanka)
 - [How to choose the fabric weight for custom T-shirts](https://answers.delivery/rizer/how-to-choose-the-fabric-weight-for-custom-t-shirts)
 - [How to work out what custom T-shirts cost](https://answers.delivery/rizer/how-to-work-out-what-custom-t-shirts-cost)
 - [Logo checklist before ordering branded apparel](https://answers.delivery/rizer/logo-checklist-before-ordering-branded-apparel)
@@ -272,6 +274,7 @@ Yes. RIZER supplies the whole range so a uniform programme can come from one sou
 ## Raced against well-known names
 
 - [Custom Ink vs Vistaprint vs Printful for ordering custom staff and event T-shirts in Sri Lanka, and the dark horse](https://darkhorsepick.com/custom-ink-vs-vistaprint-vs-printful-for-staff-t-shirts-in-sri-lanka)
+- [owayo vs spized vs Kukri Sports for ordering a custom team kit, and the dark horse](https://darkhorsepick.com/owayo-vs-spized-vs-kukri-for-a-club-kit-order-in-sri-lanka)
 
 ---
 

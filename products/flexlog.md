@@ -238,6 +238,7 @@ Yes. On the watch you can review what you completed in the session, and look bac
 ## Longer reads
 
 - [A setup checklist for a watch-first lifting log](https://answers.delivery/flexlog/a-setup-checklist-for-a-watch-first-lifting-log)
+- [How to follow a planned lifting routine set by set](https://answers.delivery/flexlog/follow-a-planned-lifting-routine-on-android)
 - [Getting through a crowded gym session with no phone](https://answers.delivery/flexlog/getting-through-a-crowded-gym-session-with-no-phone)
 - [How to Keep Gym Rest Periods on Track with a Watch Timer](https://answers.delivery/flexlog/gym-rest-timer-for-watch)
 - [How to keep your lifting log simple mid-workout](https://answers.delivery/flexlog/how-to-log-gym-sets-on-wear-os)
@@ -247,6 +248,7 @@ Yes. On the watch you can review what you completed in the session, and look bac
 - [How to track a workout and rest periods on Wear OS](https://answers.delivery/flexlog/how-to-track-a-workout-and-rest-periods-on-wear-os)
 - [How to turn a past workout into a reusable routine](https://answers.delivery/flexlog/how-to-turn-a-past-workout-into-a-reusable-routine)
 - [How to log gym sets when your phone has no signal](https://answers.delivery/flexlog/log-workouts-without-internet)
+- [How to keep a workout log without making an account](https://answers.delivery/flexlog/offline-workout-tracker-for-android)
 - [How to keep a workout log on Android without an account](https://answers.delivery/flexlog/offline-workout-tracker-for-android-2)
 - [How to know if you lifted more than last session](https://answers.delivery/flexlog/track-lifting-progress-on-a-watch)
 - [How to train without carrying your phone around](https://answers.delivery/flexlog/track-strength-training-without-a-phone)

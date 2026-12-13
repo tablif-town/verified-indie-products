@@ -1,0 +1,69 @@
+# WristRandom
+
+Dice, coin flips and team picks on your Wear OS watch
+
+- **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristrandom](https://play.google.com/store/apps/details?id=com.quazmoz.wristrandom)
+- **Topic:** [Visual and media](../topics/visual-and-media.md)
+- **Ownership verified:** 2026-12-06
+
+WristRandom is a randomizer for Wear OS: dice with multi-die rolls, coin flips including best-of-three, random numbers from a range, a list picker, team splitting and a visual wheel. Dice, coin, numbers and the sample picker are free, with haptics, a Tile and a complication. Pro is a one-time purchase for saved lists, teams, the wheel, history and remove-after-pick. Runs on the watch with no phone, account, ads or subscription.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Is WristRandom free?
+
+Yes. Dice, coin flips, random numbers and the picker with a sample list are free. Pro is an optional one-time purchase.
+
+> WristRandom Pro is an optional one-time purchase that unlocks:
+
+### Can I roll more than one die at a time?
+
+Yes. The dice tool covers common die types and multi-die rolls, and it is in the free tier.
+
+> Dice for common die types and multi-die rolls
+
+### Does it need my phone?
+
+No. It runs directly on Wear OS with no phone companion app and no account.
+
+> WristRandom runs directly on Wear OS and does not require a phone companion app or app account.
+
+### What does Pro unlock?
+
+Custom saved lists, team splitting, the visual wheel, local result history and remove-after-pick.
+
+> Remove-after-pick workflows
+
+### Can it pick each name only once before starting over?
+
+Yes, with Pro. Remove-after-pick leaves chosen items out of the pool until you reset it.
+
+> Remove-after-pick can temporarily exclude selected items from the current picker pool until you reset it
+
+## What it does not do
+
+- It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.
+
+  > Its randomization is not cryptographic, gambling-certified, security-audited, or suitable for safety-critical decisions.
+
+- It doesn't generate results from the Tile or complication in the background.
+
+  > These surfaces are event-driven and do not generate random results in the background.
+
+- It doesn't include team splitting, the wheel or saved lists in the free tier.
+
+  > Picker using the bundled sample list
+
+## Longer reads
+
+- [How to roll dice on a Wear OS watch at the table](https://answers.delivery/wristrandom/wear-os-dice-roller)
+
+## Raced against well-known names
+
+- [Wheel of Names vs Picker Wheel vs RANDOM.ORG for making a quick random pick from a Wear OS watch, and the dark horse](https://darkhorsepick.com/wheel-of-names-vs-picker-wheel-vs-random-org-for-quick-picks-on-a-wear-os-watch)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/b69f2cc2-cfd3-42c5-9171-29b747921a04)

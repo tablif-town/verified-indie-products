@@ -36,6 +36,18 @@ Yes. You can extract colors straight from an image and then adjust each shade.
 
 > Extract colors directly from images.
 
+### Can I look up a color by its HEX code?
+
+Yes. You can search by HEX code or browse colors by mood.
+
+> Discover colors by mood or search using HEX codes.
+
+### What resolution can I export at?
+
+Up to 8K, so gradients and wallpapers stay sharp on large screens.
+
+> Create high-resolution exports up to 8K.
+
 ## Longer reads
 
 - [How to extract color palettes from images](https://answers.delivery/palette-studio-color-maker/how-to-extract-color-palettes-from-images)

@@ -68,6 +68,8 @@ On the watch itself. There is no account, so nothing needs to sync to a server.
 
 ## Longer reads
 
+- [How to time boxing rounds from your wrist](https://answers.delivery/workout-interval-hiit-timer/boxing-round-timer-app)
+- [How to run a Tabata timer on a Wear OS watch](https://answers.delivery/workout-interval-hiit-timer/tabata-timer-wear-os)
 - [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)
 
 ---

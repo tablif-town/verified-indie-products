@@ -180,6 +180,18 @@ The exact limits are not listed. The developer says some scale and automation fe
 
 > Some scale and automation features are available through optional Pro access.
 
+### Can I save a page that changes often, like a timetable?
+
+Yes. Mark it for automatic refresh, and if a newer copy cannot be fetched, the older saved copy stays readable.
+
+> keeps freshness separate from availability so an older saved copy does not suddenly become unusable just because it is stale
+
+### Does FetchAhead help with research across many linked pages?
+
+Smart Scope can add nearby pages, a section or a docs structure to your capture, while you decide how far it goes.
+
+> Smart Scope can prepare nearby pages, a relevant section, documentation structure, supported feed or collection while keeping the scope bounded and under your control.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

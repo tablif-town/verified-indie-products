@@ -240,6 +240,12 @@ Yes. Creators bundle characters and lore into story universes that you can adopt
 
 > Bundle characters and lore into shareable story universes with granular spoiler shields and 1-click community adoption.
 
+### Can I see exactly what gets sent to the model?
+
+Yes. The OmniSight pre-flight prompt inspector shows the context before it goes out, so you can check which lore and memory made it in.
+
+> What is the OmniSight™ Pre-Flight Prompt Inspector and Context Transparency?
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.
@@ -253,6 +259,7 @@ Yes. Creators bundle characters and lore into story universes that you can adopt
 - [How to keep long AI stories from forgetting details](https://answers.delivery/the-codex-ai/ai-roleplay-forgets-story-details)
 - [How to stop an AI roleplay from speaking for your character](https://answers.delivery/the-codex-ai/ai-roleplay-model-stops-player-actions-puppeteering)
 - [How to try another story choice without losing the first](https://answers.delivery/the-codex-ai/branch-an-ai-roleplay-story-to-try-a-different-choice)
+- [Character card examples to fill in before you play](https://answers.delivery/the-codex-ai/character-card-examples-to-fill-in-before-you-play)
 - [For writers who want to turn AI scenes into a manuscript](https://answers.delivery/the-codex-ai/for-fiction-writers-who-want-to-turn-ai-assisted-scene)
 - [For SillyTavern users who want a browser-based setup](https://answers.delivery/the-codex-ai/for-sillytavern-users-who-want-their-characters-and-lo)
 - [How to connect your own API key for AI roleplay](https://answers.delivery/the-codex-ai/how-to-connect-your-own-api-key-for-ai-roleplay)

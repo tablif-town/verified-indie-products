@@ -60,6 +60,18 @@ Yes. Undo restores the exact previous accepted score.
 
 > Exact Undo of the previous accepted state
 
+### What is the difference between Point Commands and Natural Score?
+
+Point Commands are direct scoring commands, while Natural Score lets you call the current score. Natural Score is the Pro mode.
+
+> Point Commands for direct scoring commands
+
+### Does it handle deuce, advantage and tiebreaks?
+
+Yes. The scoring engine covers love to 40, deuce and advantage, games, sets, tiebreaks and match completion.
+
+> Deuce and advantage
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)

@@ -66,8 +66,15 @@ No. In the current release, secret header values stay off the watch.
 
 > Secret header values are not synced to the watch in this release.
 
+### Can I share logs without exposing my webhook details?
+
+Logs and exports are redacted by default, which makes them safer to share when you ask for help.
+
+> Redacted logs and exports by default
+
 ## Longer reads
 
+- [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)
 
 ## Raced against well-known names

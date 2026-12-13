@@ -46,6 +46,18 @@ No. Fuelling your own rocket is blocked. You can earn it a little flown fuel in 
 
 > Giving your own rocket a vote is blocked in the database as well as in the interface.
 
+### Is there a cash prize?
+
+No. The weekly winner gets a gold badge, a story page, a blessing and a free day of Spotlight, never cash.
+
+> The weekly winner earns a gold badge, a story page, a blessing and a free day of Spotlight, never cash.
+
+### What does it take to win the week?
+
+The most fuel that week, from at least two different people. One person's Super Fuel cannot crown a rocket alone.
+
+> To be crowned, a rocket needs fuel from at least two different people in the week.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

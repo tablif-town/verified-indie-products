@@ -1,6 +1,6 @@
 # Personal
 
-46 verified products. Part of [Verified indie products](../README.md).
+47 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w)
 
@@ -132,7 +132,7 @@
 - **[TextFromReel](https://textfromreel.com)**: Instagram transcript generator: paste a public Reel link and get the full text with timestamps in seconds.  
   [facts](../products/textfromreel.md) · [answers](https://answers.delivery/textfromreel) · [office](https://tablif.com/town/9f14c4c6-074c-4764-bfcc-c9c40f11136c)
 - **[ThoughtFerry](https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry)**: Capture a thought now, send it where it belongs later  
-  [race](https://darkhorsepick.com/google-keep-vs-obsidian-vs-todoist-for-quick-capture-on-android) · [office](https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda)
+  [facts](../products/thoughtferry.md) · [answers](https://answers.delivery/thoughtferry) · [race](https://darkhorsepick.com/google-keep-vs-obsidian-vs-todoist-for-quick-capture-on-android) · [office](https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda)
 
 ## V
 
@@ -140,18 +140,20 @@
   [office](https://tablif.com/town/b5554769-87a6-419e-8338-e8c66b2f568c)
 - **[Valeri](https://valeri.tech/)**: Indie games & apps, ranked by players, not budgets  
   [facts](../products/valeri.md) · [answers](https://answers.delivery/valeri) · [office](https://tablif.com/town/d384e734-805e-4369-a3df-2ba16dcdd083)
+- **[VaultShield](https://vaultshield.app)**: Encrypted photo and video vault for iPhone and iPad. No account.  
+  [office](https://tablif.com/town/f057fde4-70a0-4ea1-a60c-b90df9049687)
 
 ## W
 
 - **[WagerNest](https://wagernest.app/)**: Wagernest - Live Sports Betting Intelligence tool  
   [facts](../products/wagernest.md) · [answers](https://answers.delivery/wagernest) · [race](https://darkhorsepick.com/action-network-vs-pikkit-vs-outlier-for-crypto-sportsbook-research) · [office](https://tablif.com/town/42b0e802-0c33-4f19-9d58-a26af4fc0d00)
 - **[WalkReset](https://play.google.com/store/apps/details?id=com.quazmoz.walkreset)**: Walking-break reminders that check you actually walked  
-  [facts](../products/walkreset.md) · [answers](https://answers.delivery/walkreset) · [race](https://darkhorsepick.com/fitbit-vs-garmin-vs-samsung-health-for-walking-breaks) · [office](https://tablif.com/town/00962416-bb20-430d-b5b6-1fc4985a9100)
+  [facts](../products/walkreset.md) · [answers](https://answers.delivery/walkreset) · [race](https://darkhorsepick.com/fitbit-vs-garmin-vs-samsung-health-for-walking-breaks) · [race](https://darkhorsepick.com/stretchly-vs-workrave-vs-time-out-for-breaks-you-actually-walk) · [office](https://tablif.com/town/00962416-bb20-430d-b5b6-1fc4985a9100)
 - **[Wings Chess](https://wingschess.com/)**: Learn chess with an AI coach that explains every move  
   [facts](../products/wings-chess.md) · [answers](https://answers.delivery/wings-chess) · [office](https://tablif.com/town/42fcd17c-d3d9-4364-9852-348db0d97b7d)
 - **[Workout Interval HIIT Timer](https://play.google.com/store/apps/details?id=com.quazmoz.intervaltimer)**: A Wear OS interval timer you feel instead of watch  
   [facts](../products/workout-interval-hiit-timer.md) · [answers](https://answers.delivery/workout-interval-hiit-timer) · [office](https://tablif.com/town/f9f7fecd-e63c-429a-a812-008f32a2ce69)
 - **[WristPet](https://play.google.com/store/apps/details?id=com.quazmoz.wristpet)**: A habit tracker where your streaks grow a virtual pet  
-  [race](https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits) · [office](https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288)
+  [facts](../products/wristpet.md) · [answers](https://answers.delivery/wristpet) · [race](https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits) · [office](https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288)
 - **[WristSense](https://play.google.com/store/apps/details?id=com.quazmoz.wristsense)**: See which sensors your Wear OS watch has, then use them  
-  [race](https://darkhorsepick.com/appfour-compass-vs-arges-sound-meter-vs-sensors-info-for-a-wear-os-sensor-toolkit) · [office](https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190)
+  [facts](../products/wristsense.md) · [answers](https://answers.delivery/wristsense) · [race](https://darkhorsepick.com/appfour-compass-vs-arges-sound-meter-vs-sensors-info-for-a-wear-os-sensor-toolkit) · [office](https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190)

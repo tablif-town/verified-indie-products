@@ -96,6 +96,12 @@ HEAD, GET or OPTIONS, over HTTP, HTTPS or HTTP2. You can also set the path and p
 
 > Options are the request method (HEAD, GET, OPTIONS), protocol (HTTP, HTTPS, HTTP2), path and port.
 
+### Can I run a traceroute from another country?
+
+Yes. The traceroute tool traces the network path to a host hop by hop from the measurement servers you choose.
+
+> Trace the network path to a host hop by hop
+
 ## What it does not do
 
 - It doesn't keep saved result links active after 90 days.

@@ -246,6 +246,18 @@ Yes, if it plays on your PC screen. StereoLift Live converts whatever is on the 
 
 > StereoLift Live captures what’s on your PC screen. No files to export or upload.
 
+### Can I look at my own photos in 3D?
+
+Yes. Open them on your PC and switch to 3D, and the depth is estimated from each picture.
+
+> AI running on your NVIDIA GPU estimates how near or far objects appear in each frame.
+
+### Should I work in 2D or 3D mode?
+
+Use 2D for clicking, typing and anything that needs a quick response, and 3D for watching. 3D adds a short processing delay.
+
+> A short processing buffer adds a few seconds of delay, so use 2D when you need a quick response.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.
@@ -284,6 +296,7 @@ Yes, if it plays on your PC screen. StereoLift Live converts whatever is on the 
 
 ## Raced against well-known names
 
+- [Virtual Desktop vs Immersed vs ALVR for getting the desktop of a Linux PC into a Meta Quest headset, and the dark horse](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-alvr-for-a-linux-pc-and-quest-3)
 - [Virtual Desktop vs Immersed vs Owl3D for watching your PC screen in live 3D on a Quest, and the dark horse](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-owl3d-for-live-3d-desktop-on-quest)
 
 ---

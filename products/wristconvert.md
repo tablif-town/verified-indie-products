@@ -1,0 +1,65 @@
+# WristConvert
+
+81 units in 11 categories, converted on your Wear OS watch
+
+- **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristconvert](https://play.google.com/store/apps/details?id=com.quazmoz.wristconvert)
+- **Topic:** [Developer](../topics/developer.md)
+- **Ownership verified:** 2026-12-06
+
+WristConvert is an offline unit converter for Wear OS: temperature, length, mass, volume, area, speed, pressure, time, energy, digital data and angle, 81 units in all. Enter a value with the keypad or rotary input, swap units with one tap, and save up to 12 favorite pairs. Your first three favorites sit in a Tile. No account, ads, analytics or phone companion. Pro is a one-time purchase for fixed precision and extra equivalent units.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Does WristConvert need my phone nearby?
+
+No. Core conversions run on the watch itself, so you can convert with the phone left at home or in a bag.
+
+> Core conversions run locally on the watch and do not require a phone companion.
+
+### How many units does it cover?
+
+81 units across 11 categories, including temperature, length, mass, volume, area, speed, pressure, time, energy, digital data and angle.
+
+> 81 units across 11 categories
+
+### Is it free, and what does Pro cost?
+
+The app is free to install. Pro is an optional one-time lifetime purchase, with no subscription.
+
+> WristConvert Pro is an optional one-time lifetime purchase that adds fixed decimal precision and expanded equivalent-unit results below the primary conversion. There is no subscription.
+
+### What does Pro add?
+
+Fixed decimal precision and extra equivalent-unit results shown under the main conversion. Basic conversions work without it.
+
+> adds fixed decimal precision and expanded equivalent-unit results below the primary conversion
+
+### Can it convert currencies?
+
+No. It does not do currency or live exchange-rate conversions, only physical and digital units.
+
+> It does not provide currency or live exchange-rate conversions.
+
+## What it does not do
+
+- It doesn't convert currencies or show live exchange rates.
+
+  > It does not provide currency or live exchange-rate conversions.
+
+- It isn't a phone app. It runs on Wear OS watches.
+
+  > Convert everyday measurements directly on your Wear OS watch without reaching for your phone.
+
+- It isn't meant for safety-critical, medical, legal, financial or certified engineering decisions.
+
+  > Verify results independently before using them for safety-critical, medical, legal, financial, or certified engineering decisions.
+
+## Longer reads
+
+- [Metric to imperial converter app for your wrist](https://answers.delivery/wristconvert/metric-to-imperial-converter-app)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/dd1fd3c2-8e58-4b40-9099-f620484d5c47)

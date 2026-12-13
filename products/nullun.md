@@ -80,7 +80,9 @@ App developers, creators, designers and marketers preparing store screenshots, m
 
 ## Longer reads
 
+- [Cleaning up Play Store screenshots with an Android editor](https://answers.delivery/nullun/cleaning-up-play-store-screenshots-with-an-android-editor)
 - [How to set a fake battery percentage in Android screenshots](https://answers.delivery/nullun/fake-battery-percentage-screenshot-android)
+- [How to customize the status bar in Android 15 screenshots](https://answers.delivery/nullun/how-to-customize-the-status-bar-in-android-15-screenshots)
 
 ## Raced against well-known names
 

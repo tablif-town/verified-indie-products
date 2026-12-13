@@ -7,4 +7,4 @@
 - **[dirtool](https://dirtool.com/)**: Software directory with hand-reviewed listings  
   [facts](../products/dirtool.md) · [answers](https://answers.delivery/dirtool) · [office](https://tablif.com/town/968173fd-0c73-41ce-90ce-c470f7f8c893)
 - **[postersize ai](https://postersize.org)**  
-  [office](https://tablif.com/town/8a2ba875-190e-4aec-bd36-612a32b26569)
+  [facts](../products/postersize-ai.md) · [answers](https://answers.delivery/postersize-ai) · [office](https://tablif.com/town/8a2ba875-190e-4aec-bd36-612a32b26569)

@@ -303,6 +303,18 @@ Yes, on the Start plan and above. Advanced SEO includes a search preview.
 
 > Advanced SEO: Search preview, 301 redirects, Search Console
 
+### Can I add my own logo and banners?
+
+Yes. Design controls let you add a logo, navigation, pages and banners without code.
+
+> Add your logo, navigation, pages and banners
+
+### Do all my products have to appear in the marketplace?
+
+No. For each product you choose your own store, the regional marketplace or both.
+
+> Do all my products have to appear in the marketplace? No. You choose whether each product appears in your own store, the regional marketplace, or both.
+
 ## What it does not do
 
 - It doesn't include online payments on the Free and Start plans. They start with Business.

@@ -294,6 +294,12 @@ Yes. Vertical speed can be shown in m/s or ft/min.
 
 > See current, 5-second, and 30-second rates in m/s or ft/min.
 
+### Can the Tile show a small pressure graph?
+
+Yes. Tile layouts include cached pressure, trend context, mini graphs or estimated altitude.
+
+> Use selectable Tile layouts for cached pressure, trend context, mini graphs, or estimated altitude.
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.

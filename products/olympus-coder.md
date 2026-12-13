@@ -50,7 +50,7 @@ No. Olympus reuses the login of the claude CLI you already have, with a Pro, Max
 
 ### Can several agents work at the same time without clashing?
 
-Yes. Tasks can be handed to parallel sub-sessions, each in its own isolated Git worktree.
+Yes. Tasks can be handed to parallel sub-sessions. In a git repo each one can run in its own Git worktree, so they never share a working copy. Worktrees are optional.
 
 > delegate tasks to parallel sub-sessions in isolated Git worktrees
 
@@ -59,6 +59,18 @@ Yes. Tasks can be handed to parallel sub-sessions, each in its own isolated Git 
 A common \~/.olympus folder: MEMORY.md, INSTRUCTIONS.md, BUGS.md, AGENTS.md, skills and cross-agent session transcripts, instead of a separate folder per vendor.
 
 > Every agent shares MEMORY.md, INSTRUCTIONS.md, BUGS.md, AGENTS.md, skills, and cross-agent session transcripts
+
+### Is the source code open?
+
+Yes. Olympus Coder is released under the Apache-2.0 license and the code is public on GitHub.
+
+> Olympus Coder is a free, Apache-2.0 desktop workbench
+
+### Can I add MCP servers for my agents?
+
+Yes. The MCP tab lets you add one of 47 official endpoints, search a registry, or enter your own URL or command.
+
+> Add server: 47 official endpoints, registry search, or your own URL or command.
 
 ## Longer reads
 

@@ -294,6 +294,12 @@ Yes. You can turn the watch crown or the bezel to change the count.
 
 > Tap to count up or down, or turn the watch crown or bezel.
 
+### Can I count without looking at the watch?
+
+Mostly. Every increment gives a light haptic, so you can feel each count, and in full-screen tap mode the whole screen counts up.
+
+> every increment already gives a light haptic
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.
@@ -323,6 +329,7 @@ Yes. You can turn the watch crown or the bezel to change the count.
 - [How to keep track of swim sets and lengths together](https://answers.delivery/tally-counter-app-for-wear-os/count-swimming-laps-on-smartwatch)
 - [Counting rejects on a shift when phones stay in lockers](https://answers.delivery/tally-counter-app-for-wear-os/counting-rejects-on-a-shift-when-phones-stay-in-lockers)
 - [How to count prayers on your watch without a phone](https://answers.delivery/tally-counter-app-for-wear-os/digital-tasbih-counter-for-smartwatch)
+- [How to use a golf stroke counter watch on the course](https://answers.delivery/tally-counter-app-for-wear-os/golf-stroke-counter-watch)
 - [How to add a tally counter Tile to your Wear OS watch](https://answers.delivery/tally-counter-app-for-wear-os/how-to-add-a-tally-counter-tile-to-your-wear-os-watch)
 - [How to count drill reps during a coaching session](https://answers.delivery/tally-counter-app-for-wear-os/how-to-count-drill-reps-during-a-coaching-session)
 - [How to stop losing count of your laps in the pool](https://answers.delivery/tally-counter-app-for-wear-os/how-to-count-swimming-laps-on-smartwatch)

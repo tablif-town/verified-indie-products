@@ -264,6 +264,18 @@ It turns the findings into a step-by-step action plan written so your client can
 
 > The AI assistant turns findings into a step-by-step action plan your client can actually follow.
 
+### Is the yearly plan billed upfront?
+
+Yes. Yearly plans are charged once a year, for example €290 for Starter, which works out to €24.17 a month.
+
+> Facturé 290 € par an
+
+### How long does a full local audit take with it?
+
+About 30 minutes for a local audit that covers Google Maps visibility, NAP consistency and a prioritized action plan.
+
+> Audit local en 30 minutes : visibilité Google Maps, cohérence NAP et plan d’action priorisé.
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

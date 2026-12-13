@@ -66,13 +66,21 @@ With Lifetime Pro you can create a custom schedule that runs overnight, ending o
 
 > Custom schedules can run overnight when the end time falls on the following day.
 
+### Will reminders arrive exactly on time?
+
+Not always to the minute. Timing follows Wear OS and Android scheduling, so treat it as close but not exact.
+
+> Reminder timing uses the scheduling behavior provided by Wear OS and Android and should not be treated as exact or safety-critical.
+
 ## Longer reads
 
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)
+- [How to pick a stand up reminder app you won't ignore](https://answers.delivery/walkreset/stand-up-reminder-app)
 
 ## Raced against well-known names
 
 - [Fitbit vs Garmin vs Samsung Health for walking breaks when you sit too long, and the dark horse](https://darkhorsepick.com/fitbit-vs-garmin-vs-samsung-health-for-walking-breaks)
+- [Stretchly vs Workrave vs Time Out for getting up from the desk and walking during your breaks, not just closing a reminder, and the dark horse](https://darkhorsepick.com/stretchly-vs-workrave-vs-time-out-for-breaks-you-actually-walk)
 
 ---
 

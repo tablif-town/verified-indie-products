@@ -90,6 +90,12 @@ Without a licence Night Crew stops keeping the Mac awake, and the Mac sleeps on 
 
 > Without one, Night Crew stops keeping your Mac awake, and it sleeps on its normal schedule again.
 
+### Which AI coding agents does it watch?
+
+Five of them: Claude Code, Codex, Cursor, Gemini CLI and Antigravity. If an agent outside that list is running, Night Crew will not hold the Mac awake for it.
+
+> Agent watching for Claude Code, Codex, Cursor, Gemini CLI and Antigravity
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.
@@ -106,6 +112,7 @@ Without a licence Night Crew stops keeping the Mac awake, and the Mac sleeps on 
 
 ## Longer reads
 
+- [MacBook lid closed with no external monitor](https://answers.delivery/night-crew/for-macbook-users-who-want-the-lid-closed-without-an-e)
 - [How to keep a MacBook awake on battery](https://answers.delivery/night-crew/keep-macbook-awake-on-battery)
 - [How to close your MacBook while Claude Code is running](https://answers.delivery/night-crew/keep-macbook-awake-with-lid-closed-claude-code)
 

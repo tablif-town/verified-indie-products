@@ -294,6 +294,12 @@ Wherever your phone saves its normal screenshots. PressDeck asks Android to take
 
 > PressDeck asks Android to perform the screenshot and does not receive, inspect, store, or process the screenshot pixels.
 
+### Can battery saving settings stop my shortcuts?
+
+They can. Button behaviour depends on things like power management and screen state, so check the result again after changing battery settings.
+
+> Physical button behavior can vary by Android version, phone manufacturer, software build, screen state, media state, Do Not Disturb settings, active audio route, and power management.
+
 ## What it does not do
 
 - It doesn't remap the power button.

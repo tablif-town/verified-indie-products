@@ -228,8 +228,10 @@ Yes. The arts and handmade section covers heritage crafts, paintings, crochet an
 
 ## Longer reads
 
+- [How to check AC repair prices in Riyadh](https://answers.delivery/laqeeni/ac-repair-riyadh-price)
 - [How to agree a fair price with a technician directly](https://answers.delivery/laqeeni/agree-price-directly-with-a-technician-without-commission)
 - [How to check a home repair worker before you pay](https://answers.delivery/laqeeni/check-a-handyman-is-trustworthy-in-saudi-arabia)
+- [How to find an event planner in Saudi Arabia](https://answers.delivery/laqeeni/event-planner-saudi-arabia)
 - [How to find a home baker for a custom cake](https://answers.delivery/laqeeni/find-a-home-baker-for-a-custom-cake-in-saudi-arabia)
 - [For Saudi tradespeople who want customers without fees](https://answers.delivery/laqeeni/for-craftsmen-and-home-service-workers-in-saudi-arabia)
 - [For families planning an event with local vendors](https://answers.delivery/laqeeni/for-families-in-saudi-arabia-planning-a-wedding-birthd)
@@ -243,6 +245,7 @@ Yes. The arts and handmade section covers heritage crafts, paintings, crochet an
 
 ## Raced against well-known names
 
+- [Google Business Profile vs Zid vs Haraj for getting customers to find and contact a home business in Saudi Arabia, and the dark horse](https://darkhorsepick.com/google-business-profile-vs-zid-vs-haraj-for-a-saudi-home-business)
 - [Haraj vs OpenSooq vs Sufrat Albait for finding home cooks, occasion vendors and local pros you can message directly, and the dark horse](https://darkhorsepick.com/haraj-vs-opensooq-vs-sufrat-albait-for-riyadh-home-businesses)
 
 ---

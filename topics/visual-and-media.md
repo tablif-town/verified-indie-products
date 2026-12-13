@@ -1,6 +1,6 @@
 # Visual and media
 
-19 verified products. Part of [Verified indie products](../README.md).
+22 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -22,6 +22,8 @@
   [facts](../products/mixify.md) · [answers](https://answers.delivery/mixify) · [office](https://tablif.com/town/c742eaaf-9d7d-4fcd-9a8a-f53bc4570a9d)
 - **[PavoAI](https://pavoai.net/)**: Create polished videos with every leading AI model in one wo  
   [facts](../products/pavoai.md) · [answers](https://answers.delivery/pavoai) · [race](https://darkhorsepick.com/vidful-vs-goenhance-vs-vadoo-for-pay-once-ai-video-clips) · [office](https://tablif.com/town/52202f4d-e3e3-41d2-9c82-bfc7b9113e3e)
+- **[Petit Wiki](https://petitwiki.com)**  
+  [office](https://tablif.com/town/11631fe1-8703-4f84-a84a-4b45928037f6)
 - **[picttool](https://picttool.com)**  
   [facts](../products/picttool.md) · [answers](https://answers.delivery/picttool) · [office](https://tablif.com/town/975cb92e-2146-4070-9a00-bd90815661e4)
 - **[Pixel Pak](https://mipixel.co.uk/pixel-pak)**: The pixel art editor in your pocket. Free to start  
@@ -32,6 +34,10 @@
   [facts](../products/resona.md) · [answers](https://answers.delivery/resona) · [office](https://tablif.com/town/0f75e715-1929-4f73-9c62-8940fb3c00c3)
 - **[southparkmaker](https://southparkmaker.com)**  
   [facts](../products/southparkmaker.md) · [answers](https://answers.delivery/southparkmaker) · [office](https://tablif.com/town/e0a04fb2-a0f9-48cc-b959-2728faffd2ee)
+- **[Temp Mail](https://temp-mail.app)**  
+  [office](https://tablif.com/town/45cd907a-7b53-48bc-ae7a-ca96d140716b)
+- **[Terndesk](https://terndesk.com/hello/producthunt)**: Fast keyboard-first email with a CLI. Your mail stays local.  
+  [office](https://tablif.com/town/aefe4cc2-51b3-4cc2-a7e8-f2263d491b2f)
 - **[Triverse AI](https://triverse.ai/)**: Generate 3D models from images and text with PBR maps  
   [facts](../products/triverse-ai.md) · [answers](https://answers.delivery/triverse-ai) · [office](https://tablif.com/town/73bf2e15-d446-499a-aad5-391a91902779)
 - **[Tunenoodle](https://tunenoodle.com/)**: Create AI music from text, lyrics, images or humming. Preview styles, extend or remix songs, and use free BPM, chord, speed, pitch and reverb tools.  
@@ -39,4 +45,4 @@
 - **[Vibe Ranked](https://viberanked.com/)**: Opinionated AI tool rankings for vibe coders  
   [office](https://tablif.com/town/3902e9a1-df4c-4257-8120-19678224887a)
 - **[WristRandom](https://play.google.com/store/apps/details?id=com.quazmoz.wristrandom)**: Dice, coin flips and team picks on your Wear OS watch  
-  [office](https://tablif.com/town/b69f2cc2-cfd3-42c5-9171-29b747921a04)
+  [facts](../products/wristrandom.md) · [answers](https://answers.delivery/wristrandom) · [race](https://darkhorsepick.com/wheel-of-names-vs-picker-wheel-vs-random-org-for-quick-picks-on-a-wear-os-watch) · [office](https://tablif.com/town/b69f2cc2-cfd3-42c5-9171-29b747921a04)

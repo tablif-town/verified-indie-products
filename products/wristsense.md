@@ -1,0 +1,69 @@
+# WristSense
+
+See which sensors your Wear OS watch has, then use them
+
+- **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristsense](https://play.google.com/store/apps/details?id=com.quazmoz.wristsense)
+- **Topic:** [Personal](../topics/personal.md)
+- **Ownership verified:** 2026-12-06
+
+WristSense is a sensor dashboard for Wear OS. Free: an approximate sound level meter, a compass, a bubble level with pitch and roll, and a full inventory of the sensors your watch reports. Pro, a one-time purchase, adds barometric pressure, estimated altitude, ambient light in lux, session trend charts with min/avg/max, a Tile and a complication. No ads, no account, no INTERNET permission. Readings stay on the watch.cou
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### What can I use without paying?
+
+An approximate sound level meter, a compass, a bubble level with pitch and roll, and a full inventory of your watch's sensors.
+
+> Use these tools without upgrading:
+
+### What does WristSense Pro add?
+
+Barometric pressure, estimated altitude, ambient light in lux, session trend charts with min, average and max, history, calibration, a Tile and a complication. It is a one-time Google Play purchase.
+
+> WristSense Pro is a one-time Google Play purchase that unlocks specialist sensors and deeper measurement tools:
+
+### Will the barometer work on my watch?
+
+Only if your watch has a pressure sensor. The free sensor inventory shows whether it does before you buy Pro.
+
+> On watches with a pressure sensor, WristSense Pro can show atmospheric pressure and estimate altitude from barometric pressure.
+
+### Can I show pressure in inHg instead of hPa?
+
+Yes. Live barometric pressure is shown in hPa or inHg.
+
+> Live barometric pressure in hPa or inHg
+
+### Does it need the internet or a phone?
+
+No. There is no phone companion, no account and no INTERNET permission; readings stay on the watch.
+
+> No INTERNET permission
+
+## What it does not do
+
+- It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.
+
+  > It is not a certified medical, safety, legal, industrial, aviation, or professional measuring instrument.
+
+- It doesn't add sensors your watch lacks; barometer, light and other tools need the matching hardware.
+
+  > Available tools depend on the sensors built into your Wear OS watch.
+
+- It doesn't include pressure, altitude or light readings in the free version.
+
+  > unlock specialist pressure, altitude, and light measurements with WristSense Pro
+
+## Longer reads
+
+- [How to use a barometer app on a Wear OS watch](https://answers.delivery/wristsense/barometer-app-for-wear-os)
+
+## Raced against well-known names
+
+- [Compass for Wear OS watches vs Sound Meter for Watch vs Sensors Info (Wear OS) for checking direction, noise and the sensors inside your Wear OS watch, and the dark horse](https://darkhorsepick.com/appfour-compass-vs-arges-sound-meter-vs-sensors-info-for-a-wear-os-sensor-toolkit)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190)

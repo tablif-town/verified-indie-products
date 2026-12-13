@@ -187,6 +187,8 @@ Yes. The epoxy calculator gives ounces and gallons of resin for a pour or a coat
 - [How to budget around building material price increases](https://answers.delivery/buildruler/building-material-price-increases-2026)
 - [How much mulch to buy for your garden beds](https://answers.delivery/buildruler/calculate-how-much-mulch-is-needed-for-a-garden)
 - [How many bags of concrete or tons of gravel to buy](https://answers.delivery/buildruler/how-to-estimate-concrete-and-gravel-quantities)
+- [How to work out gravel for a driveway](https://answers.delivery/buildruler/how-to-work-out-gravel-for-a-driveway)
+- [Stair stringer checklist for steps with a landing](https://answers.delivery/buildruler/stair-stringer-checklist-for-steps-with-a-landing)
 
 ## Raced against well-known names
 

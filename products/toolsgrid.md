@@ -138,6 +138,12 @@ Yes. The word counter shows words, characters, sentences, reading time and keywo
 
 > Count words, characters, sentences, reading duration, and keyword density in real-time.
 
+### Which browsers does it work in?
+
+Recent versions of Chrome, Firefox, Safari on Mac and iPhone, Edge, and Android Chrome.
+
+> Microsoft Edge v79+ (Chromium-based) 2020
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)
@@ -145,6 +151,7 @@ Yes. The word counter shows words, characters, sentences, reading time and keywo
 - [How to make a resume applicant tracking systems can read](https://answers.delivery/toolsgrid/free-ats-friendly-resume-builder-no-sign-up)
 - [How to tell if your pay raise actually beats inflation](https://answers.delivery/toolsgrid/is-my-raise-keeping-up-with-inflation-calculator)
 - [How to merge PDF files without uploading them](https://answers.delivery/toolsgrid/merge-pdf-files-without-uploading-them)
+- [How to estimate a pay raise after taxes](https://answers.delivery/toolsgrid/pay-raise-calculator-after-taxes)
 - [How to sign and fill a PDF without paying for a subscription](https://answers.delivery/toolsgrid/sign-pdf-online-free-without-subscription)
 
 ## Raced against well-known names

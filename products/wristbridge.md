@@ -84,9 +84,16 @@ No. It is not a standalone watch app; the Android companion handles setup and ga
 
 > WristBridge is a non-standalone Wear OS app and uses its Android companion app for setup and source acquisition.
 
+### Is Pro a subscription?
+
+No. Pro is unlocked permanently with a one-time lifetime purchase.
+
+> Unlock Pro permanently with a one-time lifetime purchase.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)
+- [How to see your phone's charge on a Galaxy Watch](https://answers.delivery/wristbridge/show-phone-battery-on-galaxy-watch)
 
 ## Raced against well-known names
 

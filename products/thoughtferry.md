@@ -1,0 +1,65 @@
+# ThoughtFerry
+
+Capture a thought now, send it where it belongs later
+
+- **Site:** [play.google.com/store/apps/details?id=com.quazmoz.thoughtferry](https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry)
+- **Topic:** [Personal](../topics/personal.md)
+- **Ownership verified:** 2026-12-06
+
+ThoughtFerry is a quick-capture inbox for Android. Notes, links, snippets and anything shared from other apps land in a local inbox first, so you never have to pick a destination mid-thought. When you're ready, route each capture to a Markdown file or your own HTTPS webhook. Delivery history shows what completed and what needs attention, and failed captures stay put instead of vanishing. Core capture needs no account.om
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Is ThoughtFerry free?
+
+Yes. It is listed as free on Google Play.
+
+> Price: Free
+
+### Do I need an account to capture notes?
+
+No. Core capture works without a ThoughtFerry account.
+
+> Core capture does not require a ThoughtFerry account.
+
+### Where does a note go when I first save it?
+
+Into the Local Inbox on your phone. Nothing is sent anywhere until you choose a destination.
+
+> Your capture goes into ThoughtFerry’s Local Inbox before any external delivery begins
+
+### Can I save captures as Markdown files?
+
+Yes. ThoughtFerry writes Markdown files through Android's Storage Access Framework, so you pick where they go.
+
+> Markdown files through Android’s Storage Access Framework
+
+### Can I send captures into my own automation?
+
+Yes, through a webhook you own. Webhook routes use HTTPS.
+
+> User-owned HTTPS webhooks for custom workflows and automations
+
+## What it does not do
+
+- It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.
+
+  > ThoughtFerry helps move captured content into the tools and files you already use rather than trying to replace them with another all-in-one workspace.
+
+- It doesn't run on iPhone; it is built for Android.
+
+  > ThoughtFerry is built for Android users
+
+## Longer reads
+
+- [A quick note app for Android that sorts notes later](https://answers.delivery/thoughtferry/quick-note-app-android)
+
+## Raced against well-known names
+
+- [Google Keep vs Obsidian vs Todoist for saving a thought on your Android phone fast and sending it where it belongs later, and the dark horse](https://darkhorsepick.com/google-keep-vs-obsidian-vs-todoist-for-quick-capture-on-android)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda)

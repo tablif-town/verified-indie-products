@@ -1,6 +1,6 @@
 # Desktop and utilities
 
-21 verified products. Part of [Verified indie products](../README.md).
+22 verified products. Part of [Verified indie products](../README.md).
 
 - **[AP Stats Calculator](https://www.apstatscalculator.com/)**: Free AP Statistics calculators with step-by-step solutions  
   [facts](../products/ap-stats-calculator.md) · [answers](https://answers.delivery/ap-stats-calculator) · [office](https://tablif.com/town/314d3f98-61c2-4561-a9eb-456207a5fd75)
@@ -35,7 +35,7 @@
 - **[Small Text Generator](https://smalltextgenerator.live)**  
   [facts](../products/small-text-generator.md) · [answers](https://answers.delivery/small-text-generator) · [office](https://tablif.com/town/44e4e234-3d01-49d6-a53d-c85060236784)
 - **[StereoLift Live](https://stereolift.live/)**: your desktop in real 3D, live on your Quest  
-  [facts](../products/stereolift-live.md) · [answers](https://answers.delivery/stereolift-live) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-owl3d-for-live-3d-desktop-on-quest) · [office](https://tablif.com/town/d8d583e7-523f-49e3-9a46-da29c3d65d10)
+  [facts](../products/stereolift-live.md) · [answers](https://answers.delivery/stereolift-live) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-alvr-for-a-linux-pc-and-quest-3) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-owl3d-for-live-3d-desktop-on-quest) · [office](https://tablif.com/town/d8d583e7-523f-49e3-9a46-da29c3d65d10)
 - **[Tally Counter App for Wear OS](https://play.google.com/store/apps/details?id=com.simplecounter)**: Count laps, reps, people and more from your Wear OS watch  
   [facts](../products/tally-counter-app-for-wear-os.md) · [answers](https://answers.delivery/tally-counter-app-for-wear-os) · [race](https://darkhorsepick.com/tallies-vs-multi-counter-vs-smart-counter-for-wear-os-counting) · [office](https://tablif.com/town/b2e048ea-f240-406b-8005-075ac23946cd)
 - **[WristBridge](https://play.google.com/store/apps/details?id=com.quazmoz.wristbridge)**: Put Tasker, JSON API and custom data on your Wear OS watch  
@@ -44,3 +44,5 @@
   [facts](../products/wristlux.md) · [answers](https://answers.delivery/wristlux) · [race](https://darkhorsepick.com/photone-vs-photometer-pro-vs-light-meter-for-wear-os-light-checks) · [office](https://tablif.com/town/c9266ab2-5c78-4662-8115-e9302ca21242)
 - **[WristRevive](https://play.google.com/store/apps/details?id=com.quazmoz.wristrevive)**: Test why your Wear OS watch battery drains so fast  
   [facts](../products/wristrevive.md) · [answers](https://answers.delivery/wristrevive) · [race](https://darkhorsepick.com/accubattery-vs-gsam-vs-battery-guru-for-wear-os-battery-drain) · [office](https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b)
+- **[Zillinity](https://spaces.zillinity.app/)**: Turn your mood into a personalized wellness space  
+  [office](https://tablif.com/town/c6d4661a-8309-44f3-88e7-d88638d3e931)

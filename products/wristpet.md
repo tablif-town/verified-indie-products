@@ -1,0 +1,85 @@
+# WristPet
+
+A habit tracker where your streaks grow a virtual pet
+
+- **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristpet](https://play.google.com/store/apps/details?id=com.quazmoz.wristpet)
+- **Topic:** [Personal](../topics/personal.md)
+- **Ownership verified:** 2026-11-23
+
+WristPet turns daily habits into care for a virtual pet. Complete goals on your phone or with one tap on your Wear OS watch, earn XP and coins, and watch your pet's mood and level grow. Streaks, history, a Tile and a complication are included, with no harsh punishments for a missed day. Data stays on the device: no account, ads, analytics or subscription. The watch keeps working offline and syncs when the phone reconnects.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Can I undo a goal I ticked by mistake?
+
+Yes. Accidental completions can be undone.
+
+> Undo accidental completions
+
+### Is WristPet free, or is there a subscription?
+
+It is listed as free on Google Play and has no subscription or ads.
+
+> It requires no account and has no ads, analytics, subscription, or custom cloud backend.
+
+### Do I need to create an account?
+
+No. Habit and pet data are stored locally, with no account.
+
+> WristPet stores habit and pet data locally.
+
+### Do I need an Android phone to use the watch app?
+
+Yes. The phone app is needed for setup, managing habits, customising the pet and full statistics.
+
+> The Android phone app is required for setup, habit management, customization, and full statistics.
+
+### Can I see my progress on my watch face?
+
+Yes. You can add goal progress to your watch face with a complication, and a Tile shows daily progress too.
+
+> Add goal progress to your watch face with a complication
+
+### Can I tick off goals when my watch is away from the phone?
+
+Yes. The watch keeps working while disconnected and syncs completions when the phone is back in range.
+
+> Sync pending watch completions when your phone reconnects
+
+### What happens to my pet if I miss a day?
+
+WristPet is built to keep you going without guilt or harsh punishments for a missed day.
+
+> Stay motivated without guilt or harsh punishments
+
+### How many habits can I track?
+
+There is no set limit; you can track unlimited daily habits and goals.
+
+> Track unlimited daily habits and goals
+
+### Can I delete all my data?
+
+Yes. You can delete all local app data from Settings at any time.
+
+> You can delete all local app data from Settings at any time.
+
+### Does the watch buzz when I complete a goal?
+
+You can turn on a short haptic reward that plays after you complete a goal on the watch.
+
+> Get an optional short haptic reward after completing a goal
+
+## Longer reads
+
+- [How to find a virtual pet app for adults that helps](https://answers.delivery/wristpet/virtual-pet-app-for-adults)
+
+## Raced against well-known names
+
+- [Finch vs TickTick vs Loop Habit Tracker for tracking habits from your Wear OS watch, and the dark horse](https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288)

@@ -1,51 +1,92 @@
 # Industry
 
-40 verified products. Part of [Verified indie products](../README.md).
+41 verified products. Part of [Verified indie products](../README.md).
 
-- **[3DJ.app](https://www.3dj.app/)**: AI-assisted CAD and 3D creation for makers and agents  
-  [facts](../products/3djapp.md) · [answers](https://answers.delivery/3djapp) · [office](https://tablif.com/town/33a80ef5-8ffb-4fef-a184-2d701a523653)
+[B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
+
+## B
+
 - **[BuyMePizza](https://buymepizza.com/)**: Accept crypto tips with 0% fees. 100% direct to your wallet  
   [facts](../products/buymepizza.md) · [answers](https://answers.delivery/buymepizza) · [office](https://tablif.com/town/813d0715-5b82-46a9-9b8d-65f42b7d1b64)
+
+## C
+
 - **[ContentsKeeper](https://contentskeeper.com/)**: Private on-device AI home inventory for insurance claims  
   [facts](../products/contentskeeper.md) · [answers](https://answers.delivery/contentskeeper) · [office](https://tablif.com/town/91611a51-ae2c-4033-9c63-debf4d2d6c1c)
 - **[Custom Boxes Canada](https://urgentboxes.ca)**  
   [race](https://darkhorsepick.com/arka-vs-pakfactory-vs-noissue-for-custom-boxes-in-canada) · [office](https://tablif.com/town/1e95c810-d7ef-4e21-be6a-6e45cffba7f5)
+
+## D
+
 - **[Duet](https://duet.lat/)**: Frontier intelligence, right inside your terminal.  
   [office](https://tablif.com/town/c7a36a6f-cf36-4bf9-b544-46469ce05db5)
+
+## E
+
 - **[Estackly](https://estackly.com/)**: Your own online store, set up in an afternoon  
   [facts](../products/estackly.md) · [answers](https://answers.delivery/estackly) · [race](https://darkhorsepick.com/dukaan-vs-instamojo-vs-zoho-commerce-for-selling-in-india-us-and-uk) · [office](https://tablif.com/town/922936c1-2192-410a-b9fb-7de315be3a11)
 - **[EV Plug Finder](https://evplugfinder.com/)**: Find the right EV charger. Fast.  
   [facts](../products/ev-plug-finder.md) · [answers](https://answers.delivery/ev-plug-finder) · [office](https://tablif.com/town/b6a7ab59-535e-49aa-8fb3-365f2418bd66)
 - **[Evergen AI](https://evergenai.app)**  
   [facts](../products/evergen-ai.md) · [answers](https://answers.delivery/evergen-ai) · [office](https://tablif.com/town/37052799-9f3b-4431-a7a7-d9db84cca0dc)
+
+## F
+
 - **[Facebook Marketplace](https://facebook-usa-marketplace.blogspot.com/)**: Search Products by Location on Facebook Marketplace  
   [facts](../products/facebook-marketplace.md) · [answers](https://answers.delivery/facebook-marketplace) · [office](https://tablif.com/town/3993c38d-5e0c-4994-89a0-308ea886539c)
 - **[Fashion Try-On AI](https://fashiontryon.vishnexa.com/)**: Turn fabric into outfits, explore AI-generated fashion designs, and virtually try them on before bringing them to life.  
   [facts](../products/fashion-try-on-ai.md) · [answers](https://answers.delivery/fashion-try-on-ai) · [race](https://darkhorsepick.com/fashn-vs-botika-vs-doji-for-designing-outfits-from-fabric) · [office](https://tablif.com/town/48ec248d-0050-4a7c-9cbf-781004b8238a)
+
+## G
+
 - **[GoChinaTrip](https://gochinatrip.app)**: China travel preparation platform with a free readiness test, interactive travel rehearsals and practical decision support.  
   [facts](../products/gochinatrip.md) · [answers](https://answers.delivery/gochinatrip) · [office](https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107)
+
+## H
+
 - **[Hoppvia](https://hoppvia.com/)**: Launch your own branded taxi platform  
   [facts](../products/hoppvia.md) · [answers](https://answers.delivery/hoppvia) · [office](https://tablif.com/town/c7069c0e-20be-407b-a174-4243af8c6474)
+
+## I
+
 - **[Image Describer](https://image-describer.app)**  
   [facts](../products/image-describer.md) · [answers](https://answers.delivery/image-describer) · [office](https://tablif.com/town/a17405c5-e72c-4a9c-aa46-ecd00e82db4d)
 - **[InviteVia](https://inviteviaapp.com/)**: Modern, interactive digital invitations for any event  
   [facts](../products/invitevia.md) · [answers](https://answers.delivery/invitevia) · [office](https://tablif.com/town/f93a920a-a545-4149-a0a0-b9bc292150ec)
+
+## K
+
 - **[Kahvi Tarjous](https://kahvitarjous.com/)**: Finland's coffee deals, compared by price per kilo  
   [office](https://tablif.com/town/8a3eb15e-a712-4b3b-b465-4692e001f2ce)
+
+## L
+
 - **[Laqeeni](https://laqeeni.sa/)**: Laqeeni connects you with home cooks, event stylists, designers, trainers and local businesses. Message them directly on WhatsApp. Free, no commission.  
-  [facts](../products/laqeeni.md) · [answers](https://answers.delivery/laqeeni) · [race](https://darkhorsepick.com/haraj-vs-opensooq-vs-sufrat-albait-for-riyadh-home-businesses) · [office](https://tablif.com/town/bb01c4a0-a3ec-4d20-bc46-0a0924e66026)
+  [facts](../products/laqeeni.md) · [answers](https://answers.delivery/laqeeni) · [race](https://darkhorsepick.com/google-business-profile-vs-zid-vs-haraj-for-a-saudi-home-business) · [race](https://darkhorsepick.com/haraj-vs-opensooq-vs-sufrat-albait-for-riyadh-home-businesses) · [office](https://tablif.com/town/bb01c4a0-a3ec-4d20-bc46-0a0924e66026)
+
+## M
+
 - **[Mapitt](https://mapitt.com)**  
   [facts](../products/mapitt.md) · [answers](https://answers.delivery/mapitt) · [office](https://tablif.com/town/b550c134-1fec-4b6c-b847-5d219bac25cd)
 - **[Mianjingku (面经库)](https://mianjingku.com)**: 按公司和岗位整理的校招、实习面经和面试题，覆盖互联网、银行、央国企、快消、四大等。  
   [office](https://tablif.com/town/22edd448-303b-4be2-8794-5a7af976868b)
 - **[MingList](https://minglist.top/)**: Free local classifieds. Your email stays private.  
   [facts](../products/minglist.md) · [answers](https://answers.delivery/minglist) · [office](https://tablif.com/town/2b546529-ebc3-45e6-916b-178066406c72)
+
+## O
+
 - **[OTHERA](https://othera.vercel.app/)**: AI Business & Contract Risk Consultant  
-  [office](https://tablif.com/town/7bc905a2-4d4e-4b8d-a65a-9acbd4a8537e)
+  [facts](../products/othera.md) · [answers](https://answers.delivery/othera) · [office](https://tablif.com/town/7bc905a2-4d4e-4b8d-a65a-9acbd4a8537e)
+
+## P
+
 - **[Patch](https://patchaudio.app/)**: A complete pro audio suite for Omarchy  
   [facts](../products/patch.md) · [answers](https://answers.delivery/patch) · [office](https://tablif.com/town/d207356a-22bc-4ce7-bd62-ecafeef5c289)
 - **[PSL Scale](https://pslscale.com/)**: PSL Scale is an AI-powered facial attractiveness evaluation tool.  
   [facts](../products/psl-scale.md) · [answers](https://answers.delivery/psl-scale) · [office](https://tablif.com/town/8c2c3563-5b4a-47b6-8ba1-24609a7cb331)
+
+## R
+
 - **[Reado](https://www.reado.lol/)**: Remember what you read  
   [facts](../products/reado.md) · [answers](https://answers.delivery/reado) · [race](https://darkhorsepick.com/readwise-vs-clippings-io-vs-matter-for-kindle-highlights-without-a-subscription) · [office](https://tablif.com/town/9e3443ba-db6d-480e-b8f4-d4ebbbe9e95d)
 - **[Real Estate Agency](https://nmdpropertiesvizag.com)**  
@@ -55,30 +96,49 @@
 - **[Rivetway](https://rivetway.com/)**: Fleet Management  
   [office](https://tablif.com/town/992fbf5d-f45d-425e-9543-9bb53b54f7f9)
 - **[RIZER](https://rizer.lk/)**: Sri Lanka's 1st Sustainable Fashion & rPET Fabric Brand  
-  [facts](../products/rizer.md) · [answers](https://answers.delivery/rizer) · [race](https://darkhorsepick.com/custom-ink-vs-vistaprint-vs-printful-for-staff-t-shirts-in-sri-lanka) · [office](https://tablif.com/town/66fa58d0-660f-43f5-b242-316f1d017a33)
+  [facts](../products/rizer.md) · [answers](https://answers.delivery/rizer) · [race](https://darkhorsepick.com/custom-ink-vs-vistaprint-vs-printful-for-staff-t-shirts-in-sri-lanka) · [race](https://darkhorsepick.com/owayo-vs-spized-vs-kukri-for-a-club-kit-order-in-sri-lanka) · [office](https://tablif.com/town/66fa58d0-660f-43f5-b242-316f1d017a33)
 - **[Rodurn](https://rodurn.com/)**: Egypt's First Smart Social Safety Network for Drivers 🚗✨  
   [office](https://tablif.com/town/68f93013-a9ec-4ad0-bd41-7934702906af)
 - **[runs.space](https://runs.space/)**: The endless space race for products  
   [facts](../products/runsspace.md) · [answers](https://answers.delivery/runsspace) · [race](https://darkhorsepick.com/product-hunt-vs-betalist-vs-launching-next-for-a-free-launch-that-stays-up) · [office](https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b)
+
+## S
+
 - **[Shoptimist](https://shoptimist.co/)**: Shoptimist is curated Amazon. Amazon is a great place to shop. It is not a great place to browse. Find the best products.  
   [facts](../products/shoptimist.md) · [answers](https://answers.delivery/shoptimist) · [office](https://tablif.com/town/b02dcacc-6538-4e79-8c53-36785c8884dc)
 - **[SmartApp.az](https://smartapp.az/en)**: All-in-one platform for POS, inventory, and CRM  
   [facts](../products/smartappaz.md) · [answers](https://answers.delivery/smartappaz) · [race](https://darkhorsepick.com/ggleap-vs-senet-vs-gizmo-for-console-lounges-with-food) · [office](https://tablif.com/town/e2a6f522-f12a-4cc1-994d-67242d97b599)
 - **[Spring Prompt](https://springprompt.com/)**: Self-improving prompt evals: score, rewrite & cut model costs (MCP, CI, SDK)  
   [facts](../products/spring-prompt.md) · [answers](https://answers.delivery/spring-prompt) · [office](https://tablif.com/town/25e7ee71-03fb-498a-955e-774cf24f9107)
+- **[StartsNest](https://startsnest.site/)**: Finance & Business Ideas for Startups  
+  [office](https://tablif.com/town/ce4592e2-48bc-47d1-9fef-42b81cb85e02)
 - **[Stylino GR](https://stylino.gr/)**: One search, every fashion store shipping to Greece  
   [facts](../products/stylino-gr.md) · [answers](https://answers.delivery/stylino-gr) · [office](https://tablif.com/town/296a7680-41d5-478d-8e76-36a75eda7d41)
 - **[SupaGym](https://supagym.app/)**: Gym management system for member and payment control  
   [facts](../products/supagym.md) · [answers](https://answers.delivery/supagym) · [office](https://tablif.com/town/0356a2dc-0b9f-4b09-9164-49ff5f195d0e)
 - **[SuperBox S8 Max](https://mysuperboxtvbox.com/product/superbox-s8-max/)**: A powerful Android TV box for everyday home entertainment  
   [office](https://tablif.com/town/2927ce49-1ffe-4510-9af2-47bd41b2279b)
+
+## T
+
 - **[Tapwell](https://tapwell.tavqor.studio/)**: A quiet Android keyboard. No ads, no tracking, no lag.  
   [office](https://tablif.com/town/c6a3628d-b1e7-4a14-8577-232018fe9baf)
 - **[Towami](https://towami.com)**  
   [facts](../products/towami.md) · [answers](https://answers.delivery/towami) · [race](https://darkhorsepick.com/tiendanube-vs-jumpseller-vs-mercado-libre-for-store-plus-marketplace) · [office](https://tablif.com/town/d06b1a85-bab7-4297-8ef5-692708682cca)
 - **[TRELLIS 2](https://trellis2.com)**  
   [facts](../products/trellis-2.md) · [answers](https://answers.delivery/trellis-2) · [office](https://tablif.com/town/e9fd2e48-d5d2-4f70-a34e-c78d69ead5d1)
+
+## V
+
 - **[ValentineAsk](https://valentineask.com/)**: Free Will You Be My Valentine link & wax-seal letter maker  
   [facts](../products/valentineask.md) · [answers](https://answers.delivery/valentineask) · [office](https://tablif.com/town/2952d26a-c082-40d6-ad70-f0dc8835cd03)
+
+## W
+
 - **[Warehouse Racking and Shelving Systems – AME Racking Company](https://ameracking.sa)**  
   [office](https://tablif.com/town/0094763c-a4af-4629-97bc-216f469bb7ba)
+
+## 0-9
+
+- **[3DJ.app](https://www.3dj.app/)**: AI-assisted CAD and 3D creation for makers and agents  
+  [facts](../products/3djapp.md) · [answers](https://answers.delivery/3djapp) · [office](https://tablif.com/town/33a80ef5-8ffb-4fef-a184-2d701a523653)

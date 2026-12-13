@@ -54,6 +54,18 @@ Paid increases are optional and go through Stripe Checkout, with an invoice crea
 
 > Paid increases are optional and use Stripe Checkout. An invoice is created automatically and can be accessed with the payment confirmation from your account.
 
+### Does a new ranking period reset my card's value?
+
+No. Today, Week and Month rankings count increases in that period, but the all-time value stays.
+
+> Starting a new period does not reset the all-time value.
+
+### Do clicks or shares move my card up?
+
+Positions change through paid and points-based increases. The FAQ covers whether sharing, copying or clicking has any effect.
+
+> Paid and points-based increases can affect it.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

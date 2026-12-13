@@ -180,6 +180,12 @@ It is made by Quazmoz, the developer named on its Google Play listing.
 
 > Developer: Quazmoz
 
+### What age rating does MotionGuard have?
+
+It is rated Everyone on Google Play.
+
+> Content rating: Everyone
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.
@@ -201,6 +207,7 @@ It is made by Quazmoz, the developer named on its Google Play listing.
 ## Longer reads
 
 - [How to set a phone motion alarm without false alarms](https://answers.delivery/motionguard/alarm-if-someone-picks-up-my-phone)
+- [How to set up a charger removal alert on Android](https://answers.delivery/motionguard/charger-removal-alert)
 - [A phone motion alarm for hotel rooms and shared rooms](https://answers.delivery/motionguard/for-travelers-who-leave-the-phone-charging-on-a-hotel-)
 - [How to get a wrist alert when your phone is moved](https://answers.delivery/motionguard/how-to-get-a-wrist-alert-when-your-phone-is-moved)
 - [How to tell if someone moved your phone while you were out](https://answers.delivery/motionguard/how-to-tell-if-someone-moved-my-phone)

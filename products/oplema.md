@@ -34,6 +34,18 @@ Yes. You publish a dashboard at its own link, and people who open that link do n
 
 > Publish a dashboard at its own link. Link viewers don't need an account.
 
+### Does the AI assistant calculate the numbers itself?
+
+No. Elara builds the steps, but every calculation runs in DuckDB inside the Oplema engine, so the same steps on the same data give the same result.
+
+> Every calculation runs in DuckDB in our engine, not in the model. The same steps on the same data give the same result.
+
+### Can a dashboard refresh on its own when the data changes?
+
+Yes, on Oplema Cloud. Cloud publishes the chart and reruns the flow when the data changes, which uses cloud usage rather than the free local mode.
+
+> Cloud publishes the chart and reruns the flow when the data changes.
+
 ## What it does not do
 
 - It doesn't allow cloud execution runs to exceed 5 minutes per run.

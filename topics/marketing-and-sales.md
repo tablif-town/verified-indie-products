@@ -1,6 +1,6 @@
 # Marketing and sales
 
-31 verified products. Part of [Verified indie products](../README.md).
+32 verified products. Part of [Verified indie products](../README.md).
 
 - **[AdiSaan](https://adisaan.com/)**: An open observatory where people and AI models answer honest questions side by side  
   [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
@@ -16,6 +16,8 @@
   [facts](../products/fismbot.md) · [answers](https://answers.delivery/fismbot) · [office](https://tablif.com/town/0ef8d91c-5506-4a89-b059-f97f896294b0)
 - **[Flexlio 3.0](https://flexlio.co.uk/)**: Build, sync and export editable banner campaigns in Figma  
   [facts](../products/flexlio-30.md) · [answers](https://answers.delivery/flexlio-30) · [office](https://tablif.com/town/b4c8755f-bef0-4f4f-91ed-2cea68c286e4)
+- **[G'Day Xpress](https://gdayx.press/)**: 3D flower bouquet e-cards, also from your AI assistant  
+  [office](https://tablif.com/town/07a4880b-87f2-4239-9a4b-33af4efa2c9e)
 - **[GitOne](https://gitone.langersword.in/)**: Your GitHub, rated like an F1 driver  
   [race](https://darkhorsepick.com/github-readme-stats-vs-gitroll-vs-profile-summary-for-fun-github-cards) · [office](https://tablif.com/town/d672a6d6-b362-4c32-b462-4fe101b6e7a5)
 - **[GroupBlaster](https://groupblaster.marbelona.com/)**: Publish to the Facebook groups you belong to with GroupBlaster.  
@@ -29,7 +31,7 @@
 - **[KaraDesk](https://karadesk.com/)**: One place, every customer conversation, faster replies together.  
   [facts](../products/karadesk.md) · [answers](https://answers.delivery/karadesk) · [race](https://darkhorsepick.com/crisp-vs-chatwoot-vs-tidio-for-ai-support-on-a-small-budget) · [office](https://tablif.com/town/c0e86dc5-788b-48db-8653-d22d115be846)
 - **[Keyframery](https://keyframery.com/)**: Free animated components for UI SDK, built for agents  
-  [office](https://tablif.com/town/2091ff19-144b-4d9a-ae2f-c7467d9e16dc)
+  [facts](../products/keyframery.md) · [answers](https://answers.delivery/keyframery) · [office](https://tablif.com/town/2091ff19-144b-4d9a-ae2f-c7467d9e16dc)
 - **[launchese](https://launchese.com)**  
   [facts](../products/launchese.md) · [answers](https://answers.delivery/launchese) · [office](https://tablif.com/town/61cb2547-7fc4-49bf-abe5-431d409d121d)
 - **[Lead Pipeline Pro](https://leads.integrators.cc/)**: Turn raw business data into ready-to-contact leads  
@@ -51,7 +53,7 @@
 - **[Sales Coach](https://refreshqueue.com/)**: Open-source Gong alternative for sales call coaching  
   [facts](../products/sales-coach.md) · [answers](https://answers.delivery/sales-coach) · [office](https://tablif.com/town/e938dbe3-0f29-464b-852f-d4b4b39ed755)
 - **[Santa Visit Video](https://santavisitvideo.com)**  
-  [office](https://tablif.com/town/e1a3a80c-df51-482a-a4ad-07ec42fc7beb)
+  [facts](../products/santa-visit-video.md) · [answers](https://answers.delivery/santa-visit-video) · [office](https://tablif.com/town/e1a3a80c-df51-482a-a4ad-07ec42fc7beb)
 - **[Sellio](https://sellio.chat/)**: All your customer support, handled in one inbox  
   [facts](../products/sellio.md) · [answers](https://answers.delivery/sellio) · [office](https://tablif.com/town/4ccf429a-bc40-4c14-9efa-084e1988f38d)
 - **[SerionFlow](https://serionflow.com/)**: SerionFlow turns your domain into an SEO engine for Google, Bing, and AI  
