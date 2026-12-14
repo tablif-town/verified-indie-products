@@ -174,6 +174,18 @@ Yes. The epoxy calculator gives ounces and gallons of resin for a pour or a coat
 
 > Ounces and gallons of epoxy resin for a pour or coating.
 
+### Does it work out concrete for fence post holes?
+
+Yes. The concrete calculator gives yards and 40 to 80 lb bags for post holes, as well as slabs, footings and columns.
+
+> Yards and 40–80 lb bags for slabs, footings, columns and post holes.
+
+### Does the fence calculator count posts, rails and pickets?
+
+Yes. It works out posts, rails, pickets and the concrete for a fence in one run.
+
+> Posts, rails, pickets and concrete for a fence.
+
 ## What it does not do
 
 - It doesn't provide guaranteed final engineering calculations or local code compliance checks.

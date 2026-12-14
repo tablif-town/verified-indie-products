@@ -72,9 +72,17 @@ Yes. The scoring engine covers love to 40, deuce and advantage, games, sets, tie
 
 > Deuce and advantage
 
+### Can I use it for padel or pickleball?
+
+Not yet. RallyCue currently supports tennis only.
+
+> RallyCue currently supports tennis.
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)
+- [How to keep tennis score on a Samsung watch](https://answers.delivery/rallycue/tennis-score-app-samsung-watch)
+- [How to follow tennis score keeping rules point by point](https://answers.delivery/rallycue/tennis-score-keeping-rules)
 
 ## Raced against well-known names
 

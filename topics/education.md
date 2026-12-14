@@ -15,6 +15,6 @@
 - **[Mbeng — Ton parcours pour étudier en France](https://mbeng.jiordiviera.me/)**: Your official guide to studying in France, step-by-step.  
   [facts](../products/mbeng-ton-parcours-pour-etudier-en-france.md) · [answers](https://answers.delivery/mbeng-ton-parcours-pour-etudier-en-france) · [office](https://tablif.com/town/c0f049ce-e1d9-43bb-a3c8-a9324cc8cc41)
 - **[notchpulse](https://github.com/rahul-adhikari-dev/notchpulse)**: Live CPU, RAM and your coding agents in your Mac's notch  
-  [office](https://tablif.com/town/a4f21f39-954f-4eb1-964f-63be669ecfc3)
+  [facts](../products/notchpulse.md) · [answers](https://answers.delivery/notchpulse) · [office](https://tablif.com/town/a4f21f39-954f-4eb1-964f-63be669ecfc3)
 - **[Oplema](https://oplema.com)**: We make sense of your data  
   [facts](../products/oplema.md) · [answers](https://answers.delivery/oplema) · [office](https://tablif.com/town/106e15f1-1b8c-444c-bb9d-9e167e085c42)

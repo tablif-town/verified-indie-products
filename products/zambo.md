@@ -174,6 +174,12 @@ No. You add one URL to your AI and there is no key.
 
 > ONE URL. NO KEY.
 
+### Is there a free trial before buying a pass?
+
+Yes. You get 72 hours of full standard access after verifying an email, with no card or account.
+
+> Full standard Zambo work access, with no card or account.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.
@@ -195,6 +201,7 @@ No. You add one URL to your AI and there is no key.
 ## Longer reads
 
 - [How to keep a long AI task going across days](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/ai-chat-continuation)
+- [Client handover checklist for AI-assisted work](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/client-handover-checklist-for-ai-assisted-work)
 - [How to add an MCP server to Claude in seconds](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/how-to-add-an-mcp-server-to-claude-in-seconds)
 - [Can you transfer ChatGPT chat history to Claude](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/transfer-chatgpt-chat-history-to-claude)
 - [AI code reviews and changelogs for solo developers](https://answers.delivery/zambo/for-developers-conducting-repository-audits-and-code-r)

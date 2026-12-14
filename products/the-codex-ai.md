@@ -246,6 +246,24 @@ Yes. The OmniSight pre-flight prompt inspector shows the context before it goes 
 
 > What is the OmniSight™ Pre-Flight Prompt Inspector and Context Transparency?
 
+### Is there documentation for new users?
+
+Yes. The docs have 21 interactive guides on the engines, worldbuilding, lorebooks, session modes, bring-your-own-key setup and security, written for beginners and advanced creators.
+
+> 21 interactive guides covering The Codex AI's engines, worldbuilding tools, Cast Lounges, 3-tier lorebooks, session modes, BYOK model configuration and zero-knowledge security
+
+### Does it remember my inventory and active quests?
+
+Yes. Memory runs in the background and pulls out facts, relationship shifts, active quests and inventory items into a Memory Ledger you can look at.
+
+> Autonomous background extraction of facts, relationship shifts, active quests, and inventory items with branch-aware timeline ancestry filtering and an interactive Memory Ledger.
+
+### Do characters in a group chat show as online or away?
+
+Yes. Cast Lounges show presence (Online, Away, DND, Offline), read receipts and &&#35;64;Name mentions.
+
+> Assemble multi-character bot chat rooms with live character presence (Online, Away, DND, Offline), read receipts, &&#35;64;Name in-line mention pills
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.

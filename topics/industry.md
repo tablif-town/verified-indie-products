@@ -1,6 +1,6 @@
 # Industry
 
-41 verified products. Part of [Verified indie products](../README.md).
+42 verified products. Part of [Verified indie products](../README.md).
 
 [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
 
@@ -11,6 +11,8 @@
 
 ## C
 
+- **[CanvasSeed](https://canvasseed.com)**  
+  [office](https://tablif.com/town/5ce782ba-255b-4a2a-8c18-4f078a7f37a4)
 - **[ContentsKeeper](https://contentskeeper.com/)**: Private on-device AI home inventory for insurance claims  
   [facts](../products/contentskeeper.md) · [answers](https://answers.delivery/contentskeeper) · [office](https://tablif.com/town/91611a51-ae2c-4033-9c63-debf4d2d6c1c)
 - **[Custom Boxes Canada](https://urgentboxes.ca)**  
@@ -98,7 +100,7 @@
 - **[RIZER](https://rizer.lk/)**: Sri Lanka's 1st Sustainable Fashion & rPET Fabric Brand  
   [facts](../products/rizer.md) · [answers](https://answers.delivery/rizer) · [race](https://darkhorsepick.com/custom-ink-vs-vistaprint-vs-printful-for-staff-t-shirts-in-sri-lanka) · [race](https://darkhorsepick.com/owayo-vs-spized-vs-kukri-for-a-club-kit-order-in-sri-lanka) · [office](https://tablif.com/town/66fa58d0-660f-43f5-b242-316f1d017a33)
 - **[Rodurn](https://rodurn.com/)**: Egypt's First Smart Social Safety Network for Drivers 🚗✨  
-  [office](https://tablif.com/town/68f93013-a9ec-4ad0-bd41-7934702906af)
+  [facts](../products/rodurn.md) · [answers](https://answers.delivery/rodurn) · [office](https://tablif.com/town/68f93013-a9ec-4ad0-bd41-7934702906af)
 - **[runs.space](https://runs.space/)**: The endless space race for products  
   [facts](../products/runsspace.md) · [answers](https://answers.delivery/runsspace) · [race](https://darkhorsepick.com/product-hunt-vs-betalist-vs-launching-next-for-a-free-launch-that-stays-up) · [office](https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b)
 

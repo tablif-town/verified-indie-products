@@ -221,6 +221,12 @@ Yes. On the watch you can review what you completed in the session, and look bac
 
 > Keep track of your active session, switch exercises, pause or resume, and review what you completed.
 
+### Can I look at the history of one exercise on its own?
+
+Yes. On the watch you can review exercise history as well as full workout history and heaviest-weight records.
+
+> Review workout history, exercise history and heaviest-weight records
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.
@@ -245,11 +251,13 @@ Yes. On the watch you can review what you completed in the session, and look bac
 - [How to Log Gym Workouts Directly from Your Wear OS Watch](https://answers.delivery/flexlog/how-to-log-workouts-on-wear-os)
 - [How to reach your gym log in one swipe on Wear OS](https://answers.delivery/flexlog/how-to-reach-your-gym-log-in-one-swipe-on-wear-os)
 - [How to save a copy of your phone workout log](https://answers.delivery/flexlog/how-to-save-a-copy-of-your-phone-workout-log)
+- [How to see your watch workouts on your Android phone](https://answers.delivery/flexlog/how-to-see-your-watch-workouts-on-your-android-phone)
 - [How to track a workout and rest periods on Wear OS](https://answers.delivery/flexlog/how-to-track-a-workout-and-rest-periods-on-wear-os)
 - [How to turn a past workout into a reusable routine](https://answers.delivery/flexlog/how-to-turn-a-past-workout-into-a-reusable-routine)
 - [How to log gym sets when your phone has no signal](https://answers.delivery/flexlog/log-workouts-without-internet)
 - [How to keep a workout log without making an account](https://answers.delivery/flexlog/offline-workout-tracker-for-android)
 - [How to keep a workout log on Android without an account](https://answers.delivery/flexlog/offline-workout-tracker-for-android-2)
+- [Restarting a lifting habit after months away](https://answers.delivery/flexlog/restarting-a-lifting-habit-after-months-away)
 - [How to know if you lifted more than last session](https://answers.delivery/flexlog/track-lifting-progress-on-a-watch)
 - [How to train without carrying your phone around](https://answers.delivery/flexlog/track-strength-training-without-a-phone)
 

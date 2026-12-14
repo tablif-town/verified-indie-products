@@ -17,7 +17,7 @@
 - **[Calculadora de Alicia](https://calculadoradealiciaonline.com/)**: Free step-by-step math calculator for students and teachers  
   [office](https://tablif.com/town/02c92c15-210d-4998-8e34-344e1aca059f)
 - **[ChatMakky](https://www.chatmakky.com/)**: All-in-one AI platform: AI agents, broadcasts, booking, websites, shop, CRM and voice AI  
-  [office](https://tablif.com/town/29c85577-1b67-46ad-b355-cb564b6663f3)
+  [facts](../products/chatmakky.md) · [answers](https://answers.delivery/chatmakky) · [office](https://tablif.com/town/29c85577-1b67-46ad-b355-cb564b6663f3)
 - **[Disk Census](https://diskcensus.com/)**: A Mac disk cleaner that works with your AI agents  
   [facts](../products/disk-census.md) · [answers](https://answers.delivery/disk-census) · [office](https://tablif.com/town/7b01e1e1-78d1-478d-b913-a549d07eaf78)
 - **[FeelMyMac](https://feelmymac.thehighjack.it/)**: Lets you feel different textures through your Mac’s trackpad  

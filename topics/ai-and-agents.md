@@ -17,9 +17,9 @@
 - **[Formulate AI](https://www.formulateai.in/)**: An AI workspace where people and agents run work together  
   [facts](../products/formulate-ai.md) · [answers](https://answers.delivery/formulate-ai) · [office](https://tablif.com/town/bb23605b-963a-48e0-bb70-4cef3002240b)
 - **[getclip](https://getclip.app/)**: Generate high quality faceless videos with ease  
-  [office](https://tablif.com/town/14b4de79-9fdf-4a29-8f00-26111bf5d81c)
+  [facts](../products/getclip.md) · [answers](https://answers.delivery/getclip) · [office](https://tablif.com/town/14b4de79-9fdf-4a29-8f00-26111bf5d81c)
 - **[Kvizar](https://kvizar.com/)**: Live quizzes the whole room plays  
-  [office](https://tablif.com/town/0c1aaaab-4f22-46bd-bda7-4d7057814eb6)
+  [facts](../products/kvizar.md) · [answers](https://answers.delivery/kvizar) · [office](https://tablif.com/town/0c1aaaab-4f22-46bd-bda7-4d7057814eb6)
 - **[Memoe](https://memoe.app/)**: No chat box. Talk from any app, and it talks back.  
   [facts](../products/memoe.md) · [answers](https://answers.delivery/memoe) · [office](https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4)
 - **[Milvago AI](https://www.milvago.ai/)**: Open-core - AI usage and Shadow AI control for Endpoint  

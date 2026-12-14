@@ -341,6 +341,7 @@ Mostly. Every increment gives a light haptic, so you can feel each count, and in
 - [Keeping track of knitting rows and pattern repeats](https://answers.delivery/tally-counter-app-for-wear-os/keeping-track-of-knitting-rows-and-pattern-repeats)
 - [How to keep a daily prayer count with rounds](https://answers.delivery/tally-counter-app-for-wear-os/prayer-tracker-app)
 - [How to count knitting rows from your watch](https://answers.delivery/tally-counter-app-for-wear-os/row-counter-app-for-knitting)
+- [Shiny hunting counter checklist for long hunts](https://answers.delivery/tally-counter-app-for-wear-os/shiny-hunting-counter-checklist-for-long-hunts)
 - [How to stop stray taps from changing your count](https://answers.delivery/tally-counter-app-for-wear-os/stop-accidental-taps-changing-watch-counter)
 - [How to count people coming through a door](https://answers.delivery/tally-counter-app-for-wear-os/tally-counter-for-wear-os-watch)
 - [How to keep a tally without looking at the screen](https://answers.delivery/tally-counter-app-for-wear-os/tally-counter-you-can-use-without-looking)

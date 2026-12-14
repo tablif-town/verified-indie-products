@@ -75,7 +75,9 @@ Logs and exports are redacted by default, which makes them safer to share when y
 ## Longer reads
 
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)
+- [How to create a Home Assistant webhook for a watch app](https://answers.delivery/flickdeck/how-to-create-a-home-assistant-webhook-for-a-watch-app)
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)
+- [How to use gesture control on a Wear OS watch](https://answers.delivery/flickdeck/wear-os-gesture-control)
 
 ## Raced against well-known names
 

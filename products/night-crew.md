@@ -96,6 +96,18 @@ Five of them: Claude Code, Codex, Cursor, Gemini CLI and Antigravity. If an agen
 
 > Agent watching for Claude Code, Codex, Cursor, Gemini CLI and Antigravity
 
+### Which version of macOS do I need?
+
+macOS 14 Sonoma or newer. Older systems are not supported.
+
+> Requires macOS 14 Sonoma or later.
+
+### How do I move my licence to a new Mac?
+
+Deactivate the old Mac in Settings, then activate the new one with the same key. You can swap machines as often as you need.
+
+> Swap machines whenever you like: deactivate a Mac from Settings › Licence
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

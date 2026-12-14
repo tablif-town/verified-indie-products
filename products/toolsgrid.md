@@ -148,7 +148,9 @@ Recent versions of Chrome, Firefox, Safari on Mac and iPhone, Edge, and Android 
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)
 - [Job hunting with a cover letter for every application](https://answers.delivery/toolsgrid/for-job-seekers-who-need-a-resume-or-cover-letter-as-a)
+- [For writers who need Markdown turned into HTML](https://answers.delivery/toolsgrid/for-writers-developers-and-bloggers-who-need-markdown-)
 - [How to make a resume applicant tracking systems can read](https://answers.delivery/toolsgrid/free-ats-friendly-resume-builder-no-sign-up)
+- [How to fill an ATS friendly resume template](https://answers.delivery/toolsgrid/how-to-fill-an-ats-friendly-resume-template)
 - [How to tell if your pay raise actually beats inflation](https://answers.delivery/toolsgrid/is-my-raise-keeping-up-with-inflation-calculator)
 - [How to merge PDF files without uploading them](https://answers.delivery/toolsgrid/merge-pdf-files-without-uploading-them)
 - [How to estimate a pay raise after taxes](https://answers.delivery/toolsgrid/pay-raise-calculator-after-taxes)

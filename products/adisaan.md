@@ -126,6 +126,12 @@ It is the project's tag for the question behind every question: how you would im
 
 > The best way I imagine.
 
+### How often does a new question open?
+
+Main curated questions open on scheduled release dates, and daily Signal Questions run alongside them. Six main questions are open now.
+
+> Main curated questions open on scheduled release dates (6 are open now), alongside daily Signal Questions.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.
@@ -141,6 +147,8 @@ It is the project's tag for the question behind every question: how you would im
 - [How to answer an open question without going public](https://answers.delivery/adisaan/answer-an-open-question-online-without-it-being-published)
 - [How to compare human and AI answers to open questions](https://answers.delivery/adisaan/compare-human-vs-ai-responses-to-questions)
 - [For Romanian taxpayers choosing where their 3.5% goes](https://answers.delivery/adisaan/for-romanian-taxpayers-who-want-to-direct-part-of-thei)
+- [Can you make a million dollars in one year](https://answers.delivery/adisaan/how-make-a-million-dollars-in-one-year)
+- [How to compare million dollar ideas from people and AI](https://answers.delivery/adisaan/how-to-compare-million-dollar-ideas-from-people-and-ai)
 - [How to make a million euro, as people imagine it](https://answers.delivery/adisaan/how-to-make-a-million-euro)
 - [How to study how ordinary people imagine the future](https://answers.delivery/adisaan/read-open-ended-answers-on-how-people-imagine-the-future)
 - [Where to answer a big life question in your own words](https://answers.delivery/adisaan/where-to-share-my-answer-to-a-big-life-question)

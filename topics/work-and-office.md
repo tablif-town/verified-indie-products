@@ -1,9 +1,11 @@
 # Work and office
 
-28 verified products. Part of [Verified indie products](../README.md).
+29 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Queue Master](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)**: Batch CSVs & queue prompts in your AI tabs or own API  
   [facts](../products/ai-queue-master.md) · [answers](https://answers.delivery/ai-queue-master) · [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
+- **[Andro.io MCP](https://mcp.andro.io/)**: Google Play app data for your Claude or ChatGPT agent  
+  [office](https://tablif.com/town/570a5c61-14d6-4b42-9986-7651448fec9d)
 - **[Ariftly](https://ariftly.io)**  
   [facts](../products/ariftly.md) · [answers](https://answers.delivery/ariftly) · [office](https://tablif.com/town/cdaea6e9-893f-48af-b0b0-520b6847a6ea)
 - **[Assay](https://getassay.io/)**: Every call gets caught, in or out. What matters gets through  
@@ -15,7 +17,7 @@
 - **[CloudDisk](https://getclouddisk.com/)**: Stream all your cloud drives right in Finder  
   [office](https://tablif.com/town/9da9f55f-89a6-499d-bda8-e81079c52d53)
 - **[CVBurst](https://cvburst.com/)**: Free CV & resume builder, no sign-up, no paywall  
-  [office](https://tablif.com/town/cd3aa964-d092-43ff-b91d-9e46d5a01845)
+  [facts](../products/cvburst.md) · [answers](https://answers.delivery/cvburst) · [office](https://tablif.com/town/cd3aa964-d092-43ff-b91d-9e46d5a01845)
 - **[Dispoly](https://dispoly.net/)**: Dispoly: Book vehicles, rooms and equipment in one place  
   [facts](../products/dispoly.md) · [answers](https://answers.delivery/dispoly) · [office](https://tablif.com/town/29390ac8-a779-47b1-8f92-797b41c0ea77)
 - **[DonePDF – Free PDF Tools](https://donepdf.com/)**: Free online PDF tools. No signup. No watermark.  
@@ -27,7 +29,7 @@
 - **[FlickDeck](https://play.google.com/store/apps/details?id=com.quazmoz.flickdeck)**: Trigger webhooks and Home Assistant with a wrist flick  
   [facts](../products/flickdeck.md) · [answers](https://answers.delivery/flickdeck) · [race](https://darkhorsepick.com/home-assistant-vs-tasker-vs-http-shortcuts-for-wear-os-triggers) · [office](https://tablif.com/town/48d709a7-1e8e-423c-84b1-0cfa5998ec93)
 - **[Glacier Rush](https://glacierrush3d.com/)**: Free 3D snow-tube racing game with no energy timers  
-  [office](https://tablif.com/town/763286ba-9e3c-4278-8b3a-e2cf267a43a5)
+  [facts](../products/glacier-rush.md) · [answers](https://answers.delivery/glacier-rush) · [office](https://tablif.com/town/763286ba-9e3c-4278-8b3a-e2cf267a43a5)
 - **[Image Compressor Now](https://imagecompressornow.com/)**: Compress images free in your browser. Nothing is uploaded.  
   [facts](../products/image-compressor-now.md) · [answers](https://answers.delivery/image-compressor-now) · [office](https://tablif.com/town/6bf88276-7eb9-4731-a463-8b563a6fec02)
 - **[InvoiceKit by RoohSites](https://invoice.roohsites.com/)**: Professional invoices. No signup. No subscription.  

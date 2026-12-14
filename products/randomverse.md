@@ -336,6 +336,8 @@ No. The platform is built so you can share without chasing followers or shaping 
 - [Reporting an upsetting post and getting back to browsing](https://answers.delivery/randomverse/reporting-an-upsetting-post-and-getting-back-to-browsing)
 - [How to browse social posts without signing up first](https://answers.delivery/randomverse/social-media-feeds-feel-repetitive-and-predictable)
 - [How to Find a Social Media Feed Without an Algorithm](https://answers.delivery/randomverse/social-media-without-algorithm)
+- [What a week without ranked social feeds feels like](https://answers.delivery/randomverse/what-a-week-without-ranked-social-feeds-feels-like)
+- [What privacy first social media should let you do](https://answers.delivery/randomverse/what-privacy-first-social-media-should-let-you-do)
 - [How to find fresh ideas when your creative work feels stuck](https://answers.delivery/randomverse/where-to-find-creative-inspiration-outside-my-niche)
 - [How to share unfinished work without a perfect feed](https://answers.delivery/randomverse/where-to-share-unfinished-work-online)
 

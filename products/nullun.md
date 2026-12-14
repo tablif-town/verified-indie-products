@@ -78,6 +78,18 @@ App developers, creators, designers and marketers preparing store screenshots, m
 
 > It is built for app developers, creators, designers and marketers preparing store screenshots, product mockups, tutorials, demos and presentations with controlled battery and status-bar values.
 
+### Can MicutVault look like a normal calculator?
+
+Yes. It can hide behind up to nine everyday app disguises, and the calculator one works as a real calculator with PIN entry.
+
+> Hides the vault behind up to 9 everyday app disguises, with a working calculator entry.
+
+### Can it hide audio recordings and notes, not just photos?
+
+Yes. Photos, videos, audio and notes all stay in local protected storage behind the disguise you pick.
+
+> Private photos, videos, audio and notes remain in local protected storage behind the selected disguise mode.
+
 ## Longer reads
 
 - [Cleaning up Play Store screenshots with an Android editor](https://answers.delivery/nullun/cleaning-up-play-store-screenshots-with-an-android-editor)

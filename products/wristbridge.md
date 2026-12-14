@@ -90,10 +90,23 @@ No. Pro is unlocked permanently with a one-time lifetime purchase.
 
 > Unlock Pro permanently with a one-time lifetime purchase.
 
+### How much does WristBridge Pro cost?
+
+£4.39 as a one-time lifetime purchase.
+
+> £4.39, a one-time purchase.
+
+### Can it show Home Assistant entity states?
+
+Yes, with Pro. It reads an entity state such as a door sensor, a temperature or your alarm status from your Home Assistant REST API.
+
+> Home Assistant (Pro): show an entity state, such as a door sensor, a temperature or your alarm status, read from your Home Assistant REST API.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)
 - [How to see your phone's charge on a Galaxy Watch](https://answers.delivery/wristbridge/show-phone-battery-on-galaxy-watch)
+- [How to choose between Wear OS complication types](https://answers.delivery/wristbridge/wear-os-complication-types)
 
 ## Raced against well-known names
 

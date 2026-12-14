@@ -323,6 +323,7 @@ Three rules: performance is a feature, own your infrastructure, and build in pub
 - [How to prepare for a free AI architecture call](https://answers.delivery/ai-automation-consulting/how-to-prepare-for-a-free-ai-architecture-call)
 - [How to split AI workloads between private and API models](https://answers.delivery/ai-automation-consulting/how-to-route-ai-workloads-between-private-and-frontier-models-under-co)
 - [How to pick the first AI workflow to put in production](https://answers.delivery/ai-automation-consulting/how-to-scope-the-first-production-ai-workflow)
+- [How to set up an AI DevOps agent with review gates](https://answers.delivery/ai-automation-consulting/how-to-set-up-an-ai-devops-agent-with-review-gates)
 - [How to move an AI prototype into production](https://answers.delivery/ai-automation-consulting/how-to-transition-ai-prototype-to-production)
 - [How MCP agents work across cloud and internal tools](https://answers.delivery/ai-automation-consulting/mcp-agents-explained)
 - [How to make an AI demo safe enough for real users](https://answers.delivery/ai-automation-consulting/move-ai-prototype-to-production)
@@ -334,6 +335,7 @@ Three rules: performance is a feature, own your infrastructure, and build in pub
 - [How to lower LLM costs when API bills keep growing](https://answers.delivery/ai-automation-consulting/reduce-enterprise-llm-inference-costs)
 - [How to ship AI updates without breaking what works](https://answers.delivery/ai-automation-consulting/release-ai-updates-safely-with-eval-gates)
 - [How to stop AI agents forgetting between sessions](https://answers.delivery/ai-automation-consulting/self-hosted-memory-for-ai-agents)
+- [When a RAG pilot needs outside consulting help](https://answers.delivery/ai-automation-consulting/when-a-rag-pilot-needs-outside-consulting-help)
 - [When an AI workflow touches data nobody mapped](https://answers.delivery/ai-automation-consulting/when-an-ai-workflow-touches-data-nobody-mapped)
 
 ## Raced against well-known names

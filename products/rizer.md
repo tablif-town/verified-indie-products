@@ -246,6 +246,18 @@ Yes. RIZER supplies the whole range so a uniform programme can come from one sou
 
 > so customers can plan consistent apparel from one reliable source
 
+### Can I order a small batch instead of a large run?
+
+You can ask. RIZER invites questions about both bulk and small-batch orders and confirms what fits your quantity.
+
+> Ask about printing, design, bulk or small-batch orders, and recycled polyester fabric options.
+
+### How are plastic bottles turned into fabric?
+
+Post-consumer PET bottles are collected and recycled into textile fibres, which are then made into rPET fabric for the garments.
+
+> Advanced recycling technology converts PET plastic into premium, sustainable textile fibers.
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.

@@ -300,6 +300,12 @@ Yes. Tile layouts include cached pressure, trend context, mini graphs or estimat
 
 > Use selectable Tile layouts for cached pressure, trend context, mini graphs, or estimated altitude.
 
+### Can a weather change move my altitude reading?
+
+Yes. Altitude is worked out from air pressure, so a change in the weather can shift it even when you stay put.
+
+> Results can vary with watch hardware, calibration, altitude changes, weather pressure, sensor behavior, and environmental conditions.
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.
@@ -324,8 +330,10 @@ Yes. Tile layouts include cached pressure, trend context, mini graphs or estimat
 - [How to read pressure trends before a fishing trip](https://answers.delivery/baroguard/barometer-app-for-fishing)
 - [How to check air pressure without draining your watch](https://answers.delivery/baroguard/barometer-app-that-doesnt-drain-watch-battery)
 - [Barometer watch checklist before a day outdoors](https://answers.delivery/baroguard/barometer-watch-checklist-before-a-day-outdoors)
+- [Tracking barometric pressure and joint pain](https://answers.delivery/baroguard/barometric-pressure-and-joint-pain)
 - [How to log pressure changes on headache days](https://answers.delivery/baroguard/barometric-pressure-headache-tracker)
 - [Checks to run when a pressure reading looks wrong](https://answers.delivery/baroguard/checks-to-run-when-a-pressure-reading-looks-wrong)
+- [Deer hunting log template with barometric pressure](https://answers.delivery/baroguard/deer-hunting-log-template-with-barometric-pressure)
 - [How to estimate altitude on your watch with no signal](https://answers.delivery/baroguard/estimate-altitude-without-gps-on-wear-os)
 - [How to calibrate a watch barometer to a known reading](https://answers.delivery/baroguard/how-to-calibrate-a-watch-barometer-to-a-known-reading)
 - [How to put air pressure on your watch face and Tile](https://answers.delivery/baroguard/how-to-put-air-pressure-on-your-watch-face-and-tile)

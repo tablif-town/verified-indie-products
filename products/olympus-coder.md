@@ -72,6 +72,22 @@ Yes. The MCP tab lets you add one of 47 official endpoints, search a registry, o
 
 > Add server: 47 official endpoints, registry search, or your own URL or command.
 
+### Can I check an agent's changes before keeping them?
+
+Yes. You review diffs hunk by hunk, and a single click undoes a change.
+
+> review per-hunk diffs with 1-click Undo
+
+## What it does not do
+
+- It doesn't ship code-signed installers yet, so macOS and Windows may warn on first launch.
+
+  > Builds are not code-signed yet
+
+- It doesn't lift the usage limits of each AI provider; free allowances depend on the provider.
+
+  > Upstream quotas are governed by each provider.
+
 ## Longer reads
 
 - [How to run Claude Code in a desktop app on Linux](https://answers.delivery/olympus-coder/claude-code-desktop-app-linux)

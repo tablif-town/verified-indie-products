@@ -58,6 +58,18 @@ The most fuel that week, from at least two different people. One person's Super 
 
 > To be crowned, a rocket needs fuel from at least two different people in the week.
 
+### What is The Climb?
+
+A small game on the site with a new course every Monday. Sparks you collect turn into fuel for your own rocket, up to 3 a week.
+
+> 1000 sparks make one fuel for your own rocket, up to 3 a week
+
+### Do I need an account to play The Climb?
+
+No, anyone can fly. The same course runs for everyone and changes each Monday.
+
+> No account needed to fly. A new course every Monday, the same one for everyone.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

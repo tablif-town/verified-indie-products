@@ -298,6 +298,7 @@ As long as you keep the meter open; it records the session duration along with m
 
 ## Longer reads
 
+- [A light check list for seedlings on a windowsill](https://answers.delivery/wristlux/a-light-check-list-for-seedlings-on-a-windowsill)
 - [Before and after template for testing a new light bulb](https://answers.delivery/wristlux/before-and-after-template-for-testing-a-new-light-bulb)
 - [How to check the light at a location before a shoot](https://answers.delivery/wristlux/check-light-at-a-photo-location-before-shooting)
 - [Checklist for consistent light readings on your watch](https://answers.delivery/wristlux/checklist-for-consistent-light-readings-on-your-watch)

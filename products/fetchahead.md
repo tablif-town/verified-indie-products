@@ -211,9 +211,12 @@ Smart Scope can add nearby pages, a section or a docs structure to your capture,
 - [A weekly checklist to keep your offline library tidy](https://answers.delivery/fetchahead/a-weekly-checklist-to-keep-your-offline-library-tidy)
 - [Getting work files ready for a site with no signal](https://answers.delivery/fetchahead/getting-work-files-ready-for-a-site-with-no-signal)
 - [How to save a public video file to watch offline](https://answers.delivery/fetchahead/how-to-save-a-public-video-file-to-watch-offline)
+- [How to save a webpage offline on Android from Chrome](https://answers.delivery/fetchahead/how-to-save-a-webpage-offline-on-android-from-chrome)
 - [How to save web pages for offline reading on Android before a trip](https://answers.delivery/fetchahead/how-to-save-web-pages-for-offline-reading-on-android)
 - [How to stop losing saved articles across tabs and apps](https://answers.delivery/fetchahead/organize-saved-offline-articles-into-packs)
+- [How to pick a Pocket alternative on Android](https://answers.delivery/fetchahead/pocket-alternative-android)
 - [How to read on a commute with patchy signal](https://answers.delivery/fetchahead/read-articles-offline-on-subway-android)
+- [How to set up a read later app on Android](https://answers.delivery/fetchahead/read-later-app-android)
 - [How to keep offline docs readable when a refresh fails](https://answers.delivery/fetchahead/save-documentation-offline-for-android)
 - [How to keep study material usable without wifi](https://answers.delivery/fetchahead/save-pdfs-and-pages-for-studying-offline)
 

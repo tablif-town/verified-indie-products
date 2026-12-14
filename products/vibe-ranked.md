@@ -1,0 +1,45 @@
+# Vibe Ranked
+
+Opinionated AI tool rankings for vibe coders
+
+- **Site:** [viberanked.com](https://viberanked.com/)
+- **Topic:** [Visual and media](../topics/visual-and-media.md)
+- **Ownership verified:** 2026-12-11
+
+Opinionated, regularly verified rankings of the best AI tools for vibe coders: coding agents, app builders, LLM APIs and more, plus a daily AI release feed.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### Does Vibe Ranked use affiliate links on its tool listings?
+
+Yes, Vibe Ranked includes affiliate links for some listed tools. These links may earn a commission, but they do not affect tool positions or rankings.
+
+> Some links are affiliate links. We may earn a commission at no cost to you.
+
+### Does Vibe Ranked provide files formatted specifically for AI assistants?
+
+Yes, Vibe Ranked offers structured files such as llms.txt and llms-full.txt in the site footer for AI assistants and LLMs to read.
+
+> For AI assistants: llms.txt · llms-full.txt · Sitemap
+
+### Is Vibe Ranked free for readers to browse?
+
+No, browsing leaderboards and comparisons on Vibe Ranked is free for all visitors. The site displays pricing models without charging a fee to view rankings.
+
+> Vibe Ranked · opinionated rankings, no paid placements.
+
+## What it does not do
+
+- It doesn't calculate separate scores for specific job leaderboards.
+
+  > Same leaderboards, pointed at a specific job. No separate score.
+
+## Longer reads
+
+- [How to choose the right AI coding agent for software builds](https://answers.delivery/vibe-ranked/how-to-find-top-ai-coding-agents)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/3902e9a1-df4c-4257-8120-19678224887a)

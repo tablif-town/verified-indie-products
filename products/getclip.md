@@ -1,0 +1,43 @@
+# getclip
+
+Generate high quality faceless videos with ease
+
+- **Site:** [getclip.app](https://getclip.app/)
+- **Topic:** [AI and agents](../topics/ai-and-agents.md)
+- **Ownership verified:** 2026-12-12
+
+Create viral faceless videos with AI. Post daily without burnout and grow your audience while you sleep.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### How does Getclip keep character appearances consistent?
+
+Getclip designs each character once before using them in scenes. This keeps the character's face and appearance consistent across the entire video.
+
+> Each character is designed once, then looks the same in every scene.
+
+### What video formats and aspect ratios are supported?
+
+Getclip supports both vertical and wide aspect ratios. You can export vertical videos for TikTok, Shorts, and Reels, or wide videos for YouTube.
+
+> Vertical for TikTok, Shorts and Reels, or wide for YouTube.
+
+## What it does not do
+
+- It doesn't allow users to plan more than 20 videos per day for free.
+
+  > you can plan up to 20 videos a day.
+
+- It doesn't include more than five camera shots within a single scene.
+
+  > Up to five different shots in one scene, from wide shots to close-ups.
+
+## Longer reads
+
+- [How to keep your AI characters consistent across scenes](https://answers.delivery/getclip/how-to-keep-ai-characters-consistent-in-video)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/14b4de79-9fdf-4a29-8f00-26111bf5d81c)

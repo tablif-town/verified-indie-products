@@ -42,7 +42,7 @@ Yes. GoChinaTrip includes ready-to-show Chinese phrases to help travelers explai
 
 ### Does it cover food allergies when eating out in China?
 
-Yes. The arrival prep list includes a translated allergy card, next to emergency contacts and some RMB cash.
+Yes. GoChinaTrip's arrival-preparation checklist includes a translated allergy card and ready-to-show Chinese phrases to help travelers explain food allergies to restaurant staff. Travelers should clearly identify their specific allergens and confirm ingredients and possible cross-contact directly with staff. A translated phrase card helps communication but cannot guarantee that a dish is allergen-free.
 
 > Translated allergy card (if needed).
 

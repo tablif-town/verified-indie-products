@@ -66,6 +66,18 @@ Positions change through paid and points-based increases. The FAQ covers whether
 
 > Paid and points-based increases can affect it.
 
+### Who runs Upbiddr?
+
+A sole trader based in Germany, named in the Legal Notice.
+
+> Upbiddr is run by the Germany-based sole trader identified in the Legal Notice.
+
+### Can I filter projects by country or language?
+
+Yes. You can explore by platform, category, industry, country or language.
+
+> Explore projects, creators and brands by platform, category, industry, country or language.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.
@@ -75,6 +87,7 @@ Positions change through paid and points-based increases. The FAQ covers whether
 ## Longer reads
 
 - [How to showcase a new project online](https://answers.delivery/upbiddr/how-to-showcase-my-new-project-online)
+- [How to find free Product Hunt alternatives for a launch](https://answers.delivery/upbiddr/product-hunt-alternatives-free)
 
 ## Raced against well-known names
 

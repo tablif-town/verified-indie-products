@@ -207,8 +207,10 @@ It is rated Everyone on Google Play.
 ## Longer reads
 
 - [How to set a phone motion alarm without false alarms](https://answers.delivery/motionguard/alarm-if-someone-picks-up-my-phone)
+- [How to pick a free anti theft alarm app for Android](https://answers.delivery/motionguard/anti-theft-alarm-app-for-android-free)
 - [How to set up a charger removal alert on Android](https://answers.delivery/motionguard/charger-removal-alert)
 - [A phone motion alarm for hotel rooms and shared rooms](https://answers.delivery/motionguard/for-travelers-who-leave-the-phone-charging-on-a-hotel-)
+- [How to arm a phone movement alarm at a café table](https://answers.delivery/motionguard/how-to-arm-a-phone-movement-alarm-at-a-cafe-table)
 - [How to get a wrist alert when your phone is moved](https://answers.delivery/motionguard/how-to-get-a-wrist-alert-when-your-phone-is-moved)
 - [How to tell if someone moved your phone while you were out](https://answers.delivery/motionguard/how-to-tell-if-someone-moved-my-phone)
 - [Leaving a phone on a library desk during exam week](https://answers.delivery/motionguard/leaving-a-phone-on-a-library-desk-during-exam-week)

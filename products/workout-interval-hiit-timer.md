@@ -66,6 +66,18 @@ On the watch itself. There is no account, so nothing needs to sync to a server.
 
 > Saved routines stored locally on your watch
 
+### Which Wear OS version does it need?
+
+Android 11 or newer on the watch, according to the founder.
+
+> What minimum Wear OS version is required for the app to function properly on a watch? A (founder): Android 11 and up.
+
+### How long can an AMRAP block be?
+
+Anywhere from 1 to 60 minutes, set as one block.
+
+> AMRAP: one block from 1 to 60 minutes
+
 ## Longer reads
 
 - [How to time boxing rounds from your wrist](https://answers.delivery/workout-interval-hiit-timer/boxing-round-timer-app)

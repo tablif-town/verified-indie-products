@@ -35,7 +35,7 @@
 - **[southparkmaker](https://southparkmaker.com)**  
   [facts](../products/southparkmaker.md) · [answers](https://answers.delivery/southparkmaker) · [office](https://tablif.com/town/e0a04fb2-a0f9-48cc-b959-2728faffd2ee)
 - **[Temp Mail](https://temp-mail.app)**  
-  [office](https://tablif.com/town/45cd907a-7b53-48bc-ae7a-ca96d140716b)
+  [facts](../products/temp-mail.md) · [answers](https://answers.delivery/temp-mail) · [office](https://tablif.com/town/45cd907a-7b53-48bc-ae7a-ca96d140716b)
 - **[Terndesk](https://terndesk.com/hello/producthunt)**: Fast keyboard-first email with a CLI. Your mail stays local.  
   [office](https://tablif.com/town/aefe4cc2-51b3-4cc2-a7e8-f2263d491b2f)
 - **[Triverse AI](https://triverse.ai/)**: Generate 3D models from images and text with PBR maps  
@@ -43,6 +43,6 @@
 - **[Tunenoodle](https://tunenoodle.com/)**: Create AI music from text, lyrics, images or humming. Preview styles, extend or remix songs, and use free BPM, chord, speed, pitch and reverb tools.  
   [facts](../products/tunenoodle.md) · [answers](https://answers.delivery/tunenoodle) · [office](https://tablif.com/town/20e870f7-c631-45d0-a10f-26c08a8abe56)
 - **[Vibe Ranked](https://viberanked.com/)**: Opinionated AI tool rankings for vibe coders  
-  [office](https://tablif.com/town/3902e9a1-df4c-4257-8120-19678224887a)
+  [facts](../products/vibe-ranked.md) · [answers](https://answers.delivery/vibe-ranked) · [office](https://tablif.com/town/3902e9a1-df4c-4257-8120-19678224887a)
 - **[WristRandom](https://play.google.com/store/apps/details?id=com.quazmoz.wristrandom)**: Dice, coin flips and team picks on your Wear OS watch  
   [facts](../products/wristrandom.md) · [answers](https://answers.delivery/wristrandom) · [race](https://darkhorsepick.com/wheel-of-names-vs-picker-wheel-vs-random-org-for-quick-picks-on-a-wear-os-watch) · [office](https://tablif.com/town/b69f2cc2-cfd3-42c5-9171-29b747921a04)

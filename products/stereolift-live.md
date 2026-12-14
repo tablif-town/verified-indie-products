@@ -258,6 +258,12 @@ Use 2D for clicking, typing and anything that needs a quick response, and 3D for
 
 > A short processing buffer adds a few seconds of delay, so use 2D when you need a quick response.
 
+### Does my PC need to stay on while I watch?
+
+Yes. Capture, depth and encoding all run on your PC, which streams to the Quest.
+
+> Capture and 3D conversion run on your PC.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.
@@ -279,6 +285,7 @@ Use 2D for clicking, typing and anything that needs a quick response, and 3D for
 - [Can you watch movies in 3D on a Meta Quest 3](https://answers.delivery/stereolift-live/can-you-watch-movies-in-3d-on-meta-quest-3)
 - [Checklist before your first 3D session on a Quest](https://answers.delivery/stereolift-live/checklist-before-your-first-3d-session-on-a-quest)
 - [How to choose between live 3D and converting a video](https://answers.delivery/stereolift-live/convert-pc-screen-stream-to-3d-vr)
+- [How to convert YouTube video to 3D on a Quest](https://answers.delivery/stereolift-live/convert-youtube-video-to-3d)
 - [Deciding whether live 3D is worth paying for later](https://answers.delivery/stereolift-live/deciding-whether-live-3d-is-worth-paying-for-later)
 - [For Ubuntu users who want their desktop in 3D on Quest](https://answers.delivery/stereolift-live/for-linux-desktop-users-on-ubuntu-who-want-live-3d-scr)
 - [For Quest owners with an NVIDIA gaming PC](https://answers.delivery/stereolift-live/for-pc-users-with-a-meta-quest-headset-who-want-to-vie)

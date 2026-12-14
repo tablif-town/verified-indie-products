@@ -72,10 +72,17 @@ Not always to the minute. Timing follows Wear OS and Android scheduling, so trea
 
 > Reminder timing uses the scheduling behavior provided by Wear OS and Android and should not be treated as exact or safety-critical.
 
+### How much is Lifetime Pro?
+
+The founder gives the price as £1.79, paid once. There is no subscription.
+
+> £1.79, a one-time purchase.
+
 ## Longer reads
 
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)
 - [How to pick a stand up reminder app you won't ignore](https://answers.delivery/walkreset/stand-up-reminder-app)
+- [How to get a free walking reminder on your watch](https://answers.delivery/walkreset/walking-reminder-app-free)
 
 ## Raced against well-known names
 

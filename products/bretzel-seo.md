@@ -276,6 +276,12 @@ About 30 minutes for a local audit that covers Google Maps visibility, NAP consi
 
 > Audit local en 30 minutes : visibilité Google Maps, cohérence NAP et plan d’action priorisé.
 
+### Do the paid plans limit the number of clients?
+
+No. Starter, Pro and Agency all allow unlimited clients and projects; the free plan has one.
+
+> Clients / projets 1 Illimité Illimité Illimité
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.
@@ -298,6 +304,7 @@ About 30 minutes for a local audit that covers Google Maps visibility, NAP consi
 - [Fixing audits that differ between consultants on a team](https://answers.delivery/bretzel-seo/fixing-audits-that-differ-between-consultants-on-a-team)
 - [Local SEO help for owners who do it themselves](https://answers.delivery/bretzel-seo/for-local-business-owners-who-handle-their-own-seo)
 - [How to use a Google Business Profile audit checklist](https://answers.delivery/bretzel-seo/google-business-profile-audit-checklist)
+- [How to check Google Maps rankings for free](https://answers.delivery/bretzel-seo/google-maps-ranking-checker-free)
 - [How to check a business's details match across directories](https://answers.delivery/bretzel-seo/how-to-check-nap-consistency-across-local-directories)
 - [How to find indexing and crawl errors on a client site](https://answers.delivery/bretzel-seo/how-to-find-indexing-and-crawl-errors-on-a-client-site)
 - [How to find what slows down a local business website](https://answers.delivery/bretzel-seo/how-to-find-what-slows-down-a-small-business-website)

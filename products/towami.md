@@ -315,6 +315,18 @@ No. For each product you choose your own store, the regional marketplace or both
 
 > Do all my products have to appear in the marketplace? No. You choose whether each product appears in your own store, the regional marketplace, or both.
 
+### Do variants on the Free plan have their own stock?
+
+No. The Free plan has simple size and color variants without SKUs. SKUs with their own price and stock start on the Business plan.
+
+> Simple product variants (size, color) without SKU
+
+### Is the marketplace one site or one per country?
+
+One per country. Towami runs country marketplaces, such as Mexico, Costa Rica and Panama, each on its own address.
+
+> White-label Online stores + Global network of Country Marketplaces
+
 ## What it does not do
 
 - It doesn't include online payments on the Free and Start plans. They start with Business.
