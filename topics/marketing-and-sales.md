@@ -1,6 +1,6 @@
 # Marketing and sales
 
-32 verified products. Part of [Verified indie products](../README.md).
+33 verified products. Part of [Verified indie products](../README.md).
 
 - **[AdiSaan](https://adisaan.com/)**: An open observatory where people and AI models answer honest questions side by side  
   [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
@@ -17,7 +17,7 @@
 - **[Flexlio 3.0](https://flexlio.co.uk/)**: Build, sync and export editable banner campaigns in Figma  
   [facts](../products/flexlio-30.md) · [answers](https://answers.delivery/flexlio-30) · [office](https://tablif.com/town/b4c8755f-bef0-4f4f-91ed-2cea68c286e4)
 - **[G'Day Xpress](https://gdayx.press/)**: 3D flower bouquet e-cards, also from your AI assistant  
-  [office](https://tablif.com/town/07a4880b-87f2-4239-9a4b-33af4efa2c9e)
+  [facts](../products/gday-xpress.md) · [answers](https://answers.delivery/gday-xpress) · [office](https://tablif.com/town/07a4880b-87f2-4239-9a4b-33af4efa2c9e)
 - **[GitOne](https://gitone.langersword.in/)**: Your GitHub, rated like an F1 driver  
   [race](https://darkhorsepick.com/github-readme-stats-vs-gitroll-vs-profile-summary-for-fun-github-cards) · [office](https://tablif.com/town/d672a6d6-b362-4c32-b462-4fe101b6e7a5)
 - **[GroupBlaster](https://groupblaster.marbelona.com/)**: Publish to the Facebook groups you belong to with GroupBlaster.  
@@ -42,6 +42,8 @@
   [facts](../products/loclay.md) · [answers](https://answers.delivery/loclay) · [office](https://tablif.com/town/963061a4-39d9-43f9-9b69-80aaceca2d3e)
 - **[MIZAN SEO](https://www.mizanseo.com/)**: All In one SEO Tools and intellegence  
   [facts](../products/mizan-seo.md) · [answers](https://answers.delivery/mizan-seo) · [office](https://tablif.com/town/6260a1ac-7c1a-4b62-831d-db7f319d2e32)
+- **[Mostashaar](https://mostashaar.com/en)**: AI in the service of Jordanian legislation  
+  [office](https://tablif.com/town/55c10883-88a7-4af2-8151-1a2c5725fa9f)
 - **[Olympus Coder](https://github.com/martianacademy/olympus-coder)**: Open-source desktop & VPS workbench for 18+ AI coding agents  
   [facts](../products/olympus-coder.md) · [answers](https://answers.delivery/olympus-coder) · [race](https://darkhorsepick.com/conductor-vs-zed-vs-warp-for-running-several-coding-agents) · [office](https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93)
 - **[overads.io](https://overads.io/)**: Marketing and GTM that run while you sleep  

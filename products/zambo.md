@@ -180,6 +180,24 @@ Yes. You get 72 hours of full standard access after verifying an email, with no 
 
 > Full standard Zambo work access, with no card or account.
 
+### When does the trial clock start?
+
+After your first successful work tool, not when you verify your email. Unused trial keys expire after 30 days.
+
+> Your timer starts after your first successful work tool.
+
+### Can I self-host the Zambo server?
+
+No. Zambo is a hosted service and there is no self-hosted or local deployment of the server.
+
+> Zambo is a hosted service; there is no self-hosted or local deployment of the Zambo server.
+
+### Does the Lifetime Pass include future features?
+
+No. The $250 Lifetime Pass covers today's Zambo Pass features for as long as Zambo operates, and future features are excluded.
+
+> Future features and third-party AI/provider costs are excluded.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

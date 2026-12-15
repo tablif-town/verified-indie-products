@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-14",
-  "count": 261,
+  "updated": "2026-12-15",
+  "count": 263,
   "products": [
     {
       "id": "219875",
@@ -183,8 +183,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-11",
       "verifiedAt": "2026-12-13",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/androio-mcp.md",
+      "answers": "https://answers.delivery/androio-mcp",
       "races": [],
       "office": "https://tablif.com/town/570a5c61-14d6-4b42-9986-7651448fec9d"
     },
@@ -472,8 +472,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-13",
       "verifiedAt": "2026-12-13",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/canvasseed.md",
+      "answers": "https://answers.delivery/canvasseed",
       "races": [],
       "office": "https://tablif.com/town/5ce782ba-255b-4a2a-8c18-4f078a7f37a4"
     },
@@ -1205,8 +1205,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-12-11",
       "verifiedAt": "2026-12-12",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/gday-xpress.md",
+      "answers": "https://answers.delivery/gday-xpress",
       "races": [],
       "office": "https://tablif.com/town/07a4880b-87f2-4239-9a4b-33af4efa2c9e"
     },
@@ -1947,6 +1947,19 @@
       "office": "https://tablif.com/town/68e1e8cd-8f78-4392-80ff-1f47beda25a9"
     },
     {
+      "id": "507183",
+      "name": "Mostashaar",
+      "url": "https://mostashaar.com/en",
+      "tagline": "AI in the service of Jordanian legislation",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-12-10",
+      "verifiedAt": "2026-12-14",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/55c10883-88a7-4af2-8151-1a2c5725fa9f"
+    },
+    {
       "id": "248056",
       "name": "MotionGuard",
       "url": "https://play.google.com/store/apps/details?id=com.quazmoz.motionguard",
@@ -2260,8 +2273,8 @@
       "topic": "Visual and media",
       "firstSeen": "2026-12-13",
       "verifiedAt": "2026-12-13",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/petit-wiki.md",
+      "answers": "https://answers.delivery/petit-wiki",
       "races": [],
       "office": "https://tablif.com/town/11631fe1-8703-4f84-a84a-4b45928037f6"
     },
@@ -2352,6 +2365,19 @@
       "answers": "https://answers.delivery/prodfix-ai",
       "races": [],
       "office": "https://tablif.com/town/d00fce68-8211-4b1d-9e60-7ccc79e6afd2"
+    },
+    {
+      "id": "149094",
+      "name": "ProductManagementJob.com",
+      "url": "https://productmanagementjob.com/",
+      "tagline": "Free ATS Resume Score for Product Managers",
+      "topic": "Work and office",
+      "firstSeen": "2026-09-14",
+      "verifiedAt": "2026-12-14",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/401d60ab-1614-4f3f-94dc-55f58ae79dc6"
     },
     {
       "id": "224922",
@@ -2585,8 +2611,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-13",
       "verifiedAt": "2026-12-13",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/road-to-area-51-wiki.md",
+      "answers": "https://answers.delivery/road-to-area-51-wiki",
       "races": [],
       "office": "https://tablif.com/town/10378009-bb51-437b-8820-08a2aae749a4"
     },
@@ -3376,8 +3402,8 @@
       "topic": "Personal",
       "firstSeen": "2026-12-13",
       "verifiedAt": "2026-12-13",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/vaultshield.md",
+      "answers": "https://answers.delivery/vaultshield",
       "races": [],
       "office": "https://tablif.com/town/f057fde4-70a0-4ea1-a60c-b90df9049687"
     },

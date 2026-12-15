@@ -78,6 +78,24 @@ Not yet. RallyCue currently supports tennis only.
 
 > RallyCue currently supports tennis.
 
+### Can I choose who serves first?
+
+Yes. When you start a match you pick the first server, and the serving context stays on the watch for the rest of play.
+
+> Start a match, choose the first server, and keep the current score and serving context visible on your watch throughout play.
+
+### Does voice scoring need a connection to work?
+
+It uses on-device speech recognition for a limited set of tennis scoring phrases, on Wear OS speech runtimes that support it.
+
+> On supported Wear OS speech runtimes, it uses on-device speech recognition for constrained tennis scoring phrases.
+
+### Does RallyCue keep recordings of my voice?
+
+No. Raw microphone audio is not stored, and each listening session is short and visible on the screen.
+
+> RallyCue does not store raw microphone audio.
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)

@@ -258,6 +258,24 @@ Post-consumer PET bottles are collected and recycled into textile fibres, which 
 
 > Advanced recycling technology converts PET plastic into premium, sustainable textile fibers.
 
+### What makes RIZER different from other garment makers in Sri Lanka?
+
+It presents itself as the first sustainable corporate and event T-shirt maker in Sri Lanka, with recycled PET fabric as an option for every kind of order.
+
+> Sri Lanka's First Sustainable Corporate & Event T-Shirt Manufacturer
+
+### Does recycled fabric feel worse than regular polyester?
+
+RIZER says its rPET apparel is made with no compromise on comfort, quality or look. Ask for fabric details with your quote if feel matters for your team.
+
+> zero compromise on comfort, quality, or look
+
+### What does 120 to 250 GSM mean?
+
+GSM is the fabric weight in grams per square metre. Lower numbers suit light event shirts, higher numbers feel thicker and suit uniforms worn every day.
+
+> select thickness from 120-250 GSM
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.
@@ -281,6 +299,7 @@ Post-consumer PET bottles are collected and recycled into textile fibres, which 
 - [How to work out what custom T-shirts cost](https://answers.delivery/rizer/how-to-work-out-what-custom-t-shirts-cost)
 - [Logo checklist before ordering branded apparel](https://answers.delivery/rizer/logo-checklist-before-ordering-branded-apparel)
 - [Quote request template for a custom apparel order](https://answers.delivery/rizer/quote-request-template-for-a-custom-apparel-order)
+- [How to choose sportswear manufacturers in Sri Lanka](https://answers.delivery/rizer/sportswear-manufacturers-in-sri-lanka)
 - [What wetlook fabric GSM works for team jerseys](https://answers.delivery/rizer/wetlook-fabric-gsm)
 
 ## Raced against well-known names

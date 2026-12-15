@@ -294,6 +294,18 @@ Three rules: performance is a feature, own your infrastructure, and build in pub
 
 > Three rules I don't bend.
 
+### How long does the AI Automation Audit take?
+
+One week. The clock runs from the kickoff call to the delivered report.
+
+> One week from kickoff to report.
+
+### How long does an AI Ops Starter engagement run?
+
+Three to four weeks. The package starts from $4,500 and no upper range is published.
+
+> From $4,500 (3–4 weeks); no upper range is published.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.
@@ -335,6 +347,7 @@ Three rules: performance is a feature, own your infrastructure, and build in pub
 - [How to lower LLM costs when API bills keep growing](https://answers.delivery/ai-automation-consulting/reduce-enterprise-llm-inference-costs)
 - [How to ship AI updates without breaking what works](https://answers.delivery/ai-automation-consulting/release-ai-updates-safely-with-eval-gates)
 - [How to stop AI agents forgetting between sessions](https://answers.delivery/ai-automation-consulting/self-hosted-memory-for-ai-agents)
+- [What AI infrastructure a production system needs](https://answers.delivery/ai-automation-consulting/what-ai-infrastructure-a-production-system-needs)
 - [When a RAG pilot needs outside consulting help](https://answers.delivery/ai-automation-consulting/when-a-rag-pilot-needs-outside-consulting-help)
 - [When an AI workflow touches data nobody mapped](https://answers.delivery/ai-automation-consulting/when-an-ai-workflow-touches-data-nobody-mapped)
 

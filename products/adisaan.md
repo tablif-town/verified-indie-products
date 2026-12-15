@@ -132,6 +132,24 @@ Main curated questions open on scheduled release dates, and daily Signal Questio
 
 > Main curated questions open on scheduled release dates (6 are open now), alongside daily Signal Questions.
 
+### Are answers translated in the arena?
+
+No. Answers appear in the language they were written in, without automatic translation.
+
+> arena answers display in their original language without auto-translation.
+
+### Can a company support the project?
+
+Yes, through a sponsorship contract with the partner NGO Inotech. Write to contact&&#35;64;adisaan.com to be put in touch.
+
+> A company can support the hardware through a sponsorship contract with Inotech.
+
+### Can Romanian taxpayers help without paying extra?
+
+Yes. With Formular 230 you can redirect 3.5% of your income tax to Inotech at no extra cost; the form opens from 1 January to 25 May.
+
+> If you pay income tax in Romania, you can redirect 3.5% of it to Inotech with Formular 230. It costs you nothing extra.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

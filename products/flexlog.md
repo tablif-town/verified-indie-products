@@ -227,6 +227,24 @@ Yes. On the watch you can review exercise history as well as full workout histor
 
 > Review workout history, exercise history and heaviest-weight records
 
+### Will my watch buzz when a rest period ends?
+
+On supported watches, yes. Rest countdowns start automatically and can use haptic cues, but that depends on the watch.
+
+> Set automatic rest countdowns with supported haptic cues
+
+### Can I turn off rest countdowns in the phone app?
+
+Yes. On the phone, rest countdowns are optional, so you can log without them.
+
+> Use optional rest countdowns during workouts
+
+### Can I repeat a set entry instead of typing it again?
+
+Yes, in the Android phone app. You can repeat or correct entries while you track your planned sets.
+
+> Build routines, track your planned sets, repeat or correct entries and review past sessions.
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

@@ -1,11 +1,11 @@
 # Work and office
 
-29 verified products. Part of [Verified indie products](../README.md).
+30 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Queue Master](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)**: Batch CSVs & queue prompts in your AI tabs or own API  
   [facts](../products/ai-queue-master.md) · [answers](https://answers.delivery/ai-queue-master) · [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
 - **[Andro.io MCP](https://mcp.andro.io/)**: Google Play app data for your Claude or ChatGPT agent  
-  [office](https://tablif.com/town/570a5c61-14d6-4b42-9986-7651448fec9d)
+  [facts](../products/androio-mcp.md) · [answers](https://answers.delivery/androio-mcp) · [office](https://tablif.com/town/570a5c61-14d6-4b42-9986-7651448fec9d)
 - **[Ariftly](https://ariftly.io)**  
   [facts](../products/ariftly.md) · [answers](https://answers.delivery/ariftly) · [office](https://tablif.com/town/cdaea6e9-893f-48af-b0b0-520b6847a6ea)
 - **[Assay](https://getassay.io/)**: Every call gets caught, in or out. What matters gets through  
@@ -44,8 +44,10 @@
   [facts](../products/paperwing.md) · [answers](https://answers.delivery/paperwing) · [office](https://tablif.com/town/180eae0a-344c-4656-ab56-5cbb4fae91e5)
 - **[PlanBrix](https://www.planbrix.online/)**: Run your creator business, all in one place.  
   [facts](../products/planbrix.md) · [answers](https://answers.delivery/planbrix) · [office](https://tablif.com/town/fc5d4588-6136-4f35-8048-0d54ab131dd7)
+- **[ProductManagementJob.com](https://productmanagementjob.com/)**: Free ATS Resume Score for Product Managers  
+  [office](https://tablif.com/town/401d60ab-1614-4f3f-94dc-55f58ae79dc6)
 - **[Road to Area 51 Wiki](https://roadtoarea51.net)**  
-  [office](https://tablif.com/town/10378009-bb51-437b-8820-08a2aae749a4)
+  [facts](../products/road-to-area-51-wiki.md) · [answers](https://answers.delivery/road-to-area-51-wiki) · [office](https://tablif.com/town/10378009-bb51-437b-8820-08a2aae749a4)
 - **[SiteFolio](https://sitefolio.app/)**: Your CV as a page people actually open.  
   [facts](../products/sitefolio.md) · [answers](https://answers.delivery/sitefolio) · [office](https://tablif.com/town/f49a2cdd-1389-4534-8860-c2960ab7f22b)
 - **[SkynetAccessibility Scanner](https://www.skynettechnologies.com/accessibility-scanning-and-monitoring)**: WCAG Auto Accessibility Audit with AI Remediation  

@@ -264,6 +264,24 @@ Yes. Cast Lounges show presence (Online, Away, DND, Offline), read receipts and 
 
 > Assemble multi-character bot chat rooms with live character presence (Online, Away, DND, Offline), read receipts, &&#35;64;Name in-line mention pills
 
+### What categories can a world lorebook have?
+
+World Lore, NPC Bios, Magic & Tech Systems, Factions and Timeline Events, each with its own injection toggles.
+
+> Structured world lore tiers (World Lore, NPC Bios, Magic & Tech Systems, Factions, Timeline Events).
+
+### Can I make my own player persona?
+
+Yes. You can create custom player personas as well as AI characters, and the context is injected automatically.
+
+> Create dynamic AI characters and custom player personas with automated context injection.
+
+### Do the NPCs have relationships with each other?
+
+Yes. Besides tracking how characters feel about you, it keeps an NPC-to-NPC web of relationships inside the party.
+
+> NPC-to-NPC interpersonal party web
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.

@@ -78,6 +78,30 @@ Yes. AIOHM sells hosted workspaces and white-label licences to customers worldwi
 
 > AIOHM accepts customers worldwide for both hosted workspaces and white-label licences.
 
+### Is there a contest to win a licence?
+
+Yes. In December one white-label licence for 2027 is given away; entry is free from 1 to 21 December and judged on a one-page plan. The winner is announced on 1 January 2027.
+
+> Free entry, open to everyone, judged on a one-page plan.
+
+### How many white-label licences are left?
+
+There are 10 licences in total. At the time of writing 3 were sold, 1 was given away and 6 were left.
+
+> Of 10 licences: 3 sold, 1 given away, 6 left.
+
+### Are there per-seat fees?
+
+No. The white-label licence is €2,500 one time on your own domain, with no per-seat fees.
+
+> White-label licence: €2,500 one time, your domain, no per-seat fees.
+
+### Can I pay for the guided implementation in instalments?
+
+Yes. It is €5,490 paid in full, or 3 payments of €1,997 for €5,991 in total.
+
+> Or 3 payments of €1,997 · €5,991 total
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

@@ -141,7 +141,7 @@
 - **[Valeri](https://valeri.tech/)**: Indie games & apps, ranked by players, not budgets  
   [facts](../products/valeri.md) · [answers](https://answers.delivery/valeri) · [office](https://tablif.com/town/d384e734-805e-4369-a3df-2ba16dcdd083)
 - **[VaultShield](https://vaultshield.app)**: Encrypted photo and video vault for iPhone and iPad. No account.  
-  [office](https://tablif.com/town/f057fde4-70a0-4ea1-a60c-b90df9049687)
+  [facts](../products/vaultshield.md) · [answers](https://answers.delivery/vaultshield) · [office](https://tablif.com/town/f057fde4-70a0-4ea1-a60c-b90df9049687)
 
 ## W
 

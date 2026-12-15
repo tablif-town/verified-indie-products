@@ -318,6 +318,24 @@ Measurements are taken on the watch. If you install the optional phone app, data
 
 > synchronizes with your paired watch through Wear OS Data Layer
 
+### Which Android version does WristRevive need?
+
+Android 11 and up, according to the founder. It needs a supported Wear OS watch for battery measurements.
+
+> Android 11 and up.
+
+### Does it need an internet connection?
+
+No. History, scans and tests are recorded and analysed on the watch. Only the Pro purchase check uses a connection.
+
+> All battery history, scans and tests are recorded and analysed on the watch; only the Pro purchase check uses a connection.
+
+### I bought Pro on my phone. Why does my watch not see it?
+
+The watch checks the purchase with Google Play, so both devices need the same Google Play account.
+
+> your watch checks the purchase with Google Play, so use the same Google Play account on both
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

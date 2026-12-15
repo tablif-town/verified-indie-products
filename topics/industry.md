@@ -12,7 +12,7 @@
 ## C
 
 - **[CanvasSeed](https://canvasseed.com)**  
-  [office](https://tablif.com/town/5ce782ba-255b-4a2a-8c18-4f078a7f37a4)
+  [facts](../products/canvasseed.md) · [answers](https://answers.delivery/canvasseed) · [office](https://tablif.com/town/5ce782ba-255b-4a2a-8c18-4f078a7f37a4)
 - **[ContentsKeeper](https://contentskeeper.com/)**: Private on-device AI home inventory for insurance claims  
   [facts](../products/contentskeeper.md) · [answers](https://answers.delivery/contentskeeper) · [office](https://tablif.com/town/91611a51-ae2c-4033-9c63-debf4d2d6c1c)
 - **[Custom Boxes Canada](https://urgentboxes.ca)**  

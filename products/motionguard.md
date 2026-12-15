@@ -186,6 +186,18 @@ It is rated Everyone on Google Play.
 
 > Content rating: Everyone
 
+### Does disarming ask for a PIN?
+
+No. The alarm can be disarmed straight from the notification, without a PIN or screen unlock.
+
+> It can be disarmed straight from the notification; no PIN or screen unlock is asked for.
+
+### Will it stop someone from stealing my phone?
+
+No. It sounds a local alarm when the phone is moved; it does not prevent theft or track the device.
+
+> It does not prevent theft, track a device, provide emergency monitoring, or guarantee remote alerts.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.
@@ -213,11 +225,13 @@ It is rated Everyone on Google Play.
 - [How to arm a phone movement alarm at a café table](https://answers.delivery/motionguard/how-to-arm-a-phone-movement-alarm-at-a-cafe-table)
 - [How to get a wrist alert when your phone is moved](https://answers.delivery/motionguard/how-to-get-a-wrist-alert-when-your-phone-is-moved)
 - [How to tell if someone moved your phone while you were out](https://answers.delivery/motionguard/how-to-tell-if-someone-moved-my-phone)
+- [Keeping hands off a phone on a shared office desk](https://answers.delivery/motionguard/keeping-hands-off-a-phone-on-a-shared-office-desk)
 - [Leaving a phone on a library desk during exam week](https://answers.delivery/motionguard/leaving-a-phone-on-a-library-desk-during-exam-week)
 - [How to leave your phone charging on a desk and step away](https://answers.delivery/motionguard/motion-detector-alarm-for-android-phone)
 - [How to make your phone sound an alarm if someone moves it](https://answers.delivery/motionguard/phone-alarm-if-moved)
 - [How to find a phone motion alarm that needs no account](https://answers.delivery/motionguard/phone-motion-alarm-app-android)
 - [What to check before you install a phone alarm app](https://answers.delivery/motionguard/what-to-check-before-you-install-a-phone-alarm-app)
+- [What to do after a mobile motion alarm goes off](https://answers.delivery/motionguard/what-to-do-after-a-mobile-motion-alarm-goes-off)
 
 ## Raced against well-known names
 

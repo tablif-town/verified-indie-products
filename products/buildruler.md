@@ -186,6 +186,12 @@ Yes. It works out posts, rails, pickets and the concrete for a fence in one run.
 
 > Posts, rails, pickets and concrete for a fence.
 
+### Can it convert watts to amps?
+
+Yes. The watts to amps calculator gives amps from watts and volts, for DC or AC.
+
+> Amps from watts and volts, DC or AC.
+
 ## What it does not do
 
 - It doesn't provide guaranteed final engineering calculations or local code compliance checks.

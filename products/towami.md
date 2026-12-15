@@ -327,6 +327,18 @@ One per country. Towami runs country marketplaces, such as Mexico, Costa Rica an
 
 > White-label Online stores + Global network of Country Marketplaces
 
+### Do I own my domain and my customers?
+
+Your store runs on your own web address, and the team says the point is for small shops to own their store, domain and margin.
+
+> We built Towami so small and medium businesses can own their store, their domain, and their margin.
+
+### Can private sellers use Towami too?
+
+Yes. The classifieds are open to everyone, so private listings sit alongside products from shops.
+
+> The platform is open to everyone.
+
 ## What it does not do
 
 - It doesn't include online payments on the Free and Start plans. They start with Business.
@@ -355,8 +367,10 @@ One per country. Towami runs country marketplaces, such as Mexico, Costa Rica an
 - [How to get store pages that load fast and show on Google](https://answers.delivery/towami/fast-online-store-builder-with-seo)
 - [For sellers who want marketplace buyers and their own brand](https://answers.delivery/towami/for-merchants-who-want-marketplace-traffic-and-their-o)
 - [For small shops that want a store of their own](https://answers.delivery/towami/for-small-and-medium-businesses-that-sell-mostly-insid)
+- [How to get your online store found on Google](https://answers.delivery/towami/how-to-get-your-online-store-found-on-google)
 - [How to keep some products off the marketplace](https://answers.delivery/towami/how-to-keep-some-products-off-the-marketplace)
 - [How to open an online store in English and Spanish](https://answers.delivery/towami/how-to-open-an-online-store-in-english-and-spanish)
+- [How to sell online in Mexico as a small business](https://answers.delivery/towami/how-to-sell-online-in-mexico)
 - [How to open an online store for a shop in Central America](https://answers.delivery/towami/how-to-sell-online-locally-without-paying-commission)
 - [How to start a shop blog that brings in search visitors](https://answers.delivery/towami/how-to-start-a-shop-blog-that-brings-in-search-visitors)
 - [How to track stock for each size and color you sell](https://answers.delivery/towami/how-to-track-stock-for-each-size-and-color-in-an-online-store)

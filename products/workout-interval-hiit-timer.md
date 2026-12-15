@@ -78,9 +78,28 @@ Anywhere from 1 to 60 minutes, set as one block.
 
 > AMRAP: one block from 1 to 60 minutes
 
+### Does the timer keep going if the screen turns off?
+
+Yes. The workout runs in the background with an ongoing notification, and the ambient screen updates once a minute.
+
+> The workout continues in the background, with an ongoing notification
+
+### Will I know when the last seconds of a round start?
+
+Yes. The last 3 seconds get their own vibration pattern, separate from work, rest and the finish.
+
+> Different patterns for work, rest, the last 3 seconds and the finish
+
+### How do I learn what each vibration means?
+
+The first-run screen explains every pattern before your first workout.
+
+> The first-run screen shows what each vibration means
+
 ## Longer reads
 
 - [How to time boxing rounds from your wrist](https://answers.delivery/workout-interval-hiit-timer/boxing-round-timer-app)
+- [An EMOM timer app you can feel on your wrist](https://answers.delivery/workout-interval-hiit-timer/emom-timer-app)
 - [How to run a Tabata timer on a Wear OS watch](https://answers.delivery/workout-interval-hiit-timer/tabata-timer-wear-os)
 - [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)
 

@@ -144,6 +144,24 @@ Recent versions of Chrome, Firefox, Safari on Mac and iPhone, Edge, and Android 
 
 > Microsoft Edge v79+ (Chromium-based) 2020
 
+### Can I convert text to camelCase or snake\_case?
+
+Yes. The case converter switches text to Title Case, camelCase, snake\_case, uppercase or a slug, and can clean up extra whitespace.
+
+> Convert text to Title Case, camelCase, snake\_case, uppercase, slugify, and clean whitespace.
+
+### Can I turn an image into a Base64 data URI?
+
+Yes. The Base64 converter encodes and decodes UTF-8 text and turns PNG, JPG and WebP images into data URIs.
+
+> Encode and decode text with UTF-8 or convert PNG, JPG, and WebP images to Data URIs.
+
+### Can I preview Markdown before I copy the HTML?
+
+Yes. It converts GitHub Flavored Markdown to HTML with a live preview and lets you export the raw code.
+
+> Convert GitHub Flavored Markdown to clean HTML with real-time preview and raw code export.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

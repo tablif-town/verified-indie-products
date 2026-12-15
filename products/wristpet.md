@@ -78,6 +78,24 @@ No. The founder confirms WristPet is completely free, including pet cosmetics an
 
 > Is WristPet completely free to use without any in-app purchases for pet cosmetics or habitats? A (founder): Yes
 
+### Which Android version do I need?
+
+Android 8.0 or newer on the phone. The Play listing does not name a specific Wear OS version.
+
+> Android 8.0 and up; no specific Wear OS version is stated in the Play listing.
+
+### Can I change my pet's colours and home?
+
+Yes. You can customise pet colours, habitats and cosmetics with the coins you earn.
+
+> Customize pet colors, habitats, and cosmetics
+
+### Can I reorder or pause a habit without deleting it?
+
+Yes. Habits can be edited, reordered and archived, so an old routine can be put away without losing it.
+
+> Create, edit, reorder, and archive habits
+
 ## Longer reads
 
 - [How to pick a free Finch alternative for habits](https://answers.delivery/wristpet/finch-app-free-alternative)

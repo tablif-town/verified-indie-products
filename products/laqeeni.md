@@ -216,6 +216,24 @@ Yes. The arts and handmade section covers heritage crafts, paintings, crochet an
 
 > حرف تراثية، لوحات، كروشيه، فخار
 
+### Can I leave a review after hiring someone?
+
+Yes. The founder confirms customers can leave a review after hiring a business through Laqeeni.
+
+> Can customers leave a review after hiring a business through Laqeeni? A (founder): Yes
+
+### How do I contact a business I find?
+
+You message them directly on WhatsApp from their listing. Laqeeni does not sit in the middle of the conversation.
+
+> تواصل معهم مباشرة على الواتساب.
+
+### What does a split AC cleaning usually cost in Riyadh?
+
+The founder's AC price guide puts cleaning one split unit at about SAR 100 to 150. Confirm the price with the technician before the visit.
+
+> Split AC cleaning (one unit) SAR 100 – 150
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.
@@ -232,10 +250,10 @@ Yes. The arts and handmade section covers heritage crafts, paintings, crochet an
 - [How to agree a fair price with a technician directly](https://answers.delivery/laqeeni/agree-price-directly-with-a-technician-without-commission)
 - [How to check a home repair worker before you pay](https://answers.delivery/laqeeni/check-a-handyman-is-trustworthy-in-saudi-arabia)
 - [How to find an event planner in Saudi Arabia](https://answers.delivery/laqeeni/event-planner-saudi-arabia)
+- [Event planning checklist for a Saudi home occasion](https://answers.delivery/laqeeni/event-planning-checklist-for-a-saudi-home-occasion)
 - [How to find a home baker for a custom cake](https://answers.delivery/laqeeni/find-a-home-baker-for-a-custom-cake-in-saudi-arabia)
 - [For Saudi tradespeople who want customers without fees](https://answers.delivery/laqeeni/for-craftsmen-and-home-service-workers-in-saudi-arabia)
 - [For families planning an event with local vendors](https://answers.delivery/laqeeni/for-families-in-saudi-arabia-planning-a-wedding-birthd)
-- [Getting an AC serviced in Riyadh before summer](https://answers.delivery/laqeeni/getting-an-ac-serviced-in-riyadh-before-summer)
 - [Getting a plumber or electrician in Jeddah on WhatsApp](https://answers.delivery/laqeeni/hire-home-maintenance-craftsmen-in-jeddah)
 - [How to book a women's home fitness coach in Saudi](https://answers.delivery/laqeeni/how-to-book-a-womens-home-fitness-coach-in-saudi)
 - [How to find a curtain maker for roller or zebra blinds](https://answers.delivery/laqeeni/how-to-find-a-curtain-maker-for-roller-or-zebra-blinds)
@@ -243,7 +261,6 @@ Yes. The arts and handmade section covers heritage crafts, paintings, crochet an
 - [How to find a trusted AC technician in Riyadh](https://answers.delivery/laqeeni/how-to-find-a-trusted-ac-technician-in-riyadh)
 - [How to order home-cooked meals from productive families](https://answers.delivery/laqeeni/how-to-find-home-cooks-in-riyadh)
 - [Local services to book before you move into a new home](https://answers.delivery/laqeeni/local-services-to-book-before-you-move-into-a-new-home)
-- [Ordering a hand-painted calligraphy name as a gift](https://answers.delivery/laqeeni/ordering-a-hand-painted-calligraphy-name-as-a-gift)
 
 ## Raced against well-known names
 

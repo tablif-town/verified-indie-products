@@ -108,6 +108,18 @@ Deactivate the old Mac in Settings, then activate the new one with the same key.
 
 > Swap machines whenever you like: deactivate a Mac from Settings › Licence
 
+### How do I activate it after I pay?
+
+The licence key comes by email right after checkout. You paste it into the Licence tab in Night Crew's settings.
+
+> Your licence key arrives by email right after purchase.
+
+### Is it a Terminal script or a real app?
+
+A real app. It lives in the menu bar and is signed and notarized by Apple, so you do not run anything in Terminal.
+
+> Night Crew is a menu bar app, signed and notarized by Apple.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.
@@ -124,6 +136,7 @@ Deactivate the old Mac in Settings, then activate the new one with the same key.
 
 ## Longer reads
 
+- [Caffeinate on Mac not working during long agent runs](https://answers.delivery/night-crew/caffeinate-mac-not-working)
 - [MacBook lid closed with no external monitor](https://answers.delivery/night-crew/for-macbook-users-who-want-the-lid-closed-without-an-e)
 - [How to keep a MacBook awake on battery](https://answers.delivery/night-crew/keep-macbook-awake-on-battery)
 - [How to close your MacBook while Claude Code is running](https://answers.delivery/night-crew/keep-macbook-awake-with-lid-closed-claude-code)

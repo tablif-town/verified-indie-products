@@ -72,12 +72,26 @@ Logs and exports are redacted by default, which makes them safer to share when y
 
 > Redacted logs and exports by default
 
+### What kinds of profiles can I set up?
+
+Profiles for home, desk, presentations, workouts, bedtime, or any custom workflow. The free version includes one profile; Pro unlocks unlimited ones.
+
+> Profiles for home, desk, presentations, workouts, bedtime, and custom workflows
+
+### Does FlickDeck work with Tasker?
+
+It is not part of Tasker and is not affiliated with it. FlickDeck sends its own generic webhook and Home Assistant requests from the watch to endpoints you configure.
+
+> FlickDeck is independent and is not affiliated with or endorsed by Google, Wear OS, Home Assistant, Open Home Foundation, n8n, Tasker, Samsung, or any other third-party service.
+
 ## Longer reads
 
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)
 - [How to create a Home Assistant webhook for a watch app](https://answers.delivery/flickdeck/how-to-create-a-home-assistant-webhook-for-a-watch-app)
+- [Running Home Assistant scenes from a watch with full hands](https://answers.delivery/flickdeck/running-home-assistant-scenes-from-a-watch-with-full-hands)
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)
 - [How to use gesture control on a Wear OS watch](https://answers.delivery/flickdeck/wear-os-gesture-control)
+- [Wear OS wrist gestures map template for your routines](https://answers.delivery/flickdeck/wear-os-wrist-gestures-map-template-for-your-routines)
 
 ## Raced against well-known names
 

@@ -90,6 +90,12 @@ Yes. Photos, videos, audio and notes all stay in local protected storage behind 
 
 > Private photos, videos, audio and notes remain in local protected storage behind the selected disguise mode.
 
+### Do I need an account or subscription for MicutVault?
+
+No. The current public release needs no MicutVault account and no subscription.
+
+> No MicutVault account or subscription is required in the current public release.
+
 ## Longer reads
 
 - [Cleaning up Play Store screenshots with an Android editor](https://answers.delivery/nullun/cleaning-up-play-store-screenshots-with-an-android-editor)

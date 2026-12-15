@@ -312,6 +312,7 @@ No. Starter, Pro and Agency all allow unlimited clients and projects; the free p
 - [How to see where a business ranks across Google Maps](https://answers.delivery/bretzel-seo/how-to-see-where-a-business-ranks-across-google-maps)
 - [How to send a client a white label local SEO report](https://answers.delivery/bretzel-seo/how-to-send-a-client-a-white-label-local-seo-report)
 - [How to prepare a local SEO pre-audit before a sales call](https://answers.delivery/bretzel-seo/local-seo-audit-tool-for-agencies)
+- [Local SEO checklist for small businesses](https://answers.delivery/bretzel-seo/local-seo-checklist-for-small-businesses)
 - [Local SEO onboarding checklist for a new client](https://answers.delivery/bretzel-seo/local-seo-onboarding-checklist-for-a-new-client)
 - [Local SEO report template for client hand-offs](https://answers.delivery/bretzel-seo/local-seo-report-template-for-client-hand-offs)
 - [Monthly local SEO check-in checklist for one client](https://answers.delivery/bretzel-seo/monthly-local-seo-check-in-checklist-for-one-client)

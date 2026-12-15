@@ -70,6 +70,24 @@ No, anyone can fly. The same course runs for everyone and changes each Monday.
 
 > No account needed to fly. A new course every Monday, the same one for everyone.
 
+### What does Runner cost and what does it add?
+
+$13 for 7 days or $21 a month. You give 10 fuel a day, one 5x Super Fuel a week, and can launch up to 10 rockets a week.
+
+> Runner. $13 for 7 days or $21 a month. A bigger voice to give support with.
+
+### What is a Hangar Pass?
+
+A $34 one-time purchase for a permanent page at rocket-name.runs.space. It does not buy a followed link or a place in Orbit.
+
+> It costs $34 once. It buys a page, not a followed link and not a place in Orbit.
+
+### Does my rocket get deleted after a week?
+
+No. The sprint closes on Monday, but every rocket keeps its total and nothing is deleted.
+
+> Every rocket keeps its total and nothing is deleted.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.
@@ -88,6 +106,7 @@ No, anyone can fly. The same course runs for everyone and changes each Monday.
 
 - [How to launch a side project for free without ads](https://answers.delivery/runsspace/how-to-launch-a-side-project-for-free)
 - [How to use a startup directories list in 2026](https://answers.delivery/runsspace/startup-directories-list-2026)
+- [Where to submit your startup and keep getting seen](https://answers.delivery/runsspace/submit-your-startup)
 
 ## Raced against well-known names
 

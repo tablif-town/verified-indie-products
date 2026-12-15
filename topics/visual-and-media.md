@@ -23,7 +23,7 @@
 - **[PavoAI](https://pavoai.net/)**: Create polished videos with every leading AI model in one wo  
   [facts](../products/pavoai.md) · [answers](https://answers.delivery/pavoai) · [race](https://darkhorsepick.com/vidful-vs-goenhance-vs-vadoo-for-pay-once-ai-video-clips) · [office](https://tablif.com/town/52202f4d-e3e3-41d2-9c82-bfc7b9113e3e)
 - **[Petit Wiki](https://petitwiki.com)**  
-  [office](https://tablif.com/town/11631fe1-8703-4f84-a84a-4b45928037f6)
+  [facts](../products/petit-wiki.md) · [answers](https://answers.delivery/petit-wiki) · [office](https://tablif.com/town/11631fe1-8703-4f84-a84a-4b45928037f6)
 - **[picttool](https://picttool.com)**  
   [facts](../products/picttool.md) · [answers](https://answers.delivery/picttool) · [office](https://tablif.com/town/975cb92e-2146-4070-9a00-bd90815661e4)
 - **[Pixel Pak](https://mipixel.co.uk/pixel-pak)**: The pixel art editor in your pocket. Free to start  

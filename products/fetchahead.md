@@ -192,6 +192,12 @@ Smart Scope can add nearby pages, a section or a docs structure to your capture,
 
 > Smart Scope can prepare nearby pages, a relevant section, documentation structure, supported feed or collection while keeping the scope bounded and under your control.
 
+### How much does Pro cost?
+
+The founder lists Pro at €4.49 as a one-time purchase, not a subscription. Core use stays free.
+
+> 4.49, a one-time purchase.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.
@@ -209,10 +215,12 @@ Smart Scope can add nearby pages, a section or a docs structure to your capture,
 ## Longer reads
 
 - [A weekly checklist to keep your offline library tidy](https://answers.delivery/fetchahead/a-weekly-checklist-to-keep-your-offline-library-tidy)
+- [Checklist for moving off Pocket to a free app](https://answers.delivery/fetchahead/checklist-for-moving-off-pocket-to-a-free-app)
 - [Getting work files ready for a site with no signal](https://answers.delivery/fetchahead/getting-work-files-ready-for-a-site-with-no-signal)
 - [How to save a public video file to watch offline](https://answers.delivery/fetchahead/how-to-save-a-public-video-file-to-watch-offline)
 - [How to save a webpage offline on Android from Chrome](https://answers.delivery/fetchahead/how-to-save-a-webpage-offline-on-android-from-chrome)
 - [How to save web pages for offline reading on Android before a trip](https://answers.delivery/fetchahead/how-to-save-web-pages-for-offline-reading-on-android)
+- [Offline reading on Android during a rural field week](https://answers.delivery/fetchahead/offline-reading-on-android-during-a-rural-field-week)
 - [How to stop losing saved articles across tabs and apps](https://answers.delivery/fetchahead/organize-saved-offline-articles-into-packs)
 - [How to pick a Pocket alternative on Android](https://answers.delivery/fetchahead/pocket-alternative-android)
 - [How to read on a commute with patchy signal](https://answers.delivery/fetchahead/read-articles-offline-on-subway-android)

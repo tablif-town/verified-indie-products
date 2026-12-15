@@ -78,6 +78,18 @@ Yes. You can explore by platform, category, industry, country or language.
 
 > Explore projects, creators and brands by platform, category, industry, country or language.
 
+### How many free cards can I keep?
+
+One. Eligible accounts can keep one active free Ranking Card.
+
+> Eligible accounts can keep one active free card.
+
+### What is the difference between my profile and a Ranking Card?
+
+Your profile gathers your links and introduces you or your brand. A Ranking Card presents one external website, project or public presence in the rankings.
+
+> A Ranking Card presents an external website, project or public presence in Upbiddr’s rankings.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.
@@ -86,6 +98,7 @@ Yes. You can explore by platform, category, industry, country or language.
 
 ## Longer reads
 
+- [Where to promote your startup with no audience yet](https://answers.delivery/upbiddr/for-founders-asking-where-to-promote-a-startup-when-th)
 - [How to showcase a new project online](https://answers.delivery/upbiddr/how-to-showcase-my-new-project-online)
 - [How to find free Product Hunt alternatives for a launch](https://answers.delivery/upbiddr/product-hunt-alternatives-free)
 

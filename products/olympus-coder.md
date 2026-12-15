@@ -91,6 +91,8 @@ Yes. You review diffs hunk by hunk, and a single click undoes a change.
 ## Longer reads
 
 - [How to run Claude Code in a desktop app on Linux](https://answers.delivery/olympus-coder/claude-code-desktop-app-linux)
+- [For developers after an open source Claude Code alternative](https://answers.delivery/olympus-coder/for-developers-searching-for-an-open-source-claude-cod)
+- [How to run multiple Claude Code agents at once](https://answers.delivery/olympus-coder/run-multiple-claude-code-agents-at-once)
 
 ## Raced against well-known names
 

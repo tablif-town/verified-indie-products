@@ -299,6 +299,24 @@ No. The platform is built so you can share without chasing followers or shaping 
 
 > You don't have to go viral. You don't have to build a following.
 
+### Can I comment on a post?
+
+No. For now you can save, share or report a post, but there are no comments.
+
+> For now, the interaction is limited to saving, sharing and reporting
+
+### Will comments be added later?
+
+Not strictly ordinary comments. The platform will introduce new ways to complement comments later on.
+
+> with ideas to be implemented soon for better interaction with the content and the creator rather than ordinary comments
+
+### Can I send a direct message to another user?
+
+No. Interaction is limited to saving, sharing and reporting posts today.
+
+> For now, the interaction is limited to saving, sharing and reporting
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

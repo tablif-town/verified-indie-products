@@ -78,6 +78,30 @@ The founder gives the price as £1.79, paid once. There is no subscription.
 
 > £1.79, a one-time purchase.
 
+### What do I get without paying?
+
+The free routine reminds you every 30 minutes between 08:00 and 22:00, every day, with Balanced reminders.
+
+> The free routine uses 30-minute reminders, active hours from 08:00 to 22:00 every day, and Balanced reminders.
+
+### Can I set my own start and end times?
+
+Yes, with Lifetime Pro. You can make one custom schedule with your own start, end and active days, and it can run past midnight.
+
+> Custom schedules can run overnight when the end time falls on the following day.
+
+### What happens if I keep ignoring a reminder?
+
+The routine shows the break as overdue. Lifetime Pro adds optional Strict overdue reminders if you want firmer nudges.
+
+> Lifetime Pro also includes optional Strict overdue reminders
+
+### How do I know if a break is due right now?
+
+The watch shows the routine's state: monitoring, due, overdue, walking, snoozed, paused or outside its active hours.
+
+> WalkReset clearly shows whether your routine is monitoring, due, overdue, walking, snoozed, paused or currently outside its active schedule.
+
 ## Longer reads
 
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)

@@ -295,6 +295,7 @@ Yes. Capture, depth and encoding all run on your PC, which streams to the Quest.
 - [How to report a PC to Quest streaming problem](https://answers.delivery/stereolift-live/how-to-report-a-pc-to-quest-streaming-problem)
 - [How to switch between 2D control and 3D viewing](https://answers.delivery/stereolift-live/how-to-switch-between-2d-control-and-3d-viewing)
 - [How to watch flat PC videos with 3D depth on a Quest](https://answers.delivery/stereolift-live/how-to-view-pc-desktop-in-3d-on-meta-quest)
+- [Router checklist for streaming your PC to a Quest](https://answers.delivery/stereolift-live/router-checklist-for-streaming-your-pc-to-a-quest)
 - [Seeing old holiday photos with depth in a headset](https://answers.delivery/stereolift-live/seeing-old-holiday-photos-with-depth-in-a-headset)
 - [How to stream your PC to a Quest without the cloud](https://answers.delivery/stereolift-live/stream-pc-desktop-to-meta-quest-over-local-network)
 - [How to use a large virtual PC screen in your Quest](https://answers.delivery/stereolift-live/view-pc-screen-in-3d-vr-headset)

@@ -102,6 +102,24 @@ Yes, with Pro. It reads an entity state such as a door sensor, a temperature or 
 
 > Home Assistant (Pro): show an entity state, such as a door sensor, a temperature or your alarm status, read from your Home Assistant REST API.
 
+### Can I see GitHub Actions or server status on my watch?
+
+Yes, with Pro. There are setup templates for health endpoints, Uptime Kuma status pages and GitHub Actions runs.
+
+> Server and build status (Pro): setup templates for health endpoints, Uptime Kuma status pages and GitHub Actions runs.
+
+### Which complication types does it support?
+
+Short text, long text, ranged value and goal progress, wherever your watch face accepts them.
+
+> Short text, long text, ranged value and goal progress complications, wherever your watch face supports them.
+
+### How many sources can I use for free?
+
+Up to two, chosen from custom values, phone battery or Tasker. Pro removes the limit.
+
+> Free includes up to 2 custom, phone battery or Tasker sources.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)
