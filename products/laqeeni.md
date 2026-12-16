@@ -168,12 +168,6 @@ Not yet. The founder says a mobile app is currently being developed, so for now 
 
 > its currently being developed
 
-### Which cities are live for customers today?
-
-Riyadh, Jeddah, Dammam, Khobar, Dhahran, Makkah, Taif, Madinah, Al Ahsa, Abha, Khamis Mushait, Buraydah and Unaizah.
-
-> Riyadh, Jeddah, Dammam, Khobar and Dhahran, Makkah, Taif, Madinah, Al Ahsa, Abha, Khamis Mushait, Buraydah and Unaizah.
-
 ### Can I find henna artists and kosha decorators?
 
 Yes. The occasions section covers kosha stages, henna and event giveaways.
@@ -233,6 +227,18 @@ You message them directly on WhatsApp from their listing. Laqeeni does not sit i
 The founder's AC price guide puts cleaning one split unit at about SAR 100 to 150. Confirm the price with the technician before the visit.
 
 > Split AC cleaning (one unit) SAR 100 – 150
+
+### Can I find pest control for ants or cockroaches?
+
+Yes. Pest control is listed under home services, covering ants, cockroaches and rodents, and it is a new category in Riyadh.
+
+> نمل وصراصير وقوارض
+
+### Can I find someone to install security cameras?
+
+Yes. There is a category for installing and maintaining security cameras.
+
+> تركيب وصيانة كاميرات
 
 ## What it does not do
 

@@ -48,6 +48,12 @@ Yes. Teamer closed on 5 October 2026, and teams that used it for availability an
 
 > Teamer closed on 5 October 2026. If your team used it for availability and match days, you can move to itsfootball.club for free and get a full club site too.
 
+### How does the QR member pass check people in?
+
+Each member card shows the player's photo and a QR code. An admin scans it with an ordinary phone camera at a match or event, so there is no scanner to buy.
+
+> A member card with the player's photo and a QR code. Scan it with a phone camera to check people in.
+
 ## Longer reads
 
 - [How to build a free website for your football club](https://answers.delivery/itsfootballclub/how-to-make-a-free-football-club-website)

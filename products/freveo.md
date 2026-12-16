@@ -96,6 +96,18 @@ Nothing is deleted. Your plan runs to the end of the period you paid for, then t
 
 > Your plan runs to the end of the period you already paid for, then the account returns to the free plan's limits.
 
+### Can it send a retainer invoice automatically every month?
+
+No. You create each invoice yourself; for retainers there is a monthly retainer agreement template on the contracts side.
+
+> Freveo does not send invoices automatically on a schedule
+
+### Does it connect to Stripe or my accounting software?
+
+No. There are no payment gateway or accounting integrations. Clients pay you through the options you list on the invoice, and you mark it paid.
+
+> No payment gateway or accounting integrations.
+
 ## What it does not do
 
 - It doesn't process or hold money transferred between freelancers and their clients.

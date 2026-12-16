@@ -42,6 +42,18 @@ No. It does not do currency or live exchange-rate conversions, only physical and
 
 > It does not provide currency or live exchange-rate conversions.
 
+### Does it work without a signal?
+
+Yes. Core conversions run locally on the watch, so you can convert on a plane or in a basement.
+
+> Core conversions run locally on the watch and do not require a phone companion.
+
+### Which volume units are included?
+
+Millilitres, litres, teaspoons, tablespoons, cups, pints, quarts, and both US and Imperial gallons.
+
+> Volume: millilitres, litres, teaspoons, tablespoons, cups, pints, quarts, US and Imperial gallons
+
 ## What it does not do
 
 - It doesn't convert currencies or show live exchange rates.

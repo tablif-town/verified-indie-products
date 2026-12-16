@@ -96,6 +96,18 @@ No. Raw microphone audio is not stored, and each listening session is short and 
 
 > RallyCue does not store raw microphone audio.
 
+### Can I end a match early?
+
+Yes. Ending a match asks for an explicit confirmation, so a stray tap does not wipe the score.
+
+> End a match with an explicit confirmation step
+
+### Where is my match score stored?
+
+On the watch. There is no RallyCue backend involved in scoring.
+
+> Match state is stored locally on the watch.
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)

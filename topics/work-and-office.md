@@ -1,6 +1,6 @@
 # Work and office
 
-30 verified products. Part of [Verified indie products](../README.md).
+31 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Queue Master](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)**: Batch CSVs & queue prompts in your AI tabs or own API  
   [facts](../products/ai-queue-master.md) · [answers](https://answers.delivery/ai-queue-master) · [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
@@ -42,6 +42,8 @@
   [office](https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b)
 - **[Paperwing](https://github.com/rohanvijaykumar/paperwing)**: The free, open-source alternative to Adobe Acrobat  
   [facts](../products/paperwing.md) · [answers](https://answers.delivery/paperwing) · [office](https://tablif.com/town/180eae0a-344c-4656-ab56-5cbb4fae91e5)
+- **[PerkSaaS](https://perksaas.com)**: Discover employee rewards, recognition, and benefits software.  
+  [office](https://tablif.com/town/59c11b4c-0079-4d31-89e7-1b37dc9cff8d)
 - **[PlanBrix](https://www.planbrix.online/)**: Run your creator business, all in one place.  
   [facts](../products/planbrix.md) · [answers](https://answers.delivery/planbrix) · [office](https://tablif.com/town/fc5d4588-6136-4f35-8048-0d54ab131dd7)
 - **[ProductManagementJob.com](https://productmanagementjob.com/)**: Free ATS Resume Score for Product Managers  

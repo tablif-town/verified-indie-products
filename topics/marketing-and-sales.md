@@ -1,6 +1,6 @@
 # Marketing and sales
 
-33 verified products. Part of [Verified indie products](../README.md).
+35 verified products. Part of [Verified indie products](../README.md).
 
 - **[AdiSaan](https://adisaan.com/)**: An open observatory where people and AI models answer honest questions side by side  
   [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
@@ -50,6 +50,8 @@
   [facts](../products/overadsio.md) · [answers](https://answers.delivery/overadsio) · [office](https://tablif.com/town/e9d979df-8311-43a3-88f9-13e628d55231)
 - **[Rowsend](https://rowsend.com/)**: Marketing emails from your database  
   [facts](../products/rowsend.md) · [answers](https://answers.delivery/rowsend) · [office](https://tablif.com/town/14c3ec32-e7ea-4c5a-80f1-6a82b16cf3b2)
+- **[SaaS Range](https://saasrange.com)**  
+  [office](https://tablif.com/town/64b51d18-6cea-4915-addb-d45a2be24e07)
 - **[SaaSHunter](https://saashunter.si)**  
   [facts](../products/saashunter.md) · [answers](https://answers.delivery/saashunter) · [office](https://tablif.com/town/483ce410-73cc-4033-aa55-cd0e1d8b6737)
 - **[Sales Coach](https://refreshqueue.com/)**: Open-source Gong alternative for sales call coaching  
@@ -62,6 +64,8 @@
   [facts](../products/serionflow.md) · [answers](https://answers.delivery/serionflow) · [office](https://tablif.com/town/9674de48-0157-4a8c-b191-a43de397d126)
 - **[Tablif](https://tablif.com/)**: Every new product launch gets a 3D office in Tablif Town. Founders claim theirs, publish pages and climb a weekly Season 1 ranking.  
   [office](https://tablif.com/town/eb2611a1-007f-48b3-8325-6ce864bc2eb9)
+- **[TextToInk](https://www.texttoink.com/)**: Turn typed text into realistic handwritten pages  
+  [office](https://tablif.com/town/c89b618e-cc2b-490f-883f-3df558911ba8)
 - **[Upbiddr](https://www.upbiddr.com/)**: Showcase your project with a free profile and Ranking Card  
   [facts](../products/upbiddr.md) · [answers](https://answers.delivery/upbiddr) · [race](https://darkhorsepick.com/devhunt-vs-betalist-vs-launching-next-for-free-dofollow-backlinks) · [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
 - **[Vyne](https://vyne.si/)**: A network for founders where your SI Avatar meets theirs.  

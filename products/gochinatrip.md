@@ -46,6 +46,18 @@ Yes. GoChinaTrip's arrival-preparation checklist includes a translated allergy c
 
 > Translated allergy card (if needed).
 
+### Do I need to sign up to take the readiness test?
+
+No. The readiness test needs no payment and no login.
+
+> No payment or login is required for this assessment.
+
+### How is the readiness score worked out?
+
+From the items you tick yourself. It shows your checklist progress from 0 to 100%, not a verdict on your trip.
+
+> The score reflects your own checklist progress, not a guarantee of safety or entry eligibility.
+
 ## Longer reads
 
 - [How to prepare for traveling to China](https://answers.delivery/gochinatrip/how-to-prepare-for-traveling-to-china)

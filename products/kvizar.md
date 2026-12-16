@@ -30,6 +30,12 @@ Your paid subscription remains active until the end of your billing cycle. Once 
 
 > The plan works until the end of the paid period, and your quizzes stay.
 
+### Can I pay for just one month for a single event?
+
+Yes. Start is $19 a month with no yearly commitment, so you can pay for the month you need and cancel.
+
+> Start is $19 a month. Use it for the month you need: you pay month by month, with no yearly commitment.
+
 ## What it does not do
 
 - It doesn't allow creating new quizzes on the Free plan if your account currently holds 5 or more saved quizzes.

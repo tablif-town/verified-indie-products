@@ -336,6 +336,18 @@ The watch checks the purchase with Google Play, so both devices need the same Go
 
 > your watch checks the purchase with Google Play, so use the same Google Play account on both
 
+### Should I run a scan before paying for a new battery?
+
+It is a sensible first step. A scan can point to settings or habits worth testing, and sometimes the evidence suggests the battery itself is the problem, which the app cannot fix.
+
+> It can't fix a worn-out battery, and sometimes the evidence says that's the real problem.
+
+### Does it work on Garmin or Fitbit watches?
+
+No. Battery measurements need a supported Wear OS watch.
+
+> A supported Wear OS watch is required for battery measurements.
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

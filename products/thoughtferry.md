@@ -42,6 +42,12 @@ Yes, through a webhook you own. Webhook routes use HTTPS.
 
 > User-owned HTTPS webhooks for custom workflows and automations
 
+### Can I share links from other apps into it?
+
+Yes. It shows up in the Android share sheet and takes text and supported attachments from other apps.
+
+> Android Sharesheet intake for text and supported attachments
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.

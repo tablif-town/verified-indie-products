@@ -36,8 +36,8 @@
   [facts](../products/tactile-ui.md) · [answers](https://answers.delivery/tactile-ui) · [office](https://tablif.com/town/716f4b60-09aa-4c13-8dc1-00b1c422b1e9)
 - **[ToolsBench](https://toolsbench.net/)**: 190+ free tools for PDFs, images and code. No sign-up  
   [facts](../products/toolsbench.md) · [answers](https://answers.delivery/toolsbench) · [race](https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-in-browser-file-tasks) · [office](https://tablif.com/town/b02bc1cb-b38f-4def-a8b9-936e365902c2)
-- **[WarmyBiz](https://warmybiz.com/)**: Local business outreach that starts warm.  
-  [office](https://tablif.com/town/c5a56c17-0995-4ca6-84e6-c3f1accfa7cd)
+- **[WarmyBiz](https://warmybiz.com/)**: AI Sales Agent to Win Local Business Clients  
+  [facts](../products/warmybiz.md) · [answers](https://answers.delivery/warmybiz) · [office](https://tablif.com/town/c5a56c17-0995-4ca6-84e6-c3f1accfa7cd)
 - **[WristConvert](https://play.google.com/store/apps/details?id=com.quazmoz.wristconvert)**: 81 units in 11 categories, converted on your Wear OS watch  
   [facts](../products/wristconvert.md) · [answers](https://answers.delivery/wristconvert) · [office](https://tablif.com/town/dd1fd3c2-8e58-4b40-9099-f620484d5c47)
 - **[모아키트 MoaKit](https://moakit.win/)**: Little tools, less hassle ✨Handy web tools, made simple!  

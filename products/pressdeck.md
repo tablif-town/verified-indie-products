@@ -300,6 +300,12 @@ They can. Button behaviour depends on things like power management and screen st
 
 > Physical button behavior can vary by Android version, phone manufacturer, software build, screen state, media state, Do Not Disturb settings, active audio route, and power management.
 
+### Can a button go back to the previous track?
+
+Yes, with Pro. Next track and previous track are both part of the one-time Pro upgrade.
+
+> Skip to the next or previous media track with Pro
+
 ## What it does not do
 
 - It doesn't remap the power button.

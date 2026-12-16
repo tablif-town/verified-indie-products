@@ -1,11 +1,15 @@
 # Education
 
-8 verified products. Part of [Verified indie products](../README.md).
+11 verified products. Part of [Verified indie products](../README.md).
 
+- **[AI Tool Grove](https://aitoolgrove.com)**: Browse AI tools for writing, research, coding, design and repetitive work.  
+  [office](https://tablif.com/town/b46418d0-a1a0-4014-a2ce-82ed2b73dcb2)
 - **[CursorFlow](https://cursorflow.studio/)**: Mac screen recorder with auto zoom. $70 once, no sub  
   [facts](../products/cursorflow.md) · [answers](https://answers.delivery/cursorflow) · [race](https://darkhorsepick.com/screen-studio-vs-focusee-vs-cap-for-pay-once-mac-demo-videos) · [office](https://tablif.com/town/13bd168e-51b8-494e-b87c-1a42e31a8667)
 - **[FrontendGeek](https://frontendgeek.com/)**: Curated preparation hub for frontend interviews  
   [facts](../products/frontendgeek.md) · [answers](https://answers.delivery/frontendgeek) · [office](https://tablif.com/town/74ba4753-63f7-43f6-b42a-3859cd2330b0)
+- **[Launch Roundup](https://launchroundup.com)**: Browse recent software launches and new product listings from independent makers.  
+  [office](https://tablif.com/town/605243c8-74c1-40cb-bf96-998a2ca173e1)
 - **[ListHelm](https://listhelm.com)**: AI crosslisting and inventory software for resellers and warehouses  
   [facts](../products/listhelm.md) · [answers](https://answers.delivery/listhelm) · [office](https://tablif.com/town/ac8ab7b1-ff69-4ecd-97e0-6b427835e5d8)
 - **[MasterAI Now](https://masterainow.com/)**: Learn ML and LLMs with bite-size lessons and interactive simulations  
@@ -18,3 +22,5 @@
   [facts](../products/notchpulse.md) · [answers](https://answers.delivery/notchpulse) · [office](https://tablif.com/town/a4f21f39-954f-4eb1-964f-63be669ecfc3)
 - **[Oplema](https://oplema.com)**: We make sense of your data  
   [facts](../products/oplema.md) · [answers](https://answers.delivery/oplema) · [office](https://tablif.com/town/106e15f1-1b8c-444c-bb9d-9e167e085c42)
+- **[Tool Terrace](https://toolterrace.com)**: Browse software that supports planning, design, building and improving projects.  
+  [office](https://tablif.com/town/3081a59d-f677-4b5e-937f-a1944d1fc6fe)

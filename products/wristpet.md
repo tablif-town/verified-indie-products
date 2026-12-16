@@ -96,6 +96,18 @@ Yes. Habits can be edited, reordered and archived, so an old routine can be put 
 
 > Create, edit, reorder, and archive habits
 
+### Does it keep my longest streak, not just the current one?
+
+Yes. It tracks the streak you are on, your longest streak so far and your total completions.
+
+> Track current streaks, best streaks, and total completions
+
+### What kinds of habits is it meant for?
+
+Simple daily routines such as fitness, drinking water, reading, meditation, stretching, deep work, language practice and chores.
+
+> Use WristPet for fitness, hydration, reading, meditation, stretching, deep work, language learning, and household routines
+
 ## Longer reads
 
 - [How to pick a free Finch alternative for habits](https://answers.delivery/wristpet/finch-app-free-alternative)

@@ -48,6 +48,12 @@ Up to 8K, so gradients and wallpapers stay sharp on large screens.
 
 > Create high-resolution exports up to 8K.
 
+### Is there an iPhone version?
+
+The app is listed on Google Play for Android. The sources don't mention an App Store version.
+
+> Palette Studio: Color Maker - Google Play
+
 ## Longer reads
 
 - [How to extract color palettes from images](https://answers.delivery/palette-studio-color-maker/how-to-extract-color-palettes-from-images)

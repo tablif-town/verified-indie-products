@@ -306,6 +306,24 @@ Three to four weeks. The package starts from $4,500 and no upper range is publis
 
 > From $4,500 (3–4 weeks); no upper range is published.
 
+### Are prices listed for Agent Mesh and LLM Private Cloud?
+
+Yes, as starting prices. Agent Mesh starts from $8,000 and LLM Private Cloud starts from $14,000.
+
+> Agent Mesh starts from $8,000 and LLM Private Cloud starts from $14,000.
+
+### Is there support once the handoff is done?
+
+Yes. An advisory retainer is available after handoff, so your team can keep a line open while it runs the system on its own.
+
+> Your live site mentions an advisory retainer after handoff. Should we add it to the pages?
+
+### What did the financial services deployment save?
+
+Inference cost came out 40% lower than commercial API usage, and the setup kept full data residency compliance.
+
+> 40% lower inference cost
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

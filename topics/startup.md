@@ -1,6 +1,6 @@
 # Startup
 
-8 verified products. Part of [Verified indie products](../README.md).
+10 verified products. Part of [Verified indie products](../README.md).
 
 - **[AIOHM White Label](https://aiohm.org/white-label)**: White-label AI marketing platform for agencies and consultants  
   [facts](../products/aiohm-white-label.md) · [answers](https://answers.delivery/aiohm-white-label) · [office](https://tablif.com/town/326181bd-56b5-411d-992b-2caa23d335e8)
@@ -16,5 +16,9 @@
   [facts](../products/gitfolio-20.md) · [answers](https://answers.delivery/gitfolio-20) · [office](https://tablif.com/town/6b51cdb5-9dc9-4736-8f45-8bf524850449)
 - **[itsfootball.club](https://itsfootball.club/)**: Free Football & Soccer Club Management  
   [facts](../products/itsfootballclub.md) · [answers](https://answers.delivery/itsfootballclub) · [office](https://tablif.com/town/e408510d-5682-4ef8-bc92-1ac553bd4245)
+- **[SaaS Roam](https://saasroam.com)**  
+  [office](https://tablif.com/town/6cefb485-8e00-4b36-9197-17a06f6d7153)
+- **[SaaS Rune](https://saasrune.com)**  
+  [office](https://tablif.com/town/bda73373-86cf-4c0c-8979-d15adfa75c6e)
 - **[SpinBuild](https://spinbuild.ai/)**: Turn your ideas into full-stack apps with AI  
   [facts](../products/spinbuild.md) · [answers](https://answers.delivery/spinbuild) · [office](https://tablif.com/town/a27b2836-8096-4ab2-bdc8-b4f594f662b0)

@@ -150,6 +150,12 @@ Yes. With Formular 230 you can redirect 3.5% of your income tax to Inotech at no
 
 > If you pay income tax in Romania, you can redirect 3.5% of it to Inotech with Formular 230. It costs you nothing extra.
 
+### Who is behind AdiSaan?
+
+AdiSaan is the avatar of Adrian, who travels Europe in a caravan while building AIOHM and Muse, and uses the site to test them in public.
+
+> I travel Europe in my caravan while building AIOHM and Muse.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.
@@ -163,11 +169,13 @@ Yes. With Formular 230 you can redirect 3.5% of your income tax to Inotech at no
 ## Longer reads
 
 - [How to answer an open question without going public](https://answers.delivery/adisaan/answer-an-open-question-online-without-it-being-published)
+- [What happens when you ask AI how to make money](https://answers.delivery/adisaan/ask-ai-how-to-make-money)
 - [How to compare human and AI answers to open questions](https://answers.delivery/adisaan/compare-human-vs-ai-responses-to-questions)
 - [For Romanian taxpayers choosing where their 3.5% goes](https://answers.delivery/adisaan/for-romanian-taxpayers-who-want-to-direct-part-of-thei)
 - [Can you make a million dollars in one year](https://answers.delivery/adisaan/how-make-a-million-dollars-in-one-year)
 - [How to compare million dollar ideas from people and AI](https://answers.delivery/adisaan/how-to-compare-million-dollar-ideas-from-people-and-ai)
 - [How to make a million euro, as people imagine it](https://answers.delivery/adisaan/how-to-make-a-million-euro)
+- [How to make a million from nothing, a plan template](https://answers.delivery/adisaan/how-to-make-a-million-from-nothing-a-plan-template)
 - [How to study how ordinary people imagine the future](https://answers.delivery/adisaan/read-open-ended-answers-on-how-people-imagine-the-future)
 - [Where to answer a big life question in your own words](https://answers.delivery/adisaan/where-to-share-my-answer-to-a-big-life-question)
 

@@ -379,7 +379,9 @@ Yes. The classifieds are open to everyone, so private listings sit alongside pro
 - [Moving a store from a free subdomain to your own domain](https://answers.delivery/towami/moving-a-store-from-a-free-subdomain-to-your-own-domain)
 - [How to run an online store without a pile of plugins](https://answers.delivery/towami/online-store-builder-without-plugins)
 - [How to sell online without paying sales commissions](https://answers.delivery/towami/online-store-without-sales-commission)
+- [Product page SEO checklist for a small online store](https://answers.delivery/towami/product-page-seo-checklist-for-a-small-online-store)
 - [How to sell on your own site and a marketplace at once](https://answers.delivery/towami/sell-on-my-own-website-and-a-marketplace)
+- [Selling crafts online without Etsy from Costa Rica](https://answers.delivery/towami/selling-crafts-online-without-etsy-from-costa-rica)
 - [How to pick a Shopify alternative for a small business](https://answers.delivery/towami/shopify-alternatives-for-small-business)
 
 ## Raced against well-known names

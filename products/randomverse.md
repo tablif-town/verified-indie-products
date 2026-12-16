@@ -283,7 +283,7 @@ There is no personalised feed and no ranking by popularity, so every post gets a
 
 ### Can I post in a language other than English or Arabic?
 
-English and Arabic are the main languages, and signed-in readers can translate text posts into the language they prefer.
+English and Arabic are the main languages (with Spanish, Frenchand Portugueseto be implemented in early 2027 update), and readers can translate text posts into the language they prefer.
 
 > The platform supports English and Arabic as the main languages, but users can translate text posts to any other language of their liking.
 
@@ -316,6 +316,18 @@ Not strictly ordinary comments. The platform will introduce new ways to compleme
 No. Interaction is limited to saving, sharing and reporting posts today.
 
 > For now, the interaction is limited to saving, sharing and reporting
+
+### Can I add hashtags to my posts?
+
+No. Hashtags were dropped because they did not fit the idea of open discovery.
+
+> But its previous implementation didn't sit well with Randomverse's core idea.
+
+### Can I share a post I found with a friend?
+
+Yes. Sharing is one of the actions you can take on any post, next to saving and reporting.
+
+> the interaction is limited to saving, sharing and reporting
 
 ## What it does not do
 

@@ -42,6 +42,18 @@ No. There is no phone companion, no account and no INTERNET permission; readings
 
 > No INTERNET permission
 
+### Does the sound meter record what it hears?
+
+No. The microphone signal is processed in memory to get a dB figure, and the raw audio is never stored or sent anywhere.
+
+> Raw audio is processed in memory and is never stored or transmitted.
+
+### When does WristSense ask for microphone access?
+
+Only when you open the sound meter. The other tools never ask for it.
+
+> WristSense asks for microphone access only when you open the sound meter.
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.

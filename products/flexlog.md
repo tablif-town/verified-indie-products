@@ -245,6 +245,24 @@ Yes, in the Android phone app. You can repeat or correct entries while you track
 
 > Build routines, track your planned sets, repeat or correct entries and review past sessions.
 
+### Can I record a different weight for every set?
+
+Yes. Each set is logged on its own, with its repetitions and weight.
+
+> Log exercises, sets, repetitions and weights
+
+### Does it count my reps automatically?
+
+You enter them yourself. FlexLog is a log: you pick the exercise and record each set's reps and weight with watch-friendly controls.
+
+> choose an exercise and log each set with watch-friendly controls
+
+### Can I check what I have done so far during a workout?
+
+Yes. The watch keeps track of your active session and lets you review what you completed.
+
+> Keep track of your active session, switch exercises, pause or resume, and review what you completed.
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

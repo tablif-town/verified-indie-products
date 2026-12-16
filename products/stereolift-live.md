@@ -264,6 +264,12 @@ Yes. Capture, depth and encoding all run on your PC, which streams to the Quest.
 
 > Capture and 3D conversion run on your PC.
 
+### Which 3D video formats can the headset player open?
+
+The standalone player lists Blu-ray 3D, 3D MKV, 180° and 360° video.
+
+> Blu-ray 3D, 3D MKV, 180° and 360°
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

@@ -198,6 +198,12 @@ No. The $250 Lifetime Pass covers today's Zambo Pass features for as long as Zam
 
 > Future features and third-party AI/provider costs are excluded.
 
+### What does the live receipt check actually verify?
+
+It checks that the saved receipt bytes match the recorded SHA-256 commitment. The signature and issuer identity are not part of that check.
+
+> Live check: the saved receipt bytes match the recorded SHA-256 commitment. Its signature and issuer identity were not checked.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.
@@ -220,6 +226,7 @@ No. The $250 Lifetime Pass covers today's Zambo Pass features for as long as Zam
 
 - [How to keep a long AI task going across days](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/ai-chat-continuation)
 - [Client handover checklist for AI-assisted work](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/client-handover-checklist-for-ai-assisted-work)
+- [How do you verify AI generated code before using it](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/how-do-you-verify-ai-generated-code-before-using-it)
 - [How to add an MCP server to Claude in seconds](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/how-to-add-an-mcp-server-to-claude-in-seconds)
 - [Can you transfer ChatGPT chat history to Claude](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/transfer-chatgpt-chat-history-to-claude)
 - [AI code reviews and changelogs for solo developers](https://answers.delivery/zambo/for-developers-conducting-repository-audits-and-code-r)

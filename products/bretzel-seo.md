@@ -282,6 +282,12 @@ No. Starter, Pro and Agency all allow unlimited clients and projects; the free p
 
 > Clients / projets 1 Illimité Illimité Illimité
 
+### Can I audit a list of URLs in one go?
+
+Yes. You can check one page or a set of URLs, depending on what the client needs.
+
+> Évaluez une page précise ou un ensemble d’URLs selon vos besoins clients.
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

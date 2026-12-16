@@ -78,6 +78,12 @@ Yes. You review diffs hunk by hunk, and a single click undoes a change.
 
 > review per-hunk diffs with 1-click Undo
 
+### Can the agents use other apps on my Mac?
+
+Only if you turn it on. Mac app control is experimental and off by default, each app is approved once per chat, and password fields are off limits.
+
+> Mac apps (experimental, off by default)
+
 ## What it does not do
 
 - It doesn't ship code-signed installers yet, so macOS and Windows may warn on first launch.

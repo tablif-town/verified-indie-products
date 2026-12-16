@@ -1,7 +1,9 @@
 # Desktop and utilities
 
-22 verified products. Part of [Verified indie products](../README.md).
+25 verified products. Part of [Verified indie products](../README.md).
 
+- **[2048 Cupcakes](https://2048cupcakes.win)**  
+  [office](https://tablif.com/town/6706ab59-f3fa-4a02-97d2-5d95ea24ca16)
 - **[AP Stats Calculator](https://www.apstatscalculator.com/)**: Free AP Statistics calculators with step-by-step solutions  
   [facts](../products/ap-stats-calculator.md) · [answers](https://answers.delivery/ap-stats-calculator) · [office](https://tablif.com/town/314d3f98-61c2-4561-a9eb-456207a5fd75)
 - **[Body Type Calculator](https://bodytypecalc.net)**  
@@ -22,6 +24,8 @@
   [facts](../products/disk-census.md) · [answers](https://answers.delivery/disk-census) · [office](https://tablif.com/town/7b01e1e1-78d1-478d-b913-a549d07eaf78)
 - **[FeelMyMac](https://feelmymac.thehighjack.it/)**: Lets you feel different textures through your Mac’s trackpad  
   [facts](../products/feelmymac.md) · [answers](https://answers.delivery/feelmymac) · [office](https://tablif.com/town/e4648504-9dc4-4897-b911-7d6d6f47fdc8)
+- **[Free Audio to Text AI](https://freeaudiototextai.com)**  
+  [office](https://tablif.com/town/f58f7eab-e23a-434d-b620-079285502f7e)
 - **[IconCraft for Mac](https://iconcraft.co/)**: Rename and re-icon any Mac app, reversibly  
   [facts](../products/iconcraft-for-mac.md) · [answers](https://answers.delivery/iconcraft-for-mac) · [office](https://tablif.com/town/963b6bd5-89c9-49c1-bb05-cc5fa8a133d3)
 - **[Menlo Business Insurance Cost Calculator](https://menloinsurance.com)**  
@@ -38,6 +42,8 @@
   [facts](../products/stereolift-live.md) · [answers](https://answers.delivery/stereolift-live) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-alvr-for-a-linux-pc-and-quest-3) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-owl3d-for-live-3d-desktop-on-quest) · [office](https://tablif.com/town/d8d583e7-523f-49e3-9a46-da29c3d65d10)
 - **[Tally Counter App for Wear OS](https://play.google.com/store/apps/details?id=com.simplecounter)**: Count laps, reps, people and more from your Wear OS watch  
   [facts](../products/tally-counter-app-for-wear-os.md) · [answers](https://answers.delivery/tally-counter-app-for-wear-os) · [race](https://darkhorsepick.com/tallies-vs-multi-counter-vs-smart-counter-for-wear-os-counting) · [office](https://tablif.com/town/b2e048ea-f240-406b-8005-075ac23946cd)
+- **[Wallpaper Maker AI](https://wallpapermakerai.com)**  
+  [office](https://tablif.com/town/c2d017f2-8789-497f-88b5-6820a687eb0f)
 - **[WristBridge](https://play.google.com/store/apps/details?id=com.quazmoz.wristbridge)**: Put Tasker, JSON API and custom data on your Wear OS watch  
   [facts](../products/wristbridge.md) · [answers](https://answers.delivery/wristbridge) · [race](https://darkhorsepick.com/autowear-vs-home-assistant-vs-complications-suite-for-wear-os-data) · [office](https://tablif.com/town/a3a42903-206e-4df0-98a8-74376a37ed3e)
 - **[WristLux](https://play.google.com/store/apps/details?id=com.quazmoz.wristlux)**: A light meter for quick lux checks from your Wear OS watch  

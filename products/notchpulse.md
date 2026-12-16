@@ -30,6 +30,12 @@ When a terminal coding agent session completes a task, the notch briefly display
 
 > When an agent finishes a task, the notch briefly shows Done and the project name, so you can look away while it works.
 
+### Which macOS version do I need?
+
+macOS 13 or later.
+
+> Requires macOS 13 or later.
+
 ## What it does not do
 
 - It doesn't launch media players if they are not already open.

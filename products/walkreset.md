@@ -104,6 +104,8 @@ The watch shows the routine's state: monitoring, due, overdue, walking, snoozed,
 
 ## Longer reads
 
+- [For people who want an hourly reminder to move](https://answers.delivery/walkreset/for-people-looking-for-an-hourly-reminder-to-move-on-t)
+- [How to break up sitting all day at a desk](https://answers.delivery/walkreset/how-to-break-up-sitting-all-day)
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)
 - [How to pick a stand up reminder app you won't ignore](https://answers.delivery/walkreset/stand-up-reminder-app)
 - [How to get a free walking reminder on your watch](https://answers.delivery/walkreset/walking-reminder-app-free)

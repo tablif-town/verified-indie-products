@@ -300,6 +300,12 @@ Mostly. Every increment gives a light haptic, so you can feel each count, and in
 
 > every increment already gives a light haptic
 
+### Are targets and history part of the price, or extra?
+
+Part of the price. Targets and history come with the single one-time purchase; there is no Pro tier and no in-app purchases.
+
+> Targets and history are included in the single one-time purchase; there is no Pro tier and no in-app purchases.
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

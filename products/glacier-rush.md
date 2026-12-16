@@ -30,6 +30,12 @@ Yes, players can use a Bluetooth game controller to play on any iPhone model.
 
 > Play with a Bluetooth game controller on any iPhone.
 
+### Which phones can run it?
+
+iPhones on iOS 17 or later and Android phones on 8.0 or later. The game is free on both.
+
+> Free · iPhone (iOS 17 or later) · Android (8.0 or later)
+
 ## What it does not do
 
 - It doesn't transfer purchases between iPhone and Android devices.

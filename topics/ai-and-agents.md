@@ -1,6 +1,6 @@
 # AI and agents
 
-23 verified products. Part of [Verified indie products](../README.md).
+24 verified products. Part of [Verified indie products](../README.md).
 
 - **[AELDER](https://aelder.dev)**  
   [facts](../products/aelder.md) · [answers](https://answers.delivery/aelder) · [office](https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4)
@@ -44,6 +44,8 @@
   [facts](../products/sofuu.md) · [answers](https://answers.delivery/sofuu) · [office](https://tablif.com/town/cf9d52e3-bd7c-4ed0-9522-0662efee26df)
 - **[Somnus](https://somnus.world/)**: Claude, GPT, Gemini and more in one desktop AI agent  
   [facts](../products/somnus.md) · [answers](https://answers.delivery/somnus) · [office](https://tablif.com/town/0714c7de-c625-46cc-9e62-e7b6b0104661)
+- **[StockGenie AI](https://stockgenieai.app)**  
+  [office](https://tablif.com/town/a4f419c6-4b3d-476e-b9be-98cbadaad531)
 - **[The Codex AI](https://thecodexai.com/)**: Immersive multimodal AI storytelling & roleplay sandbox  
   [facts](../products/the-codex-ai.md) · [answers](https://answers.delivery/the-codex-ai) · [race](https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay) · [race](https://darkhorsepick.com/sillytavern-vs-agnai-vs-risuai-for-roleplay-in-the-browser) · [office](https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24)
 - **[Zambo: The verifiable work layer for AI](https://zambo.dev/)**: Zambo, by Brennan Zambo: the verifiable work layer for AI. AER-1 receipts.  

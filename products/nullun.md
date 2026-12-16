@@ -96,6 +96,12 @@ No. The current public release needs no MicutVault account and no subscription.
 
 > No MicutVault account or subscription is required in the current public release.
 
+### Are the nine disguises nine different apps?
+
+No. They are nine looks for the same MicutVault install, so you pick one and the vault sits behind it.
+
+> These are nine alternative presentations of the same MicutVault application, not nine separate apps.
+
 ## Longer reads
 
 - [Cleaning up Play Store screenshots with an Android editor](https://answers.delivery/nullun/cleaning-up-play-store-screenshots-with-an-android-editor)

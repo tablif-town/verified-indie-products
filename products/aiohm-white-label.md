@@ -102,6 +102,12 @@ Yes. It is €5,490 paid in full, or 3 payments of €1,997 for €5,991 in tota
 
 > Or 3 payments of €1,997 · €5,991 total
 
+### How much does a hosted workspace cost?
+
+€100 per month, or €1,000 per year if you pay annually.
+
+> €1,000 per year
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.
@@ -119,6 +125,7 @@ Yes. It is €5,490 paid in full, or 3 payments of €1,997 for €5,991 in tota
 - [How to keep AI content on brand for every client](https://answers.delivery/aiohm-white-label/how-to-keep-ai-content-on-brand-for-multiple-clients)
 - [How to white label an agency operating system](https://answers.delivery/aiohm-white-label/how-to-white-label-an-agency-operating-system)
 - [How to fix redirect\_uri\_mismatch in Google OAuth](https://answers.delivery/aiohm-white-label/redirect-uri-mismatch-google-oauth)
+- [What to look for in a white label AI chatbot platform](https://answers.delivery/aiohm-white-label/white-label-ai-chatbot-platform)
 
 ---
 

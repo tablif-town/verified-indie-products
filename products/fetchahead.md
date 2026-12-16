@@ -198,6 +198,18 @@ The founder lists Pro at €4.49 as a one-time purchase, not a subscription. Cor
 
 > 4.49, a one-time purchase.
 
+### Do I need Pro to build packs?
+
+No. The app is free and packs are part of core use. Pro adds some scale and automation features.
+
+> Some scale and automation features are available through optional Pro access.
+
+### Can I save images as well as pages?
+
+Yes. Packs can hold pages, files, PDFs, images, feeds and supported public video files.
+
+> Add pages, files, PDFs, images, feeds and supported public video files to packs you can return to later.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

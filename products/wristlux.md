@@ -282,6 +282,12 @@ As long as you keep the meter open; it records the session duration along with m
 
 > Session min, max, average, and duration
 
+### Is there a mode for checking reading light?
+
+Yes. Reading is one of seven modes, alongside general, desk, plant, photo, outdoor and evening.
+
+> General, desk, reading, plant, photo, outdoor, and evening modes
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

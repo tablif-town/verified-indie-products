@@ -282,6 +282,12 @@ Yes. Besides tracking how characters feel about you, it keeps an NPC-to-NPC web 
 
 > NPC-to-NPC interpersonal party web
 
+### Is my character card uploaded when I import it?
+
+No. The importer for Tavern PNG cards, Chub JSON and World Info lorebooks works without sending the file to a server.
+
+> 1-Click Tavern PNG (V1-V3), Chub JSON, and World Info lorebook importer with zero server transmission.
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.
@@ -291,6 +297,7 @@ Yes. Besides tracking how characters feel about you, it keeps an NPC-to-NPC web 
 ## Longer reads
 
 - [A setup checklist for a new AI roleplay world](https://answers.delivery/the-codex-ai/a-setup-checklist-for-a-new-ai-roleplay-world)
+- [How to pick an AI Dungeon alternative for long stories](https://answers.delivery/the-codex-ai/ai-dungeon-alternative)
 - [How to play solo with an AI dungeon master](https://answers.delivery/the-codex-ai/ai-dungeon-master-for-solo-play)
 - [How to keep long AI stories from forgetting details](https://answers.delivery/the-codex-ai/ai-roleplay-forgets-story-details)
 - [How to stop an AI roleplay from speaking for your character](https://answers.delivery/the-codex-ai/ai-roleplay-model-stops-player-actions-puppeteering)

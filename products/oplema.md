@@ -46,6 +46,18 @@ Yes, on Oplema Cloud. Cloud publishes the chart and reruns the flow when the dat
 
 > Cloud publishes the chart and reruns the flow when the data changes.
 
+### Do I need to install anything to try it?
+
+No. Oplema runs locally in your browser, or on Oplema Cloud servers if you choose cloud runs.
+
+> locally in your browser or on Oplema Cloud servers
+
+### Can I take a flow outside Oplema as code?
+
+Yes, as Python. Flows can be exported as Python, but not as SQL.
+
+> Python, not SQL
+
 ## What it does not do
 
 - It doesn't allow cloud execution runs to exceed 5 minutes per run.

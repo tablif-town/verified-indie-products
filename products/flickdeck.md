@@ -84,6 +84,18 @@ It is not part of Tasker and is not affiliated with it. FlickDeck sends its own 
 
 > FlickDeck is independent and is not affiliated with or endorsed by Google, Wear OS, Home Assistant, Open Home Foundation, n8n, Tasker, Samsung, or any other third-party service.
 
+### Can I use it for emergency or medical alerts?
+
+No. It is a shortcut utility, and gesture recognition is not guaranteed, so it should not be used for safety-critical actions.
+
+> FlickDeck is a shortcut utility, not an emergency, medical, accessibility, or security system.
+
+### What does the watch complication show?
+
+It shows FlickDeck's status and opens the app when you tap it. It does not run your configured actions.
+
+> use the complication to view status and open the app
+
 ## Longer reads
 
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)

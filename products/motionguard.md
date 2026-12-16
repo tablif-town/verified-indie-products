@@ -198,6 +198,18 @@ No. It sounds a local alarm when the phone is moved; it does not prevent theft o
 
 > It does not prevent theft, track a device, provide emergency monitoring, or guarantee remote alerts.
 
+### Which sensitivity suits a table that wobbles?
+
+Try Low, a Pro preset, so small knocks are less likely to trigger it, and run the sensitivity test first. The free core uses Normal.
+
+> Use the included Normal sensitivity for the free core. MotionGuard Pro adds Low and High presets.
+
+### Will the alarm sound if my phone is on silent?
+
+It depends on your phone. Android audio policy, power management and hardware can affect how the alarm behaves, so test it on your own device first.
+
+> Android power management, device hardware, audio policy, and connectivity can affect behavior.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

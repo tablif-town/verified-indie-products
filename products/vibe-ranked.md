@@ -30,6 +30,12 @@ No, browsing leaderboards and comparisons on Vibe Ranked is free for all visitor
 
 > Vibe Ranked · opinionated rankings, no paid placements.
 
+### How many tools does Vibe Ranked cover?
+
+59 tools across 8 categories, from coding agents and app builders to LLM APIs and hosting.
+
+> 59 tools across 8 categories.
+
 ## What it does not do
 
 - It doesn't calculate separate scores for specific job leaderboards.

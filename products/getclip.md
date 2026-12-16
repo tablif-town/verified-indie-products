@@ -24,6 +24,12 @@ Getclip supports both vertical and wide aspect ratios. You can export vertical v
 
 > Vertical for TikTok, Shorts and Reels, or wide for YouTube.
 
+### Do I pay anything to see the plan for a video?
+
+No. The story, cast, places and every scene are planned for free, and credits are spent only when you press create. You can plan up to 20 videos a day.
+
+> You only spend credits when you choose to create the video, and you can plan up to 20 videos a day.
+
 ## What it does not do
 
 - It doesn't allow users to plan more than 20 videos per day for free.

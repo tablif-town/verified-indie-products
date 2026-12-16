@@ -30,6 +30,12 @@ Paid plans support multiple seats, providing 3 team seats on Startup and 10 team
 
 > Paid tiers give you full reports, clause highlighting, suggested rewrites, PDF export, and team seats.
 
+### What do I get in a report on the free plan?
+
+The overall risk level and the top 3 findings. The full report, clause highlighting and safer wording come with the paid plans or a single paid analysis.
+
+> Risk level + top 3 findings
+
 ## What it does not do
 
 - It doesn't roll over unused monthly analysis allowances to the next month.

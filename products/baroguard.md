@@ -306,6 +306,12 @@ Yes. Altitude is worked out from air pressure, so a change in the weather can sh
 
 > Results can vary with watch hardware, calibration, altitude changes, weather pressure, sensor behavior, and environmental conditions.
 
+### Is there a free trial or a free version?
+
+No free version is listed. BaroGuard is a single paid download on Google Play, with no in-app purchases on top.
+
+> Price: 1.49 USD
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.

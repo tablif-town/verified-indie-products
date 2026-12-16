@@ -42,6 +42,12 @@ Yes, with Pro. Remove-after-pick leaves chosen items out of the pool until you r
 
 > Remove-after-pick can temporarily exclude selected items from the current picker pool until you reset it
 
+### Is there a subscription or ads?
+
+No. Pro is an optional one-time purchase, and there is no subscription or advertising.
+
+> There is no subscription or advertising.
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.

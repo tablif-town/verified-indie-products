@@ -1,9 +1,22 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-15",
-  "count": 263,
+  "updated": "2026-12-16",
+  "count": 279,
   "products": [
+    {
+      "id": "574045",
+      "name": "2048 Cupcakes",
+      "url": "https://2048cupcakes.win",
+      "tagline": null,
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/6706ab59-f3fa-4a02-97d2-5d95ea24ca16"
+    },
     {
       "id": "219875",
       "name": "3DJ.app",
@@ -104,6 +117,19 @@
       "answers": "https://answers.delivery/ai-tattoo-creator",
       "races": [],
       "office": "https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468"
+    },
+    {
+      "id": "576717",
+      "name": "AI Tool Grove",
+      "url": "https://aitoolgrove.com",
+      "tagline": "Browse AI tools for writing, research, coding, design and repetitive work.",
+      "topic": "Education",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/b46418d0-a1a0-4014-a2ce-82ed2b73dcb2"
     },
     {
       "id": "168129",
@@ -489,6 +515,19 @@
       "answers": "https://answers.delivery/chatmakky",
       "races": [],
       "office": "https://tablif.com/town/29c85577-1b67-46ad-b355-cb564b6663f3"
+    },
+    {
+      "id": "518193",
+      "name": "Check Profit",
+      "url": "https://getcheckprofit.com/",
+      "tagline": "Check if a small business' profit is real before you buy",
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-11",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/38ee2945-f20b-4419-8e33-28f104f5b4c1"
     },
     {
       "id": "309647",
@@ -1141,6 +1180,19 @@
       "office": "https://tablif.com/town/bb23605b-963a-48e0-bb70-4cef3002240b"
     },
     {
+      "id": "574044",
+      "name": "Free Audio to Text AI",
+      "url": "https://freeaudiototextai.com",
+      "tagline": null,
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/f58f7eab-e23a-434d-b620-079285502f7e"
+    },
+    {
       "id": "233945",
       "name": "FreeCreate",
       "url": "https://freecreate.app",
@@ -1656,6 +1708,19 @@
       "office": "https://tablif.com/town/bb01c4a0-a3ec-4d20-bc46-0a0924e66026"
     },
     {
+      "id": "576467",
+      "name": "Launch Roundup",
+      "url": "https://launchroundup.com",
+      "tagline": "Browse recent software launches and new product listings from independent makers.",
+      "topic": "Education",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/605243c8-74c1-40cb-bf96-998a2ca173e1"
+    },
+    {
       "id": "233944",
       "name": "launchese",
       "url": "https://launchese.com",
@@ -2022,6 +2087,19 @@
       "office": "https://tablif.com/town/960913f3-1fda-4e07-bb5f-8e54c91de4f3"
     },
     {
+      "id": "576590",
+      "name": "NookSaaS",
+      "url": "https://nooksaas.com",
+      "tagline": null,
+      "topic": "Data",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/6e50f284-d371-4ce3-98cb-2d2498a70c4d"
+    },
+    {
       "id": "405793",
       "name": "NotchClippy",
       "url": "https://www.notchclippy.com/",
@@ -2238,7 +2316,7 @@
       "id": "280864",
       "name": "PavoAI",
       "url": "https://pavoai.net/",
-      "tagline": "Create polished videos with every leading AI model in one wo",
+      "tagline": "One idea, every model, one finished video",
       "topic": "Visual and media",
       "firstSeen": "2026-11-04",
       "verifiedAt": "2026-11-12",
@@ -2266,6 +2344,19 @@
       "office": "https://tablif.com/town/8a79e875-c23c-445f-ab58-8bf6b168469f"
     },
     {
+      "id": "576718",
+      "name": "PerkSaaS",
+      "url": "https://perksaas.com",
+      "tagline": "Discover employee rewards, recognition, and benefits software.",
+      "topic": "Work and office",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/59c11b4c-0079-4d31-89e7-1b37dc9cff8d"
+    },
+    {
       "id": "546742",
       "name": "Petit Wiki",
       "url": "https://petitwiki.com",
@@ -2277,6 +2368,19 @@
       "answers": "https://answers.delivery/petit-wiki",
       "races": [],
       "office": "https://tablif.com/town/11631fe1-8703-4f84-a84a-4b45928037f6"
+    },
+    {
+      "id": "571414",
+      "name": "Photo Background Changer",
+      "url": "https://photo-background-changer.com",
+      "tagline": null,
+      "topic": "Personal",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/8def333d-26fd-4898-87f8-8b4436bf95d8"
     },
     {
       "id": "262863",
@@ -2687,6 +2791,45 @@
       "office": "https://tablif.com/town/22670a73-8701-4c91-8c48-1125466b863c"
     },
     {
+      "id": "576591",
+      "name": "SaaS Range",
+      "url": "https://saasrange.com",
+      "tagline": null,
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/64b51d18-6cea-4915-addb-d45a2be24e07"
+    },
+    {
+      "id": "576715",
+      "name": "SaaS Roam",
+      "url": "https://saasroam.com",
+      "tagline": null,
+      "topic": "Startup",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/6cefb485-8e00-4b36-9197-17a06f6d7153"
+    },
+    {
+      "id": "576841",
+      "name": "SaaS Rune",
+      "url": "https://saasrune.com",
+      "tagline": null,
+      "topic": "Startup",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/bda73373-86cf-4c0c-8979-d15adfa75c6e"
+    },
+    {
       "id": "248009",
       "name": "SaaSHunter",
       "url": "https://saashunter.si",
@@ -3018,6 +3161,19 @@
       "office": "https://tablif.com/town/d8d583e7-523f-49e3-9a46-da29c3d65d10"
     },
     {
+      "id": "573921",
+      "name": "StockGenie AI",
+      "url": "https://stockgenieai.app",
+      "tagline": null,
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/a4f419c6-4b3d-476e-b9be-98cbadaad531"
+    },
+    {
       "id": "211783",
       "name": "Strac Comply",
       "url": "https://comply.strac.io/",
@@ -3192,6 +3348,19 @@
       "office": "https://tablif.com/town/9f14c4c6-074c-4764-bfcc-c9c40f11136c"
     },
     {
+      "id": "428512",
+      "name": "TextToInk",
+      "url": "https://www.texttoink.com/",
+      "tagline": "Turn typed text into realistic handwritten pages",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-12-01",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/c89b618e-cc2b-490f-883f-3df558911ba8"
+    },
+    {
       "id": "130482",
       "name": "The Codex AI",
       "url": "https://thecodexai.com/",
@@ -3230,6 +3399,32 @@
         }
       ],
       "office": "https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda"
+    },
+    {
+      "id": "576592",
+      "name": "Tool Pavilion",
+      "url": "https://toolpavilion.com",
+      "tagline": null,
+      "topic": "Personal",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/1d679531-9cf4-457d-9dfa-b0b849d973db"
+    },
+    {
+      "id": "576716",
+      "name": "Tool Terrace",
+      "url": "https://toolterrace.com",
+      "tagline": "Browse software that supports planning, design, building and improving projects.",
+      "topic": "Education",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/3081a59d-f677-4b5e-937f-a1944d1fc6fe"
     },
     {
       "id": "245569",
@@ -3487,6 +3682,19 @@
       "office": "https://tablif.com/town/00962416-bb20-430d-b5b6-1fc4985a9100"
     },
     {
+      "id": "574043",
+      "name": "Wallpaper Maker AI",
+      "url": "https://wallpapermakerai.com",
+      "tagline": null,
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/c2d017f2-8789-497f-88b5-6820a687eb0f"
+    },
+    {
       "id": "530910",
       "name": "Warehouse Racking and Shelving Systems – AME Racking Company",
       "url": "https://ameracking.sa",
@@ -3503,12 +3711,12 @@
       "id": "376648",
       "name": "WarmyBiz",
       "url": "https://warmybiz.com/",
-      "tagline": "Local business outreach that starts warm.",
+      "tagline": "AI Sales Agent to Win Local Business Clients",
       "topic": "Developer",
       "firstSeen": "2026-11-22",
       "verifiedAt": "2026-12-14",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/warmybiz.md",
+      "answers": "https://answers.delivery/warmybiz",
       "races": [],
       "office": "https://tablif.com/town/c5a56c17-0995-4ca6-84e6-c3f1accfa7cd"
     },

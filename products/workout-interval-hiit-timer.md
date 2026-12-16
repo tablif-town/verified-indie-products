@@ -96,10 +96,17 @@ The first-run screen explains every pattern before your first workout.
 
 > The first-run screen shows what each vibration means
 
+### Does it work on an Apple Watch or a Garmin?
+
+No. It is a Wear OS app and runs on Wear OS watches only.
+
+> Haptic Interval Timer runs Tabata, HIIT intervals, EMOM, AMRAP and boxing rounds on your Wear OS watch.
+
 ## Longer reads
 
 - [How to time boxing rounds from your wrist](https://answers.delivery/workout-interval-hiit-timer/boxing-round-timer-app)
 - [An EMOM timer app you can feel on your wrist](https://answers.delivery/workout-interval-hiit-timer/emom-timer-app)
+- [A circuit training timer app that runs on your watch](https://answers.delivery/workout-interval-hiit-timer/for-people-looking-for-a-circuit-training-timer-app-wh)
 - [How to run a Tabata timer on a Wear OS watch](https://answers.delivery/workout-interval-hiit-timer/tabata-timer-wear-os)
 - [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)
 

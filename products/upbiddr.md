@@ -90,6 +90,18 @@ Your profile gathers your links and introduces you or your brand. A Ranking Card
 
 > A Ranking Card presents an external website, project or public presence in Upbiddr’s rankings.
 
+### What can a card link to?
+
+A website, a store page, a repository or a social profile. The destination stays where it is; the card just points to it.
+
+> The destination stays on its own website, store, repository or social platform.
+
+### How do I earn points?
+
+Through eligible referrals, campaigns and point actions. The rewards and conditions are shown where each one is offered.
+
+> Points can come from eligible referrals, campaigns and point actions.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

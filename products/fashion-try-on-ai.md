@@ -114,6 +114,18 @@ Yes. You can save results into collections and compare and reuse them there.
 
 > Save, organize, compare and reuse fashion results across your collections.
 
+### Can I use it on an Android phone?
+
+Yes. Besides the web app there is an Android app, listed on Google Play.
+
+> Also available on Android
+
+### Can I try on a dress I already own instead of a generated one?
+
+Yes. Upload a photo of the clothing item, or pick an outfit you made earlier in the app, and pair it with a person photo.
+
+> Upload the clothing item or use an outfit previously created inside the platform.
+
 ## What it does not do
 
 - It doesn't guarantee the real garment will match the preview. Color, fit, drape and construction can all come out differently.

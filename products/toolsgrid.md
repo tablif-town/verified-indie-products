@@ -162,6 +162,18 @@ Yes. It converts GitHub Flavored Markdown to HTML with a live preview and lets y
 
 > Convert GitHub Flavored Markdown to clean HTML with real-time preview and raw code export.
 
+### Can I resize an image to exact pixel sizes?
+
+Yes. Set the width and height, lock the aspect ratio if you want, and save as WebP, JPG or PNG.
+
+> Resize pixel dimensions, lock aspect ratio, and convert images to WebP, JPG, or PNG client-side.
+
+### Can I convert a WebP image to JPG?
+
+Yes. The image resizer and converter outputs WebP, JPG or PNG, and the conversion runs in your browser.
+
+> convert images to WebP, JPG, or PNG client-side
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

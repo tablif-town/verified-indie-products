@@ -120,11 +120,18 @@ Up to two, chosen from custom values, phone battery or Tasker. Pro removes the l
 
 > Free includes up to 2 custom, phone battery or Tasker sources.
 
+### Does it add a Tile as well as complications?
+
+Yes. It adds a Wear OS Tile that shows the values you pin to it, one swipe from your watch face.
+
+> A Wear OS Tile with the values you pin to it, one swipe from your watch face.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)
 - [How to see your phone's charge on a Galaxy Watch](https://answers.delivery/wristbridge/show-phone-battery-on-galaxy-watch)
 - [How to choose between Wear OS complication types](https://answers.delivery/wristbridge/wear-os-complication-types)
+- [How to make custom complications on Wear OS](https://answers.delivery/wristbridge/wear-os-custom-complications)
 
 ## Raced against well-known names
 

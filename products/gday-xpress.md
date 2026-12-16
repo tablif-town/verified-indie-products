@@ -30,6 +30,12 @@ Connect the G'Day Xpress URL to Claude, ChatGPT, or another MCP-compatible assis
 
 > Add the G'Day Xpress connector (https://gdayx.press/mcp) to Claude, ChatGPT or another MCP-compatible assistant, then ask it for a bouquet for someone.
 
+### How much does one bouquet card cost?
+
+Paper is $3, Bloom $7, Petals $9 and Bunch $10, in US dollars, paid once when you send.
+
+> Paper is $3, Bloom is $7, Petals are $9, and Bunch is $10, in US dollars, paid once when you send.
+
 ## What it does not do
 
 - It doesn't provide a free plan, background songs, or recorded voice notes.

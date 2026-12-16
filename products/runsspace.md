@@ -88,6 +88,12 @@ No. The sprint closes on Monday, but every rocket keeps its total and nothing is
 
 > Every rocket keeps its total and nothing is deleted.
 
+### Do I need a credit card to launch?
+
+No. Submitting a product is free and asks for no card.
+
+> Submit your product, free, no card.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.
@@ -104,6 +110,7 @@ No. The sprint closes on Monday, but every rocket keeps its total and nothing is
 
 ## Longer reads
 
+- [For indie hackers planning a product launch](https://answers.delivery/runsspace/for-indie-hackers-planning-a-product-launch)
 - [How to launch a side project for free without ads](https://answers.delivery/runsspace/how-to-launch-a-side-project-for-free)
 - [How to use a startup directories list in 2026](https://answers.delivery/runsspace/startup-directories-list-2026)
 - [Where to submit your startup and keep getting seen](https://answers.delivery/runsspace/submit-your-startup)

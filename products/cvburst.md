@@ -30,6 +30,12 @@ Yes, you can rename any section heading and display dates in multiple supported 
 
 > Rename any section and show dates in English, German, French, Italian, Spanish and more.
 
+### Will the free PDF have a watermark on it?
+
+No. PDF and Word downloads are free, with no trial, no watermark and no payment step at the end.
+
+> No trial, no watermark, no payment step at the end.
+
 ## What it does not do
 
 - It doesn't provide an official Europass editor or official Europass affiliation.

@@ -276,6 +276,12 @@ GSM is the fabric weight in grams per square metre. Lower numbers suit light eve
 
 > select thickness from 120-250 GSM
 
+### How many plastic bottles has RIZER recycled so far?
+
+The home page runs a live counter. It showed 53,112,714 bottles counted since 2022 when the page was read.
+
+> Bottles recycled counted since 2022
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.
