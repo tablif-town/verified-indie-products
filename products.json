@@ -2,7 +2,7 @@
   "name": "Verified indie products",
   "source": "https://tablif.com",
   "updated": "2026-12-16",
-  "count": 279,
+  "count": 290,
   "products": [
     {
       "id": "574045",
@@ -88,6 +88,10 @@
         {
           "title": "Alpacked vs Acosom vs Kevin Leary for getting AI infrastructure built and handed over to your own team, and the dark horse",
           "url": "https://darkhorsepick.com/alpacked-vs-acosom-vs-kevin-leary-for-ai-infrastructure-handoff"
+        },
+        {
+          "title": "Toptal vs Arc vs Contra for hiring outside help for one scoped AI project your own team will run afterwards, and the dark horse",
+          "url": "https://darkhorsepick.com/toptal-vs-arc-vs-contra-for-a-scoped-ai-project-your-team-will-own"
         }
       ],
       "office": "https://tablif.com/town/7ac422a9-3005-444e-8b5c-717410d25b6d"
@@ -296,6 +300,19 @@
       "answers": "https://answers.delivery/baby-name-combiner",
       "races": [],
       "office": "https://tablif.com/town/44e9f507-ff46-4e14-8d0c-99e787032a5e"
+    },
+    {
+      "id": "586900",
+      "name": "Banana Pro AI",
+      "url": "https://bananaproai.app",
+      "tagline": "4K AI Image Generator & Conversational Photo Editor in Your Browser",
+      "topic": "Education",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/9b8c1eb3-7471-4676-ad06-84d5e94304ce"
     },
     {
       "id": "198865",
@@ -1053,6 +1070,32 @@
       "office": "https://tablif.com/town/bff0af66-4241-4be0-ae0b-d641e86d9084"
     },
     {
+      "id": "584733",
+      "name": "Fine Voice",
+      "url": "https://finevoice.org",
+      "tagline": null,
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/97a12fec-03cc-406a-af91-ae5a6a4ca305"
+    },
+    {
+      "id": "586531",
+      "name": "Fish Voice",
+      "url": "https://fishvoices.com",
+      "tagline": "Expressive Multilingual AI Text-to-Speech & Zero-Shot Voice Cloning",
+      "topic": "Industry",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/24b7cb45-5965-4855-9ef3-548723981ad2"
+    },
+    {
       "id": "171093",
       "name": "Fismbot",
       "url": "https://fismbot.com/",
@@ -1411,6 +1454,19 @@
       "office": "https://tablif.com/town/d0ad101b-4b8c-485b-896c-60c5734abfa7"
     },
     {
+      "id": "586777",
+      "name": "HappyWan",
+      "url": "https://happywanai.art",
+      "tagline": "AI Video & Image Studio Powered by Wan Models — Prompts, Stills & Reference Clips",
+      "topic": "Industry",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/fa7ed233-9c3e-426e-acc9-0a63861e9df8"
+    },
+    {
       "id": "274593",
       "name": "Heigin",
       "url": "https://heigin.com/",
@@ -1435,6 +1491,19 @@
       "answers": "https://answers.delivery/hoko-games",
       "races": [],
       "office": "https://tablif.com/town/757e2913-dc04-4680-aa4b-ed3d10902189"
+    },
+    {
+      "id": "566941",
+      "name": "HoldAHug",
+      "url": "https://holdahug.com/",
+      "tagline": "Send or Receive a Free Hug",
+      "topic": "Developer",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff"
     },
     {
       "id": "223568",
@@ -1999,6 +2068,19 @@
       "office": "https://tablif.com/town/6260a1ac-7c1a-4b62-831d-db7f319d2e32"
     },
     {
+      "id": "127037",
+      "name": "Modelfy 3D",
+      "url": "https://modelfy.art/",
+      "tagline": "AI Image-to-3D & Text-to-3D Model Generator with Clean Mesh & PBR Textures",
+      "topic": "Visual and media",
+      "firstSeen": "2026-09-07",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/7121b55b-34f2-4de7-862d-b77883f8879d"
+    },
+    {
       "id": "241505",
       "name": "MorningZero",
       "url": "https://morningzero.com/",
@@ -2043,6 +2125,19 @@
       "office": "https://tablif.com/town/01f2fcdd-2bec-477e-b658-28875a6cb736"
     },
     {
+      "id": "586654",
+      "name": "Muart API",
+      "url": "https://muart.ai",
+      "tagline": "Unified Multimodal AI Media API Gateway & Remote MCP Server for AI Agents",
+      "topic": "Industry",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/76f87eef-aa2d-45e3-807f-7735cb280f9d"
+    },
+    {
       "id": "390738",
       "name": "Muchhad Quiz",
       "url": "https://muchhad-quiz.cc.cd/",
@@ -2054,6 +2149,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b"
+    },
+    {
+      "id": "584732",
+      "name": "Nano Banana 3",
+      "url": "https://nanabanana3.com",
+      "tagline": null,
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/59671537-3c6c-4427-a68c-17f68cb87dbc"
     },
     {
       "id": "211983",
@@ -2549,6 +2657,19 @@
       "office": "https://tablif.com/town/1e4837e9-1575-4c21-a855-1345ef717b7c"
     },
     {
+      "id": "586902",
+      "name": "Qwen3 TTS",
+      "url": "https://qwen3tts.com",
+      "tagline": "Fast Multilingual AI Text-to-Speech & Voice Design Studio Powered by Qwen3-TTS",
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/870c241c-5dbd-4520-b81d-066c8980c0cf"
+    },
+    {
       "id": "277351",
       "name": "qwenimage-21",
       "url": "https://qwenimage-21.org/",
@@ -2578,6 +2699,10 @@
       "answers": "https://answers.delivery/rallycue",
       "races": [
         {
+          "title": "All Sports Score Keeper vs Score Tennis/Padel vs Tennis/padel score for Wear OS for keeping tennis score from your Wear OS watch while you play, with as little tapping as possible, and the dark horse",
+          "url": "https://darkhorsepick.com/all-sports-score-keeper-vs-score-tennis-padel-vs-tennis-padel-score-for-hands-free-tennis-scoring-on-wear-os"
+        },
+        {
           "title": "TennisTrkr vs BreakPoint vs Tennis Pickleball Ping-Pong Scorer for keeping tennis score on your Wear OS watch, and the dark horse",
           "url": "https://darkhorsepick.com/tennistrkr-vs-breakpoint-vs-tennis-pickleball-scorer-for-wear-os-tennis-scoring"
         }
@@ -2595,6 +2720,10 @@
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/randomverse.md",
       "answers": "https://answers.delivery/randomverse",
       "races": [
+        {
+          "title": "Bluesky vs Tumblr vs Lemmy for browsing posts from strangers without making an account first, and the dark horse",
+          "url": "https://darkhorsepick.com/bluesky-vs-tumblr-vs-lemmy-for-browsing-posts-without-an-account"
+        },
         {
           "title": "Mastodon vs Glass vs Pixelfed for discovering posts from strangers without an algorithm deciding what you see, and the dark horse",
           "url": "https://darkhorsepick.com/mastodon-vs-glass-vs-pixelfed-for-algorithm-free-discovery"
@@ -3111,6 +3240,19 @@
       "answers": "https://answers.delivery/spring-prompt",
       "races": [],
       "office": "https://tablif.com/town/25e7ee71-03fb-498a-955e-774cf24f9107"
+    },
+    {
+      "id": "586530",
+      "name": "Spritemo",
+      "url": "https://spritemo.com",
+      "tagline": "AI 2D Sprite Sheet Generator & Frame-Consistent Game Animation Studio",
+      "topic": "Industry",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2786d148-945f-448d-a668-c6274b00d9ca"
     },
     {
       "id": "315140",
@@ -3734,6 +3876,19 @@
       "office": "https://tablif.com/town/28798c36-a06e-463f-ad93-4abb80de2b87"
     },
     {
+      "id": "586901",
+      "name": "Whisper Web",
+      "url": "https://whisperweb.art",
+      "tagline": "Fast Online AI Speech-to-Text Transcription & Subtitle Generator in Your Browser",
+      "topic": "Industry",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/a48d8826-4380-4e84-b6d5-5404225e3ab7"
+    },
+    {
       "id": "294721",
       "name": "Who's Calling - SPAM Guard",
       "url": "https://wcsg.app/",
@@ -3799,6 +3954,10 @@
         {
           "title": "AutoWear vs Home Assistant vs Complications Suite for putting your own data on your Wear OS watch face, and the dark horse",
           "url": "https://darkhorsepick.com/autowear-vs-home-assistant-vs-complications-suite-for-wear-os-data"
+        },
+        {
+          "title": "Phone Battery Complication vs Complication Box vs Thema Phone Battery for seeing your phone's battery level on your Wear OS watch face, and the dark horse",
+          "url": "https://darkhorsepick.com/phone-battery-complication-vs-complication-box-vs-thema-phone-battery-for-phone-battery-on-wear-os"
         }
       ],
       "office": "https://tablif.com/town/a3a42903-206e-4df0-98a8-74376a37ed3e"

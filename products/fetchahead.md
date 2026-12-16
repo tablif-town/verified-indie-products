@@ -210,6 +210,12 @@ Yes. Packs can hold pages, files, PDFs, images, feeds and supported public video
 
 > Add pages, files, PDFs, images, feeds and supported public video files to packs you can return to later.
 
+### Is my saved library uploaded anywhere?
+
+No. The captured library is stored locally on your device.
+
+> Your captured library is stored locally and can be deleted item by item or cleared from the app.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

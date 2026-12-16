@@ -306,6 +306,12 @@ Yes, with Pro. Next track and previous track are both part of the one-time Pro u
 
 > Skip to the next or previous media track with Pro
 
+### Is PressDeck suitable for children?
+
+It is rated Everyone on Google Play. Setup includes granting Accessibility access, so a parent may want to do that part.
+
+> Content rating: Everyone
+
 ## What it does not do
 
 - It doesn't remap the power button.

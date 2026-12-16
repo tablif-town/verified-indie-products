@@ -96,6 +96,12 @@ It shows FlickDeck's status and opens the app when you tap it. It does not run y
 
 > use the complication to view status and open the app
 
+### What do I get on the free version?
+
+One complete setup: one profile, one action and one gesture mapping. Webhook and Home Assistant actions, the Tile, the complication, gesture testing, confirmations and cooldowns are all included.
+
+> Free includes one complete setup with one profile, one action, and one gesture mapping.
+
 ## Longer reads
 
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)

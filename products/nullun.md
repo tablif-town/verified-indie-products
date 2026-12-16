@@ -102,6 +102,12 @@ No. They are nine looks for the same MicutVault install, so you pick one and the
 
 > These are nine alternative presentations of the same MicutVault application, not nine separate apps.
 
+### Which everyday apps can the vault pretend to be?
+
+Calculator, notes, books, files, calendar, clock, tasks, scanner and recorder. The calculator mode also does real sums.
+
+> Calculator, Notes, Books, Files, Calendar, Clock, Tasks, Scanner, Recorder
+
 ## Longer reads
 
 - [Cleaning up Play Store screenshots with an Android editor](https://answers.delivery/nullun/cleaning-up-play-store-screenshots-with-an-android-editor)

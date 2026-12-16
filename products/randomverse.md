@@ -366,6 +366,7 @@ Yes. Sharing is one of the actions you can take on any post, next to saving and 
 - [Reporting an upsetting post and getting back to browsing](https://answers.delivery/randomverse/reporting-an-upsetting-post-and-getting-back-to-browsing)
 - [How to browse social posts without signing up first](https://answers.delivery/randomverse/social-media-feeds-feel-repetitive-and-predictable)
 - [How to Find a Social Media Feed Without an Algorithm](https://answers.delivery/randomverse/social-media-without-algorithm)
+- [How to find a StumbleUpon alternative for random finds](https://answers.delivery/randomverse/stumbleupon-alternatives)
 - [What a week without ranked social feeds feels like](https://answers.delivery/randomverse/what-a-week-without-ranked-social-feeds-feels-like)
 - [What privacy first social media should let you do](https://answers.delivery/randomverse/what-privacy-first-social-media-should-let-you-do)
 - [How to find fresh ideas when your creative work feels stuck](https://answers.delivery/randomverse/where-to-find-creative-inspiration-outside-my-niche)
@@ -373,6 +374,7 @@ Yes. Sharing is one of the actions you can take on any post, next to saving and 
 
 ## Raced against well-known names
 
+- [Bluesky vs Tumblr vs Lemmy for browsing posts from strangers without making an account first, and the dark horse](https://darkhorsepick.com/bluesky-vs-tumblr-vs-lemmy-for-browsing-posts-without-an-account)
 - [Mastodon vs Glass vs Pixelfed for discovering posts from strangers without an algorithm deciding what you see, and the dark horse](https://darkhorsepick.com/mastodon-vs-glass-vs-pixelfed-for-algorithm-free-discovery)
 
 ---

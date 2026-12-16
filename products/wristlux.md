@@ -288,6 +288,12 @@ Yes. Reading is one of seven modes, alongside general, desk, plant, photo, outdo
 
 > General, desk, reading, plant, photo, outdoor, and evening modes
 
+### How detailed is the calibration?
+
+It is a basic adjustment. You can nudge readings to match a reference, but it is not a full lab calibration.
+
+> Basic calibration adjustment
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

@@ -58,6 +58,12 @@ Yes, as Python. Flows can be exported as Python, but not as SQL.
 
 > Python, not SQL
 
+### Can a published dashboard link be password protected?
+
+Not yet. Published links cannot be locked with a password or limited to a domain; it is on the roadmap.
+
+> No. On the road map
+
 ## What it does not do
 
 - It doesn't allow cloud execution runs to exceed 5 minutes per run.

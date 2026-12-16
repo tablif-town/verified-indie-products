@@ -108,6 +108,12 @@ No. There are no payment gateway or accounting integrations. Clients pay you thr
 
 > No payment gateway or accounting integrations.
 
+### What if I run out of AI credits before the month ends?
+
+You can buy a pack on any plan, Free included. Boost is 100 credits for $2.99 and Bulk is 500 for $9.99; pack credits never expire.
+
+> 100 AI credits that never expire, spent only once your monthly allowance runs out.
+
 ## What it does not do
 
 - It doesn't process or hold money transferred between freelancers and their clients.

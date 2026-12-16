@@ -102,6 +102,12 @@ Through eligible referrals, campaigns and point actions. The rewards and conditi
 
 > Points can come from eligible referrals, campaigns and point actions.
 
+### Does using points make my card Sponsored?
+
+No. Points-only increases currently keep the card labelled Free.
+
+> Points-only increases currently leave a card labelled Free.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

@@ -306,6 +306,12 @@ Part of the price. Targets and history come with the single one-time purchase; t
 
 > Targets and history are included in the single one-time purchase; there is no Pro tier and no in-app purchases.
 
+### Do the Tile and the complication cost extra?
+
+No. The app is one purchase with no in-app purchases, and the Tile and watch-face complication are part of it.
+
+> Is US $0.49 a one-time price with no in-app purchases? A (founder): Yes
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

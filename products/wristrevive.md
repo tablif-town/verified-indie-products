@@ -376,6 +376,7 @@ No. Battery measurements need a supported Wear OS watch.
 - [Galaxy Watch battery drain after an update, day by day](https://answers.delivery/wristrevive/galaxy-watch-battery-drain-after-an-update-day-by-day)
 - [Gathering battery evidence before a watch repair](https://answers.delivery/wristrevive/gathering-battery-evidence-before-a-watch-repair)
 - [How to know if your watch battery will last the day](https://answers.delivery/wristrevive/how-many-hours-of-battery-left-on-my-watch)
+- [How many years a smartwatch battery really lasts](https://answers.delivery/wristrevive/how-many-years-does-a-smartwatch-battery-last)
 - [How to export your watch battery data to a CSV file](https://answers.delivery/wristrevive/how-to-export-your-watch-battery-data-to-a-csv-file)
 - [How to get a conclusive result from a battery scan](https://answers.delivery/wristrevive/how-to-get-a-conclusive-result-from-a-battery-scan)
 - [How to review your watch battery history on a phone](https://answers.delivery/wristrevive/how-to-review-your-watch-battery-history-on-a-phone)

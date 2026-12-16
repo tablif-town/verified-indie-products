@@ -45,7 +45,7 @@
 - **[Wallpaper Maker AI](https://wallpapermakerai.com)**  
   [office](https://tablif.com/town/c2d017f2-8789-497f-88b5-6820a687eb0f)
 - **[WristBridge](https://play.google.com/store/apps/details?id=com.quazmoz.wristbridge)**: Put Tasker, JSON API and custom data on your Wear OS watch  
-  [facts](../products/wristbridge.md) · [answers](https://answers.delivery/wristbridge) · [race](https://darkhorsepick.com/autowear-vs-home-assistant-vs-complications-suite-for-wear-os-data) · [office](https://tablif.com/town/a3a42903-206e-4df0-98a8-74376a37ed3e)
+  [facts](../products/wristbridge.md) · [answers](https://answers.delivery/wristbridge) · [race](https://darkhorsepick.com/autowear-vs-home-assistant-vs-complications-suite-for-wear-os-data) · [race](https://darkhorsepick.com/phone-battery-complication-vs-complication-box-vs-thema-phone-battery-for-phone-battery-on-wear-os) · [office](https://tablif.com/town/a3a42903-206e-4df0-98a8-74376a37ed3e)
 - **[WristLux](https://play.google.com/store/apps/details?id=com.quazmoz.wristlux)**: A light meter for quick lux checks from your Wear OS watch  
   [facts](../products/wristlux.md) · [answers](https://answers.delivery/wristlux) · [race](https://darkhorsepick.com/photone-vs-photometer-pro-vs-light-meter-for-wear-os-light-checks) · [office](https://tablif.com/town/c9266ab2-5c78-4662-8115-e9302ca21242)
 - **[WristRevive](https://play.google.com/store/apps/details?id=com.quazmoz.wristrevive)**: Test why your Wear OS watch battery drains so fast  

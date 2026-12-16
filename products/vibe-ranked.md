@@ -36,6 +36,12 @@ No, browsing leaderboards and comparisons on Vibe Ranked is free for all visitor
 
 > 59 tools across 8 categories.
 
+### How current are the prices?
+
+Prices are checked against each tool's official source and dated. The current check is from Oct 29, 2026, so confirm before you buy.
+
+> Pricing verified Oct 29, 2026 against the official source.
+
 ## What it does not do
 
 - It doesn't calculate separate scores for specific job leaderboards.

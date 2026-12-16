@@ -174,6 +174,12 @@ Yes. The image resizer and converter outputs WebP, JPG or PNG, and the conversio
 
 > convert images to WebP, JPG, or PNG client-side
 
+### Can I download a QR code as SVG?
+
+Yes. QR codes for links, plain text and Wi-Fi can be saved as PNG or SVG.
+
+> Generate high-resolution QR codes for website URLs, plain text, and Wi-Fi networks in crisp PNG or SVG.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

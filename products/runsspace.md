@@ -94,6 +94,12 @@ No. Submitting a product is free and asks for no card.
 
 > Submit your product, free, no card.
 
+### What are sectors?
+
+Every rocket is filed in one of 14 sectors, 13 named ones plus Other, so people can browse by kind of product.
+
+> There are 14 sectors in total, 13 named ones plus "Other"
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

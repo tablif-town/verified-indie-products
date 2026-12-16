@@ -204,6 +204,12 @@ It checks that the saved receipt bytes match the recorded SHA-256 commitment. Th
 
 > Live check: the saved receipt bytes match the recorded SHA-256 commitment. Its signature and issuer identity were not checked.
 
+### What happens to my receipts when a pass ends?
+
+They stay. Existing receipts and handovers remain available after a pass ends, and picking up a handover stays free.
+
+> Existing receipts and handovers remain available; pickup stays free.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

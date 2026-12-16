@@ -1,6 +1,6 @@
 # AI and agents
 
-24 verified products. Part of [Verified indie products](../README.md).
+25 verified products. Part of [Verified indie products](../README.md).
 
 - **[AELDER](https://aelder.dev)**  
   [facts](../products/aelder.md) · [answers](https://answers.delivery/aelder) · [office](https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4)
@@ -24,6 +24,8 @@
   [facts](../products/memoe.md) · [answers](https://answers.delivery/memoe) · [office](https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4)
 - **[Milvago AI](https://www.milvago.ai/)**: Open-core - AI usage and Shadow AI control for Endpoint  
   [facts](../products/milvago-ai.md) · [answers](https://answers.delivery/milvago-ai) · [office](https://tablif.com/town/039bec6f-ed9f-4589-b8e2-93eb0be00bc7)
+- **[Nano Banana 3](https://nanabanana3.com)**  
+  [office](https://tablif.com/town/59671537-3c6c-4427-a68c-17f68cb87dbc)
 - **[Night Crew](https://nightcrewapp.com/)**: Keep your Mac awake only while coding agents work lid closed  
   [facts](../products/night-crew.md) · [answers](https://answers.delivery/night-crew) · [race](https://darkhorsepick.com/keepingyouawake-vs-lungo-vs-theine-for-ai-coding-agents) · [office](https://tablif.com/town/960913f3-1fda-4e07-bb5f-8e54c91de4f3)
 - **[Notra](https://www.usenotra.com/)**: Notra is a GEO tool that helps you rank in AI Search.  

@@ -48,6 +48,12 @@ No. Pro is an optional one-time purchase, and there is no subscription or advert
 
 > There is no subscription or advertising.
 
+### Can I flip a coin three times and take the majority?
+
+Yes. The coin tool has a two-out-of-three mode, and it is part of the free tier.
+
+> Coin flips, including best-of-three
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.

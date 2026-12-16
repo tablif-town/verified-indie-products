@@ -108,6 +108,12 @@ Simple daily routines such as fitness, drinking water, reading, meditation, stre
 
 > Use WristPet for fitness, hydration, reading, meditation, stretching, deep work, language learning, and household routines
 
+### How does the pet grow?
+
+Completing goals earns XP and coins, steady progress improves its mood, and it levels up over time.
+
+> Earn XP and coins when you complete goals
+
 ## Longer reads
 
 - [How to pick a free Finch alternative for habits](https://answers.delivery/wristpet/finch-app-free-alternative)

@@ -1,6 +1,6 @@
 # Industry
 
-42 verified products. Part of [Verified indie products](../README.md).
+47 verified products. Part of [Verified indie products](../README.md).
 
 [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
 
@@ -38,6 +38,8 @@
   [facts](../products/facebook-marketplace.md) · [answers](https://answers.delivery/facebook-marketplace) · [office](https://tablif.com/town/3993c38d-5e0c-4994-89a0-308ea886539c)
 - **[Fashion Try-On AI](https://fashiontryon.vishnexa.com/)**: Turn fabric into outfits, explore AI-generated fashion designs, and virtually try them on before bringing them to life.  
   [facts](../products/fashion-try-on-ai.md) · [answers](https://answers.delivery/fashion-try-on-ai) · [race](https://darkhorsepick.com/fashn-vs-botika-vs-doji-for-designing-outfits-from-fabric) · [office](https://tablif.com/town/48ec248d-0050-4a7c-9cbf-781004b8238a)
+- **[Fish Voice](https://fishvoices.com)**: Expressive Multilingual AI Text-to-Speech & Zero-Shot Voice Cloning  
+  [office](https://tablif.com/town/24b7cb45-5965-4855-9ef3-548723981ad2)
 
 ## G
 
@@ -46,6 +48,8 @@
 
 ## H
 
+- **[HappyWan](https://happywanai.art)**: AI Video & Image Studio Powered by Wan Models — Prompts, Stills & Reference Clips  
+  [office](https://tablif.com/town/fa7ed233-9c3e-426e-acc9-0a63861e9df8)
 - **[Hoppvia](https://hoppvia.com/)**: Launch your own branded taxi platform  
   [facts](../products/hoppvia.md) · [answers](https://answers.delivery/hoppvia) · [office](https://tablif.com/town/c7069c0e-20be-407b-a174-4243af8c6474)
 
@@ -74,6 +78,8 @@
   [office](https://tablif.com/town/22edd448-303b-4be2-8794-5a7af976868b)
 - **[MingList](https://minglist.top/)**: Free local classifieds. Your email stays private.  
   [facts](../products/minglist.md) · [answers](https://answers.delivery/minglist) · [office](https://tablif.com/town/2b546529-ebc3-45e6-916b-178066406c72)
+- **[Muart API](https://muart.ai)**: Unified Multimodal AI Media API Gateway & Remote MCP Server for AI Agents  
+  [office](https://tablif.com/town/76f87eef-aa2d-45e3-807f-7735cb280f9d)
 
 ## O
 
@@ -112,6 +118,8 @@
   [facts](../products/smartappaz.md) · [answers](https://answers.delivery/smartappaz) · [race](https://darkhorsepick.com/ggleap-vs-senet-vs-gizmo-for-console-lounges-with-food) · [office](https://tablif.com/town/e2a6f522-f12a-4cc1-994d-67242d97b599)
 - **[Spring Prompt](https://springprompt.com/)**: Self-improving prompt evals: score, rewrite & cut model costs (MCP, CI, SDK)  
   [facts](../products/spring-prompt.md) · [answers](https://answers.delivery/spring-prompt) · [office](https://tablif.com/town/25e7ee71-03fb-498a-955e-774cf24f9107)
+- **[Spritemo](https://spritemo.com)**: AI 2D Sprite Sheet Generator & Frame-Consistent Game Animation Studio  
+  [office](https://tablif.com/town/2786d148-945f-448d-a668-c6274b00d9ca)
 - **[StartsNest](https://startsnest.site/)**: Finance & Business Ideas for Startups  
   [office](https://tablif.com/town/ce4592e2-48bc-47d1-9fef-42b81cb85e02)
 - **[Stylino GR](https://stylino.gr/)**: One search, every fashion store shipping to Greece  
@@ -139,6 +147,8 @@
 
 - **[Warehouse Racking and Shelving Systems – AME Racking Company](https://ameracking.sa)**  
   [office](https://tablif.com/town/0094763c-a4af-4629-97bc-216f469bb7ba)
+- **[Whisper Web](https://whisperweb.art)**: Fast Online AI Speech-to-Text Transcription & Subtitle Generator in Your Browser  
+  [office](https://tablif.com/town/a48d8826-4380-4e84-b6d5-5404225e3ab7)
 
 ## 0-9
 

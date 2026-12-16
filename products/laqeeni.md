@@ -6,7 +6,7 @@ Laqeeni connects you with home cooks, event stylists, designers, trainers and lo
 - **Topic:** [Industry](../topics/industry.md)
 - **Ownership verified:** 2026-11-03
 
-لاقيني دليل جديد لحرفيي الرياض. سجّل نشاطك مجاناً، وخلّ العملاء يتواصلون معك مباشرة على الواتساب بدون عمولة.
+لاقِ حرفيين وصانعات حلويات ومنسقات حفلات ومصممين موثوقين في السعودية. تواصل معهم مباشرة على الواتساب بدون عمولة.
 
 ## Quick answers
 
@@ -20,7 +20,7 @@ The directory supports over 35 crafts. These include plumbing, electricity, air 
 
 ### How does the platform protect the privacy of my uploaded documents?
 
-Documents are stored in a private Google account accessible only to the team. They are kept in a private folder, never published, and can be deleted within 30 days upon request.
+ID and document photos are never shown publicly, and only the Laqeeni team can see them. Once an ID is checked, the photo is deleted and only a note that it was checked is kept. An ID photo not checked within 30 days of sign-up is deleted anyway. The privacy notice on laqeeni.sa has the full details, including backups.
 
 > في حساب لاقيني الخاص على Google، ولا يشوفها إلا فريق لاقيني. صور المستندات في مجلد خاص ولا تُنشر أبدًا.
 
@@ -50,7 +50,7 @@ Their photos, prices and trust badges are on the listing, so you can compare bef
 
 ### Which cities can I filter by?
 
-Riyadh, Jeddah, the Eastern Province, Makkah and Taif appear in the city filter.
+Riyadh, Jeddah, the Eastern Province, Makkah, Taif, Madinah, Al Ahsa, Asir, Qassim and Yanbu have seller lists. The filter also shows newer cities, such as Tabuk, Hail and Jazan, which have price guides while local sellers join.
 
 > الرياض جدة الشرقية مكة المكرمة الطائف
 
@@ -86,13 +86,13 @@ Yes. The trainers section has a separate list of women trainers who work at your
 
 ### What do the trust badges on a profile mean?
 
-Each badge shows something Laqeeni checked. There are four: verified ID, commercial registration, licence and real photos of past work.
+Each badge shows something Laqeeni has checked. Examples are ID, commercial registration, Balady licence, skills certificate, references, work photos, shop address and transport licence. No badge means the business has not sent that document yet.
 
 > هوية موثّقة سجل تجاري رخصة صور شغل حقيقية
 
 ### How many businesses are listed?
 
-More than 520 local businesses, according to the home page, with new ones joining regularly.
+More than 1,090 local businesses, according to the home page, with new ones joining every day.
 
 > أكثر من ٥٢٠ نشاط محلي
 
@@ -170,19 +170,19 @@ Not yet. The founder says a mobile app is currently being developed, so for now 
 
 ### Can I find henna artists and kosha decorators?
 
-Yes. The occasions section covers kosha stages, henna and event giveaways.
+Kosha makers are listed in Riyadh. Henna artists are still being added, so there is no full henna list yet.
 
 > كوشات، حناء، توزيعات
 
 ### Can I find tents or halls for an outdoor occasion?
 
-Yes. Tents and halls are listed under occasions, for events outdoors and at home.
+Only a few so far. Tents and halls are a category under occasions, and more sellers are still being added.
 
 > خيام وقاعات
 
 ### What does a website from Laqeeni Web cost?
 
-The standard price is 1500 SAR, and you ask for it through WhatsApp.
+The Essential package is 1,500 SAR, paid once. Monthly plans are also available. You ask for it through WhatsApp.
 
 > Through WhatsApp and standard price is 1500 SAR
 
@@ -200,13 +200,13 @@ Yes. Cold rooms and commercial refrigeration have their own category.
 
 ### Can I book a traditional band for a wedding?
 
-Yes. Traditional tagaga groups, folk bands and wedding musicians are listed for weddings and occasions.
+Not yet. Laqeeni has a category for traditional bands and wedding musicians, but no bands are listed so far.
 
 > طقاقات وفرق شعبية وعازفين زواجات ومناسبات
 
 ### Can I find crochet, pottery or traditional crafts?
 
-Yes. The arts and handmade section covers heritage crafts, paintings, crochet and pottery.
+Handmade work is listed, including a few crochet sellers in Riyadh. Pottery and traditional heritage crafts have a place on the site, but no sellers yet.
 
 > حرف تراثية، لوحات، كروشيه، فخار
 
@@ -224,13 +224,13 @@ You message them directly on WhatsApp from their listing. Laqeeni does not sit i
 
 ### What does a split AC cleaning usually cost in Riyadh?
 
-The founder's AC price guide puts cleaning one split unit at about SAR 100 to 150. Confirm the price with the technician before the visit.
+Laqeeni's price guides put cleaning one split unit at roughly SAR 80 to 130, with one app starting from SAR 99. Confirm the price with the technician before the visit.
 
 > Split AC cleaning (one unit) SAR 100 – 150
 
 ### Can I find pest control for ants or cockroaches?
 
-Yes. Pest control is listed under home services, covering ants, cockroaches and rodents, and it is a new category in Riyadh.
+Yes. Pest control is listed under home services, covering ants, cockroaches and rodents, with sellers in Riyadh, Jeddah and Khobar.
 
 > نمل وصراصير وقوارض
 
@@ -239,6 +239,12 @@ Yes. Pest control is listed under home services, covering ants, cockroaches and 
 Yes. There is a category for installing and maintaining security cameras.
 
 > تركيب وصيانة كاميرات
+
+### Can I find a locksmith?
+
+Yes. Lock opening and changing is listed under home services.
+
+> فتح وتغيير أقفال
 
 ## What it does not do
 

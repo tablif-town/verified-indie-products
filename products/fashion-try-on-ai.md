@@ -126,6 +126,12 @@ Yes. Upload a photo of the clothing item, or pick an outfit you made earlier in 
 
 > Upload the clothing item or use an outfit previously created inside the platform.
 
+### Can it design a kurti from my fabric?
+
+Yes. Kurti style is one of the style options, meant for traditional forms built from your material with modern styling.
+
+> Material-inspired traditional forms interpreted through modern styling.
+
 ## What it does not do
 
 - It doesn't guarantee the real garment will match the preview. Color, fit, drape and construction can all come out differently.

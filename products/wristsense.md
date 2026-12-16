@@ -54,6 +54,12 @@ Only when you open the sound meter. The other tools never ask for it.
 
 > WristSense asks for microphone access only when you open the sound meter.
 
+### Will WristSense drain my watch battery?
+
+It shouldn't run in the background. Sensors are on only while a screen that shows their reading is open.
+
+> Sensors run only while a screen showing their reading is open.
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.

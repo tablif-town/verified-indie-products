@@ -210,6 +210,12 @@ It depends on your phone. Android audio policy, power management and hardware ca
 
 > Android power management, device hardware, audio policy, and connectivity can affect behavior.
 
+### Are there banner ads in the app?
+
+No. The founder says there are no banner or forced ads. The only ad is one you choose to watch for the 8-hour Pro pass.
+
+> No subscriptions, no banner or forced ads.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

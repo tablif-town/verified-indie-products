@@ -1,9 +1,9 @@
 # Developer
 
-20 verified products. Part of [Verified indie products](../README.md).
+21 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI & Automation Consulting](https://consultant.quinnfavo.com/)**: AI infrastructure, DevOps automation, and LLM workflow consulting.  
-  [facts](../products/ai-automation-consulting.md) · [answers](https://answers.delivery/ai-automation-consulting) · [race](https://darkhorsepick.com/alpacked-vs-acosom-vs-kevin-leary-for-ai-infrastructure-handoff) · [office](https://tablif.com/town/7ac422a9-3005-444e-8b5c-717410d25b6d)
+  [facts](../products/ai-automation-consulting.md) · [answers](https://answers.delivery/ai-automation-consulting) · [race](https://darkhorsepick.com/alpacked-vs-acosom-vs-kevin-leary-for-ai-infrastructure-handoff) · [race](https://darkhorsepick.com/toptal-vs-arc-vs-contra-for-a-scoped-ai-project-your-team-will-own) · [office](https://tablif.com/town/7ac422a9-3005-444e-8b5c-717410d25b6d)
 - **[check-host.one](https://check-host.one/)**: Check host availability from 100+ countries  
   [facts](../products/check-hostone.md) · [answers](https://answers.delivery/check-hostone) · [race](https://darkhorsepick.com/check-host-net-vs-ping-pe-vs-globalping-for-is-it-down-checks) · [office](https://tablif.com/town/8cec8f2d-5e00-43b8-8632-3ff521e4a502)
 - **[DevTools Hub](https://www.devstoolshub.com/)**: 163 free dev tools that never leave your browser  
@@ -12,6 +12,8 @@
   [facts](../products/dmgkit.md) · [answers](https://answers.delivery/dmgkit) · [office](https://tablif.com/town/c6c96646-a0a6-46f7-9e1f-53cc59d04565)
 - **[FreeToolWise](https://www.freetoolwise.com/)**: 259+ free, private browser utilities & AI writing tools  
   [facts](../products/freetoolwise.md) · [answers](https://answers.delivery/freetoolwise) · [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
+- **[HoldAHug](https://holdahug.com/)**: Send or Receive a Free Hug  
+  [office](https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff)
 - **[kafkaesque](https://github.com/nikhil25803/kafkaesque)**: A lightweight Kafka observability tool and monitoring system  
   [facts](../products/kafkaesque.md) · [answers](https://answers.delivery/kafkaesque) · [race](https://darkhorsepick.com/kafdrop-vs-akhq-vs-burrow-for-read-only-kafka-monitoring) · [office](https://tablif.com/town/b45b36d4-2dce-47b7-8745-480c63d2e36d)
 - **[Muchhad Quiz](https://muchhad-quiz.cc.cd/)**: Kahoot killer: Free, no-signup live quizzes for 150+ players  

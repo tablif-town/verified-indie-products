@@ -282,6 +282,12 @@ The home page runs a live counter. It showed 53,112,714 bottles counted since 20
 
 > Bottles recycled counted since 2022
 
+### Do they make beach shorts for a resort or surf team?
+
+Yes. The catalogue has beach shorts in both men's and women's cuts, alongside regular and sport shorts, all made to order in bulk.
+
+> Custom Men's Beach short
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.

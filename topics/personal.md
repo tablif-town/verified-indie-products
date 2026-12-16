@@ -113,9 +113,9 @@
 ## R
 
 - **[RallyCue](https://play.google.com/store/apps/details?id=com.quazmoz.rallycue)**: Tennis scorekeeping on your Wear OS watch, by voice or tap  
-  [facts](../products/rallycue.md) · [answers](https://answers.delivery/rallycue) · [race](https://darkhorsepick.com/tennistrkr-vs-breakpoint-vs-tennis-pickleball-scorer-for-wear-os-tennis-scoring) · [office](https://tablif.com/town/a8cd9458-8f7c-4eab-9b82-06316c4bf4d9)
+  [facts](../products/rallycue.md) · [answers](https://answers.delivery/rallycue) · [race](https://darkhorsepick.com/all-sports-score-keeper-vs-score-tennis-padel-vs-tennis-padel-score-for-hands-free-tennis-scoring-on-wear-os) · [race](https://darkhorsepick.com/tennistrkr-vs-breakpoint-vs-tennis-pickleball-scorer-for-wear-os-tennis-scoring) · [office](https://tablif.com/town/a8cd9458-8f7c-4eab-9b82-06316c4bf4d9)
 - **[Randomverse](https://randomverse-social.vercel.app)**: Social, without expectations.  
-  [facts](../products/randomverse.md) · [answers](https://answers.delivery/randomverse) · [race](https://darkhorsepick.com/mastodon-vs-glass-vs-pixelfed-for-algorithm-free-discovery) · [office](https://tablif.com/town/dffb757c-0a76-4c0e-a575-217d0f8f17f5)
+  [facts](../products/randomverse.md) · [answers](https://answers.delivery/randomverse) · [race](https://darkhorsepick.com/bluesky-vs-tumblr-vs-lemmy-for-browsing-posts-without-an-account) · [race](https://darkhorsepick.com/mastodon-vs-glass-vs-pixelfed-for-algorithm-free-discovery) · [office](https://tablif.com/town/dffb757c-0a76-4c0e-a575-217d0f8f17f5)
 - **[ROB RUN Wiki](https://robrunwiki.net)**  
   [facts](../products/rob-run-wiki.md) · [answers](https://answers.delivery/rob-run-wiki) · [office](https://tablif.com/town/3f76be3e-b7a9-4654-a9e5-7ac87c62c3cf)
 

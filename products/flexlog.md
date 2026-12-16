@@ -263,6 +263,12 @@ Yes. The watch keeps track of your active session and lets you review what you c
 
 > Keep track of your active session, switch exercises, pause or resume, and review what you completed.
 
+### Can I start a watch workout from a template?
+
+Yes. You can create templates and reuse them, and the free version includes one custom template on the watch.
+
+> Core watch logging includes one custom workout template
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

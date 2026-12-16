@@ -120,6 +120,12 @@ A real app. It lives in the menu bar and is signed and notarized by Apple, so yo
 
 > Night Crew is a menu bar app, signed and notarized by Apple.
 
+### Can I leave the Mac in my bag while an agent works?
+
+No. Night Crew stops if the Mac gets hot, but a closed bag traps heat quickly, so it should not be used that way.
+
+> Never run it in a closed bag. Night Crew stops if your Mac gets hot, but a bag traps heat quickly.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

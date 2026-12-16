@@ -48,6 +48,12 @@ Yes. It shows up in the Android share sheet and takes text and supported attachm
 
 > Android Sharesheet intake for text and supported attachments
 
+### What happens if a capture fails to send?
+
+It stays in the app for you to review. ThoughtFerry does not quietly throw away failed or unresolved captures.
+
+> Failed or unresolved captures remain available for review instead of being silently discarded.
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.

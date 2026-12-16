@@ -126,6 +126,12 @@ Yes. It adds a Wear OS Tile that shows the values you pin to it, one swipe from 
 
 > A Wear OS Tile with the values you pin to it, one swipe from your watch face.
 
+### Can you try WristBridge Pro features without paying for a lifetime license?
+
+Yes, eligible users can watch a rewarded ad on their Android phone to receive 24 hours of temporary Pro access.
+
+> When eligible, you can also choose to watch a rewarded ad on your Android phone for temporary 24-hour Pro access.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)
@@ -136,6 +142,7 @@ Yes. It adds a Wear OS Tile that shows the values you pin to it, one swipe from 
 ## Raced against well-known names
 
 - [AutoWear vs Home Assistant vs Complications Suite for putting your own data on your Wear OS watch face, and the dark horse](https://darkhorsepick.com/autowear-vs-home-assistant-vs-complications-suite-for-wear-os-data)
+- [Phone Battery Complication vs Complication Box vs Thema Phone Battery for seeing your phone's battery level on your Wear OS watch face, and the dark horse](https://darkhorsepick.com/phone-battery-complication-vs-complication-box-vs-thema-phone-battery-for-phone-battery-on-wear-os)
 
 ---
 

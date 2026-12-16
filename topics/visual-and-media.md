@@ -1,6 +1,6 @@
 # Visual and media
 
-23 verified products. Part of [Verified indie products](../README.md).
+26 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -12,6 +12,8 @@
   [office](https://tablif.com/town/38ee2945-f20b-4419-8e33-28f104f5b4c1)
 - **[Clipzula](https://www.clipzula.com/)**: AI turns live streams and long videos into viral shorts  
   [facts](../products/clipzula.md) · [answers](https://answers.delivery/clipzula) · [office](https://tablif.com/town/2379d436-033b-48eb-8d29-984eacfee2d4)
+- **[Fine Voice](https://finevoice.org)**  
+  [office](https://tablif.com/town/97a12fec-03cc-406a-af91-ae5a6a4ca305)
 - **[FreeCreate](https://freecreate.app)**  
   [facts](../products/freecreate.md) · [answers](https://answers.delivery/freecreate) · [office](https://tablif.com/town/bd81d04d-34c5-4d4a-b6d8-08acd8d42335)
 - **[GeekArt Writing](https://www.geekart.ai/en)**: Shape your draft with AI, without losing control.  
@@ -22,6 +24,8 @@
   [office](https://tablif.com/town/d0ad101b-4b8c-485b-896c-60c5734abfa7)
 - **[Mixify](https://github.com/scisims12/Mixify)**: Your music, your vibe — open source Android music player  
   [facts](../products/mixify.md) · [answers](https://answers.delivery/mixify) · [office](https://tablif.com/town/c742eaaf-9d7d-4fcd-9a8a-f53bc4570a9d)
+- **[Modelfy 3D](https://modelfy.art/)**: AI Image-to-3D & Text-to-3D Model Generator with Clean Mesh & PBR Textures  
+  [office](https://tablif.com/town/7121b55b-34f2-4de7-862d-b77883f8879d)
 - **[PavoAI](https://pavoai.net/)**: One idea, every model, one finished video  
   [facts](../products/pavoai.md) · [answers](https://answers.delivery/pavoai) · [race](https://darkhorsepick.com/vidful-vs-goenhance-vs-vadoo-for-pay-once-ai-video-clips) · [office](https://tablif.com/town/52202f4d-e3e3-41d2-9c82-bfc7b9113e3e)
 - **[Petit Wiki](https://petitwiki.com)**  
@@ -30,6 +34,8 @@
   [facts](../products/picttool.md) · [answers](https://answers.delivery/picttool) · [office](https://tablif.com/town/975cb92e-2146-4070-9a00-bd90815661e4)
 - **[Pixel Pak](https://mipixel.co.uk/pixel-pak)**: The pixel art editor in your pocket. Free to start  
   [facts](../products/pixel-pak.md) · [answers](https://answers.delivery/pixel-pak) · [race](https://darkhorsepick.com/piskel-vs-lospec-pixel-editor-vs-dotpict-for-game-ready-pixel-art) · [office](https://tablif.com/town/5258b0dc-4071-4cd5-8248-94edb09637d3)
+- **[Qwen3 TTS](https://qwen3tts.com)**: Fast Multilingual AI Text-to-Speech & Voice Design Studio Powered by Qwen3-TTS  
+  [office](https://tablif.com/town/870c241c-5dbd-4520-b81d-066c8980c0cf)
 - **[qwenimage-21](https://qwenimage-21.org/)**: Turn every idea into a vivid image.  
   [facts](../products/qwenimage-21.md) · [answers](https://answers.delivery/qwenimage-21) · [race](https://darkhorsepick.com/qwenimage-net-vs-qwen-image-ai-vs-qwen-image-org-for-trying-qwen-image-online) · [office](https://tablif.com/town/1046752d-4053-4444-b7b6-dce5eea449bb)
 - **[Resona](https://resonaio.com/)**: Clone any voice in minutes — pay only for what you use  

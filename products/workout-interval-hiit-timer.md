@@ -102,6 +102,12 @@ No. It is a Wear OS app and runs on Wear OS watches only.
 
 > Haptic Interval Timer runs Tabata, HIIT intervals, EMOM, AMRAP and boxing rounds on your Wear OS watch.
 
+### Can users without a Pro upgrade save multiple workout presets?
+
+No, the free version only allows users to save 1 preset for repeat workouts.
+
+> Save 1 preset for repeat workouts
+
 ## Longer reads
 
 - [How to time boxing rounds from your wrist](https://answers.delivery/workout-interval-hiit-timer/boxing-round-timer-app)

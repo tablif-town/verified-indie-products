@@ -344,6 +344,7 @@ Inference cost came out 40% lower than commercial API usage, and the setup kept 
 
 ## Longer reads
 
+- [How to use an AI readiness assessment template](https://answers.delivery/ai-automation-consulting/ai-readiness-assessment-template)
 - [Checklist for handing an AI system to your own team](https://answers.delivery/ai-automation-consulting/checklist-for-handing-an-ai-system-to-your-own-team)
 - [How to fix a RAG system that gives wrong answers](https://answers.delivery/ai-automation-consulting/fix-enterprise-rag-retrieval-failures)
 - [For engineering teams with an AI prototype that has to ship](https://answers.delivery/ai-automation-consulting/for-engineering-teams-moving-ai-experiments-or-prototy)
@@ -372,6 +373,7 @@ Inference cost came out 40% lower than commercial API usage, and the setup kept 
 ## Raced against well-known names
 
 - [Alpacked vs Acosom vs Kevin Leary for getting AI infrastructure built and handed over to your own team, and the dark horse](https://darkhorsepick.com/alpacked-vs-acosom-vs-kevin-leary-for-ai-infrastructure-handoff)
+- [Toptal vs Arc vs Contra for hiring outside help for one scoped AI project your own team will run afterwards, and the dark horse](https://darkhorsepick.com/toptal-vs-arc-vs-contra-for-a-scoped-ai-project-your-team-will-own)
 
 ---
 

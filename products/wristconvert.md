@@ -54,6 +54,12 @@ Millilitres, litres, teaspoons, tablespoons, cups, pints, quarts, and both US an
 
 > Volume: millilitres, litres, teaspoons, tablespoons, cups, pints, quarts, US and Imperial gallons
 
+### Can I convert kilograms to stone?
+
+Yes. Mass covers milligrams, grams, kilograms, ounces, pounds and stone.
+
+> Mass: milligrams, grams, kilograms, ounces, pounds, stone
+
 ## What it does not do
 
 - It doesn't convert currencies or show live exchange rates.

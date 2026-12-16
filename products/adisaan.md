@@ -156,6 +156,12 @@ AdiSaan is the avatar of Adrian, who travels Europe in a caravan while building 
 
 > I travel Europe in my caravan while building AIOHM and Muse.
 
+### Do I need an account to answer?
+
+No. The founder confirmed you can answer without creating an account.
+
+> Can people answer without creating an account?
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

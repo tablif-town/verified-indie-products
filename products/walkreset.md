@@ -102,6 +102,12 @@ The watch shows the routine's state: monitoring, due, overdue, walking, snoozed,
 
 > WalkReset clearly shows whether your routine is monitoring, due, overdue, walking, snoozed, paused or currently outside its active schedule.
 
+### Can users snooze or skip walking reminders directly from their watch?
+
+Yes, routine controls are accessible on the wrist. Users can snooze, pause, skip, or disable reminders directly on the Wear OS watch.
+
+> When you need flexibility, you can snooze, pause, skip, stop for today, resume or disable reminders directly from the watch.
+
 ## Longer reads
 
 - [For people who want an hourly reminder to move](https://answers.delivery/walkreset/for-people-looking-for-an-hourly-reminder-to-move-on-t)

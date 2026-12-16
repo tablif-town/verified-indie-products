@@ -108,6 +108,12 @@ On the watch. There is no RallyCue backend involved in scoring.
 
 > Match state is stored locally on the watch.
 
+### Can players use voice commands during a tiebreak?
+
+Natural Score voice calling is not active during tiebreaks. Players can still use Point Commands or manual watch touch controls.
+
+> Natural Score is not used during tiebreaks in the current version.
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)
@@ -116,6 +122,7 @@ On the watch. There is no RallyCue backend involved in scoring.
 
 ## Raced against well-known names
 
+- [All Sports Score Keeper vs Score Tennis/Padel vs Tennis/padel score for Wear OS for keeping tennis score from your Wear OS watch while you play, with as little tapping as possible, and the dark horse](https://darkhorsepick.com/all-sports-score-keeper-vs-score-tennis-padel-vs-tennis-padel-score-for-hands-free-tennis-scoring-on-wear-os)
 - [TennisTrkr vs BreakPoint vs Tennis Pickleball Ping-Pong Scorer for keeping tennis score on your Wear OS watch, and the dark horse](https://darkhorsepick.com/tennistrkr-vs-breakpoint-vs-tennis-pickleball-scorer-for-wear-os-tennis-scoring)
 
 ---

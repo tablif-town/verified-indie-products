@@ -58,6 +58,12 @@ From the items you tick yourself. It shows your checklist progress from 0 to 100
 
 > The score reflects your own checklist progress, not a guarantee of safety or entry eligibility.
 
+### Is the $9.99 pass a subscription?
+
+No. It is a one-time purchase with lifetime access to the guide you bought. Future products or separately released guides are not automatically included.
+
+> The $9.99 pass is a one-time purchase with lifetime access to the purchased guide.
+
 ## Longer reads
 
 - [How to prepare for traveling to China](https://answers.delivery/gochinatrip/how-to-prepare-for-traveling-to-china)
