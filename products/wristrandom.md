@@ -54,6 +54,12 @@ Yes. The coin tool has a two-out-of-three mode, and it is part of the free tier.
 
 > Coin flips, including best-of-three
 
+### Can I choose my own number range?
+
+Yes. The random number tool picks from a range you select, and it is free.
+
+> Random number generation from a selected range
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.

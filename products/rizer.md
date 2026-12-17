@@ -288,6 +288,12 @@ Yes. The catalogue has beach shorts in both men's and women's cuts, alongside re
 
 > Custom Men's Beach short
 
+### Which colours does the wetlook fabric come in?
+
+Navy blue and white are listed as in stock. Ask on WhatsApp if you need another shade for a larger run.
+
+> Wetlook fabric - Navy Blue
+
 ## What it does not do
 
 - It doesn't make every garment from recycled plastic. The catalogue also lists 100% cotton and cotton and polyester blends.

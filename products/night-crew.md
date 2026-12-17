@@ -126,6 +126,12 @@ No. Night Crew stops if the Mac gets hot, but a closed bag traps heat quickly, s
 
 > Never run it in a closed bag. Night Crew stops if your Mac gets hot, but a bag traps heat quickly.
 
+### What happens if Night Crew quits or crashes?
+
+Your Mac goes back to its normal sleep on its own, so it is not left stuck awake.
+
+> If Night Crew quits or crashes, normal sleep comes back on its own.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

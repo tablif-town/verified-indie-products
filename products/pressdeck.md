@@ -312,6 +312,12 @@ It is rated Everyone on Google Play. Setup includes granting Accessibility acces
 
 > Content rating: Everyone
 
+### Does PressDeck decide support from my phone model?
+
+No. It tests your actual phone, so support is confirmed on your device instead of guessed from the model name.
+
+> Support is verified on your device instead of assumed from the phone model.
+
 ## What it does not do
 
 - It doesn't remap the power button.

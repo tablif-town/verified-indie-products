@@ -36,6 +36,12 @@ macOS 13 or later.
 
 > Requires macOS 13 or later.
 
+### Does it work on a Mac without a notch?
+
+Yes. On a Mac without a notch it draws a black pill at the top centre of the screen instead.
+
+> On Macs without a notch it draws a black pill at top-centre instead.
+
 ## What it does not do
 
 - It doesn't launch media players if they are not already open.

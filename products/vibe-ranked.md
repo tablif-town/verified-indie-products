@@ -42,6 +42,12 @@ Prices are checked against each tool's official source and dated. The current ch
 
 > Pricing verified Oct 29, 2026 against the official source.
 
+### Can a tool pay to rank higher?
+
+No. The site says it has no paid placements and that commissions never influence the rankings.
+
+> opinionated rankings, no paid placements
+
 ## What it does not do
 
 - It doesn't calculate separate scores for specific job leaderboards.

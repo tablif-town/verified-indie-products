@@ -210,6 +210,12 @@ They stay. Existing receipts and handovers remain available after a pass ends, a
 
 > Existing receipts and handovers remain available; pickup stays free.
 
+### Can I buy a new pass while one is still active?
+
+No. An active pass for the same payer has to end before another one can be activated.
+
+> An active pass for the same payer must end before another pass can be activated.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

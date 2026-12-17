@@ -288,6 +288,12 @@ Yes. You can check one page or a set of URLs, depending on what the client needs
 
 > Évaluez une page précise ou un ensemble d’URLs selon vos besoins clients.
 
+### Is billing prorated if I upgrade mid-month?
+
+Yes. A plan change takes effect straight away and the billing is adjusted pro rata.
+
+> Le changement prend effet immédiatement et la facturation est ajustée au prorata.
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

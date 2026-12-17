@@ -36,6 +36,12 @@ iPhones on iOS 17 or later and Android phones on 8.0 or later. The game is free 
 
 > Free · iPhone (iOS 17 or later) · Android (8.0 or later)
 
+### Will an ad pop up in the middle of a race?
+
+No. Ads are short videos you choose to watch for a reward, and none play during a race.
+
+> Its ads are optional videos you choose to watch for a reward, never during a race.
+
 ## What it does not do
 
 - It doesn't transfer purchases between iPhone and Android devices.

@@ -36,6 +36,12 @@ Paper is $3, Bloom $7, Petals $9 and Bunch $10, in US dollars, paid once when yo
 
 > Paper is $3, Bloom is $7, Petals are $9, and Bunch is $10, in US dollars, paid once when you send.
 
+### How much is it to send the same card to several people?
+
+The first person pays the plan price and each extra person costs half of it, up to five people in one checkout. Bunch to five people comes to $30.
+
+> The first recipient is the plan price. Each extra recipient costs 50% of that plan price.
+
 ## What it does not do
 
 - It doesn't provide a free plan, background songs, or recorded voice notes.

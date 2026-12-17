@@ -312,6 +312,12 @@ No. The app is one purchase with no in-app purchases, and the Tile and watch-fac
 
 > Is US $0.49 a one-time price with no in-app purchases? A (founder): Yes
 
+### How large can a round be?
+
+Anywhere from 2 to 9,999. Set the round size that matches what you are counting.
+
+> count in rounds of 2 to 9,999
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

@@ -36,6 +36,12 @@ The overall risk level and the top 3 findings. The full report, clause highlight
 
 > Risk level + top 3 findings
 
+### What counts as one analysis?
+
+One contract, idea or decision reviewed, with one report. Running a revised draft again counts as a new one, but failed runs are never counted.
+
+> Re-running a revised draft counts as a new analysis. Failed runs are never counted.
+
 ## What it does not do
 
 - It doesn't roll over unused monthly analysis allowances to the next month.

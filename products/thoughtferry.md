@@ -54,6 +54,12 @@ It stays in the app for you to review. ThoughtFerry does not quietly throw away 
 
 > Failed or unresolved captures remain available for review instead of being silently discarded.
 
+### How do I know if a capture reached its destination?
+
+Open delivery history. Each routed capture shows whether it completed, needs attention or has an uncertain outcome on the other side.
+
+> ThoughtFerry keeps delivery history so you can see whether a routed capture completed, needs attention, or has an uncertain external outcome.
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.

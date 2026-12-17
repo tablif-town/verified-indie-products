@@ -36,6 +36,12 @@ No. PDF and Word downloads are free, with no trial, no watermark and no payment 
 
 > No trial, no watermark, no payment step at the end.
 
+### How can I tell if an applicant tracking system can read my CV?
+
+Run the ATS X-ray. It builds your PDF, reads it back the way a CV parser would, marks what came through cleanly and shows the plain text it pulled out.
+
+> Creates your PDF and reads it back like a CV parser
+
 ## What it does not do
 
 - It doesn't provide an official Europass editor or official Europass affiliation.

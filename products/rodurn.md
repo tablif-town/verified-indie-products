@@ -2,7 +2,7 @@
 
 Egypt's First Smart Social Safety Network for Drivers 🚗✨
 
-- **Site:** [rodurn.com](https://rodurn.com/)
+- **Site:** [app.rodurn.com](https://app.rodurn.com/)
 - **Topic:** [Industry](../topics/industry.md)
 - **Ownership verified:** 2026-12-11
 
@@ -42,7 +42,7 @@ The app automatically logs your routes and stops, allowing you to review and pla
 
 ## Longer reads
 
-- [How to get immediate help when your car breaks down](https://answers.delivery/rodurn/get-help-when-your-car-breaks-down)
+- [How to get help when your car breaks down](https://answers.delivery/rodurn/get-help-when-your-car-breaks-down)
 
 ---
 

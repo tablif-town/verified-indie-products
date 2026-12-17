@@ -312,6 +312,12 @@ No free version is listed. BaroGuard is a single paid download on Google Play, w
 
 > Price: 1.49 USD
 
+### Which alert thresholds can I pick from a list?
+
+The presets are 1, 2, 3 and 5 hPa. If none fits, you can type a custom value instead.
+
+> Presets are 1/2/3/5 hPa, custom 0.5–10 hPa in 0.5 steps.
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.

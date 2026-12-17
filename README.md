@@ -22,11 +22,11 @@ The whole list as data: [`products.json`](products.json).
 | [Developer](topics/developer.md) | 21 | HoldAHug, WarmyBiz, Palette Studio: Color Maker |
 | [Education](topics/education.md) | 12 | Banana Pro AI, AI Tool Grove, Tool Terrace |
 | [Industry](topics/industry.md) | 47 | Whisper Web, HappyWan, Muart API |
-| [Marketing and sales](topics/marketing-and-sales.md) | 35 | SaaS Range, TextToInk, Mostashaar |
+| [Marketing and sales](topics/marketing-and-sales.md) | 34 | SaaS Range, Mostashaar, G'Day Xpress |
 | [Personal](topics/personal.md) | 49 | Tool Pavilion, Photo Background Changer, VaultShield |
 | [Startup](topics/startup.md) | 10 | SaaS Rune, SaaS Roam, itsfootball.club |
 | [Visual and media](topics/visual-and-media.md) | 26 | Qwen3 TTS, Fine Voice, Modelfy 3D |
-| [Work and office](topics/work-and-office.md) | 31 | PerkSaaS, ProductManagementJob.com, Road to Area 51 Wiki |
+| [Work and office](topics/work-and-office.md) | 32 | PerkSaaS, TextToInk, ProductManagementJob.com |
 | [More products](topics/more-products.md) | 3 | postersize ai, dirtool, Cala HQ |
 
 ## Newly verified

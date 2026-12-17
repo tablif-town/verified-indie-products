@@ -294,6 +294,12 @@ It is a basic adjustment. You can nudge readings to match a reference, but it is
 
 > Basic calibration adjustment
 
+### How does a reading get onto the Tile?
+
+By measuring in the main app. The Tile and complication show the latest reading the app saved.
+
+> The Tile and complication use the latest reading saved by the main app.
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

@@ -1,7 +1,7 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "count": 290,
   "products": [
     {
@@ -2865,7 +2865,7 @@
     {
       "id": "203477",
       "name": "Rodurn",
-      "url": "https://rodurn.com/",
+      "url": "https://app.rodurn.com/",
       "tagline": "Egypt's First Smart Social Safety Network for Drivers 🚗✨",
       "topic": "Industry",
       "firstSeen": "2026-10-05",
@@ -3494,7 +3494,7 @@
       "name": "TextToInk",
       "url": "https://www.texttoink.com/",
       "tagline": "Turn typed text into realistic handwritten pages",
-      "topic": "Marketing and sales",
+      "topic": "Work and office",
       "firstSeen": "2026-12-01",
       "verifiedAt": "2026-12-15",
       "facts": null,

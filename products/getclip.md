@@ -30,6 +30,12 @@ No. The story, cast, places and every scene are planned for free, and credits ar
 
 > You only spend credits when you choose to create the video, and you can plan up to 20 videos a day.
 
+### Can I buy credits without a monthly plan?
+
+Yes. A one-off pack is 50 credits for $5, with no subscription. Monthly plans start at $39 for 400 credits.
+
+> Buy credits once. No subscription.
+
 ## What it does not do
 
 - It doesn't allow users to plan more than 20 videos per day for free.

@@ -54,6 +54,12 @@ The app is listed on Google Play for Android. The sources don't mention an App S
 
 > Palette Studio: Color Maker - Google Play
 
+### Can the app make a palette for me if I have no starting color?
+
+Yes. It can generate palettes automatically, and you can also browse curated ones.
+
+> Generate palettes automatically.
+
 ## Longer reads
 
 - [How to extract color palettes from images](https://answers.delivery/palette-studio-color-maker/how-to-extract-color-palettes-from-images)

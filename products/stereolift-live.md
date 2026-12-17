@@ -270,6 +270,12 @@ The standalone player lists Blu-ray 3D, 3D MKV, 180° and 360° video.
 
 > Blu-ray 3D, 3D MKV, 180° and 360°
 
+### Can I play videos stored on my NAS?
+
+Yes. The player can play videos from the headset itself or from your home network, without a computer.
+
+> Play videos from your headset or your home network, including 3D, 180° and 360° videos. No computer required.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

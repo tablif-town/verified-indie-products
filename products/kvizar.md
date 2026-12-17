@@ -36,6 +36,12 @@ Yes. Start is $19 a month with no yearly commitment, so you can pay for the mont
 
 > Start is $19 a month. Use it for the month you need: you pay month by month, with no yearly commitment.
 
+### Can I import a quiz I already made in Kahoot?
+
+Yes. Upload a CSV or XLSX in the Kahoot template or Kvizar's own, and it shows which rows it understood before making a draft.
+
+> Upload a CSV or XLSX table in our template or the Kahoot one: Kvizar shows which rows it understood and makes a draft.
+
 ## What it does not do
 
 - It doesn't allow creating new quizzes on the Free plan if your account currently holds 5 or more saved quizzes.

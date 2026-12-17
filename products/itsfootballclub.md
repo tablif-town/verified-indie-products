@@ -54,6 +54,12 @@ Each member card shows the player's photo and a QR code. An admin scans it with 
 
 > A member card with the player's photo and a QR code. Scan it with a phone camera to check people in.
 
+### Can we run a gala day with groups and a knockout cup?
+
+Yes. The tournament tool handles group stages, round robins and knockout draws, and the tables update as you enter results.
+
+> Group stages, round robins and knockout cup draws, with tables that update as results come in.
+
 ## Longer reads
 
 - [How to build a free website for your football club](https://answers.delivery/itsfootballclub/how-to-make-a-free-football-club-website)

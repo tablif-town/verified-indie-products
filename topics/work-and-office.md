@@ -1,6 +1,6 @@
 # Work and office
 
-31 verified products. Part of [Verified indie products](../README.md).
+32 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Queue Master](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)**: Batch CSVs & queue prompts in your AI tabs or own API  
   [facts](../products/ai-queue-master.md) · [answers](https://answers.delivery/ai-queue-master) · [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
@@ -56,6 +56,8 @@
   [facts](../products/skynetaccessibility-scanner.md) · [answers](https://answers.delivery/skynetaccessibility-scanner) · [race](https://darkhorsepick.com/pope-tech-vs-equalize-digital-vs-accessibilitychecker-org-for-budget-accessibility-monitoring) · [office](https://tablif.com/town/114713f7-46b8-4a32-b0c1-69c1b38d39bd)
 - **[Strac Comply](https://comply.strac.io/)**: Get SOC 2 without the sales call  
   [facts](../products/strac-comply.md) · [answers](https://answers.delivery/strac-comply) · [office](https://tablif.com/town/09f8cbba-e508-4cd6-b640-b21c8d503e96)
+- **[TextToInk](https://www.texttoink.com/)**: Turn typed text into realistic handwritten pages  
+  [office](https://tablif.com/town/c89b618e-cc2b-490f-883f-3df558911ba8)
 - **[ToolsGrid](https://toolsgrid.online/)**: Free browser tools for PDFs, images, file compression, resumes and QR codes.  
   [facts](../products/toolsgrid.md) · [answers](https://answers.delivery/toolsgrid) · [race](https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-private-resume-and-pdf-work) · [office](https://tablif.com/town/43d7b78b-63d1-4623-86b4-a5a16d767555)
 - **[Vuneli](https://vuneli.com)**  
