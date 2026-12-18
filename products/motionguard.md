@@ -216,6 +216,18 @@ No. The founder says there are no banner or forced ads. The only ad is one you c
 
 > No subscriptions, no banner or forced ads.
 
+### Who handles the Pro purchase?
+
+Google Play, with RevenueCat behind it. MotionGuard has no account or cloud service of its own.
+
+> Optional purchases use Google Play and RevenueCat.
+
+### What data do the optional ads use?
+
+The rewarded ads run through Google AdMob and Google UMP. Those services may process ad identifiers, approximate location from your IP and ad interactions, based on your consent choices.
+
+> Optional rewarded ads use Google AdMob and Google UMP, which may process advertising/device identifiers, IP-derived approximate location
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

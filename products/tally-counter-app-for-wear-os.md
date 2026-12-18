@@ -318,6 +318,12 @@ Anywhere from 2 to 9,999. Set the round size that matches what you are counting.
 
 > count in rounds of 2 to 9,999
 
+### Can I undo an older reset, or only the last one?
+
+Only the last one. The undo brings back your most recent reset.
+
+> undo your last reset
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

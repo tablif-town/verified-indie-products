@@ -60,6 +60,12 @@ It shouldn't run in the background. Sensors are on only while a screen that show
 
 > Sensors run only while a screen showing their reading is open.
 
+### Does the Tile show a live reading?
+
+No. The Pro Tile and complication show the latest cached reading for the metric you pick, and a tap opens the app for a fresh measurement.
+
+> The Pro Tile and complication show the latest cached reading for the metric you pick instead of sampling sensors in the background.
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.

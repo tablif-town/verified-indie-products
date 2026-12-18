@@ -1,6 +1,6 @@
 # Visual and media
 
-26 verified products. Part of [Verified indie products](../README.md).
+27 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -34,6 +34,8 @@
   [facts](../products/picttool.md) · [answers](https://answers.delivery/picttool) · [office](https://tablif.com/town/975cb92e-2146-4070-9a00-bd90815661e4)
 - **[Pixel Pak](https://mipixel.co.uk/pixel-pak)**: The pixel art editor in your pocket. Free to start  
   [facts](../products/pixel-pak.md) · [answers](https://answers.delivery/pixel-pak) · [race](https://darkhorsepick.com/piskel-vs-lospec-pixel-editor-vs-dotpict-for-game-ready-pixel-art) · [office](https://tablif.com/town/5258b0dc-4071-4cd5-8248-94edb09637d3)
+- **[Quixary](https://quixary.com/)**: AI image studio: cutout, 8K upscale, relight, generate. Pay  
+  [office](https://tablif.com/town/3886affa-2094-488c-ba2b-003dc21710f9)
 - **[Qwen3 TTS](https://qwen3tts.com)**: Fast Multilingual AI Text-to-Speech & Voice Design Studio Powered by Qwen3-TTS  
   [office](https://tablif.com/town/870c241c-5dbd-4520-b81d-066c8980c0cf)
 - **[qwenimage-21](https://qwenimage-21.org/)**: Turn every idea into a vivid image.  

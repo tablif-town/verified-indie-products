@@ -108,6 +108,12 @@ Yes. It is €5,490 paid in full, or 3 payments of €1,997 for €5,991 in tota
 
 > €1,000 per year
 
+### Who is the white label licence meant for?
+
+Mainly agency owners, AI consultants, automation studios, and service firms that want to offer a branded AI marketing workspace on their own domain under their own name.
+
+> The strongest fit is agency owners, AI consultants, automation studios, and service firms that want to offer a branded AI marketing workspace under their own name.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

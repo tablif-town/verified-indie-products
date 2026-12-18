@@ -344,6 +344,7 @@ Inference cost came out 40% lower than commercial API usage, and the setup kept 
 
 ## Longer reads
 
+- [AI governance checklist for teams running LLMs](https://answers.delivery/ai-automation-consulting/ai-governance-checklist-for-teams-running-llms)
 - [How to use an AI readiness assessment template](https://answers.delivery/ai-automation-consulting/ai-readiness-assessment-template)
 - [Checklist for handing an AI system to your own team](https://answers.delivery/ai-automation-consulting/checklist-for-handing-an-ai-system-to-your-own-team)
 - [How to fix a RAG system that gives wrong answers](https://answers.delivery/ai-automation-consulting/fix-enterprise-rag-retrieval-failures)

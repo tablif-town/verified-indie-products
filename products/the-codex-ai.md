@@ -296,6 +296,7 @@ No. The importer for Tavern PNG cards, Chub JSON and World Info lorebooks works 
 
 ## Longer reads
 
+- [A Character AI alternative for a roleplay that outgrew it](https://answers.delivery/the-codex-ai/a-character-ai-alternative-for-a-roleplay-that-outgrew-it)
 - [A setup checklist for a new AI roleplay world](https://answers.delivery/the-codex-ai/a-setup-checklist-for-a-new-ai-roleplay-world)
 - [How to pick an AI Dungeon alternative for long stories](https://answers.delivery/the-codex-ai/ai-dungeon-alternative)
 - [How to play solo with an AI dungeon master](https://answers.delivery/the-codex-ai/ai-dungeon-master-for-solo-play)
@@ -305,6 +306,7 @@ No. The importer for Tavern PNG cards, Chub JSON and World Info lorebooks works 
 - [Character card examples to fill in before you play](https://answers.delivery/the-codex-ai/character-card-examples-to-fill-in-before-you-play)
 - [For writers who want to turn AI scenes into a manuscript](https://answers.delivery/the-codex-ai/for-fiction-writers-who-want-to-turn-ai-assisted-scene)
 - [For SillyTavern users who want a browser-based setup](https://answers.delivery/the-codex-ai/for-sillytavern-users-who-want-their-characters-and-lo)
+- [How to bring a SillyTavern lorebook into your browser](https://answers.delivery/the-codex-ai/how-to-bring-a-sillytavern-lorebook-into-your-browser)
 - [How to connect your own API key for AI roleplay](https://answers.delivery/the-codex-ai/how-to-connect-your-own-api-key-for-ai-roleplay)
 - [How to hear AI characters talk in a voice chat](https://answers.delivery/the-codex-ai/how-to-hear-ai-characters-talk-in-a-voice-chat)
 - [How to install the Android app during closed testing](https://answers.delivery/the-codex-ai/how-to-install-the-android-app-during-closed-testing)

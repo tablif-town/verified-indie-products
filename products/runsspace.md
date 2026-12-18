@@ -100,6 +100,12 @@ Every rocket is filed in one of 14 sectors, 13 named ones plus Other, so people 
 
 > There are 14 sectors in total, 13 named ones plus "Other"
 
+### What if the free pads are full this week?
+
+Schedule a free launch for next Monday, which has its own slot, or buy a $5 Launch Pass for one extra launch.
+
+> Scheduled launches are free and have their own slots, separate from the live ones.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

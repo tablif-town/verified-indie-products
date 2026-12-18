@@ -1,12 +1,12 @@
 # Verified indie products
 
-A list of **290** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
+A list of **293** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
 
 Each entry has the product, its one-line description, and where to read more about it:
 
 - **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (236 products)
 - **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (236 products)
-- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (59 products)
+- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (60 products)
 - **office**: its office in Tablif Town
 
 The whole list as data: [`products.json`](products.json).
@@ -23,14 +23,20 @@ The whole list as data: [`products.json`](products.json).
 | [Education](topics/education.md) | 12 | Banana Pro AI, AI Tool Grove, Tool Terrace |
 | [Industry](topics/industry.md) | 47 | Whisper Web, HappyWan, Muart API |
 | [Marketing and sales](topics/marketing-and-sales.md) | 34 | SaaS Range, Mostashaar, G'Day Xpress |
-| [Personal](topics/personal.md) | 49 | Tool Pavilion, Photo Background Changer, VaultShield |
+| [Personal](topics/personal.md) | 51 | PoseLoop, You Are Doing Okay, Tool Pavilion |
 | [Startup](topics/startup.md) | 10 | SaaS Rune, SaaS Roam, itsfootball.club |
-| [Visual and media](topics/visual-and-media.md) | 26 | Qwen3 TTS, Fine Voice, Modelfy 3D |
+| [Visual and media](topics/visual-and-media.md) | 27 | Quixary, Qwen3 TTS, Fine Voice |
 | [Work and office](topics/work-and-office.md) | 32 | PerkSaaS, TextToInk, ProductManagementJob.com |
 | [More products](topics/more-products.md) | 3 | postersize ai, dirtool, Cala HQ |
 
 ## Newly verified
 
+- **[PoseLoop](https://poseloop.app)**  
+  [Personal](topics/personal.md) · [office](https://tablif.com/town/ebd379f8-2d20-4739-a60b-5aa5a0c4947c)
+- **[You Are Doing Okay](https://youaredoingokay.today)**  
+  [Personal](topics/personal.md) · [office](https://tablif.com/town/3ab8bba7-152f-49d7-a891-8d05b02fad94)
+- **[Quixary](https://quixary.com/)**: AI image studio: cutout, 8K upscale, relight, generate. Pay  
+  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/3886affa-2094-488c-ba2b-003dc21710f9)
 - **[Qwen3 TTS](https://qwen3tts.com)**: Fast Multilingual AI Text-to-Speech & Voice Design Studio Powered by Qwen3-TTS  
   [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/870c241c-5dbd-4520-b81d-066c8980c0cf)
 - **[Whisper Web](https://whisperweb.art)**: Fast Online AI Speech-to-Text Transcription & Subtitle Generator in Your Browser  
@@ -45,12 +51,6 @@ The whole list as data: [`products.json`](products.json).
   [Industry](topics/industry.md) · [office](https://tablif.com/town/24b7cb45-5965-4855-9ef3-548723981ad2)
 - **[Spritemo](https://spritemo.com)**: AI 2D Sprite Sheet Generator & Frame-Consistent Game Animation Studio  
   [Industry](topics/industry.md) · [office](https://tablif.com/town/2786d148-945f-448d-a668-c6274b00d9ca)
-- **[Fine Voice](https://finevoice.org)**  
-  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/97a12fec-03cc-406a-af91-ae5a6a4ca305)
-- **[Nano Banana 3](https://nanabanana3.com)**  
-  [AI and agents](topics/ai-and-agents.md) · [office](https://tablif.com/town/59671537-3c6c-4427-a68c-17f68cb87dbc)
-- **[HoldAHug](https://holdahug.com/)**: Send or Receive a Free Hug  
-  [Developer](topics/developer.md) · [office](https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff)
 
 ## Add your product
 

@@ -294,6 +294,12 @@ Yes. A plan change takes effect straight away and the billing is adjusted pro ra
 
 > Le changement prend effet immédiatement et la facturation est ajustée au prorata.
 
+### How many visibility grid readings do I get each month?
+
+10 on Starter, 40 on Pro and unlimited on Agency.
+
+> Relevés de zone de visibilité / mois
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

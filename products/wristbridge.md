@@ -132,6 +132,30 @@ Yes, eligible users can watch a rewarded ad on their Android phone to receive 24
 
 > When eligible, you can also choose to watch a rewarded ad on your Android phone for temporary 24-hour Pro access.
 
+### Can I give each value a label and an icon?
+
+Yes. Each value can have a title, a unit and an icon.
+
+> A title, unit and icon for each value.
+
+## What it does not do
+
+- It doesn't operate as a standalone watch application without an Android phone.
+
+  > WristBridge is a non-standalone Wear OS app and uses its Android companion app for setup and source acquisition.
+
+- It doesn't design watch faces.
+
+  > WristBridge is not a watch-face designer.
+
+- It doesn't make API calls directly from the watch.
+
+  > Complication and Tile rendering use synchronized watch-local data rather than making remote API requests directly from the watch.
+
+- It doesn't guarantee real-time or exact update frequencies.
+
+  > WristBridge does not promise real-time or exact refresh intervals.
+
 ## Longer reads
 
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)

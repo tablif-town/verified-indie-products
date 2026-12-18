@@ -64,6 +64,12 @@ Not yet. Published links cannot be locked with a password or limited to a domain
 
 > No. On the road map
 
+### How large a file can I work with locally?
+
+It depends on your computer's memory. The team has run 1 million rows with more than 10 columns through demanding steps.
+
+> Depends on memory. We've run 1M rows with 10+ columns doing challenging operations
+
 ## What it does not do
 
 - It doesn't allow cloud execution runs to exceed 5 minutes per run.

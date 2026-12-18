@@ -42,6 +42,12 @@ Run the ATS X-ray. It builds your PDF, reads it back the way a CV parser would, 
 
 > Creates your PDF and reads it back like a CV parser
 
+### Can I check my CV against a specific job ad?
+
+Yes. Paste the job description and it sorts the requirements into ones your CV proves, ones it only claims and ones that are missing.
+
+> Paste a job description and see which requirements your CV proves, which it only claims and which are missing.
+
 ## What it does not do
 
 - It doesn't provide an official Europass editor or official Europass affiliation.

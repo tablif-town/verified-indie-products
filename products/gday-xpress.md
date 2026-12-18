@@ -42,6 +42,12 @@ The first person pays the plan price and each extra person costs half of it, up 
 
 > The first recipient is the plan price. Each extra recipient costs 50% of that plan price.
 
+### Does the person I send it to need an app or an account?
+
+No. They open the link on their phone with no app and no account, and you don't need an account to send it either.
+
+> The person you send it to opens it on their phone, with no app and no account.
+
 ## What it does not do
 
 - It doesn't provide a free plan, background songs, or recorded voice notes.

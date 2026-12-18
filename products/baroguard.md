@@ -357,6 +357,7 @@ The presets are 1, 2, 3 and 5 hPa. If none fits, you can type a custom value ins
 - [How to see how fast you are climbing on a trail](https://answers.delivery/baroguard/measure-climb-rate-on-smartwatch)
 - [How to measure the height between two spots with a watch](https://answers.delivery/baroguard/measure-height-gained-from-a-starting-point-on-a-smartwatch)
 - [Measuring each climb during a hill repeat workout](https://answers.delivery/baroguard/measuring-each-climb-during-a-hill-repeat-workout)
+- [Normal barometric pressure range and how to read yours](https://answers.delivery/baroguard/normal-barometric-pressure-range)
 - [How to read air pressure without sharing your location](https://answers.delivery/baroguard/offline-barometer-app-without-location-tracking)
 - [How to stop pressure alerts from buzzing too often](https://answers.delivery/baroguard/pressure-change-alerts-going-off-too-often-on-watch)
 - [How to get an alert when air pressure drops fast](https://answers.delivery/baroguard/pressure-drop-alert-on-smartwatch)

@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-17",
-  "count": 290,
+  "updated": "2026-12-18",
+  "count": 293,
   "products": [
     {
       "id": "574045",
@@ -1249,19 +1249,6 @@
       "office": "https://tablif.com/town/bd81d04d-34c5-4d4a-b6d8-08acd8d42335"
     },
     {
-      "id": "301081",
-      "name": "FreeToolWise",
-      "url": "https://www.freetoolwise.com/",
-      "tagline": "259+ free, private browser utilities & AI writing tools",
-      "topic": "Developer",
-      "firstSeen": "2026-11-11",
-      "verifiedAt": "2026-11-27",
-      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freetoolwise.md",
-      "answers": "https://answers.delivery/freetoolwise",
-      "races": [],
-      "office": "https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9"
-    },
-    {
       "id": "278876",
       "name": "Freveo",
       "url": "https://freveo.app/",
@@ -1842,6 +1829,19 @@
       "office": "https://tablif.com/town/ac8ab7b1-ff69-4ecd-97e0-6b427835e5d8"
     },
     {
+      "id": "301081",
+      "name": "Local LLM VRAM Calculator",
+      "url": "https://www.freetoolwise.com/tools/llm-vram-calculator",
+      "tagline": "Estimate GPU VRAM, KV cache & llama.cpp flags for local LLMs",
+      "topic": "Developer",
+      "firstSeen": "2026-11-11",
+      "verifiedAt": "2026-11-27",
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freetoolwise.md",
+      "answers": "https://answers.delivery/freetoolwise",
+      "races": [],
+      "office": "https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9"
+    },
+    {
       "id": "275563",
       "name": "LockinTown",
       "url": "https://lockintown.app/",
@@ -2187,6 +2187,10 @@
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/night-crew.md",
       "answers": "https://answers.delivery/night-crew",
       "races": [
+        {
+          "title": "Claude Code Remote Control vs Happy vs Termius for steering a coding agent from your phone while your MacBook stays locked with the lid shut, and the dark horse",
+          "url": "https://darkhorsepick.com/claude-code-remote-control-vs-happy-vs-termius-for-working-from-your-phone-with-the-mac-locked"
+        },
         {
           "title": "KeepingYouAwake vs Lungo vs Theine for keeping your Mac awake while AI coding agents work, and the dark horse",
           "url": "https://darkhorsepick.com/keepingyouawake-vs-lungo-vs-theine-for-ai-coding-agents"
@@ -2535,6 +2539,19 @@
       "office": "https://tablif.com/town/fc5d4588-6136-4f35-8048-0d54ab131dd7"
     },
     {
+      "id": "600929",
+      "name": "PoseLoop",
+      "url": "https://poseloop.app",
+      "tagline": null,
+      "topic": "Personal",
+      "firstSeen": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/ebd379f8-2d20-4739-a60b-5aa5a0c4947c"
+    },
+    {
       "id": "506745",
       "name": "postersize ai",
       "url": "https://postersize.org",
@@ -2655,6 +2672,19 @@
       "answers": "https://answers.delivery/quectis",
       "races": [],
       "office": "https://tablif.com/town/1e4837e9-1575-4c21-a855-1345ef717b7c"
+    },
+    {
+      "id": "297757",
+      "name": "Quixary",
+      "url": "https://quixary.com/",
+      "tagline": "AI image studio: cutout, 8K upscale, relight, generate. Pay",
+      "topic": "Visual and media",
+      "firstSeen": "2026-11-10",
+      "verifiedAt": "2026-12-17",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/3886affa-2094-488c-ba2b-003dc21710f9"
     },
     {
       "id": "586902",
@@ -3598,6 +3628,10 @@
       "answers": "https://answers.delivery/toolsgrid",
       "races": [
         {
+          "title": "FlowCV vs Zety vs Novoresume for building a resume and a cover letter for free, without creating an account, and the dark horse",
+          "url": "https://darkhorsepick.com/flowcv-vs-zety-vs-novoresume-for-a-free-resume-without-signing-up"
+        },
+        {
           "title": "TinyWow vs PDF24 Tools vs 10015.io for making a resume and handling PDFs privately in the browser, and the dark horse",
           "url": "https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-private-resume-and-pdf-work"
         }
@@ -3972,7 +4006,12 @@
       "verifiedAt": "2026-12-06",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/wristconvert.md",
       "answers": "https://answers.delivery/wristconvert",
-      "races": [],
+      "races": [
+        {
+          "title": "Unit Converter vs Convert Units vs Unit Converter Pro Plus for converting units on your wrist, offline and without ads, and the dark horse",
+          "url": "https://darkhorsepick.com/unit-converter-vs-convert-units-vs-unit-converter-pro-plus-for-an-offline-unit-converter-on-your-watch"
+        }
+      ],
       "office": "https://tablif.com/town/dd1fd3c2-8e58-4b40-9099-f620484d5c47"
     },
     {
@@ -4007,6 +4046,10 @@
         {
           "title": "Finch vs TickTick vs Loop Habit Tracker for tracking habits from your Wear OS watch, and the dark horse",
           "url": "https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits"
+        },
+        {
+          "title": "Habitica vs HabitKit vs Finch for growing a pet or character from your daily habits, with no account, ads or cloud, and the dark horse",
+          "url": "https://darkhorsepick.com/habitica-vs-habitkit-vs-finch-for-a-habit-pet-without-an-account"
         }
       ],
       "office": "https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288"
@@ -4064,6 +4107,19 @@
         }
       ],
       "office": "https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190"
+    },
+    {
+      "id": "598749",
+      "name": "You Are Doing Okay",
+      "url": "https://youaredoingokay.today",
+      "tagline": null,
+      "topic": "Personal",
+      "firstSeen": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/3ab8bba7-152f-49d7-a891-8d05b02fad94"
     },
     {
       "id": "298124",

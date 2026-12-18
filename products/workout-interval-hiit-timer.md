@@ -108,6 +108,22 @@ No, the free version only allows users to save 1 preset for repeat workouts.
 
 > Save 1 preset for repeat workouts
 
+### Does the app show a notification while a workout routine is running?
+
+Yes, it displays an ongoing timer notification on the watch while a workout is actively running.
+
+> Ongoing timer notification while a workout is running
+
+## What it does not do
+
+- It doesn't allow free users to save more than 1 workout preset.
+
+  > Save 1 preset for repeat workouts
+
+- It doesn't support Apple Watch or watchOS devices.
+
+  > Haptic Interval HIIT Timer is a standalone Wear OS workout timer built for fast, glanceable training on your watch.
+
 ## Longer reads
 
 - [How to time boxing rounds from your wrist](https://answers.delivery/workout-interval-hiit-timer/boxing-round-timer-app)

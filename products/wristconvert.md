@@ -60,6 +60,12 @@ Yes. Mass covers milligrams, grams, kilograms, ounces, pounds and stone.
 
 > Mass: milligrams, grams, kilograms, ounces, pounds, stone
 
+### How do I type a number on such a small screen?
+
+Use the watch keypad, or turn the rotary input to adjust the value. One tap swaps the two units.
+
+> Choose source and target units, enter a value with the watch keypad, or adjust values using rotary input.
+
 ## What it does not do
 
 - It doesn't convert currencies or show live exchange rates.
@@ -77,6 +83,10 @@ Yes. Mass covers milligrams, grams, kilograms, ounces, pounds and stone.
 ## Longer reads
 
 - [Metric to imperial converter app for your wrist](https://answers.delivery/wristconvert/metric-to-imperial-converter-app)
+
+## Raced against well-known names
+
+- [Unit Converter vs Convert Units vs Unit Converter Pro Plus for converting units on your wrist, offline and without ads, and the dark horse](https://darkhorsepick.com/unit-converter-vs-convert-units-vs-unit-converter-pro-plus-for-an-offline-unit-converter-on-your-watch)
 
 ---
 

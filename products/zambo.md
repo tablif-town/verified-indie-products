@@ -216,6 +216,12 @@ No. An active pass for the same payer has to end before another one can be activ
 
 > An active pass for the same payer must end before another pass can be activated.
 
+### How many free trials can I get?
+
+One per verified email. A trial key that is never used expires after 30 days.
+
+> One trial per verified email; unused keys expire after 30 days
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

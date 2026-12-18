@@ -48,6 +48,12 @@ No. The site says it has no paid placements and that commissions never influence
 
 > opinionated rankings, no paid placements
 
+### Is there a newsletter?
+
+Yes. One email a week about what moved in the rankings and what launched.
+
+> One email a week. What moved, what launched, what's worth your time.
+
 ## What it does not do
 
 - It doesn't calculate separate scores for specific job leaderboards.

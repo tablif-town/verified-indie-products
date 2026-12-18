@@ -114,6 +114,22 @@ Completing goals earns XP and coins, steady progress improves its mood, and it l
 
 > Earn XP and coins when you complete goals
 
+### Can I set up habits from the watch alone?
+
+No. Setup, habit management, customisation and full statistics happen in the phone app; the watch is for quick completion and today's progress.
+
+> The Android phone app is required for setup, habit management, customization, and full statistics.
+
+## What it does not do
+
+- It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.
+
+  > The Wear OS app provides fast access to synced goals and daily progress.
+
+- It doesn't run on the watch alone. The Android phone app is needed for setup, habit management, customization and full statistics.
+
+  > The Android phone app is required for setup, habit management, customization, and full statistics.
+
 ## Longer reads
 
 - [How to pick a free Finch alternative for habits](https://answers.delivery/wristpet/finch-app-free-alternative)
@@ -123,6 +139,7 @@ Completing goals earns XP and coins, steady progress improves its mood, and it l
 ## Raced against well-known names
 
 - [Finch vs TickTick vs Loop Habit Tracker for tracking habits from your Wear OS watch, and the dark horse](https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits)
+- [Habitica vs HabitKit vs Finch for growing a pet or character from your daily habits, with no account, ads or cloud, and the dark horse](https://darkhorsepick.com/habitica-vs-habitkit-vs-finch-for-a-habit-pet-without-an-account)
 
 ---
 

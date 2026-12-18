@@ -383,6 +383,7 @@ No. Battery measurements need a supported Wear OS watch.
 - [How to test Galaxy Watch battery drain overnight](https://answers.delivery/wristrevive/how-to-test-galaxy-watch-battery-drain-overnight)
 - [How to tell a worn watch battery from a settings problem](https://answers.delivery/wristrevive/is-my-smartwatch-battery-worn-out-or-is-it-my-settings)
 - [How to track down Pixel Watch battery drain](https://answers.delivery/wristrevive/pixel-watch-battery-drain)
+- [Samsung smartwatch battery saving tips to test](https://answers.delivery/wristrevive/samsung-smartwatch-battery-saving-tips-to-test)
 - [Check the evidence before you factory reset your watch](https://answers.delivery/wristrevive/should-i-factory-reset-my-smartwatch-to-fix-battery-drain)
 - [How to check if your watch loses battery overnight](https://answers.delivery/wristrevive/smartwatch-battery-drains-overnight)
 - [Smartwatch battery life checklist for Wear OS owners](https://answers.delivery/wristrevive/smartwatch-battery-life-checklist-for-wear-os-owners)

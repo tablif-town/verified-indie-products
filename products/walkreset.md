@@ -108,6 +108,16 @@ Yes, routine controls are accessible on the wrist. Users can snooze, pause, skip
 
 > When you need flexibility, you can snooze, pause, skip, stop for today, resume or disable reminders directly from the watch.
 
+## What it does not do
+
+- It doesn't provide medical treatment or operate as a medical device.
+
+  > WalkReset is a general wellness and productivity utility, not a medical device or medical treatment.
+
+- It doesn't guarantee exact or safety-critical timing for reminders.
+
+  > Reminder timing uses the scheduling behavior provided by Wear OS and Android and should not be treated as exact or safety-critical.
+
 ## Longer reads
 
 - [For people who want an hourly reminder to move](https://answers.delivery/walkreset/for-people-looking-for-an-hourly-reminder-to-move-on-t)

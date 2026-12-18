@@ -60,6 +60,12 @@ Yes. It can generate palettes automatically, and you can also browse curated one
 
 > Generate palettes automatically.
 
+### Can I browse colors by mood instead of by code?
+
+Yes. You can discover colors by mood as well as by searching HEX codes.
+
+> Discover colors by mood or search using HEX codes.
+
 ## Longer reads
 
 - [How to extract color palettes from images](https://answers.delivery/palette-studio-color-maker/how-to-extract-color-palettes-from-images)

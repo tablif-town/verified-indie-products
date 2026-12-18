@@ -329,6 +329,12 @@ Yes. Sharing is one of the actions you can take on any post, next to saving and 
 
 > the interaction is limited to saving, sharing and reporting
 
+### Can I delete my whole account, not just single posts?
+
+Yes. Deleting the account from Settings removes the account and the settings and data tied to it.
+
+> Yes. When deleting an account, all the account's related settings
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.
@@ -353,6 +359,7 @@ Yes. Sharing is one of the actions you can take on any post, next to saving and 
 - [A weekly checklist for reading your post insights](https://answers.delivery/randomverse/a-weekly-checklist-for-reading-your-post-insights)
 - [How to scroll social posts without ads in your feed](https://answers.delivery/randomverse/ad-free-feed-for-photos-and-videos)
 - [How to find an Instagram alternative beyond Bluesky](https://answers.delivery/randomverse/bluesky-alternative-to-instagram)
+- [Checklist before you share short stories online](https://answers.delivery/randomverse/checklist-before-you-share-short-stories-online)
 - [Discover content outside your usual social media bubble](https://answers.delivery/randomverse/for-people-who-are-tired-of-feeds-tailored-to-what-the)
 - [Sharing photos and writing without chasing likes](https://answers.delivery/randomverse/for-people-who-share-photos-videos-or-short-writing-fo)
 - [Getting your posts seen when you have no followers](https://answers.delivery/randomverse/get-my-posts-seen-without-followers)

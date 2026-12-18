@@ -42,6 +42,12 @@ Yes. On a Mac without a notch it draws a black pill at the top centre of the scr
 
 > On Macs without a notch it draws a black pill at top-centre instead.
 
+### Will it slow my Mac down?
+
+Barely. The README puts it at about 0.1% CPU and around 30 MB of memory while closed, and it only does real work while the panel is open.
+
+> NotchPulse uses about 0.1% CPU and around 30 MB of memory while closed.
+
 ## What it does not do
 
 - It doesn't launch media players if they are not already open.

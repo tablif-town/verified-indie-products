@@ -180,6 +180,18 @@ Yes. QR codes for links, plain text and Wi-Fi can be saved as PNG or SVG.
 
 > Generate high-resolution QR codes for website URLs, plain text, and Wi-Fi networks in crisp PNG or SVG.
 
+### Can I save my signature as a transparent image?
+
+Yes. Draw or type a signature and export it as an auto-cropped PNG with a transparent background.
+
+> Draw or type signatures on an online digital signature pad with auto-cropped transparent PNG export.
+
+### Does ToolsGrid use cookies?
+
+Yes, for traffic analytics. You can accept or decline them in the cookie banner.
+
+> We use cookies to analyze site traffic and enhance your browsing experience. You can accept or decline cookies below
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)
@@ -194,6 +206,7 @@ Yes. QR codes for links, plain text and Wi-Fi can be saved as PNG or SVG.
 
 ## Raced against well-known names
 
+- [FlowCV vs Zety vs Novoresume for building a resume and a cover letter for free, without creating an account, and the dark horse](https://darkhorsepick.com/flowcv-vs-zety-vs-novoresume-for-a-free-resume-without-signing-up)
 - [TinyWow vs PDF24 Tools vs 10015.io for making a resume and handling PDFs privately in the browser, and the dark horse](https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-private-resume-and-pdf-work)
 
 ---

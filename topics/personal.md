@@ -1,8 +1,8 @@
 # Personal
 
-49 verified products. Part of [Verified indie products](../README.md).
+51 verified products. Part of [Verified indie products](../README.md).
 
-[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [Y](#y)
 
 ## A
 
@@ -104,6 +104,8 @@
 
 - **[Photo Background Changer](https://photo-background-changer.com)**  
   [office](https://tablif.com/town/8def333d-26fd-4898-87f8-8b4436bf95d8)
+- **[PoseLoop](https://poseloop.app)**  
+  [office](https://tablif.com/town/ebd379f8-2d20-4739-a60b-5aa5a0c4947c)
 
 ## Q
 
@@ -161,6 +163,11 @@
 - **[Workout Interval HIIT Timer](https://play.google.com/store/apps/details?id=com.quazmoz.intervaltimer)**: A Wear OS interval timer you feel instead of watch  
   [facts](../products/workout-interval-hiit-timer.md) · [answers](https://answers.delivery/workout-interval-hiit-timer) · [office](https://tablif.com/town/f9f7fecd-e63c-429a-a812-008f32a2ce69)
 - **[WristPet](https://play.google.com/store/apps/details?id=com.quazmoz.wristpet)**: A habit tracker where your streaks grow a virtual pet  
-  [facts](../products/wristpet.md) · [answers](https://answers.delivery/wristpet) · [race](https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits) · [office](https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288)
+  [facts](../products/wristpet.md) · [answers](https://answers.delivery/wristpet) · [race](https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits) · [race](https://darkhorsepick.com/habitica-vs-habitkit-vs-finch-for-a-habit-pet-without-an-account) · [office](https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288)
 - **[WristSense](https://play.google.com/store/apps/details?id=com.quazmoz.wristsense)**: See which sensors your Wear OS watch has, then use them  
   [facts](../products/wristsense.md) · [answers](https://answers.delivery/wristsense) · [race](https://darkhorsepick.com/appfour-compass-vs-arges-sound-meter-vs-sensors-info-for-a-wear-os-sensor-toolkit) · [office](https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190)
+
+## Y
+
+- **[You Are Doing Okay](https://youaredoingokay.today)**  
+  [office](https://tablif.com/town/3ab8bba7-152f-49d7-a891-8d05b02fad94)

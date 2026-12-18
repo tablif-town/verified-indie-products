@@ -64,6 +64,12 @@ No. It is a one-time purchase with lifetime access to the guide you bought. Futu
 
 > The $9.99 pass is a one-time purchase with lifetime access to the purchased guide.
 
+### Is there a guide for medical needs while travelling?
+
+Yes. A separate medical guide is available as a one-time $29.99 purchase, also not a subscription.
+
+> A separate $29.99 one-time medical guide access is also available.
+
 ## Longer reads
 
 - [How to prepare for traveling to China](https://answers.delivery/gochinatrip/how-to-prepare-for-traveling-to-china)

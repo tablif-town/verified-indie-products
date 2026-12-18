@@ -300,6 +300,12 @@ By measuring in the main app. The Tile and complication show the latest reading 
 
 > The Tile and complication use the latest reading saved by the main app.
 
+### Can I compare the light in two places?
+
+Yes, as a rough comparison. Take a session in each spot and compare the averages, keeping your wrist at the same angle.
+
+> Session min, max, average, and duration
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

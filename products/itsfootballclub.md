@@ -60,6 +60,12 @@ Yes. The tournament tool handles group stages, round robins and knockout draws, 
 
 > Group stages, round robins and knockout cup draws, with tables that update as results come in.
 
+### Which match formats does the lineup builder handle?
+
+5, 7, 9 and 11-a-side. You drag players onto the pitch and can share the finished lineup to WhatsApp or Instagram.
+
+> Drag players onto the pitch for 5, 7, 9 or 11-a-side, then share the lineup to WhatsApp or Instagram.
+
 ## Longer reads
 
 - [How to build a free website for your football club](https://answers.delivery/itsfootballclub/how-to-make-a-free-football-club-website)

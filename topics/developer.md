@@ -10,12 +10,12 @@
   [facts](../products/devtools-hub.md) · [answers](https://answers.delivery/devtools-hub) · [office](https://tablif.com/town/bf466514-259a-4ddc-92b3-9f4c847f2902)
 - **[DMGKit](https://dmgkit.app/)**: Mac app distribution, made simple.  
   [facts](../products/dmgkit.md) · [answers](https://answers.delivery/dmgkit) · [office](https://tablif.com/town/c6c96646-a0a6-46f7-9e1f-53cc59d04565)
-- **[FreeToolWise](https://www.freetoolwise.com/)**: 259+ free, private browser utilities & AI writing tools  
-  [facts](../products/freetoolwise.md) · [answers](https://answers.delivery/freetoolwise) · [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
 - **[HoldAHug](https://holdahug.com/)**: Send or Receive a Free Hug  
   [office](https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff)
 - **[kafkaesque](https://github.com/nikhil25803/kafkaesque)**: A lightweight Kafka observability tool and monitoring system  
   [facts](../products/kafkaesque.md) · [answers](https://answers.delivery/kafkaesque) · [race](https://darkhorsepick.com/kafdrop-vs-akhq-vs-burrow-for-read-only-kafka-monitoring) · [office](https://tablif.com/town/b45b36d4-2dce-47b7-8745-480c63d2e36d)
+- **[Local LLM VRAM Calculator](https://www.freetoolwise.com/tools/llm-vram-calculator)**: Estimate GPU VRAM, KV cache & llama.cpp flags for local LLMs  
+  [facts](../products/freetoolwise.md) · [answers](https://answers.delivery/freetoolwise) · [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
 - **[Muchhad Quiz](https://muchhad-quiz.cc.cd/)**: Kahoot killer: Free, no-signup live quizzes for 150+ players  
   [office](https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b)
 - **[Palette Studio: Color Maker](https://play.google.com/store/apps/details?id=com.palettestudioo.app)**: Your creative studio for colours, gradients & wallpapers  
@@ -41,6 +41,6 @@
 - **[WarmyBiz](https://warmybiz.com/)**: AI Sales Agent to Win Local Business Clients  
   [facts](../products/warmybiz.md) · [answers](https://answers.delivery/warmybiz) · [office](https://tablif.com/town/c5a56c17-0995-4ca6-84e6-c3f1accfa7cd)
 - **[WristConvert](https://play.google.com/store/apps/details?id=com.quazmoz.wristconvert)**: 81 units in 11 categories, converted on your Wear OS watch  
-  [facts](../products/wristconvert.md) · [answers](https://answers.delivery/wristconvert) · [office](https://tablif.com/town/dd1fd3c2-8e58-4b40-9099-f620484d5c47)
+  [facts](../products/wristconvert.md) · [answers](https://answers.delivery/wristconvert) · [race](https://darkhorsepick.com/unit-converter-vs-convert-units-vs-unit-converter-pro-plus-for-an-offline-unit-converter-on-your-watch) · [office](https://tablif.com/town/dd1fd3c2-8e58-4b40-9099-f620484d5c47)
 - **[모아키트 MoaKit](https://moakit.win/)**: Little tools, less hassle ✨Handy web tools, made simple!  
   [facts](../products/moakit.md) · [answers](https://answers.delivery/moakit) · [office](https://tablif.com/town/76038aca-d3bc-48da-845e-9783ccdd2b87)

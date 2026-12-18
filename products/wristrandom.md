@@ -60,6 +60,12 @@ Yes. The random number tool picks from a range you select, and it is free.
 
 > Random number generation from a selected range
 
+### Does the watch vibrate when a result comes up?
+
+It can. Result haptics are optional, so you can turn them on or off.
+
+> Optional result haptics
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.

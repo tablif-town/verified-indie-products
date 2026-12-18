@@ -162,6 +162,12 @@ No. The founder confirmed you can answer without creating an account.
 
 > Can people answer without creating an account?
 
+### Can I answer an older question, or just today's?
+
+Yes. All open questions accept answers at the same time, so you can choose whichever question speaks to you.
+
+> All open questions below are accepting answers simultaneously.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

@@ -246,6 +246,12 @@ Yes. Lock opening and changing is listed under home services.
 
 > فتح وتغيير أقفال
 
+### Can I find a garden landscaping company?
+
+Yes. Landscaping firms are listed, and landscaping is one of the newer categories in Riyadh.
+
+> مؤسسات تنسيق حدائق
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.

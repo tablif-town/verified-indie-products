@@ -42,6 +42,12 @@ No. Ads are short videos you choose to watch for a reward, and none play during 
 
 > Its ads are optional videos you choose to watch for a reward, never during a race.
 
+### Can I try it before installing anything?
+
+Yes. The first race plays in your browser from the game's website.
+
+> Not sure yet? Play the first race in your browser.
+
 ## What it does not do
 
 - It doesn't transfer purchases between iPhone and Android devices.

@@ -288,6 +288,7 @@ Yes. You can create templates and reuse them, and the free version includes one 
 - [A setup checklist for a watch-first lifting log](https://answers.delivery/flexlog/a-setup-checklist-for-a-watch-first-lifting-log)
 - [How to follow a planned lifting routine set by set](https://answers.delivery/flexlog/follow-a-planned-lifting-routine-on-android)
 - [Getting through a crowded gym session with no phone](https://answers.delivery/flexlog/getting-through-a-crowded-gym-session-with-no-phone)
+- [How to log your lifts without a monthly subscription](https://answers.delivery/flexlog/gym-logging-app-without-a-subscription)
 - [How to Keep Gym Rest Periods on Track with a Watch Timer](https://answers.delivery/flexlog/gym-rest-timer-for-watch)
 - [How to keep your lifting log simple mid-workout](https://answers.delivery/flexlog/how-to-log-gym-sets-on-wear-os)
 - [How to Log Gym Workouts Directly from Your Wear OS Watch](https://answers.delivery/flexlog/how-to-log-workouts-on-wear-os)

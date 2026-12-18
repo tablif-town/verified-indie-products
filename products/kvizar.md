@@ -42,6 +42,12 @@ Yes. Upload a CSV or XLSX in the Kahoot template or Kvizar's own, and it shows w
 
 > Upload a CSV or XLSX table in our template or the Kahoot one: Kvizar shows which rows it understood and makes a draft.
 
+### Can the AI build a quiz from my own document?
+
+Yes. Give it a topic, your own text or a document and you get a draft in about a minute that you can edit.
+
+> From a topic, your own text or a document: a draft in about a minute.
+
 ## What it does not do
 
 - It doesn't allow creating new quizzes on the Free plan if your account currently holds 5 or more saved quizzes.

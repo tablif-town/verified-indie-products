@@ -276,6 +276,12 @@ Yes. The player can play videos from the headset itself or from your home networ
 
 > Play videos from your headset or your home network, including 3D, 180° and 360° videos. No computer required.
 
+### Does 2D to 3D on the headset alone work on a Quest 2?
+
+No. Converting 2D to 3D on the headset is listed for Quest 3 and 3S only. A Quest 2 can still use the player and desktop streaming.
+
+> 2D to 3D on Quest 3 and 3S
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

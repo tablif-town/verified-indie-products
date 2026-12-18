@@ -36,6 +36,12 @@ Yes. A one-off pack is 50 credits for $5, with no subscription. Monthly plans st
 
 > Buy credits once. No subscription.
 
+### Do unused credits run out at the end of the month?
+
+No. Credits you don't use roll over and don't expire, and you can top up with a pack any time.
+
+> Unused credits don't expire. Top up with a pack whenever you like.
+
 ## What it does not do
 
 - It doesn't allow users to plan more than 20 videos per day for free.

@@ -42,6 +42,12 @@ One contract, idea or decision reviewed, with one report. Running a revised draf
 
 > Re-running a revised draft counts as a new analysis. Failed runs are never counted.
 
+### Do unused analyses carry over to next month?
+
+No. The plan allowance resets on the 1st of each month. Prepaid credits and single analyses don't expire, and are used only after the allowance runs out.
+
+> No. Your plan allowance resets on the 1st of each month.
+
 ## What it does not do
 
 - It doesn't roll over unused monthly analysis allowances to the next month.

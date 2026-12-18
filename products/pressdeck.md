@@ -318,6 +318,12 @@ No. It tests your actual phone, so support is confirmed on your device instead o
 
 > Support is verified on your device instead of assumed from the phone model.
 
+### Can a system update change which shortcuts work?
+
+It can. Button behaviour depends on the Android version and software build, so rerun the compatibility test after a big update.
+
+> Physical button behavior can vary by Android version, phone manufacturer, software build, screen state
+
 ## What it does not do
 
 - It doesn't remap the power button.

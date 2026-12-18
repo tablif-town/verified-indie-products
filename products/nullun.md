@@ -108,6 +108,12 @@ Calculator, notes, books, files, calendar, clock, tasks, scanner and recorder. T
 
 > Calculator, Notes, Books, Files, Calendar, Clock, Tasks, Scanner, Recorder
 
+### Does the disguise hide the app name in Android settings?
+
+No. The disguise changes what the launcher shows, but Android settings and Google Play can still list it as MicutVault.
+
+> Android settings and Play may show the real name
+
 ## Longer reads
 
 - [Cleaning up Play Store screenshots with an Android editor](https://answers.delivery/nullun/cleaning-up-play-store-screenshots-with-an-android-editor)

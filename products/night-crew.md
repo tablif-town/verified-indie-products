@@ -132,6 +132,12 @@ Your Mac goes back to its normal sleep on its own, so it is not left stuck awake
 
 > If Night Crew quits or crashes, normal sleep comes back on its own.
 
+### How soon does the Mac sleep after the agent finishes?
+
+After a 60-second grace period by default. You can set it anywhere from 0 to 10 minutes.
+
+> A 60-second grace, adjustable from 0 to 10 minutes.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.
@@ -155,6 +161,7 @@ Your Mac goes back to its normal sleep on its own, so it is not left stuck awake
 
 ## Raced against well-known names
 
+- [Claude Code Remote Control vs Happy vs Termius for steering a coding agent from your phone while your MacBook stays locked with the lid shut, and the dark horse](https://darkhorsepick.com/claude-code-remote-control-vs-happy-vs-termius-for-working-from-your-phone-with-the-mac-locked)
 - [KeepingYouAwake vs Lungo vs Theine for keeping your Mac awake while AI coding agents work, and the dark horse](https://darkhorsepick.com/keepingyouawake-vs-lungo-vs-theine-for-ai-coding-agents)
 
 ---

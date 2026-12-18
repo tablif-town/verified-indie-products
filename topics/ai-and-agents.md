@@ -27,7 +27,7 @@
 - **[Nano Banana 3](https://nanabanana3.com)**  
   [office](https://tablif.com/town/59671537-3c6c-4427-a68c-17f68cb87dbc)
 - **[Night Crew](https://nightcrewapp.com/)**: Keep your Mac awake only while coding agents work lid closed  
-  [facts](../products/night-crew.md) · [answers](https://answers.delivery/night-crew) · [race](https://darkhorsepick.com/keepingyouawake-vs-lungo-vs-theine-for-ai-coding-agents) · [office](https://tablif.com/town/960913f3-1fda-4e07-bb5f-8e54c91de4f3)
+  [facts](../products/night-crew.md) · [answers](https://answers.delivery/night-crew) · [race](https://darkhorsepick.com/claude-code-remote-control-vs-happy-vs-termius-for-working-from-your-phone-with-the-mac-locked) · [race](https://darkhorsepick.com/keepingyouawake-vs-lungo-vs-theine-for-ai-coding-agents) · [office](https://tablif.com/town/960913f3-1fda-4e07-bb5f-8e54c91de4f3)
 - **[Notra](https://www.usenotra.com/)**: Notra is a GEO tool that helps you rank in AI Search.  
   [facts](../products/notra.md) · [answers](https://answers.delivery/notra) · [office](https://tablif.com/town/f65bcc63-2ab0-479c-8f58-ab389dca4a60)
 - **[OkAiHub](https://okaihub.com/)**: AI tools: get discovered. Find what's next.  

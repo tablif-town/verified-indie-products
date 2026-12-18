@@ -1,12 +1,12 @@
-# FreeToolWise
+# Local LLM VRAM Calculator
 
-259+ free, private browser utilities & AI writing tools
+Estimate GPU VRAM, KV cache & llama.cpp flags for local LLMs
 
-- **Site:** [freetoolwise.com](https://www.freetoolwise.com/)
+- **Site:** [freetoolwise.com/tools/llm-vram-calculator](https://www.freetoolwise.com/tools/llm-vram-calculator)
 - **Topic:** [Developer](../topics/developer.md)
 - **Ownership verified:** 2026-11-27
 
-An open, privacy-first suite of 259+ client-side web utilities, 16 task hubs, and AI writing assistants. All tools including the HD Background Remover, PDF tools, and AI Cliché Detector run 100% locally in your browser with zero server data retention. Free forever, no signup required.
+Calculate exact GPU VRAM, KV cache, and system RAM needed to run local LLMs in llama.cpp. Supports 8B–120B MoE & custom models, GGUF (Q4\_K\_M, Q5\_K\_M, Q6\_K, Q8\_0), MXFP4, FP16, and KV cache quantization (FP16, Q8\_0, Q4\_0) with instant -ngl offload and ready-to-run llama-cli commands. 100% free & in-browser.
 
 ## Quick answers
 

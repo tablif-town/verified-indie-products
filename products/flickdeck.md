@@ -102,6 +102,18 @@ One complete setup: one profile, one action and one gesture mapping. Webhook and
 
 > Free includes one complete setup with one profile, one action, and one gesture mapping.
 
+### Do I need both an Android phone and a Wear OS watch?
+
+Yes. The phone companion handles setup, purchases and syncing to the watch, so the watch alone is not enough.
+
+> The phone companion is required for setup, purchase management, and phone-to-watch synchronization.
+
+### Which wrist gestures can I map?
+
+Three: double twist, flick up and flick down. Each one can point to a different action.
+
+> use a deliberate double twist, flick up, or flick down.
+
 ## Longer reads
 
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)

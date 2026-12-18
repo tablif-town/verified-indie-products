@@ -114,6 +114,24 @@ Natural Score voice calling is not active during tiebreaks. Players can still us
 
 > Natural Score is not used during tiebreaks in the current version.
 
+## What it does not do
+
+- It doesn't support sports other than tennis.
+
+  > RallyCue currently supports tennis.
+
+- It doesn't allow Natural Score voice commands during tiebreaks.
+
+  > Natural Score is not used during tiebreaks in the current version.
+
+- It doesn't provide official tennis officiating services.
+
+  > RallyCue is a scorekeeping utility, not an officiating service.
+
+- It doesn't support non-Wear OS smartwatches such as Apple Watch.
+
+  > RallyCue is a standalone Wear OS tennis scorekeeper.
+
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)

@@ -60,6 +60,12 @@ Open delivery history. Each routed capture shows whether it completed, needs att
 
 > ThoughtFerry keeps delivery history so you can see whether a routed capture completed, needs attention, or has an uncertain external outcome.
 
+### Does it need the internet?
+
+Only for routes that need it, such as a webhook. The capture itself is saved on the phone first.
+
+> Network access is used when a selected route requires it.
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.

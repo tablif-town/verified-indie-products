@@ -108,6 +108,18 @@ No. Points-only increases currently keep the card labelled Free.
 
 > Points-only increases currently leave a card labelled Free.
 
+### Is there a sign-up bonus?
+
+The site currently offers 10 points toward a $10 ranking boost when you sign up through its launch bonus link.
+
+> Launch Bonus: Get 10 points toward a $10 ranking boost when you sign up via this link!
+
+### Will I get an invoice for a paid increase?
+
+Yes. An invoice is created automatically and you can open it from your account with the payment confirmation.
+
+> An invoice is created automatically and can be accessed with the payment confirmation from your account.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

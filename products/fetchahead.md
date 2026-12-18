@@ -216,6 +216,18 @@ No. The captured library is stored locally on your device.
 
 > Your captured library is stored locally and can be deleted item by item or cleared from the app.
 
+### Can I save a block of text, not just links?
+
+Yes. You can share links, text and files into FetchAhead, or add them from inside the app.
+
+> Share supported links, text and files directly into FetchAhead or add content from inside the app.
+
+### Can I save a whole section of a documentation site?
+
+Yes. Smart Scope can prepare a relevant section or the documentation structure around the page you start from.
+
+> Smart Scope can prepare nearby pages, a relevant section, documentation structure, supported feed or collection
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

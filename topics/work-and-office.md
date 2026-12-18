@@ -59,7 +59,7 @@
 - **[TextToInk](https://www.texttoink.com/)**: Turn typed text into realistic handwritten pages  
   [office](https://tablif.com/town/c89b618e-cc2b-490f-883f-3df558911ba8)
 - **[ToolsGrid](https://toolsgrid.online/)**: Free browser tools for PDFs, images, file compression, resumes and QR codes.  
-  [facts](../products/toolsgrid.md) · [answers](https://answers.delivery/toolsgrid) · [race](https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-private-resume-and-pdf-work) · [office](https://tablif.com/town/43d7b78b-63d1-4623-86b4-a5a16d767555)
+  [facts](../products/toolsgrid.md) · [answers](https://answers.delivery/toolsgrid) · [race](https://darkhorsepick.com/flowcv-vs-zety-vs-novoresume-for-a-free-resume-without-signing-up) · [race](https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-private-resume-and-pdf-work) · [office](https://tablif.com/town/43d7b78b-63d1-4623-86b4-a5a16d767555)
 - **[Vuneli](https://vuneli.com)**  
   [facts](../products/vuneli.md) · [answers](https://answers.delivery/vuneli) · [office](https://tablif.com/town/f0aba47c-1479-4b1c-897e-9eabfa6c6a20)
 - **[Website Accessibility Checker](https://websiteaccessibilitychecker.net/)**: Free WCAG 2.2 & ADA website compliance audit tool.  
