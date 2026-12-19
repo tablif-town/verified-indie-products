@@ -114,6 +114,12 @@ Three: double twist, flick up and flick down. Each one can point to a different 
 
 > use a deliberate double twist, flick up, or flick down.
 
+### Is the watch listening for gestures all day?
+
+No. Listening starts when you arm a session and stops when you disarm it or the session runs out.
+
+> Gesture listening starts only when you arm it and stops when the session is disarmed or expires.
+
 ## Longer reads
 
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)

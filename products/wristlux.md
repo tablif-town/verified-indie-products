@@ -306,6 +306,12 @@ Yes, as a rough comparison. Take a session in each spot and compare the averages
 
 > Session min, max, average, and duration
 
+### Can I compare two light bulbs with it?
+
+Yes, as a quick reference. Measure from the same spot with each bulb and compare the numbers.
+
+> General ambient light reference from your wrist
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

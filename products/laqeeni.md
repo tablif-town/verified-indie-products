@@ -252,6 +252,12 @@ Yes. Landscaping firms are listed, and landscaping is one of the newer categorie
 
 > مؤسسات تنسيق حدائق
 
+### Can I order frozen sambousa and pastries?
+
+Yes. Home cooks list frozen sambousa and pastries ready to fry, along with daily home meals and sweets.
+
+> سمبوسة ومعجنات جاهزة للقلي
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.
@@ -279,6 +285,7 @@ Yes. Landscaping firms are listed, and landscaping is one of the newer categorie
 - [How to find a trusted AC technician in Riyadh](https://answers.delivery/laqeeni/how-to-find-a-trusted-ac-technician-in-riyadh)
 - [How to order home-cooked meals from productive families](https://answers.delivery/laqeeni/how-to-find-home-cooks-in-riyadh)
 - [Local services to book before you move into a new home](https://answers.delivery/laqeeni/local-services-to-book-before-you-move-into-a-new-home)
+- [How to book pest control in Riyadh and compare prices](https://answers.delivery/laqeeni/pest-control-riyadh-price)
 
 ## Raced against well-known names
 

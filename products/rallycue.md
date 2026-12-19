@@ -114,6 +114,18 @@ Natural Score voice calling is not active during tiebreaks. Players can still us
 
 > Natural Score is not used during tiebreaks in the current version.
 
+### What happens if it mishears the score I call?
+
+It does not guess. If what it heard is uncertain, invalid or seems to skip a point, it asks you to confirm the correction, or you keep scoring with touch.
+
+> If the result is uncertain, invalid, or appears to skip a point, RallyCue does not silently guess.
+
+### Will voice scoring work on my watch?
+
+It depends on your Wear OS watch and its speech runtime. If voice is not available, touch scoring still works.
+
+> Voice capability depends on the Wear OS device and speech runtime.
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.

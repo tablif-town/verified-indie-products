@@ -66,6 +66,18 @@ Use the watch keypad, or turn the rotary input to adjust the value. One tap swap
 
 > Choose source and target units, enter a value with the watch keypad, or adjust values using rotary input.
 
+### How many favourite conversions can I save?
+
+Up to 12 pairs. You can reorder them on the watch, and recent pairs reopen with the last value you entered.
+
+> Save up to 12 favourite conversion pairs.
+
+### What shows up on the Tile?
+
+Your first three favourites appear in the Quick conversions Tile. Your top favourite can also open from a watch face complication.
+
+> Your first three favourites can appear in the Quick conversions Tile.
+
 ## What it does not do
 
 - It doesn't convert currencies or show live exchange rates.

@@ -138,6 +138,12 @@ After a 60-second grace period by default. You can set it anywhere from 0 to 10 
 
 > A 60-second grace, adjustable from 0 to 10 minutes.
 
+### What if the agent leaves a build or dev server running?
+
+Builds an agent leaves running can keep the Mac awake for up to 2 hours, then normal sleep returns.
+
+> Builds it left running get up to 2 hours.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

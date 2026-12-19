@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-18",
-  "count": 293,
+  "updated": "2026-12-19",
+  "count": 296,
   "products": [
     {
       "id": "574045",
@@ -541,8 +541,8 @@
       "topic": "Visual and media",
       "firstSeen": "2026-12-11",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/check-profit.md",
+      "answers": "https://answers.delivery/check-profit",
       "races": [],
       "office": "https://tablif.com/town/38ee2945-f20b-4419-8e33-28f104f5b4c1"
     },
@@ -1110,9 +1110,9 @@
     },
     {
       "id": "205018",
-      "name": "FixMyPDFs: Free Online PDF Editor",
+      "name": "FixmyPDFs",
       "url": "https://fixmypdfs.cc/",
-      "tagline": "Edit, compress, merge, split, redact, convert.",
+      "tagline": "Free online PDF editor with no uploads and no watermarks.",
       "topic": "Work and office",
       "firstSeen": "2026-10-05",
       "verifiedAt": null,
@@ -1234,6 +1234,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/f58f7eab-e23a-434d-b620-079285502f7e"
+    },
+    {
+      "id": "566941",
+      "name": "Free Party Jukebox",
+      "url": "https://holdahug.com/party",
+      "tagline": "Let Guests Request Songs With a QR Code",
+      "topic": "Developer",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-16",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff"
     },
     {
       "id": "233945",
@@ -1478,19 +1491,6 @@
       "answers": "https://answers.delivery/hoko-games",
       "races": [],
       "office": "https://tablif.com/town/757e2913-dc04-4680-aa4b-ed3d10902189"
-    },
-    {
-      "id": "566941",
-      "name": "HoldAHug",
-      "url": "https://holdahug.com/",
-      "tagline": "Send or Receive a Free Hug",
-      "topic": "Developer",
-      "firstSeen": "2026-12-15",
-      "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
-      "races": [],
-      "office": "https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff"
     },
     {
       "id": "223568",
@@ -1764,6 +1764,19 @@
       "office": "https://tablif.com/town/bb01c4a0-a3ec-4d20-bc46-0a0924e66026"
     },
     {
+      "id": "615068",
+      "name": "Laqeeni Web",
+      "url": "https://laqeeniweb.com",
+      "tagline": "Websites for small businesses in Saudi Arabia: see a free sample of your site before you pay, and order on WhatsApp.",
+      "topic": "Education",
+      "firstSeen": "2026-12-18",
+      "verifiedAt": "2026-12-18",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/169c15e5-66c3-42b3-a007-10dbe29e9700"
+    },
+    {
       "id": "576467",
       "name": "Launch Roundup",
       "url": "https://launchroundup.com",
@@ -1771,8 +1784,8 @@
       "topic": "Education",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/launch-roundup.md",
+      "answers": "https://answers.delivery/launch-roundup",
       "races": [],
       "office": "https://tablif.com/town/605243c8-74c1-40cb-bf96-998a2ca173e1"
     },
@@ -2120,6 +2133,10 @@
         {
           "title": "Anti Theft Phone Alarm vs Don't Touch My Phone vs Hands Off My Phone for getting an alarm if someone moves your phone while you step away, and the dark horse",
           "url": "https://darkhorsepick.com/anti-theft-phone-alarm-vs-dont-touch-my-phone-vs-hands-off-my-phone-for-desk-alarms"
+        },
+        {
+          "title": "Pocket Sense vs Anti Theft Phone Alarm vs Charger Removal Alert for leaving your phone on a desk or charger and getting warned if someone moves it, and the dark horse",
+          "url": "https://darkhorsepick.com/pocket-sense-vs-anti-theft-phone-alarm-vs-charger-removal-alert-for-a-phone-left-charging-with-a-watch-alert"
         }
       ],
       "office": "https://tablif.com/town/01f2fcdd-2bec-477e-b658-28875a6cb736"
@@ -2149,6 +2166,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b"
+    },
+    {
+      "id": "612920",
+      "name": "My Attractiveness Test",
+      "url": "https://myattractivenesstest.org",
+      "tagline": null,
+      "topic": "Developer",
+      "firstSeen": "2026-12-18",
+      "verifiedAt": "2026-12-18",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/c0a28f09-1e65-4919-8d2f-e24046bce1a0"
     },
     {
       "id": "584732",
@@ -2489,8 +2519,8 @@
       "topic": "Personal",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/photo-background-changer.md",
+      "answers": "https://answers.delivery/photo-background-changer",
       "races": [],
       "office": "https://tablif.com/town/8def333d-26fd-4898-87f8-8b4436bf95d8"
     },
@@ -2646,6 +2676,19 @@
       "answers": "https://answers.delivery/pulsecima-pulse",
       "races": [],
       "office": "https://tablif.com/town/e82ecec4-64f1-47f3-9ed5-a325aae3be82"
+    },
+    {
+      "id": "615159",
+      "name": "Qingding AI",
+      "url": "https://qingding.site",
+      "tagline": null,
+      "topic": "Industry",
+      "firstSeen": "2026-12-18",
+      "verifiedAt": "2026-12-18",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/3ba0899c-af52-4673-bdc7-890247f02726"
     },
     {
       "id": "292925",
@@ -2957,8 +3000,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/saas-range.md",
+      "answers": "https://answers.delivery/saas-range",
       "races": [],
       "office": "https://tablif.com/town/64b51d18-6cea-4915-addb-d45a2be24e07"
     },
@@ -3448,6 +3491,10 @@
       "answers": "https://answers.delivery/tally-counter-app-for-wear-os",
       "races": [
         {
+          "title": "knitCompanion vs Knitrino vs Ribblr for counting rows and repeats from your wrist while your hands stay on the needles, and the dark horse",
+          "url": "https://darkhorsepick.com/knitcompanion-vs-knitrino-vs-ribblr-for-counting-rows-from-a-wear-os-watch"
+        },
+        {
           "title": "Tallies vs Multi Counter vs Smart Counter by Gesture for counting reps, laps and people on your Wear OS watch, and the dark horse",
           "url": "https://darkhorsepick.com/tallies-vs-multi-counter-vs-smart-counter-for-wear-os-counting"
         }
@@ -3527,8 +3574,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-01",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/texttoink.md",
+      "answers": "https://answers.delivery/texttoink",
       "races": [],
       "office": "https://tablif.com/town/c89b618e-cc2b-490f-883f-3df558911ba8"
     },

@@ -1,0 +1,49 @@
+# Check Profit
+
+Check if a small business' profit is real before you buy
+
+- **Site:** [getcheckprofit.com](https://getcheckprofit.com/)
+- **Topic:** [Visual and media](../topics/visual-and-media.md)
+- **Ownership verified:** 2026-12-15
+
+Buying a small business? Upload the seller's P&L and add-back list. Check Profit ties revenue across documents, rates every add-back as real, questionable or remove, and estimates what a lender is likely to count. $199 per deal.
+
+## Quick answers
+
+Each answer comes with the sentence it is based on, quoted from the product's own pages.
+
+### How fast do you receive the report after payment?
+
+The report and financial workpapers arrive within 15 minutes after your payment is completed.
+
+> Then you pay $199 and the full report arrives in minutes.
+
+### What happens if uploaded files cannot produce a report?
+
+Check Profit issues a full refund if your uploaded documents cannot support generating a report.
+
+> Full refund if the documents can't support a report.
+
+### Are uploaded documents used to train AI models?
+
+Documents are processed with Anthropic's Claude under terms that strictly prohibit using your data to train AI models.
+
+> They are analyzed with Anthropic's Claude under terms that don't allow training, so they are not used to train AI models.
+
+## What it does not do
+
+- It doesn't provide certified Quality of Earnings reports, formal audits, or legal advice.
+
+  > It is not an audit, a Quality of Earnings report, or financial, accounting, tax, legal or investment advice.
+
+- It doesn't retain report files or workpapers long-term after you download them.
+
+  > Your report and workpapers are deleted once you download both, or the next day at the latest.
+
+## Longer reads
+
+- [How to verify seller add-backs before buying a business](https://answers.delivery/check-profit/how-to-check-seller-add-backs-small-business)
+
+---
+
+Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/38ee2945-f20b-4419-8e33-28f104f5b4c1)

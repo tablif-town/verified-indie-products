@@ -348,6 +348,18 @@ No. Battery measurements need a supported Wear OS watch.
 
 > A supported Wear OS watch is required for battery measurements.
 
+### Can I check whether always-on display costs me battery?
+
+Yes. Run the Idle Drain Test with it off, turn it on, then run the matched one-hour comparison and read the difference.
+
+> Measure a one-hour low-interaction baseline, change one setting or behavior, then run a matched one-hour comparison.
+
+### Can I test LTE or Wi-Fi on and off?
+
+Yes, as one change per comparison. The test measures a baseline, you change one setting, and it measures again under matched conditions.
+
+> change one setting or behavior, then run a matched one-hour comparison
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

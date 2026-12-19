@@ -66,6 +66,18 @@ No. The Pro Tile and complication show the latest cached reading for the metric 
 
 > The Pro Tile and complication show the latest cached reading for the metric you pick instead of sampling sensors in the background.
 
+### How do I know if my watch is missing a sensor?
+
+The app tells you. When a tool needs hardware your watch does not have, WristSense shows that it is missing instead of a blank reading.
+
+> WristSense shows when the hardware a tool needs is missing.
+
+### Can I calibrate the sound or altitude readings?
+
+Yes, with Pro. It includes calibration for pressure, altitude and sound.
+
+> Calibration for pressure, altitude and sound
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.

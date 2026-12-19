@@ -31,7 +31,7 @@
 - **[Menlo Business Insurance Cost Calculator](https://menloinsurance.com)**  
   [facts](../products/menlo-business-insurance-cost-calculator.md) · [answers](https://answers.delivery/menlo-business-insurance-cost-calculator) · [office](https://tablif.com/town/22163cd6-a2cb-4f11-ac6c-5f3c62a671e7)
 - **[MotionGuard](https://play.google.com/store/apps/details?id=com.quazmoz.motionguard)**: A motion alarm for your phone when you step away  
-  [facts](../products/motionguard.md) · [answers](https://answers.delivery/motionguard) · [race](https://darkhorsepick.com/anti-theft-phone-alarm-vs-dont-touch-my-phone-vs-hands-off-my-phone-for-desk-alarms) · [office](https://tablif.com/town/01f2fcdd-2bec-477e-b658-28875a6cb736)
+  [facts](../products/motionguard.md) · [answers](https://answers.delivery/motionguard) · [race](https://darkhorsepick.com/anti-theft-phone-alarm-vs-dont-touch-my-phone-vs-hands-off-my-phone-for-desk-alarms) · [race](https://darkhorsepick.com/pocket-sense-vs-anti-theft-phone-alarm-vs-charger-removal-alert-for-a-phone-left-charging-with-a-watch-alert) · [office](https://tablif.com/town/01f2fcdd-2bec-477e-b658-28875a6cb736)
 - **[NotchClippy](https://www.notchclippy.com/)**: Clipboard, screenshots, notes and files in your Mac's notch  
   [facts](../products/notchclippy.md) · [answers](https://answers.delivery/notchclippy) · [office](https://tablif.com/town/0e78d3f9-b25c-41d1-aebb-93af45342159)
 - **[PressDeck](https://play.google.com/store/apps/details?id=com.quazmoz.pressdeck)**: Turn Android volume buttons into useful shortcuts  
@@ -41,7 +41,7 @@
 - **[StereoLift Live](https://stereolift.live/)**: your desktop in real 3D, live on your Quest  
   [facts](../products/stereolift-live.md) · [answers](https://answers.delivery/stereolift-live) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-alvr-for-a-linux-pc-and-quest-3) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-owl3d-for-live-3d-desktop-on-quest) · [office](https://tablif.com/town/d8d583e7-523f-49e3-9a46-da29c3d65d10)
 - **[Tally Counter App for Wear OS](https://play.google.com/store/apps/details?id=com.simplecounter)**: Count laps, reps, people and more from your Wear OS watch  
-  [facts](../products/tally-counter-app-for-wear-os.md) · [answers](https://answers.delivery/tally-counter-app-for-wear-os) · [race](https://darkhorsepick.com/tallies-vs-multi-counter-vs-smart-counter-for-wear-os-counting) · [office](https://tablif.com/town/b2e048ea-f240-406b-8005-075ac23946cd)
+  [facts](../products/tally-counter-app-for-wear-os.md) · [answers](https://answers.delivery/tally-counter-app-for-wear-os) · [race](https://darkhorsepick.com/knitcompanion-vs-knitrino-vs-ribblr-for-counting-rows-from-a-wear-os-watch) · [race](https://darkhorsepick.com/tallies-vs-multi-counter-vs-smart-counter-for-wear-os-counting) · [office](https://tablif.com/town/b2e048ea-f240-406b-8005-075ac23946cd)
 - **[Wallpaper Maker AI](https://wallpapermakerai.com)**  
   [office](https://tablif.com/town/c2d017f2-8789-497f-88b5-6820a687eb0f)
 - **[WristBridge](https://play.google.com/store/apps/details?id=com.quazmoz.wristbridge)**: Put Tasker, JSON API and custom data on your Wear OS watch  

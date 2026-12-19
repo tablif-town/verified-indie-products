@@ -282,6 +282,12 @@ No. Converting 2D to 3D on the headset is listed for Quest 3 and 3S only. A Ques
 
 > 2D to 3D on Quest 3 and 3S
 
+### Can I stream my desktop at 720p to keep it light?
+
+Yes. A Full HD desktop can be streamed at 720p, and a 4K desktop offers 1080p and 720p. Your monitor keeps its own resolution.
+
+> You can now stream a Full HD desktop at 720p even when the display offers only one resolution.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

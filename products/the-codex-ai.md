@@ -316,6 +316,7 @@ No. The importer for Tavern PNG cards, Chub JSON and World Info lorebooks works 
 - [Janitor AI alternatives for roleplay with no filter](https://answers.delivery/the-codex-ai/janitor-ai-alternatives-for-roleplay-with-no-filter)
 - [How to keep private roleplay logs unreadable to admins](https://answers.delivery/the-codex-ai/keep-ai-roleplay-chats-private-with-end-to-end-encryption)
 - [Keeping a DnD party's grudges straight with AI](https://answers.delivery/the-codex-ai/keeping-a-dnd-partys-grudges-straight-with-ai)
+- [Lorebook template for an AI roleplay world](https://answers.delivery/the-codex-ai/lorebook-template-for-an-ai-roleplay-world)
 - [How to keep AI characters in one room from sounding alike](https://answers.delivery/the-codex-ai/make-ai-characters-in-a-group-chat-sound-different)
 - [Picking up last night's roleplay on the train](https://answers.delivery/the-codex-ai/picking-up-last-nights-roleplay-on-the-train)
 - [Questions to answer before you pay for a roleplay plan](https://answers.delivery/the-codex-ai/questions-to-answer-before-you-pay-for-a-roleplay-plan)

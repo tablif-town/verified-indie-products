@@ -66,6 +66,12 @@ It can. Result haptics are optional, so you can turn them on or off.
 
 > Optional result haptics
 
+### Does WristRandom use the internet?
+
+Only for Google Play Billing and to verify the Pro purchase over HTTPS. Your lists and results are not sent to the purchase check.
+
+> Saved lists and random-result content are not sent to the purchase verifier.
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.

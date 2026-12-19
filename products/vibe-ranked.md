@@ -54,6 +54,12 @@ Yes. One email a week about what moved in the rankings and what launched.
 
 > One email a week. What moved, what launched, what's worth your time.
 
+### Do the pages for a specific job use their own score?
+
+No. They reuse the same leaderboards, pointed at one job, with no separate score.
+
+> Same leaderboards, pointed at a specific job. No separate score.
+
 ## What it does not do
 
 - It doesn't calculate separate scores for specific job leaderboards.

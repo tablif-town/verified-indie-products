@@ -324,6 +324,12 @@ Only the last one. The undo brings back your most recent reset.
 
 > undo your last reset
 
+### How many step sizes can I choose from?
+
+Six. Pick the one that matches how you count, for example one at a time or a whole box at a time.
+
+> Choose from six step sizes
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.
@@ -374,6 +380,7 @@ Only the last one. The undo brings back your most recent reset.
 
 ## Raced against well-known names
 
+- [knitCompanion vs Knitrino vs Ribblr for counting rows and repeats from your wrist while your hands stay on the needles, and the dark horse](https://darkhorsepick.com/knitcompanion-vs-knitrino-vs-ribblr-for-counting-rows-from-a-wear-os-watch)
 - [Tallies vs Multi Counter vs Smart Counter by Gesture for counting reps, laps and people on your Wear OS watch, and the dark horse](https://darkhorsepick.com/tallies-vs-multi-counter-vs-smart-counter-for-wear-os-counting)
 
 ---

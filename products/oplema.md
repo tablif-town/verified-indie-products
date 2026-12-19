@@ -70,6 +70,18 @@ It depends on your computer's memory. The team has run 1 million rows with more 
 
 > Depends on memory. We've run 1M rows with 10+ columns doing challenging operations
 
+### Do you charge per seat?
+
+No. Starter, Regular and Scale have no seat fees, and viewers are free.
+
+> Starter, Regular and Scale have no seat fees, and viewers are free.
+
+### How long can a cloud run take?
+
+Up to 5 minutes per run, for both on-demand and scheduled runs. Boot time and failed runs count toward usage.
+
+> Up to 5 minutes a run; boot time and failed runs count.
+
 ## What it does not do
 
 - It doesn't allow cloud execution runs to exceed 5 minutes per run.

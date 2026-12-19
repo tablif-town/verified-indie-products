@@ -120,6 +120,12 @@ No. Setup, habit management, customisation and full statistics happen in the pho
 
 > The Android phone app is required for setup, habit management, customization, and full statistics.
 
+### Does the app collect analytics about me?
+
+No. The founder confirms data is stored only on your device, with no third-party cloud analytics.
+
+> It requires no account and has no ads, analytics, subscription, or custom cloud backend.
+
 ## What it does not do
 
 - It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.

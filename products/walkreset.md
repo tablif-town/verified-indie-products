@@ -108,6 +108,18 @@ Yes, routine controls are accessible on the wrist. Users can snooze, pause, skip
 
 > When you need flexibility, you can snooze, pause, skip, stop for today, resume or disable reminders directly from the watch.
 
+### Can I change how often it reminds me?
+
+Only with Lifetime Pro. The free routine reminds you every 30 minutes, and Pro adds 20, 45 and 60-minute intervals.
+
+> Pro unlocks 20, 45 and 60-minute reminder intervals
+
+### Can I get reminders on weekdays only?
+
+Yes, with Lifetime Pro. You can pick weekday-only or weekend-only routines, or build one custom start and end schedule with your own active days.
+
+> You can also choose weekday-only or weekend-only routines, or create one custom local start/end schedule with your own active days.
+
 ## What it does not do
 
 - It doesn't provide medical treatment or operate as a medical device.

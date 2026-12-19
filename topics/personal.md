@@ -103,7 +103,7 @@
 ## P
 
 - **[Photo Background Changer](https://photo-background-changer.com)**  
-  [office](https://tablif.com/town/8def333d-26fd-4898-87f8-8b4436bf95d8)
+  [facts](../products/photo-background-changer.md) · [answers](https://answers.delivery/photo-background-changer) · [office](https://tablif.com/town/8def333d-26fd-4898-87f8-8b4436bf95d8)
 - **[PoseLoop](https://poseloop.app)**  
   [office](https://tablif.com/town/ebd379f8-2d20-4739-a60b-5aa5a0c4947c)
 

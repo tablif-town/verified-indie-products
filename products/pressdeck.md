@@ -324,6 +324,12 @@ It can. Button behaviour depends on the Android version and software build, so r
 
 > Physical button behavior can vary by Android version, phone manufacturer, software build, screen state
 
+### Where is my shortcut setup stored?
+
+On your phone. Button remapping and shortcut settings run on the device, with no PressDeck cloud service.
+
+> PressDeck’s core button remapping and shortcut configuration run on your device.
+
 ## What it does not do
 
 - It doesn't remap the power button.

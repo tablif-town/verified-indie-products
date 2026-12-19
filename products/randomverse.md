@@ -335,6 +335,12 @@ Yes. Deleting the account from Settings removes the account and the settings and
 
 > Yes. When deleting an account, all the account's related settings
 
+### Do a post's insights stay after I delete the post?
+
+No. A deleted post is removed from the platform completely, so its numbers go with it.
+
+> The deleted post is removed from the platform completely.
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

@@ -324,6 +324,18 @@ Inference cost came out 40% lower than commercial API usage, and the setup kept 
 
 > 40% lower inference cost
 
+### What documents does our team get at the end of an engagement?
+
+You leave with production-ready docs, infrastructure patterns and handoff materials. Runbooks and the decisions behind the architecture are written down so your engineers can run it.
+
+> Leave with production-ready docs, infrastructure patterns, and team handoff materials.
+
+### Can you design a setup that routes between a frontier API and a private model?
+
+Yes. Hybrid architecture is one of the three paths offered, and the work includes deciding which workloads go where and how to route between them.
+
+> how to route between both without creating operational debt
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

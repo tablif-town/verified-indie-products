@@ -138,6 +138,12 @@ Yes. Each value can have a title, a unit and an icon.
 
 > A title, unit and icon for each value.
 
+### Can I turn on lights or run scripts from the watch?
+
+No. Sources are read-only. WristBridge reads values and never sends commands to your services.
+
+> the finished source is read-only: WristBridge reads values and never sends commands to your services.
+
 ## What it does not do
 
 - It doesn't operate as a standalone watch application without an Android phone.

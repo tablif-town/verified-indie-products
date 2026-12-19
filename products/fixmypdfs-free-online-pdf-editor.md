@@ -1,6 +1,6 @@
-# FixMyPDFs: Free Online PDF Editor
+# FixmyPDFs
 
-Edit, compress, merge, split, redact, convert.
+Free online PDF editor with no uploads and no watermarks.
 
 - **Site:** [fixmypdfs.cc](https://fixmypdfs.cc/)
 - **Topic:** [Work and office](../topics/work-and-office.md)

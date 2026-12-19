@@ -361,6 +361,7 @@ The presets are 1, 2, 3 and 5 hPa. If none fits, you can type a custom value ins
 - [How to read air pressure without sharing your location](https://answers.delivery/baroguard/offline-barometer-app-without-location-tracking)
 - [How to stop pressure alerts from buzzing too often](https://answers.delivery/baroguard/pressure-change-alerts-going-off-too-often-on-watch)
 - [How to get an alert when air pressure drops fast](https://answers.delivery/baroguard/pressure-drop-alert-on-smartwatch)
+- [Station pressure vs sea level pressure on a watch](https://answers.delivery/baroguard/station-pressure-vs-sea-level-pressure)
 - [How to follow local air pressure without a weather app](https://answers.delivery/baroguard/track-atmospheric-pressure-on-wear-os)
 - [How to track air pressure trends from your Wear OS watch](https://answers.delivery/baroguard/track-barometric-pressure-on-wear-os)
 - [Watching air pressure from your wrist on a day sail](https://answers.delivery/baroguard/watching-air-pressure-from-your-wrist-on-a-day-sail)

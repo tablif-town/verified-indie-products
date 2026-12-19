@@ -300,6 +300,12 @@ Yes. A plan change takes effect straight away and the billing is adjusted pro ra
 
 > Relevés de zone de visibilité / mois
 
+### Can I send the report to the client from the tool?
+
+Yes. You can send it directly or export it to share another way.
+
+> Envoi direct ou export pour partage
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

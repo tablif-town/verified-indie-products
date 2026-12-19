@@ -1,8 +1,8 @@
 # Industry
 
-47 verified products. Part of [Verified indie products](../README.md).
+48 verified products. Part of [Verified indie products](../README.md).
 
-[B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
+[B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
 
 ## B
 
@@ -92,6 +92,11 @@
   [facts](../products/patch.md) · [answers](https://answers.delivery/patch) · [office](https://tablif.com/town/d207356a-22bc-4ce7-bd62-ecafeef5c289)
 - **[PSL Scale](https://pslscale.com/)**: PSL Scale is an AI-powered facial attractiveness evaluation tool.  
   [facts](../products/psl-scale.md) · [answers](https://answers.delivery/psl-scale) · [office](https://tablif.com/town/8c2c3563-5b4a-47b6-8ba1-24609a7cb331)
+
+## Q
+
+- **[Qingding AI](https://qingding.site)**  
+  [office](https://tablif.com/town/3ba0899c-af52-4673-bdc7-890247f02726)
 
 ## R
 

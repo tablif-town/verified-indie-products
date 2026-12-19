@@ -36,12 +36,6 @@ Yes. GoChinaTrip helps you check the key things before choosing an eSIM for Chin
 
 ### Does it cover food allergies when eating out in China?
 
-Yes. GoChinaTrip includes ready-to-show Chinese phrases to help travelers explain food allergies to restaurant staff. Travelers should clearly identify their specific allergens and confirm ingredients and possible cross-contact directly with staff. A translated phrase card helps communication but cannot guarantee that a dish is allergen-free.
-
-> Linking an eligible overseas card is only one step.
-
-### Does it cover food allergies when eating out in China?
-
 Yes. GoChinaTrip's arrival-preparation checklist includes a translated allergy card and ready-to-show Chinese phrases to help travelers explain food allergies to restaurant staff. Travelers should clearly identify their specific allergens and confirm ingredients and possible cross-contact directly with staff. A translated phrase card helps communication but cannot guarantee that a dish is allergen-free.
 
 > Translated allergy card (if needed).
@@ -69,6 +63,18 @@ No. It is a one-time purchase with lifetime access to the guide you bought. Futu
 Yes. A separate medical guide is available as a one-time $29.99 purchase, also not a subscription.
 
 > A separate $29.99 one-time medical guide access is also available.
+
+### Which translation apps do you suggest for China?
+
+Google Translate or Apple Translate for conversations, and Pleco for vocabulary and an offline dictionary. Download offline language packs before you leave and test them.
+
+> Google Translate or Apple Translate for general conversations, and Pleco for Chinese vocabulary and offline dictionary support.
+
+### What situations does the Travel Rehearsal cover?
+
+Six decisions: pending payments, airport pickup, internet access, hotel deposits, railway access and language barriers. It is free and needs no account.
+
+> practise six travel decisions covering pending payments, airport pickup, internet access, hotel deposits, railway access and language barriers
 
 ## Longer reads
 

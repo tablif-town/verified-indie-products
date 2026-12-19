@@ -203,6 +203,7 @@ Yes, for traffic analytics. You can accept or decline them in the cookie banner.
 - [How to merge PDF files without uploading them](https://answers.delivery/toolsgrid/merge-pdf-files-without-uploading-them)
 - [How to estimate a pay raise after taxes](https://answers.delivery/toolsgrid/pay-raise-calculator-after-taxes)
 - [How to sign and fill a PDF without paying for a subscription](https://answers.delivery/toolsgrid/sign-pdf-online-free-without-subscription)
+- [How to remove pages from a PDF without uploading it](https://answers.delivery/toolsgrid/split-pdf-without-uploading)
 
 ## Raced against well-known names
 

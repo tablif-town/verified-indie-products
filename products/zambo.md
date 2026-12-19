@@ -222,6 +222,12 @@ One per verified email. A trial key that is never used expires after 30 days.
 
 > One trial per verified email; unused keys expire after 30 days
 
+### I lost my trial key. Can I get it back?
+
+Yes, if it is still active. Enter the same verified email to recover it.
+
+> Use the same email to recover a still-active key.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

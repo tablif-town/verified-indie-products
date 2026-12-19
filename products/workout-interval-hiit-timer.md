@@ -114,6 +114,12 @@ Yes, it displays an ongoing timer notification on the watch while a workout is a
 
 > Ongoing timer notification while a workout is running
 
+### Will I feel the switch from work to rest without looking?
+
+Yes. There are separate haptic cues for work, rest, the countdown and the end of the workout, so you can keep your eyes off the screen.
+
+> Haptic cues for work, rest, countdown, and workout complete
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.

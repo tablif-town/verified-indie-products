@@ -66,6 +66,12 @@ Yes. The tournament tool handles group stages, round robins and knockout draws, 
 
 > Drag players onto the pitch for 5, 7, 9 or 11-a-side, then share the lineup to WhatsApp or Instagram.
 
+## What it does not do
+
+- It doesn't cover Stripe's processing fee; the club receives its price less Stripe's fee.
+
+  > Its full price, less Stripe's fee
+
 ## Longer reads
 
 - [How to build a free website for your football club](https://answers.delivery/itsfootballclub/how-to-make-a-free-football-club-website)

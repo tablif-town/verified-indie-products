@@ -66,6 +66,12 @@ Only for routes that need it, such as a webhook. The capture itself is saved on 
 
 > Network access is used when a selected route requires it.
 
+### Is it a replacement for my notes app?
+
+No. It moves captures into the tools and files you already use, and those stay the place where your notes live.
+
+> ThoughtFerry helps move captured content into the tools and files you already use rather than trying to replace them with another all-in-one workspace.
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.

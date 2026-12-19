@@ -106,6 +106,18 @@ Schedule a free launch for next Monday, which has its own slot, or buy a $5 Laun
 
 > Scheduled launches are free and have their own slots, separate from the live ones.
 
+### What is a Spotlight?
+
+A labelled card at the top of every public page for 1, 3 or 7 days. It never adds fuel or rank.
+
+> Always labelled SPOTLIGHT. It never buys fuel, rank, altitude or a better chance to win
+
+### Is the Spotlight link followed for SEO?
+
+No. The Spotlight link is marked sponsored, so it does not pass search ranking.
+
+> Its link is marked sponsored, so a paid placement never passes search ranking
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

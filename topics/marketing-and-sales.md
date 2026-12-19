@@ -51,7 +51,7 @@
 - **[Rowsend](https://rowsend.com/)**: Marketing emails from your database  
   [facts](../products/rowsend.md) · [answers](https://answers.delivery/rowsend) · [office](https://tablif.com/town/14c3ec32-e7ea-4c5a-80f1-6a82b16cf3b2)
 - **[SaaS Range](https://saasrange.com)**  
-  [office](https://tablif.com/town/64b51d18-6cea-4915-addb-d45a2be24e07)
+  [facts](../products/saas-range.md) · [answers](https://answers.delivery/saas-range) · [office](https://tablif.com/town/64b51d18-6cea-4915-addb-d45a2be24e07)
 - **[SaaSHunter](https://saashunter.si)**  
   [facts](../products/saashunter.md) · [answers](https://answers.delivery/saashunter) · [office](https://tablif.com/town/483ce410-73cc-4033-aa55-cd0e1d8b6737)
 - **[Sales Coach](https://refreshqueue.com/)**: Open-source Gong alternative for sales call coaching  

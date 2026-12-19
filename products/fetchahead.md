@@ -228,6 +228,12 @@ Yes. Smart Scope can prepare a relevant section or the documentation structure a
 
 > Smart Scope can prepare nearby pages, a relevant section, documentation structure, supported feed or collection
 
+### Will Smart Scope download an entire website?
+
+No. The capture stays bounded, and you decide how far it expands.
+
+> while keeping the scope bounded and under your control
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

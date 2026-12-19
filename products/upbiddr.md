@@ -120,6 +120,12 @@ Yes. An invoice is created automatically and you can open it from your account w
 
 > An invoice is created automatically and can be accessed with the payment confirmation from your account.
 
+### Will a card help my site rank on Google?
+
+Do not count on it. A ranking position on Upbiddr does not guarantee traffic, customers or search-engine results.
+
+> It does not guarantee quality, safety, ownership, traffic, customers or search-engine results.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

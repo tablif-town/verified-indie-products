@@ -286,6 +286,7 @@ Yes. You can create templates and reuse them, and the free version includes one 
 ## Longer reads
 
 - [A setup checklist for a watch-first lifting log](https://answers.delivery/flexlog/a-setup-checklist-for-a-watch-first-lifting-log)
+- [Fitting a full lifting session into a lunch break](https://answers.delivery/flexlog/fitting-a-full-lifting-session-into-a-lunch-break)
 - [How to follow a planned lifting routine set by set](https://answers.delivery/flexlog/follow-a-planned-lifting-routine-on-android)
 - [Getting through a crowded gym session with no phone](https://answers.delivery/flexlog/getting-through-a-crowded-gym-session-with-no-phone)
 - [How to log your lifts without a monthly subscription](https://answers.delivery/flexlog/gym-logging-app-without-a-subscription)
@@ -300,6 +301,7 @@ Yes. You can create templates and reuse them, and the free version includes one 
 - [How to log gym sets when your phone has no signal](https://answers.delivery/flexlog/log-workouts-without-internet)
 - [How to keep a workout log without making an account](https://answers.delivery/flexlog/offline-workout-tracker-for-android)
 - [How to keep a workout log on Android without an account](https://answers.delivery/flexlog/offline-workout-tracker-for-android-2)
+- [How to pick up a gym session after an interruption](https://answers.delivery/flexlog/pause-and-resume-a-gym-workout-on-a-smartwatch)
 - [Restarting a lifting habit after months away](https://answers.delivery/flexlog/restarting-a-lifting-habit-after-months-away)
 - [How to know if you lifted more than last session](https://answers.delivery/flexlog/track-lifting-progress-on-a-watch)
 - [How to train without carrying your phone around](https://answers.delivery/flexlog/track-strength-training-without-a-phone)

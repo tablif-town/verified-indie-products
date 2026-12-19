@@ -24,7 +24,7 @@
   [facts](../products/donepdf-free-pdf-tools.md) · [answers](https://answers.delivery/donepdf-free-pdf-tools) · [race](https://darkhorsepick.com/pdf-candy-vs-pdf2go-vs-sejda-for-private-free-pdf-tools) · [office](https://tablif.com/town/b6078dd0-e233-49c0-8fb0-8fb02392d127)
 - **[FetchAhead](https://play.google.com/store/apps/details?id=com.quazmoz.fetchahead)**: Save pages, files and feeds offline before you lose signal  
   [facts](../products/fetchahead.md) · [answers](https://answers.delivery/fetchahead) · [race](https://darkhorsepick.com/instapaper-vs-raindrop-io-vs-wallabag-for-offline-reading) · [office](https://tablif.com/town/bff0af66-4241-4be0-ae0b-d641e86d9084)
-- **[FixMyPDFs: Free Online PDF Editor](https://fixmypdfs.cc/)**: Edit, compress, merge, split, redact, convert.  
+- **[FixmyPDFs](https://fixmypdfs.cc/)**: Free online PDF editor with no uploads and no watermarks.  
   [facts](../products/fixmypdfs-free-online-pdf-editor.md) · [answers](https://answers.delivery/fixmypdfs-free-online-pdf-editor) · [office](https://tablif.com/town/1e16c673-9d35-4b2f-a382-9cb2a549ac7a)
 - **[FlickDeck](https://play.google.com/store/apps/details?id=com.quazmoz.flickdeck)**: Trigger webhooks and Home Assistant with a wrist flick  
   [facts](../products/flickdeck.md) · [answers](https://answers.delivery/flickdeck) · [race](https://darkhorsepick.com/home-assistant-vs-tasker-vs-http-shortcuts-for-wear-os-triggers) · [office](https://tablif.com/town/48d709a7-1e8e-423c-84b1-0cfa5998ec93)
@@ -57,7 +57,7 @@
 - **[Strac Comply](https://comply.strac.io/)**: Get SOC 2 without the sales call  
   [facts](../products/strac-comply.md) · [answers](https://answers.delivery/strac-comply) · [office](https://tablif.com/town/09f8cbba-e508-4cd6-b640-b21c8d503e96)
 - **[TextToInk](https://www.texttoink.com/)**: Turn typed text into realistic handwritten pages  
-  [office](https://tablif.com/town/c89b618e-cc2b-490f-883f-3df558911ba8)
+  [facts](../products/texttoink.md) · [answers](https://answers.delivery/texttoink) · [office](https://tablif.com/town/c89b618e-cc2b-490f-883f-3df558911ba8)
 - **[ToolsGrid](https://toolsgrid.online/)**: Free browser tools for PDFs, images, file compression, resumes and QR codes.  
   [facts](../products/toolsgrid.md) · [answers](https://answers.delivery/toolsgrid) · [race](https://darkhorsepick.com/flowcv-vs-zety-vs-novoresume-for-a-free-resume-without-signing-up) · [race](https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-private-resume-and-pdf-work) · [office](https://tablif.com/town/43d7b78b-63d1-4623-86b4-a5a16d767555)
 - **[Vuneli](https://vuneli.com)**  

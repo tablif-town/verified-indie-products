@@ -228,6 +228,12 @@ The rewarded ads run through Google AdMob and Google UMP. Those services may pro
 
 > Optional rewarded ads use Google AdMob and Google UMP, which may process advertising/device identifiers, IP-derived approximate location
 
+### What happens if my phone isn't charging when I arm it?
+
+The charger removal trigger does not switch on. The app shows that charging is unavailable instead of pretending the trigger is active.
+
+> If charging is unavailable, the app shows that state instead of presenting the trigger as active.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.
@@ -266,6 +272,7 @@ The rewarded ads run through Google AdMob and Google UMP. Those services may pro
 ## Raced against well-known names
 
 - [Anti Theft Phone Alarm vs Don't Touch My Phone vs Hands Off My Phone for getting an alarm if someone moves your phone while you step away, and the dark horse](https://darkhorsepick.com/anti-theft-phone-alarm-vs-dont-touch-my-phone-vs-hands-off-my-phone-for-desk-alarms)
+- [Pocket Sense vs Anti Theft Phone Alarm vs Charger Removal Alert for leaving your phone on a desk or charger and getting warned if someone moves it, and the dark horse](https://darkhorsepick.com/pocket-sense-vs-anti-theft-phone-alarm-vs-charger-removal-alert-for-a-phone-left-charging-with-a-watch-alert)
 
 ---
 

@@ -114,6 +114,18 @@ Mainly agency owners, AI consultants, automation studios, and service firms that
 
 > The strongest fit is agency owners, AI consultants, automation studios, and service firms that want to offer a branded AI marketing workspace under their own name.
 
+### Can I see it working before I buy?
+
+Yes. A private demo can be booked from the schedule-call page, and it is the suggested first step for white label buyers.
+
+> The private demo path is available from the schedule-call page and is the best next step for white-label or agency-platform evaluation.
+
+### Is AIOHM just a chat window with my logo on it?
+
+No. Around the AI it adds brand memory, workflow management, approvals, campaign operations and reporting.
+
+> AIOHM adds brand memory, workflow management, approvals, campaign operations, and reporting.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.
