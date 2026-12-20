@@ -195,9 +195,11 @@ Yes, for traffic analytics. You can accept or decline them in the cookie banner.
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)
+- [Fixing invalid JSON with a formatter and validator](https://answers.delivery/toolsgrid/fixing-invalid-json-with-a-formatter-and-validator)
 - [Job hunting with a cover letter for every application](https://answers.delivery/toolsgrid/for-job-seekers-who-need-a-resume-or-cover-letter-as-a)
 - [For writers who need Markdown turned into HTML](https://answers.delivery/toolsgrid/for-writers-developers-and-bloggers-who-need-markdown-)
 - [How to make a resume applicant tracking systems can read](https://answers.delivery/toolsgrid/free-ats-friendly-resume-builder-no-sign-up)
+- [How to create a favicon from an SVG logo](https://answers.delivery/toolsgrid/how-to-create-a-favicon-from-an-svg-logo)
 - [How to fill an ATS friendly resume template](https://answers.delivery/toolsgrid/how-to-fill-an-ats-friendly-resume-template)
 - [How to tell if your pay raise actually beats inflation](https://answers.delivery/toolsgrid/is-my-raise-keeping-up-with-inflation-calculator)
 - [How to merge PDF files without uploading them](https://answers.delivery/toolsgrid/merge-pdf-files-without-uploading-them)

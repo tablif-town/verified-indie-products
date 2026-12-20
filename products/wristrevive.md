@@ -360,6 +360,12 @@ Yes, as one change per comparison. The test measures a baseline, you change one 
 
 > change one setting or behavior, then run a matched one-hour comparison
 
+### Does WristRevive tell me which setting to change?
+
+It points you to what to test next and offers Everyday Lite, a reversible checklist of display and notification adjustments. You choose what to change.
+
+> Instead of promising a one-tap battery fix, it helps you see what the evidence supports and what to test next.
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.
@@ -411,6 +417,7 @@ Yes, as one change per comparison. The test measures a baseline, you change one 
 ## Raced against well-known names
 
 - [AccuBattery vs GSam Battery Monitor vs Battery Guru for finding out why your Wear OS watch battery drains, and the dark horse](https://darkhorsepick.com/accubattery-vs-gsam-vs-battery-guru-for-wear-os-battery-drain)
+- [Energy Monitor vs Wear Battery Guardian vs Wear Battery Monitor for finding out whether a setting you changed really made your Wear OS watch battery last longer, and the dark horse](https://darkhorsepick.com/energy-monitor-vs-wear-battery-guardian-vs-wear-battery-monitor-for-testing-a-battery-fix-on-wear-os)
 
 ---
 

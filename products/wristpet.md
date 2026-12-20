@@ -140,6 +140,8 @@ No. The founder confirms data is stored only on your device, with no third-party
 
 - [How to pick a free Finch alternative for habits](https://answers.delivery/wristpet/finch-app-free-alternative)
 - [A simpler Habitica alternative with a pet on your wrist](https://answers.delivery/wristpet/for-people-looking-for-a-habitica-alternative-that-is-)
+- [A habit tracker app with a pet that grows as you go](https://answers.delivery/wristpet/habit-tracker-app-with-pet)
+- [How to use a Wear OS habit tracker from your wrist](https://answers.delivery/wristpet/how-to-use-a-wear-os-habit-tracker-from-your-wrist)
 - [How to find a virtual pet app for adults that helps](https://answers.delivery/wristpet/virtual-pet-app-for-adults)
 
 ## Raced against well-known names

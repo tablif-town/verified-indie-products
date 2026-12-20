@@ -118,6 +118,12 @@ No. The Spotlight link is marked sponsored, so it does not pass search ranking.
 
 > Its link is marked sponsored, so a paid placement never passes search ranking
 
+### What is the badge?
+
+A small live image for your own site that shows your rocket's fuel and links back to its page, in 11 styles.
+
+> A small live image for your own site that shows your rocket's fuel and links back to its page.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

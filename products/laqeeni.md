@@ -284,6 +284,7 @@ Yes. Home cooks list frozen sambousa and pastries ready to fry, along with daily
 - [How to find a female personal trainer at home](https://answers.delivery/laqeeni/how-to-find-a-female-personal-trainer-at-home)
 - [How to find a trusted AC technician in Riyadh](https://answers.delivery/laqeeni/how-to-find-a-trusted-ac-technician-in-riyadh)
 - [How to order home-cooked meals from productive families](https://answers.delivery/laqeeni/how-to-find-home-cooks-in-riyadh)
+- [How to hire a freelance interior designer in Riyadh](https://answers.delivery/laqeeni/how-to-hire-a-freelance-interior-designer-in-riyadh)
 - [Local services to book before you move into a new home](https://answers.delivery/laqeeni/local-services-to-book-before-you-move-into-a-new-home)
 - [How to book pest control in Riyadh and compare prices](https://answers.delivery/laqeeni/pest-control-riyadh-price)
 

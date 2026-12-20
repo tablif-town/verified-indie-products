@@ -137,6 +137,7 @@ Do not count on it. A ranking position on Upbiddr does not guarantee traffic, cu
 - [Where to promote your startup with no audience yet](https://answers.delivery/upbiddr/for-founders-asking-where-to-promote-a-startup-when-th)
 - [How to showcase a new project online](https://answers.delivery/upbiddr/how-to-showcase-my-new-project-online)
 - [How to find free Product Hunt alternatives for a launch](https://answers.delivery/upbiddr/product-hunt-alternatives-free)
+- [Where can I promote my app for free online](https://answers.delivery/upbiddr/where-can-i-promote-my-app-for-free)
 
 ## Raced against well-known names
 

@@ -120,6 +120,18 @@ No. Listening starts when you arm a session and stops when you disarm it or the 
 
 > Gesture listening starts only when you arm it and stops when the session is disarmed or expires.
 
+### Can I point it at my local Home Assistant over plain HTTP?
+
+Yes, if it is a validated target on your local network. Public webhook URLs have to use HTTPS.
+
+> Plain HTTP is limited to validated local-network targets, such as a Home Assistant instance on a trusted network.
+
+### Where are my profiles and webhook settings stored?
+
+On your own devices. There is no account and no developer cloud, and requests go only to the endpoints you set up.
+
+> Profiles and action settings are stored on your devices.
+
 ## Longer reads
 
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)

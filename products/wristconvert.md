@@ -78,6 +78,12 @@ Your first three favourites appear in the Quick conversions Tile. Your top favou
 
 > Your first three favourites can appear in the Quick conversions Tile.
 
+### Does WristConvert collect any data?
+
+No. It has no account, ads, analytics, tracking SDK, cloud sync or developer backend.
+
+> WristConvert has no app account, ads, analytics, tracking SDK, cloud sync, or developer backend.
+
 ## What it does not do
 
 - It doesn't convert currencies or show live exchange rates.

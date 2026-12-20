@@ -60,6 +60,18 @@ No. They reuse the same leaderboards, pointed at one job, with no separate score
 
 > Same leaderboards, pointed at a specific job. No separate score.
 
+### Does it compare app builders like Lovable and Bolt.new?
+
+Yes. App builders have their own leaderboard, and there are head-to-head pages such as Lovable vs Bolt.new.
+
+> In App Builders (Vibe Coding Platforms), Vibe Ranked ranks Lovable &#35;1 and Bolt.new &#35;2.
+
+### Can I compare two tools side by side?
+
+Yes. There are head-to-head comparison pages that show each tool's rank, pricing and what it suits.
+
+> Head-to-head comparisons
+
 ## What it does not do
 
 - It doesn't calculate separate scores for specific job leaderboards.

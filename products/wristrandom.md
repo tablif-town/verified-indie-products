@@ -72,6 +72,18 @@ Only for Google Play Billing and to verify the Pro purchase over HTTPS. Your lis
 
 > Saved lists and random-result content are not sent to the purchase verifier.
 
+### What does the Tile do?
+
+It opens the tool you used last. The Tile and the complication do not create random results in the background.
+
+> WristRandom includes a Wear OS Tile for quick access to your last-used tool
+
+### Can I see what I rolled or picked earlier?
+
+Yes, with Pro. It keeps a local result history on the watch.
+
+> Local result history
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.

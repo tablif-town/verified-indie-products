@@ -126,6 +126,12 @@ It depends on your Wear OS watch and its speech runtime. If voice is not availab
 
 > Voice capability depends on the Wear OS device and speech runtime.
 
+### Can I cancel Listen if I tapped it by mistake?
+
+Yes. You can stop a listening request at any time, and Stop Listening works without Pro.
+
+> Stop a listening request at any time
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.

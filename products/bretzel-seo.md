@@ -306,6 +306,18 @@ Yes. You can send it directly or export it to share another way.
 
 > Envoi direct ou export pour partage
 
+### Does it flag weak pages on a client's site?
+
+Yes. The technical audit looks for technical errors, indexing problems, weak pages and performance issues.
+
+> Audit technique SEO d’un site client : détection des erreurs techniques, problèmes d’indexation, pages faibles, anomalies de performance et freins de référencement naturel.
+
+### Can I use it to onboard a new client?
+
+Yes. Onboarding a new client is one of its use cases, with a full SEO checklist in one interface.
+
+> Onboarding d’un nouveau client : check-list SEO complète en une seule interface.
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

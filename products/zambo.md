@@ -228,6 +228,18 @@ Yes, if it is still active. Enter the same verified email to recover it.
 
 > Use the same email to recover a still-active key.
 
+### Will a blocked task run by itself once I pay?
+
+No. After the pass is active you retry the same request; Zambo does not run it automatically.
+
+> After activation, retry the same request; Zambo will not run it automatically.
+
+### Is there a pilot option for teams?
+
+Yes. Verified Pilot Entry is $149 one time, and a Full Pilot is $999, which includes a Zambo Lifetime Pass.
+
+> New Full Pilot purchases are $999 and include a Zambo Lifetime Pass.
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

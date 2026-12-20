@@ -126,6 +126,12 @@ No. Around the AI it adds brand memory, workflow management, approvals, campaign
 
 > AIOHM adds brand memory, workflow management, approvals, campaign operations, and reporting.
 
+### Does it publish to WordPress?
+
+Yes. WordPress, RSS and news sources, the content creator and media libraries run from one client workspace.
+
+> Run WordPress, RSS/news, Content Creator, media libraries, and design templates from one tenant workspace.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

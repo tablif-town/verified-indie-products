@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-19",
-  "count": 296,
+  "updated": "2026-12-20",
+  "count": 298,
   "products": [
     {
       "id": "574045",
@@ -130,8 +130,8 @@
       "topic": "Education",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/ai-tool-grove.md",
+      "answers": "https://answers.delivery/ai-tool-grove",
       "races": [],
       "office": "https://tablif.com/town/b46418d0-a1a0-4014-a2ce-82ed2b73dcb2"
     },
@@ -309,8 +309,8 @@
       "topic": "Education",
       "firstSeen": "2026-12-16",
       "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/banana-pro-ai.md",
+      "answers": "https://answers.delivery/banana-pro-ai",
       "races": [],
       "office": "https://tablif.com/town/9b8c1eb3-7471-4676-ad06-84d5e94304ce"
     },
@@ -673,8 +673,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-10",
       "verifiedAt": "2026-12-10",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/clouddisk.md",
+      "answers": "https://answers.delivery/clouddisk",
       "races": [],
       "office": "https://tablif.com/town/9da9f55f-89a6-499d-bda8-e81079c52d53"
     },
@@ -1090,8 +1090,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-16",
       "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/fish-voice.md",
+      "answers": "https://answers.delivery/fish-voice",
       "races": [],
       "office": "https://tablif.com/town/24b7cb45-5965-4855-9ef3-548723981ad2"
     },
@@ -1243,8 +1243,8 @@
       "topic": "Developer",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/holdahug.md",
+      "answers": "https://answers.delivery/holdahug",
       "races": [],
       "office": "https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff"
     },
@@ -1461,8 +1461,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-16",
       "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/happywan.md",
+      "answers": "https://answers.delivery/happywan",
       "races": [],
       "office": "https://tablif.com/town/fa7ed233-9c3e-426e-acc9-0a63861e9df8"
     },
@@ -1842,19 +1842,6 @@
       "office": "https://tablif.com/town/ac8ab7b1-ff69-4ecd-97e0-6b427835e5d8"
     },
     {
-      "id": "301081",
-      "name": "Local LLM VRAM Calculator",
-      "url": "https://www.freetoolwise.com/tools/llm-vram-calculator",
-      "tagline": "Estimate GPU VRAM, KV cache & llama.cpp flags for local LLMs",
-      "topic": "Developer",
-      "firstSeen": "2026-11-11",
-      "verifiedAt": "2026-11-27",
-      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freetoolwise.md",
-      "answers": "https://answers.delivery/freetoolwise",
-      "races": [],
-      "office": "https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9"
-    },
-    {
       "id": "275563",
       "name": "LockinTown",
       "url": "https://lockintown.app/",
@@ -1957,6 +1944,19 @@
       "answers": "https://answers.delivery/mbeng-ton-parcours-pour-etudier-en-france",
       "races": [],
       "office": "https://tablif.com/town/c0f049ce-e1d9-43bb-a3c8-a9324cc8cc41"
+    },
+    {
+      "id": "301081",
+      "name": "MCP Config Validator",
+      "url": "https://www.freetoolwise.com/tools/mcp-config-validator",
+      "tagline": "Validate mcp.json & mask .env secrets 100% locally",
+      "topic": "Developer",
+      "firstSeen": "2026-11-11",
+      "verifiedAt": "2026-11-27",
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freetoolwise.md",
+      "answers": "https://answers.delivery/freetoolwise",
+      "races": [],
+      "office": "https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9"
     },
     {
       "id": "209405",
@@ -2088,8 +2088,8 @@
       "topic": "Visual and media",
       "firstSeen": "2026-09-07",
       "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/modelfy-3d.md",
+      "answers": "https://answers.delivery/modelfy-3d",
       "races": [],
       "office": "https://tablif.com/town/7121b55b-34f2-4de7-862d-b77883f8879d"
     },
@@ -2114,8 +2114,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-12-10",
       "verifiedAt": "2026-12-14",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/mostashaar.md",
+      "answers": "https://answers.delivery/mostashaar",
       "races": [],
       "office": "https://tablif.com/town/55c10883-88a7-4af2-8151-1a2c5725fa9f"
     },
@@ -2168,6 +2168,19 @@
       "office": "https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b"
     },
     {
+      "id": "625854",
+      "name": "Muse Video 2",
+      "url": "https://muse-video-2.net",
+      "tagline": null,
+      "topic": "Industry",
+      "firstSeen": "2026-12-19",
+      "verifiedAt": "2026-12-19",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/1cd1a57a-7ff5-47d1-81be-df04be4328b0"
+    },
+    {
       "id": "612920",
       "name": "My Attractiveness Test",
       "url": "https://myattractivenesstest.org",
@@ -2188,8 +2201,8 @@
       "topic": "AI and agents",
       "firstSeen": "2026-12-16",
       "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/nano-banana-3.md",
+      "answers": "https://answers.delivery/nano-banana-3",
       "races": [],
       "office": "https://tablif.com/town/59671537-3c6c-4427-a68c-17f68cb87dbc"
     },
@@ -2236,8 +2249,8 @@
       "topic": "Data",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/nooksaas.md",
+      "answers": "https://answers.delivery/nooksaas",
       "races": [],
       "office": "https://tablif.com/town/6e50f284-d371-4ce3-98cb-2d2498a70c4d"
     },
@@ -2493,8 +2506,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/perksaas.md",
+      "answers": "https://answers.delivery/perksaas",
       "races": [],
       "office": "https://tablif.com/town/59c11b4c-0079-4d31-89e7-1b37dc9cff8d"
     },
@@ -2633,8 +2646,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-09-14",
       "verifiedAt": "2026-12-14",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/productmanagementjobcom.md",
+      "answers": "https://answers.delivery/productmanagementjobcom",
       "races": [],
       "office": "https://tablif.com/town/401d60ab-1614-4f3f-94dc-55f58ae79dc6"
     },
@@ -3013,8 +3026,8 @@
       "topic": "Startup",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/saas-roam.md",
+      "answers": "https://answers.delivery/saas-roam",
       "races": [],
       "office": "https://tablif.com/town/6cefb485-8e00-4b36-9197-17a06f6d7153"
     },
@@ -3026,8 +3039,8 @@
       "topic": "Startup",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/saas-rune.md",
+      "answers": "https://answers.delivery/saas-rune",
       "races": [],
       "office": "https://tablif.com/town/bda73373-86cf-4c0c-8979-d15adfa75c6e"
     },
@@ -3322,8 +3335,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-16",
       "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/spritemo.md",
+      "answers": "https://answers.delivery/spritemo",
       "races": [],
       "office": "https://tablif.com/town/2786d148-945f-448d-a668-c6274b00d9ca"
     },
@@ -3339,6 +3352,19 @@
       "answers": "https://answers.delivery/stage-tour-guide",
       "races": [],
       "office": "https://tablif.com/town/897e34a6-1344-428b-9530-eca9e15f2997"
+    },
+    {
+      "id": "437449",
+      "name": "Standup Town",
+      "url": "https://standup.town/",
+      "tagline": "Standup Town: a daily standup for projects. What shipped, what's next, where you're stuck. Other founders see it and answer.",
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-02",
+      "verifiedAt": "2026-12-19",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/122a442b-5784-4d24-8235-57b1a93260f1"
     },
     {
       "id": "297946",
@@ -3627,8 +3653,8 @@
       "topic": "Personal",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/tool-pavilion.md",
+      "answers": "https://answers.delivery/tool-pavilion",
       "races": [],
       "office": "https://tablif.com/town/1d679531-9cf4-457d-9dfa-b0b849d973db"
     },
@@ -3640,8 +3666,8 @@
       "topic": "Education",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/tool-terrace.md",
+      "answers": "https://answers.delivery/tool-terrace",
       "races": [],
       "office": "https://tablif.com/town/3081a59d-f677-4b5e-937f-a1944d1fc6fe"
     },
@@ -3781,8 +3807,8 @@
       "topic": "Personal",
       "firstSeen": "2026-12-07",
       "verifiedAt": "2026-12-07",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/v1be-marketing.md",
+      "answers": "https://answers.delivery/v1be-marketing",
       "races": [],
       "office": "https://tablif.com/town/b5554769-87a6-419e-8338-e8c66b2f568c"
     },
@@ -3964,8 +3990,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-16",
       "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/whisper-web.md",
+      "answers": "https://answers.delivery/whisper-web",
       "races": [],
       "office": "https://tablif.com/town/a48d8826-4380-4e84-b6d5-5404225e3ab7"
     },
@@ -4133,6 +4159,10 @@
         {
           "title": "AccuBattery vs GSam Battery Monitor vs Battery Guru for finding out why your Wear OS watch battery drains, and the dark horse",
           "url": "https://darkhorsepick.com/accubattery-vs-gsam-vs-battery-guru-for-wear-os-battery-drain"
+        },
+        {
+          "title": "Energy Monitor vs Wear Battery Guardian vs Wear Battery Monitor for finding out whether a setting you changed really made your Wear OS watch battery last longer, and the dark horse",
+          "url": "https://darkhorsepick.com/energy-monitor-vs-wear-battery-guardian-vs-wear-battery-monitor-for-testing-a-battery-fix-on-wear-os"
         }
       ],
       "office": "https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b"

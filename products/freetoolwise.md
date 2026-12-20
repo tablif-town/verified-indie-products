@@ -1,12 +1,12 @@
-# Local LLM VRAM Calculator
+# MCP Config Validator
 
-Estimate GPU VRAM, KV cache & llama.cpp flags for local LLMs
+Validate mcp.json & mask .env secrets 100% locally
 
-- **Site:** [freetoolwise.com/tools/llm-vram-calculator](https://www.freetoolwise.com/tools/llm-vram-calculator)
+- **Site:** [freetoolwise.com/tools/mcp-config-validator](https://www.freetoolwise.com/tools/mcp-config-validator)
 - **Topic:** [Developer](../topics/developer.md)
 - **Ownership verified:** 2026-11-27
 
-Calculate exact GPU VRAM, KV cache, and system RAM needed to run local LLMs in llama.cpp. Supports 8B–120B MoE & custom models, GGUF (Q4\_K\_M, Q5\_K\_M, Q6\_K, Q8\_0), MXFP4, FP16, and KV cache quantization (FP16, Q8\_0, Q4\_0) with instant -ngl offload and ready-to-run llama-cli commands. 100% free & in-browser.
+Never paste claude\_desktop\_config.json,cursor/mcp.json, orenv keys into cloud validators. MCP Config Validator checks Claude Desktop, Cursor, and VS Code MCP schemas 100% locally in browser RAM, catches Windows npx ENOENT issues and insecure HTTP endpoints, flags hardcoded secrets, and masks them in 1 click. Paired with our localenv Secret Masker and ChatGPT Formatting Cleaner — zero uploads, no signup, free forever.
 
 ## Quick answers
 

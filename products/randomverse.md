@@ -341,6 +341,18 @@ No. A deleted post is removed from the platform completely, so its numbers go wi
 
 > The deleted post is removed from the platform completely.
 
+### Can I save posts without signing up?
+
+No. You can browse without an account, but saving favorites, posting and editing your profile need one.
+
+> An account is only needed for features such as posting, favorites, and profile customization.
+
+### Does my profile change what shows up in my feed?
+
+No. The feed is not built around your profile, how popular you are or where you are.
+
+> Your experience isn't built around your personal profile, popularity, or location.
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

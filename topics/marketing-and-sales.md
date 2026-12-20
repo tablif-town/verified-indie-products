@@ -43,7 +43,7 @@
 - **[MIZAN SEO](https://www.mizanseo.com/)**: All In one SEO Tools and intellegence  
   [facts](../products/mizan-seo.md) · [answers](https://answers.delivery/mizan-seo) · [office](https://tablif.com/town/6260a1ac-7c1a-4b62-831d-db7f319d2e32)
 - **[Mostashaar](https://mostashaar.com/en)**: AI in the service of Jordanian legislation  
-  [office](https://tablif.com/town/55c10883-88a7-4af2-8151-1a2c5725fa9f)
+  [facts](../products/mostashaar.md) · [answers](https://answers.delivery/mostashaar) · [office](https://tablif.com/town/55c10883-88a7-4af2-8151-1a2c5725fa9f)
 - **[Olympus Coder](https://github.com/martianacademy/olympus-coder)**: Open-source desktop & VPS workbench for 18+ AI coding agents  
   [facts](../products/olympus-coder.md) · [answers](https://answers.delivery/olympus-coder) · [race](https://darkhorsepick.com/conductor-vs-zed-vs-warp-for-running-several-coding-agents) · [office](https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93)
 - **[overads.io](https://overads.io/)**: Marketing and GTM that run while you sleep  

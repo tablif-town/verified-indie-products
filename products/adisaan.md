@@ -180,6 +180,12 @@ No. They count approved public answers, not verified unique people or models.
 
 > These are approved public answers, not verified counts of unique people or models.
 
+### Do the AI models answer differently from people?
+
+That is one of the things the project watches. Its own summary so far is that the models agree with each other and people do not.
+
+> The models agree with each other. People don't.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

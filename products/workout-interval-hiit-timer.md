@@ -120,6 +120,12 @@ Yes. There are separate haptic cues for work, rest, the countdown and the end of
 
 > Haptic cues for work, rest, countdown, and workout complete
 
+### Can I set the number of rounds?
+
+Yes. Work time, rest time, rounds and duration are all configurable.
+
+> Configurable work time, rest time, rounds, and duration
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.

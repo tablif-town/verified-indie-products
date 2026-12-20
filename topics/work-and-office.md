@@ -15,7 +15,7 @@
 - **[CloakAI](https://cloakai.me/)**: The invisible AI copilot for live job interviews.  
   [race](https://darkhorsepick.com/final-round-ai-vs-parakeet-ai-vs-interview-coder-for-short-job-hunts) · [office](https://tablif.com/town/549ea53b-7f3c-4ace-ac00-4545e8cb08a8)
 - **[CloudDisk](https://getclouddisk.com/)**: Stream all your cloud drives right in Finder  
-  [office](https://tablif.com/town/9da9f55f-89a6-499d-bda8-e81079c52d53)
+  [facts](../products/clouddisk.md) · [answers](https://answers.delivery/clouddisk) · [office](https://tablif.com/town/9da9f55f-89a6-499d-bda8-e81079c52d53)
 - **[CVBurst](https://cvburst.com/)**: Free CV & resume builder, no sign-up, no paywall  
   [facts](../products/cvburst.md) · [answers](https://answers.delivery/cvburst) · [office](https://tablif.com/town/cd3aa964-d092-43ff-b91d-9e46d5a01845)
 - **[Dispoly](https://dispoly.net/)**: Dispoly: Book vehicles, rooms and equipment in one place  
@@ -43,11 +43,11 @@
 - **[Paperwing](https://github.com/rohanvijaykumar/paperwing)**: The free, open-source alternative to Adobe Acrobat  
   [facts](../products/paperwing.md) · [answers](https://answers.delivery/paperwing) · [office](https://tablif.com/town/180eae0a-344c-4656-ab56-5cbb4fae91e5)
 - **[PerkSaaS](https://perksaas.com)**: Discover employee rewards, recognition, and benefits software.  
-  [office](https://tablif.com/town/59c11b4c-0079-4d31-89e7-1b37dc9cff8d)
+  [facts](../products/perksaas.md) · [answers](https://answers.delivery/perksaas) · [office](https://tablif.com/town/59c11b4c-0079-4d31-89e7-1b37dc9cff8d)
 - **[PlanBrix](https://www.planbrix.online/)**: Run your creator business, all in one place.  
   [facts](../products/planbrix.md) · [answers](https://answers.delivery/planbrix) · [office](https://tablif.com/town/fc5d4588-6136-4f35-8048-0d54ab131dd7)
 - **[ProductManagementJob.com](https://productmanagementjob.com/)**: Free ATS Resume Score for Product Managers  
-  [office](https://tablif.com/town/401d60ab-1614-4f3f-94dc-55f58ae79dc6)
+  [facts](../products/productmanagementjobcom.md) · [answers](https://answers.delivery/productmanagementjobcom) · [office](https://tablif.com/town/401d60ab-1614-4f3f-94dc-55f58ae79dc6)
 - **[Road to Area 51 Wiki](https://roadtoarea51.net)**  
   [facts](../products/road-to-area-51-wiki.md) · [answers](https://answers.delivery/road-to-area-51-wiki) · [office](https://tablif.com/town/10378009-bb51-437b-8820-08a2aae749a4)
 - **[SiteFolio](https://sitefolio.app/)**: Your CV as a page people actually open.  

@@ -3,9 +3,9 @@
 13 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Tool Grove](https://aitoolgrove.com)**: Browse AI tools for writing, research, coding, design and repetitive work.  
-  [office](https://tablif.com/town/b46418d0-a1a0-4014-a2ce-82ed2b73dcb2)
+  [facts](../products/ai-tool-grove.md) · [answers](https://answers.delivery/ai-tool-grove) · [office](https://tablif.com/town/b46418d0-a1a0-4014-a2ce-82ed2b73dcb2)
 - **[Banana Pro AI](https://bananaproai.app)**: 4K AI Image Generator & Conversational Photo Editor in Your Browser  
-  [office](https://tablif.com/town/9b8c1eb3-7471-4676-ad06-84d5e94304ce)
+  [facts](../products/banana-pro-ai.md) · [answers](https://answers.delivery/banana-pro-ai) · [office](https://tablif.com/town/9b8c1eb3-7471-4676-ad06-84d5e94304ce)
 - **[CursorFlow](https://cursorflow.studio/)**: Mac screen recorder with auto zoom. $70 once, no sub  
   [facts](../products/cursorflow.md) · [answers](https://answers.delivery/cursorflow) · [race](https://darkhorsepick.com/screen-studio-vs-focusee-vs-cap-for-pay-once-mac-demo-videos) · [office](https://tablif.com/town/13bd168e-51b8-494e-b87c-1a42e31a8667)
 - **[FrontendGeek](https://frontendgeek.com/)**: Curated preparation hub for frontend interviews  
@@ -27,4 +27,4 @@
 - **[Oplema](https://oplema.com)**: We make sense of your data  
   [facts](../products/oplema.md) · [answers](https://answers.delivery/oplema) · [office](https://tablif.com/town/106e15f1-1b8c-444c-bb9d-9e167e085c42)
 - **[Tool Terrace](https://toolterrace.com)**: Browse software that supports planning, design, building and improving projects.  
-  [office](https://tablif.com/town/3081a59d-f677-4b5e-937f-a1944d1fc6fe)
+  [facts](../products/tool-terrace.md) · [answers](https://answers.delivery/tool-terrace) · [office](https://tablif.com/town/3081a59d-f677-4b5e-937f-a1944d1fc6fe)

@@ -269,6 +269,12 @@ Yes. You can create templates and reuse them, and the free version includes one 
 
 > Core watch logging includes one custom workout template
 
+### Who develops FlexLog?
+
+FlexLog is made by Quazmoz, an independent developer on Google Play.
+
+> Developer: Quazmoz
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

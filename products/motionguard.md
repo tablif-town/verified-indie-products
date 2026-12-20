@@ -234,6 +234,18 @@ The charger removal trigger does not switch on. The app shows that charging is u
 
 > If charging is unavailable, the app shows that state instead of presenting the trigger as active.
 
+### What does the trigger history show?
+
+When the phone was armed, what set the alarm off, the sensitivity you picked, rough movement evidence, the charger state and when you disarmed.
+
+> Review when the phone was armed, what triggered the alarm, selected sensitivity, coarse movement evidence, charger state, and disarm time.
+
+### Does the watch or the phone decide when the alarm goes off?
+
+The phone. The watch only mirrors the phone's last known status, and its alerts depend on the connection.
+
+> The phone remains authoritative, and watch delivery depends on connectivity.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

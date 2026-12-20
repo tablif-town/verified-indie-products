@@ -336,6 +336,12 @@ Yes. Hybrid architecture is one of the three paths offered, and the work include
 
 > how to route between both without creating operational debt
 
+### Can you help harden an AI platform we already run?
+
+Yes. The Custom AI Architecture package covers mixed environments, migration decisions and platform hardening.
+
+> Custom-scoped delivery for mixed environments, migration decisions, platform hardening, or unclear architecture direction.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

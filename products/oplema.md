@@ -82,6 +82,12 @@ Up to 5 minutes per run, for both on-demand and scheduled runs. Boot time and fa
 
 > Up to 5 minutes a run; boot time and failed runs count.
 
+### Can I build in Oplema from Claude or another agent?
+
+Yes. You can connect over MCP through a CLI or an app such as ChatGPT or Claude.
+
+> Connect with MCP through CLI or an App like ChatGPT or Claude
+
 ## What it does not do
 
 - It doesn't allow cloud execution runs to exceed 5 minutes per run.

@@ -312,6 +312,18 @@ Yes, as a quick reference. Measure from the same spot with each bulb and compare
 
 > General ambient light reference from your wrist
 
+### Can I check how dark a bedroom is in the evening?
+
+Yes. There is an evening mode for evening light awareness, and the reading gives you a rough number to compare nights or lamps.
+
+> Indoor, outdoor, and evening light awareness
+
+### Can it show the darkest point as I walk around a room?
+
+Yes. Keep a session running while you move, and the session minimum shows the lowest reading it saw.
+
+> track session min, max, average, and duration
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

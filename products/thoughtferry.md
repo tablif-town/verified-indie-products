@@ -72,6 +72,18 @@ No. It moves captures into the tools and files you already use, and those stay t
 
 > ThoughtFerry helps move captured content into the tools and files you already use rather than trying to replace them with another all-in-one workspace.
 
+### Does the webhook have to be my own?
+
+Yes. Webhook delivery goes to HTTPS endpoints that you own and set up for your own workflows.
+
+> User-owned HTTPS webhooks for custom workflows and automations
+
+### How do Markdown files get written?
+
+Through Android's Storage Access Framework, the standard system picker, so you choose the location yourself.
+
+> Markdown files through Android’s Storage Access Framework
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.

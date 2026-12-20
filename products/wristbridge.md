@@ -144,6 +144,12 @@ No. Sources are read-only. WristBridge reads values and never sends commands to 
 
 > the finished source is read-only: WristBridge reads values and never sends commands to your services.
 
+### How often do values update?
+
+Not in real time. API refreshes and phone battery updates follow Android's background scheduling and your network, so the timing varies.
+
+> Updates are not real time. API refreshes and phone battery updates follow Android's background scheduling and your network, so timing varies.
+
 ## What it does not do
 
 - It doesn't operate as a standalone watch application without an Android phone.

@@ -141,12 +141,12 @@
 - **[ThoughtFerry](https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry)**: Capture a thought now, send it where it belongs later  
   [facts](../products/thoughtferry.md) · [answers](https://answers.delivery/thoughtferry) · [race](https://darkhorsepick.com/google-keep-vs-obsidian-vs-todoist-for-quick-capture-on-android) · [office](https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda)
 - **[Tool Pavilion](https://toolpavilion.com)**  
-  [office](https://tablif.com/town/1d679531-9cf4-457d-9dfa-b0b849d973db)
+  [facts](../products/tool-pavilion.md) · [answers](https://answers.delivery/tool-pavilion) · [office](https://tablif.com/town/1d679531-9cf4-457d-9dfa-b0b849d973db)
 
 ## V
 
 - **[v1be marketing](https://v1be.io)**: v1be.io is an AI-native marketing platform that helps teams grow across search and AI answers.  
-  [office](https://tablif.com/town/b5554769-87a6-419e-8338-e8c66b2f568c)
+  [facts](../products/v1be-marketing.md) · [answers](https://answers.delivery/v1be-marketing) · [office](https://tablif.com/town/b5554769-87a6-419e-8338-e8c66b2f568c)
 - **[Valeri](https://valeri.tech/)**: Indie games & apps, ranked by players, not budgets  
   [facts](../products/valeri.md) · [answers](https://answers.delivery/valeri) · [office](https://tablif.com/town/d384e734-805e-4369-a3df-2ba16dcdd083)
 - **[VaultShield](https://vaultshield.app)**: Encrypted photo and video vault for iPhone and iPad. No account.  

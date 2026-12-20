@@ -330,6 +330,18 @@ Six. Pick the one that matches how you count, for example one at a time or a who
 
 > Choose from six step sizes
 
+### Will it run on a Google Pixel Watch?
+
+It is a standalone Wear OS app, so it is meant for Wear OS watches. The listing does not name individual models, so check that your watch runs Wear OS.
+
+> Tally Counter is a standalone Wear OS counter
+
+### Can I use it as a row counter for crochet?
+
+Yes. Any repeated count works, and you can name a counter for each project so rows do not get mixed up.
+
+> Count reps, laps, inventory or anything you need to keep track of.
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

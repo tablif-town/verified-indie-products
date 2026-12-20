@@ -120,6 +120,18 @@ Yes, with Lifetime Pro. You can pick weekday-only or weekend-only routines, or b
 
 > You can also choose weekday-only or weekend-only routines, or create one custom local start/end schedule with your own active days.
 
+### Is the step counter running all day?
+
+No. Step sensing only runs while a walking challenge is in progress, and raw sensor data is not stored.
+
+> Step sensing runs only while an active walking challenge is in progress, and raw sensor streams are not stored.
+
+### Does WalkReset work on an Apple Watch or a Fitbit?
+
+No. It is a Wear OS app, so it needs a Wear OS watch.
+
+> WalkReset puts recurring walking break reminders directly on your Wear OS watch
+
 ## What it does not do
 
 - It doesn't provide medical treatment or operate as a medical device.

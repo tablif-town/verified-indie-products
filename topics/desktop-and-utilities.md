@@ -49,6 +49,6 @@
 - **[WristLux](https://play.google.com/store/apps/details?id=com.quazmoz.wristlux)**: A light meter for quick lux checks from your Wear OS watch  
   [facts](../products/wristlux.md) · [answers](https://answers.delivery/wristlux) · [race](https://darkhorsepick.com/photone-vs-photometer-pro-vs-light-meter-for-wear-os-light-checks) · [office](https://tablif.com/town/c9266ab2-5c78-4662-8115-e9302ca21242)
 - **[WristRevive](https://play.google.com/store/apps/details?id=com.quazmoz.wristrevive)**: Test why your Wear OS watch battery drains so fast  
-  [facts](../products/wristrevive.md) · [answers](https://answers.delivery/wristrevive) · [race](https://darkhorsepick.com/accubattery-vs-gsam-vs-battery-guru-for-wear-os-battery-drain) · [office](https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b)
+  [facts](../products/wristrevive.md) · [answers](https://answers.delivery/wristrevive) · [race](https://darkhorsepick.com/accubattery-vs-gsam-vs-battery-guru-for-wear-os-battery-drain) · [race](https://darkhorsepick.com/energy-monitor-vs-wear-battery-guardian-vs-wear-battery-monitor-for-testing-a-battery-fix-on-wear-os) · [office](https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b)
 - **[Zillinity](https://spaces.zillinity.app/)**: Turn your mood into a personalized wellness space  
   [office](https://tablif.com/town/c6d4661a-8309-44f3-88e7-d88638d3e931)

@@ -78,6 +78,12 @@ Yes, with Pro. It includes calibration for pressure, altitude and sound.
 
 > Calibration for pressure, altitude and sound
 
+### Can the compass guide me to a bearing?
+
+Yes. Set a bearing target and the compass shows which way to turn, and it can vibrate when you are lined up.
+
+> Set a bearing target and the compass shows which way to turn, and it can vibrate when you line up.
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.

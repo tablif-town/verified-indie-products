@@ -1,6 +1,6 @@
 # Visual and media
 
-27 verified products. Part of [Verified indie products](../README.md).
+28 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -25,7 +25,7 @@
 - **[Mixify](https://github.com/scisims12/Mixify)**: Your music, your vibe — open source Android music player  
   [facts](../products/mixify.md) · [answers](https://answers.delivery/mixify) · [office](https://tablif.com/town/c742eaaf-9d7d-4fcd-9a8a-f53bc4570a9d)
 - **[Modelfy 3D](https://modelfy.art/)**: AI Image-to-3D & Text-to-3D Model Generator with Clean Mesh & PBR Textures  
-  [office](https://tablif.com/town/7121b55b-34f2-4de7-862d-b77883f8879d)
+  [facts](../products/modelfy-3d.md) · [answers](https://answers.delivery/modelfy-3d) · [office](https://tablif.com/town/7121b55b-34f2-4de7-862d-b77883f8879d)
 - **[PavoAI](https://pavoai.net/)**: One idea, every model, one finished video  
   [facts](../products/pavoai.md) · [answers](https://answers.delivery/pavoai) · [race](https://darkhorsepick.com/vidful-vs-goenhance-vs-vadoo-for-pay-once-ai-video-clips) · [office](https://tablif.com/town/52202f4d-e3e3-41d2-9c82-bfc7b9113e3e)
 - **[Petit Wiki](https://petitwiki.com)**  
@@ -44,6 +44,8 @@
   [facts](../products/resona.md) · [answers](https://answers.delivery/resona) · [office](https://tablif.com/town/0f75e715-1929-4f73-9c62-8940fb3c00c3)
 - **[southparkmaker](https://southparkmaker.com)**  
   [facts](../products/southparkmaker.md) · [answers](https://answers.delivery/southparkmaker) · [office](https://tablif.com/town/e0a04fb2-a0f9-48cc-b959-2728faffd2ee)
+- **[Standup Town](https://standup.town/)**: Standup Town: a daily standup for projects. What shipped, what's next, where you're stuck. Other founders see it and answer.  
+  [office](https://tablif.com/town/122a442b-5784-4d24-8235-57b1a93260f1)
 - **[Temp Mail](https://temp-mail.app)**  
   [facts](../products/temp-mail.md) · [answers](https://answers.delivery/temp-mail) · [office](https://tablif.com/town/45cd907a-7b53-48bc-ae7a-ca96d140716b)
 - **[Terndesk](https://terndesk.com/hello/producthunt)**: Fast keyboard-first email with a CLI. Your mail stays local.  

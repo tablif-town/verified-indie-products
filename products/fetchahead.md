@@ -234,6 +234,18 @@ No. The capture stays bounded, and you decide how far it expands.
 
 > while keeping the scope bounded and under your control
 
+### Does it work with feeds?
+
+Yes. Feeds can go into a pack alongside pages, files, PDFs and images.
+
+> Add pages, files, PDFs, images, feeds and supported public video files to packs you can return to later.
+
+### Can I pick which items refresh on their own?
+
+Yes. You choose the content that refreshes automatically, and it runs when your connection, storage and battery settings allow.
+
+> Choose content to refresh automatically when your connection, storage and battery settings allow.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

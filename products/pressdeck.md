@@ -330,6 +330,18 @@ On your phone. Button remapping and shortcut settings run on the device, with no
 
 > PressDeck’s core button remapping and shortcut configuration run on your device.
 
+### Can one press do different things depending on the app I am in?
+
+No. PressDeck is built for simple shortcuts that always do the same thing, not for conditional automation.
+
+> PressDeck is built for simple, predictable hardware button shortcuts rather than complex automation or macro workflows.
+
+### Will I see which gestures passed the test?
+
+Yes. The test reports what your phone actually supports, and only supported gestures are offered as shortcuts.
+
+> PressDeck reports tested support instead of promising universal compatibility.
+
 ## What it does not do
 
 - It doesn't remap the power button.

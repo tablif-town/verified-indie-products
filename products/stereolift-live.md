@@ -288,6 +288,18 @@ Yes. A Full HD desktop can be streamed at 720p, and a 4K desktop offers 1080p an
 
 > You can now stream a Full HD desktop at 720p even when the display offers only one resolution.
 
+### What if the Quest does not find my computer on its own?
+
+You can add the computer by its local IP address with Add server in the Quest app. Paired computers stay in the server list.
+
+> Add server in the Quest app lets you enter your computer’s local IP address when needed.
+
+### Can StereoLift Live start when I log in to my computer?
+
+Yes, on Windows and Ubuntu, if you turn it on. It is off by default.
+
+> Choose whether StereoLift Live opens when you sign in to Windows or Ubuntu. It is off by default.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

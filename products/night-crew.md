@@ -144,6 +144,18 @@ Builds an agent leaves running can keep the Mac awake for up to 2 hours, then no
 
 > Builds it left running get up to 2 hours.
 
+### Does Night Crew connect to the internet?
+
+Only for small checks: a daily update check, a signed status file and an anonymous count of running copies, a shorter hourly check-in, and a weekly licence check once you buy.
+
+> Daily: an update check, a small signed status file and a count of running copies with no identifier, all from the same server.
+
+### Is it on the Mac App Store?
+
+No. You download it only from nightcrewapp.com, and updates arrive inside the app.
+
+> Download Night Crew only from nightcrewapp.com.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

@@ -288,6 +288,18 @@ No. The importer for Tavern PNG cards, Chub JSON and World Info lorebooks works 
 
 > 1-Click Tavern PNG (V1-V3), Chub JSON, and World Info lorebook importer with zero server transmission.
 
+### Can I use it in my phone's browser without the app?
+
+Yes. It runs in the browser, so your characters and stories open on a phone, tablet or laptop.
+
+> Access your entire character roster and story multiverse instantly from your phone, tablet, or work laptop.
+
+### Do I need a fast computer?
+
+No, not for the cloud options. The free tier uses a platform-provided model, and your own API key runs on the provider's side. Only local models like Ollama need your own hardware.
+
+> play free on the Free tier with a platform-provided curated model
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.
