@@ -1,6 +1,6 @@
 # AI and agents
 
-25 verified products. Part of [Verified indie products](../README.md).
+26 verified products. Part of [Verified indie products](../README.md).
 
 - **[AELDER](https://aelder.dev)**  
   [facts](../products/aelder.md) · [answers](https://answers.delivery/aelder) · [office](https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4)
@@ -50,5 +50,7 @@
   [office](https://tablif.com/town/a4f419c6-4b3d-476e-b9be-98cbadaad531)
 - **[The Codex AI](https://thecodexai.com/)**: Immersive multimodal AI storytelling & roleplay sandbox  
   [facts](../products/the-codex-ai.md) · [answers](https://answers.delivery/the-codex-ai) · [race](https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay) · [race](https://darkhorsepick.com/sillytavern-vs-agnai-vs-risuai-for-roleplay-in-the-browser) · [office](https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24)
+- **[Vibe Console](https://vibeconsole.dev/)**: Your AI agent team on Mac and iPhone  
+  [office](https://tablif.com/town/940aad54-3aae-46e1-8cbd-14abca9d1b11)
 - **[Zambo: The verifiable work layer for AI](https://zambo.dev/)**: Zambo, by Brennan Zambo: the verifiable work layer for AI. AER-1 receipts.  
   [facts](../products/zambo.md) · [answers](https://answers.delivery/zambo) · [race](https://darkhorsepick.com/langsmith-vs-langfuse-vs-helicone-for-client-proof) · [race](https://darkhorsepick.com/zapier-mcp-vs-composio-vs-pipedream-for-one-time-ai-tool-access) · [office](https://tablif.com/town/9c321314-f71a-453a-ab69-71c3387ecdd8)

@@ -318,6 +318,18 @@ Yes. Onboarding a new client is one of its use cases, with a full SEO checklist 
 
 > Onboarding d’un nouveau client : check-list SEO complète en une seule interface.
 
+### Do I have to set up the crawl myself?
+
+No. You enter the site's URL, pick the analysis modules and the crawl starts automatically.
+
+> Lancement automatique du crawl
+
+### Can I choose which checks to run?
+
+Yes. You select the analysis modules when you start an audit, so you only run what the mission needs.
+
+> Sélection des modules d'analyse
+
 ## What it does not do
 
 - It doesn't replace the expertise of an SEO agency. It helps you structure and present that expertise.

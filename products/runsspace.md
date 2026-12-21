@@ -124,6 +124,18 @@ A small live image for your own site that shows your rocket's fuel and links bac
 
 > A small live image for your own site that shows your rocket's fuel and links back to its page.
 
+### How does a brand-new product get its first votes?
+
+Everyone gets one free launch fuel a day for a rocket launched in the last 7 days, and Mission Control points every maker at three young rockets a day.
+
+> Mission Control points every maker at three young rockets a day, fewest fuel first.
+
+### Can a company sponsor the race?
+
+Yes. Brands can sponsor the race from $55 for four weeks, which adds a name and a link under the race.
+
+> A sponsor line. From $55 for 4 race weeks: a name and a link under the race.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

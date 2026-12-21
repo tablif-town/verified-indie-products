@@ -19,7 +19,7 @@
 - **[Muchhad Quiz](https://muchhad-quiz.cc.cd/)**: Kahoot killer: Free, no-signup live quizzes for 150+ players  
   [office](https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b)
 - **[My Attractiveness Test](https://myattractivenesstest.org)**  
-  [office](https://tablif.com/town/c0a28f09-1e65-4919-8d2f-e24046bce1a0)
+  [facts](../products/my-attractiveness-test.md) · [answers](https://answers.delivery/my-attractiveness-test) · [office](https://tablif.com/town/c0a28f09-1e65-4919-8d2f-e24046bce1a0)
 - **[Palette Studio: Color Maker](https://play.google.com/store/apps/details?id=com.palettestudioo.app)**: Your creative studio for colours, gradients & wallpapers  
   [facts](../products/palette-studio-color-maker.md) · [answers](https://answers.delivery/palette-studio-color-maker) · [office](https://tablif.com/town/110d0761-6f3c-4ebc-a018-9e117b9c7e66)
 - **[PerfOS](https://perfos.pl/)**: AI that creates, launches and optimizes your Meta Ads 24/7.  

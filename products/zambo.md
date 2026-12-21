@@ -240,6 +240,18 @@ Yes. Verified Pilot Entry is $149 one time, and a Full Pilot is $999, which incl
 
 > New Full Pilot purchases are $999 and include a Zambo Lifetime Pass.
 
+### Is the continuity handle a login?
+
+No. It is an anonymous identifier for picking work back up, not authentication or payment authorisation, but keep it private because it can retrieve saved facts.
+
+> The handle is an anonymous continuity identifier, not authentication or payment authorization.
+
+### Does a pass include anything besides Zambo's own tools?
+
+Yes. Either pass includes ZAMBOT Sparks access, ProvibeCode audit access and a BaseHawk key with 500 calls a day, each with its own allowances.
+
+> BaseHawk key with 500 calls/day
+
 ## What it does not do
 
 - It doesn't cover the costs of third-party AI subscriptions or compute.

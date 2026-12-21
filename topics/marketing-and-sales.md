@@ -1,6 +1,6 @@
 # Marketing and sales
 
-34 verified products. Part of [Verified indie products](../README.md).
+35 verified products. Part of [Verified indie products](../README.md).
 
 - **[AdiSaan](https://adisaan.com/)**: An open observatory where people and AI models answer honest questions side by side  
   [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
@@ -62,6 +62,8 @@
   [facts](../products/sellio.md) · [answers](https://answers.delivery/sellio) · [office](https://tablif.com/town/4ccf429a-bc40-4c14-9efa-084e1988f38d)
 - **[SerionFlow](https://serionflow.com/)**: SerionFlow turns your domain into an SEO engine for Google, Bing, and AI  
   [facts](../products/serionflow.md) · [answers](https://answers.delivery/serionflow) · [office](https://tablif.com/town/9674de48-0157-4a8c-b191-a43de397d126)
+- **[Stack Directory](https://stackdirectory.com/)**: Where Productivity Stacks Up  
+  [office](https://tablif.com/town/553103b3-c0c7-43ee-854f-d6f1c03c7971)
 - **[Tablif](https://tablif.com/)**: Every new product launch gets a 3D office in Tablif Town. Founders claim theirs, publish pages and climb a weekly Season 1 ranking.  
   [office](https://tablif.com/town/eb2611a1-007f-48b3-8325-6ce864bc2eb9)
 - **[Upbiddr](https://www.upbiddr.com/)**: Showcase your project with a free profile and Ranking Card  

@@ -342,6 +342,12 @@ Yes. The test reports what your phone actually supports, and only supported gest
 
 > PressDeck reports tested support instead of promising universal compatibility.
 
+### Which camera app does the camera shortcut open?
+
+It sends Android an ordinary camera request, so your phone opens its camera app the usual way.
+
+> the app fires an ordinary camera intent with no lock-screen bypass
+
 ## What it does not do
 
 - It doesn't remap the power button.
@@ -378,6 +384,7 @@ Yes. The test reports what your phone actually supports, and only supported gest
 - [How to set up more than one volume button shortcut](https://answers.delivery/pressdeck/how-to-set-up-more-than-one-volume-button-shortcut)
 - [How to open a settings screen with a phone button](https://answers.delivery/pressdeck/open-android-settings-with-volume-button)
 - [How to open the camera faster with a volume button](https://answers.delivery/pressdeck/open-camera-with-volume-button-android)
+- [How to open Google Wallet with a phone button shortcut](https://answers.delivery/pressdeck/open-google-wallet-shortcut)
 - [How to open Gemini from a phone side button](https://answers.delivery/pressdeck/remap-bixby-button-to-gemini)
 - [How to remap a Bixby or AI button without rooting](https://answers.delivery/pressdeck/remap-bixby-button-without-root)
 - [How to use your Android volume buttons as shortcuts](https://answers.delivery/pressdeck/remap-volume-buttons-android-free)

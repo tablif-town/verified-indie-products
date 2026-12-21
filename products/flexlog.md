@@ -275,6 +275,24 @@ FlexLog is made by Quazmoz, an independent developer on Google Play.
 
 > Developer: Quazmoz
 
+### Can a finished phone session become a routine?
+
+Yes. In the phone app you can review a completed workout and save it as a new routine.
+
+> Review completed workouts and save a past session as a new routine
+
+### What does the free watch version include?
+
+One custom workout template and the last seven days of watch workout history. Pro adds more templates, custom exercises and older history.
+
+> Core watch logging includes one custom workout template and access to the last seven days of watch workout history.
+
+### Does the watch need my phone nearby during a workout?
+
+No. Core watch logging works without a phone connection.
+
+> Core watch workout logging works without a phone connection.
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

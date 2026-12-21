@@ -353,6 +353,18 @@ No. The feed is not built around your profile, how popular you are or where you 
 
 > Your experience isn't built around your personal profile, popularity, or location.
 
+### Can I see numbers for one post instead of my whole account?
+
+Yes. Engagement insights include views, shares, favorites and countries, and you can look at individual posts.
+
+> It shows views, shares, favorites, countries, and insights of individual posts.
+
+### What can I do with a post apart from scrolling past it?
+
+You can save it, share it or report it. The team says it is working on other ways to respond to a post and its creator including ordinary comments.
+
+> For now, the interaction is limited to saving, sharing and reporting
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

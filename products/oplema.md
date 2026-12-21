@@ -88,6 +88,12 @@ Yes. You can connect over MCP through a CLI or an app such as ChatGPT or Claude.
 
 > Connect with MCP through CLI or an App like ChatGPT or Claude
 
+### Can Oplema write results back to my database or spreadsheet?
+
+For many sources, yes. It reads from 20 sources and writes back to 13, including databases and Google Sheets; business apps such as HubSpot or Stripe are read only.
+
+> Oplema reads from 20 sources and writes results back to 13 of them.
+
 ## What it does not do
 
 - It doesn't allow cloud execution runs to exceed 5 minutes per run.
@@ -104,6 +110,7 @@ Yes. You can connect over MCP through a CLI or an app such as ChatGPT or Claude.
 
 ## Longer reads
 
+- [How to build an automated monthly report from exports](https://answers.delivery/oplema/automated-monthly-report)
 - [How to trace raw data numbers back to source](https://answers.delivery/oplema/how-to-trace-raw-data-numbers-back-to-source)
 
 ---

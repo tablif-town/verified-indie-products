@@ -342,6 +342,12 @@ Yes. Any repeated count works, and you can name a counter for each project so ro
 
 > Count reps, laps, inventory or anything you need to keep track of.
 
+### Can I use it for a traffic count?
+
+Yes. Give each type of vehicle or person its own named counter and tap as they pass.
+
+> Count laps, reps, people and more from your Wear OS watch
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.
@@ -383,6 +389,7 @@ Yes. Any repeated count works, and you can name a counter for each project so ro
 - [Keeping track of knitting rows and pattern repeats](https://answers.delivery/tally-counter-app-for-wear-os/keeping-track-of-knitting-rows-and-pattern-repeats)
 - [How to keep a daily prayer count with rounds](https://answers.delivery/tally-counter-app-for-wear-os/prayer-tracker-app)
 - [How to count knitting rows from your watch](https://answers.delivery/tally-counter-app-for-wear-os/row-counter-app-for-knitting)
+- [How to count running laps on a track with a watch](https://answers.delivery/tally-counter-app-for-wear-os/running-lap-counter-watch)
 - [Shiny hunting counter checklist for long hunts](https://answers.delivery/tally-counter-app-for-wear-os/shiny-hunting-counter-checklist-for-long-hunts)
 - [How to stop stray taps from changing your count](https://answers.delivery/tally-counter-app-for-wear-os/stop-accidental-taps-changing-watch-counter)
 - [How to count people coming through a door](https://answers.delivery/tally-counter-app-for-wear-os/tally-counter-for-wear-os-watch)

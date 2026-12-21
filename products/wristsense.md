@@ -84,6 +84,12 @@ Yes. Set a bearing target and the compass shows which way to turn, and it can vi
 
 > Set a bearing target and the compass shows which way to turn, and it can vibrate when you line up.
 
+### Which languages is the app in?
+
+English, German, Spanish, Italian, Japanese and Korean.
+
+> WristSense is available in English, German, Spanish, Italian, Japanese and Korean.
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.
@@ -101,6 +107,7 @@ Yes. Set a bearing target and the compass shows which way to turn, and it can vi
 ## Longer reads
 
 - [How to use a barometer app on a Wear OS watch](https://answers.delivery/wristsense/barometer-app-for-wear-os)
+- [How to use a decibel meter on a Galaxy Watch](https://answers.delivery/wristsense/decibel-meter-galaxy-watch)
 
 ## Raced against well-known names
 

@@ -126,6 +126,18 @@ Yes. Work time, rest time, rounds and duration are all configurable.
 
 > Configurable work time, rest time, rounds, and duration
 
+### Can I start my usual workout without digging through menus?
+
+Yes. The Wear OS Tile opens your last preset, and a watch face complication shows the timer status.
+
+> A Tile starts your last preset and a complication shows timer status.
+
+### Does it count my AMRAP rounds?
+
+No round counter is described. It times the AMRAP block, from 1 to 60 minutes, and you keep your own count.
+
+> AMRAP: one block from 1 to 60 minutes
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.

@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-20",
-  "count": 298,
+  "updated": "2026-12-21",
+  "count": 307,
   "products": [
     {
       "id": "574045",
@@ -95,6 +95,19 @@
         }
       ],
       "office": "https://tablif.com/town/7ac422a9-3005-444e-8b5c-717410d25b6d"
+    },
+    {
+      "id": "636242",
+      "name": "AI Music Generator",
+      "url": "https://ai-music-generator.io",
+      "tagline": "Turn lyrics or a description into a song or instrumental and download an MP3.",
+      "topic": "Industry",
+      "firstSeen": "2026-12-20",
+      "verifiedAt": "2026-12-20",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/fcd65fe4-25e9-4653-824a-11319c5496fb"
     },
     {
       "id": "400517",
@@ -1584,6 +1597,19 @@
       "office": "https://tablif.com/town/a17405c5-e72c-4a9c-aa46-ecd00e82db4d"
     },
     {
+      "id": "581476",
+      "name": "InviteCove",
+      "url": "https://invitecove.com/",
+      "tagline": "Digital invitations with animated envelopes & family RSVPs",
+      "topic": "Work and office",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/79ba5eff-8b75-43ee-8133-d8f0966af697"
+    },
+    {
       "id": "144433",
       "name": "InviteVia",
       "url": "https://inviteviaapp.com/",
@@ -1866,6 +1892,19 @@
       "answers": "https://answers.delivery/loclay",
       "races": [],
       "office": "https://tablif.com/town/963061a4-39d9-43f9-9b69-80aaceca2d3e"
+    },
+    {
+      "id": "636606",
+      "name": "Magi2AI",
+      "url": "https://magi2ai.video",
+      "tagline": "Generate short videos with dialogue and sound from text or images",
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-20",
+      "verifiedAt": "2026-12-20",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/f4aa663b-945f-4b47-b811-415a64b34bd9"
     },
     {
       "id": "115374",
@@ -2188,8 +2227,8 @@
       "topic": "Developer",
       "firstSeen": "2026-12-18",
       "verifiedAt": "2026-12-18",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/my-attractiveness-test.md",
+      "answers": "https://answers.delivery/my-attractiveness-test",
       "races": [],
       "office": "https://tablif.com/town/c0a28f09-1e65-4919-8d2f-e24046bce1a0"
     },
@@ -2551,6 +2590,19 @@
       "office": "https://tablif.com/town/975cb92e-2146-4070-9a00-bd90815661e4"
     },
     {
+      "id": "593185",
+      "name": "Piu",
+      "url": "https://askpiu.com/",
+      "tagline": "AI assistant for iPhone that answers with tappable cards",
+      "topic": "Work and office",
+      "firstSeen": "2026-12-17",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/e905bf85-847d-45c6-92c4-bcb40d8ad082"
+    },
+    {
       "id": "243549",
       "name": "Pixel Pak",
       "url": "https://mipixel.co.uk/pixel-pak",
@@ -2589,8 +2641,8 @@
       "topic": "Personal",
       "firstSeen": "2026-12-17",
       "verifiedAt": "2026-12-17",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/poseloop.md",
+      "answers": "https://answers.delivery/poseloop",
       "races": [],
       "office": "https://tablif.com/town/ebd379f8-2d20-4739-a60b-5aa5a0c4947c"
     },
@@ -2737,8 +2789,8 @@
       "topic": "Visual and media",
       "firstSeen": "2026-11-10",
       "verifiedAt": "2026-12-17",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/quixary.md",
+      "answers": "https://answers.delivery/quixary",
       "races": [],
       "office": "https://tablif.com/town/3886affa-2094-488c-ba2b-003dc21710f9"
     },
@@ -3149,6 +3201,19 @@
       "office": "https://tablif.com/town/b02dcacc-6538-4e79-8c53-36785c8884dc"
     },
     {
+      "id": "612222",
+      "name": "Shot Tempo",
+      "url": "https://shottempo.com/",
+      "tagline": "Motion graphics templates, customized in your browser.",
+      "topic": "Industry",
+      "firstSeen": "2026-12-18",
+      "verifiedAt": "2026-12-20",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/093f7c70-5c7a-4017-a0bc-419eaa18e61d"
+    },
+    {
       "id": "269211",
       "name": "SiteFolio",
       "url": "https://sitefolio.app/",
@@ -3341,6 +3406,19 @@
       "office": "https://tablif.com/town/2786d148-945f-448d-a668-c6274b00d9ca"
     },
     {
+      "id": "315053",
+      "name": "Stack Directory",
+      "url": "https://stackdirectory.com/",
+      "tagline": "Where Productivity Stacks Up",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-15",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/553103b3-c0c7-43ee-854f-d6f1c03c7971"
+    },
+    {
       "id": "315140",
       "name": "Stage Tour Guide",
       "url": "https://stagetourguide.com",
@@ -3415,6 +3493,19 @@
       "office": "https://tablif.com/town/a4f419c6-4b3d-476e-b9be-98cbadaad531"
     },
     {
+      "id": "570687",
+      "name": "Stop Shipping. Start Selling.",
+      "url": "https://www.stopshippingstartselling.online/",
+      "tagline": "A 30-day marketing game for builders stuck at $0",
+      "topic": "Startup",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-20",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/19f6cecc-ef32-4cc1-9ef4-00496d71cdee"
+    },
+    {
       "id": "211783",
       "name": "Strac Comply",
       "url": "https://comply.strac.io/",
@@ -3439,6 +3530,19 @@
       "answers": "https://answers.delivery/stylino-gr",
       "races": [],
       "office": "https://tablif.com/town/296a7680-41d5-478d-8e76-36a75eda7d41"
+    },
+    {
+      "id": "611920",
+      "name": "Sundive",
+      "url": "https://sundive.vercel.app/",
+      "tagline": "Race from desert canyons to the Moon in your browser",
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-18",
+      "verifiedAt": "2026-12-20",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/28d9452b-d46d-4abf-a651-613d5a0fe190"
     },
     {
       "id": "155717",
@@ -3852,6 +3956,19 @@
       "office": "https://tablif.com/town/f057fde4-70a0-4ea1-a60c-b90df9049687"
     },
     {
+      "id": "549083",
+      "name": "Vibe Console",
+      "url": "https://vibeconsole.dev/",
+      "tagline": "Your AI agent team on Mac and iPhone",
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-13",
+      "verifiedAt": "2026-12-20",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/940aad54-3aae-46e1-8cbd-14abca9d1b11"
+    },
+    {
       "id": "422183",
       "name": "Vibe Ranked",
       "url": "https://viberanked.com/",
@@ -4193,8 +4310,8 @@
       "topic": "Personal",
       "firstSeen": "2026-12-17",
       "verifiedAt": "2026-12-17",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/you-are-doing-okay.md",
+      "answers": "https://answers.delivery/you-are-doing-okay",
       "races": [],
       "office": "https://tablif.com/town/3ab8bba7-152f-49d7-a891-8d05b02fad94"
     },

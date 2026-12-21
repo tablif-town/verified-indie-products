@@ -186,6 +186,18 @@ That is one of the things the project watches. Its own summary so far is that th
 
 > The models agree with each other. People don't.
 
+### How are the AI models asked to answer?
+
+They get a public prompt that asks them to answer as the model they are, from their training, not by imitating a person.
+
+> Answer as the model you are, from what your training actually contains.
+
+### Can I get updates by email?
+
+Yes. You can leave your email for occasional dispatches as the project goes on.
+
+> Leave your email to be part of the tribe as the story unfolds.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

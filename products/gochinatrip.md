@@ -82,8 +82,15 @@ Kitty Li, who has run a Cantonese restaurant in Guangzhou for over ten years and
 
 > Running a Cantonese restaurant for over ten years taught me how to solve problems before they happen
 
+### How recently were the facts checked?
+
+The about page says the content was last verified in November 2026 against official NIA and app documentation.
+
+> Last Verified: November 2026 · Facts checked against NIA & app official docs
+
 ## Longer reads
 
+- [Which China travel apps to download before you fly](https://answers.delivery/gochinatrip/china-travel-apps-to-download)
 - [How to prepare for traveling to China](https://answers.delivery/gochinatrip/how-to-prepare-for-traveling-to-china)
 
 ---

@@ -132,6 +132,18 @@ Yes. WordPress, RSS and news sources, the content creator and media libraries ru
 
 > Run WordPress, RSS/news, Content Creator, media libraries, and design templates from one tenant workspace.
 
+### Can I report on results from Google Analytics?
+
+Yes. It pulls GA4 snapshots so analytics can feed into client decisions and reports.
+
+> Pull GA4 snapshots, inspect provider health, and connect analytics data to practical decisions.
+
+### What happens after the first year of updates?
+
+The platform keeps running under the perpetual licence. Further updates, customisation and support can be renewed if you want them.
+
+> Further updates, customization and growth support can be renewed, or handled through our AI concierge service.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

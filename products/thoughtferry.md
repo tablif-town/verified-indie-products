@@ -84,6 +84,12 @@ Through Android's Storage Access Framework, the standard system picker, so you c
 
 > Markdown files through Android’s Storage Access Framework
 
+### What kinds of things can I capture?
+
+Notes, links, snippets, reminders to yourself and supported content shared from other Android apps.
+
+> Capture notes, links, snippets, reminders to yourself, and supported content shared from other Android apps.
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.
@@ -96,6 +102,7 @@ Through Android's Storage Access Framework, the standard system picker, so you c
 
 ## Longer reads
 
+- [Obsidian quick capture on Android without the wait](https://answers.delivery/thoughtferry/obsidian-quick-capture-android)
 - [A quick note app for Android that sorts notes later](https://answers.delivery/thoughtferry/quick-note-app-android)
 
 ## Raced against well-known names

@@ -1,8 +1,13 @@
 # Industry
 
-49 verified products. Part of [Verified indie products](../README.md).
+51 verified products. Part of [Verified indie products](../README.md).
 
-[B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
+
+## A
+
+- **[AI Music Generator](https://ai-music-generator.io)**: Turn lyrics or a description into a song or instrumental and download an MP3.  
+  [office](https://tablif.com/town/fcd65fe4-25e9-4653-824a-11319c5496fb)
 
 ## B
 
@@ -121,6 +126,8 @@
 
 - **[Shoptimist](https://shoptimist.co/)**: Shoptimist is curated Amazon. Amazon is a great place to shop. It is not a great place to browse. Find the best products.  
   [facts](../products/shoptimist.md) · [answers](https://answers.delivery/shoptimist) · [office](https://tablif.com/town/b02dcacc-6538-4e79-8c53-36785c8884dc)
+- **[Shot Tempo](https://shottempo.com/)**: Motion graphics templates, customized in your browser.  
+  [office](https://tablif.com/town/093f7c70-5c7a-4017-a0bc-419eaa18e61d)
 - **[SmartApp.az](https://smartapp.az/en)**: All-in-one platform for POS, inventory, and CRM  
   [facts](../products/smartappaz.md) · [answers](https://answers.delivery/smartappaz) · [race](https://darkhorsepick.com/ggleap-vs-senet-vs-gizmo-for-console-lounges-with-food) · [office](https://tablif.com/town/e2a6f522-f12a-4cc1-994d-67242d97b599)
 - **[Spring Prompt](https://springprompt.com/)**: Self-improving prompt evals: score, rewrite & cut model costs (MCP, CI, SDK)  

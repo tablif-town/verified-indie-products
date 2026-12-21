@@ -132,6 +132,18 @@ Yes. You can stop a listening request at any time, and Stop Listening works with
 
 > Stop a listening request at any time
 
+### What if we forgot to log a point?
+
+You resolve the missed or skipped score explicitly. RallyCue does not guess and fill it in on its own.
+
+> Resolve a missed or skipped score explicitly
+
+### Can RallyCue settle a line call argument?
+
+No. It keeps the score; it is not an officiating service.
+
+> RallyCue is a scorekeeping utility, not an officiating service.
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.

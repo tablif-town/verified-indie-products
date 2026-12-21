@@ -300,6 +300,18 @@ No, not for the cloud options. The free tier uses a platform-provided model, and
 
 > play free on the Free tier with a platform-provided curated model
 
+### Can I use AI Horde for free?
+
+Yes. AI Horde is in the list of supported engines and is marked as free.
+
+> AI Horde (100% Free)
+
+### Is The Codex AI for adults only?
+
+Yes. The site is marked 18+ only.
+
+> © 2026 The Codex AI. 18+ only.
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.

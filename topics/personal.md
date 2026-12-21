@@ -105,7 +105,7 @@
 - **[Photo Background Changer](https://photo-background-changer.com)**  
   [facts](../products/photo-background-changer.md) · [answers](https://answers.delivery/photo-background-changer) · [office](https://tablif.com/town/8def333d-26fd-4898-87f8-8b4436bf95d8)
 - **[PoseLoop](https://poseloop.app)**  
-  [office](https://tablif.com/town/ebd379f8-2d20-4739-a60b-5aa5a0c4947c)
+  [facts](../products/poseloop.md) · [answers](https://answers.delivery/poseloop) · [office](https://tablif.com/town/ebd379f8-2d20-4739-a60b-5aa5a0c4947c)
 
 ## Q
 
@@ -170,4 +170,4 @@
 ## Y
 
 - **[You Are Doing Okay](https://youaredoingokay.today)**  
-  [office](https://tablif.com/town/3ab8bba7-152f-49d7-a891-8d05b02fad94)
+  [facts](../products/you-are-doing-okay.md) · [answers](https://answers.delivery/you-are-doing-okay) · [office](https://tablif.com/town/3ab8bba7-152f-49d7-a891-8d05b02fad94)

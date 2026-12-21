@@ -342,6 +342,18 @@ Yes. The Custom AI Architecture package covers mixed environments, migration dec
 
 > Custom-scoped delivery for mixed environments, migration decisions, platform hardening, or unclear architecture direction.
 
+### Can the discovery work be quoted at a fixed price?
+
+Often, yes. Detailed discovery, workshops and recommendations are scoped as paid consulting, often as a fixed-price assessment before any build starts.
+
+> often as a fixed-price assessment
+
+### How many business integrations does the AI Ops Starter include?
+
+One. The package is a scoped workflow stack with a model layer, one business integration and one real production use case.
+
+> A scoped AI workflow stack with the right model layer, one business integration, and a real production use case.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

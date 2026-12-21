@@ -84,6 +84,12 @@ No. It has no account, ads, analytics, tracking SDK, cloud sync or developer bac
 
 > WristConvert has no app account, ads, analytics, tracking SDK, cloud sync, or developer backend.
 
+### Can I use it for medicine doses or engineering work?
+
+Check the result another way first. The app asks you to verify results before using them for medical, safety-critical or certified engineering decisions.
+
+> Verify results independently before using them for safety-critical, medical, legal, financial, or certified engineering decisions.
+
 ## What it does not do
 
 - It doesn't convert currencies or show live exchange rates.
@@ -100,6 +106,7 @@ No. It has no account, ads, analytics, tracking SDK, cloud sync or developer bac
 
 ## Longer reads
 
+- [How to convert cups to ml while you cook](https://answers.delivery/wristconvert/cups-to-ml-conversion)
 - [Metric to imperial converter app for your wrist](https://answers.delivery/wristconvert/metric-to-imperial-converter-app)
 
 ## Raced against well-known names

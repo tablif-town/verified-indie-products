@@ -1,6 +1,6 @@
 # Startup
 
-10 verified products. Part of [Verified indie products](../README.md).
+11 verified products. Part of [Verified indie products](../README.md).
 
 - **[AIOHM White Label](https://aiohm.org/white-label)**: White-label AI marketing platform for agencies and consultants  
   [facts](../products/aiohm-white-label.md) · [answers](https://answers.delivery/aiohm-white-label) · [office](https://tablif.com/town/326181bd-56b5-411d-992b-2caa23d335e8)
@@ -22,3 +22,5 @@
   [facts](../products/saas-rune.md) · [answers](https://answers.delivery/saas-rune) · [office](https://tablif.com/town/bda73373-86cf-4c0c-8979-d15adfa75c6e)
 - **[SpinBuild](https://spinbuild.ai/)**: Turn your ideas into full-stack apps with AI  
   [facts](../products/spinbuild.md) · [answers](https://answers.delivery/spinbuild) · [office](https://tablif.com/town/a27b2836-8096-4ab2-bdc8-b4f594f662b0)
+- **[Stop Shipping. Start Selling.](https://www.stopshippingstartselling.online/)**: A 30-day marketing game for builders stuck at $0  
+  [office](https://tablif.com/town/19f6cecc-ef32-4cc1-9ef4-00496d71cdee)

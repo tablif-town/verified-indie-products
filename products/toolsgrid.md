@@ -192,6 +192,12 @@ Yes, for traffic analytics. You can accept or decline them in the cookie banner.
 
 > We use cookies to analyze site traffic and enhance your browsing experience. You can accept or decline cookies below
 
+### Do the QR codes go through a tracking redirect?
+
+No. The QR codes are generated without third-party tracking redirect domains, so the code holds your link, text or Wi-Fi details directly.
+
+> Generate high-resolution, vector-crisp QR codes instantly for URLs, Wi-Fi networks, and contact vCards without relying on third-party tracking redirect domains.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)
@@ -204,6 +210,7 @@ Yes, for traffic analytics. You can accept or decline them in the cookie banner.
 - [How to tell if your pay raise actually beats inflation](https://answers.delivery/toolsgrid/is-my-raise-keeping-up-with-inflation-calculator)
 - [How to merge PDF files without uploading them](https://answers.delivery/toolsgrid/merge-pdf-files-without-uploading-them)
 - [How to estimate a pay raise after taxes](https://answers.delivery/toolsgrid/pay-raise-calculator-after-taxes)
+- [Salary negotiation template with real raise numbers](https://answers.delivery/toolsgrid/salary-negotiation-template-with-real-raise-numbers)
 - [How to sign and fill a PDF without paying for a subscription](https://answers.delivery/toolsgrid/sign-pdf-online-free-without-subscription)
 - [How to remove pages from a PDF without uploading it](https://answers.delivery/toolsgrid/split-pdf-without-uploading)
 

@@ -126,6 +126,12 @@ No. The founder confirms data is stored only on your device, with no third-party
 
 > It requires no account and has no ads, analytics, subscription, or custom cloud backend.
 
+### Is there an iPhone or Apple Watch version?
+
+Not that the listing mentions. WristPet is built for Android phones and Wear OS watches.
+
+> Complete goals on Android or Wear OS
+
 ## What it does not do
 
 - It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.
@@ -140,6 +146,7 @@ No. The founder confirms data is stored only on your device, with no third-party
 
 - [How to pick a free Finch alternative for habits](https://answers.delivery/wristpet/finch-app-free-alternative)
 - [A simpler Habitica alternative with a pet on your wrist](https://answers.delivery/wristpet/for-people-looking-for-a-habitica-alternative-that-is-)
+- [A Tamagotchi watch app that grows from your habits](https://answers.delivery/wristpet/for-people-searching-for-a-tamagotchi-watch-app-who-wa)
 - [A habit tracker app with a pet that grows as you go](https://answers.delivery/wristpet/habit-tracker-app-with-pet)
 - [How to use a Wear OS habit tracker from your wrist](https://answers.delivery/wristpet/how-to-use-a-wear-os-habit-tracker-from-your-wrist)
 - [How to find a virtual pet app for adults that helps](https://answers.delivery/wristpet/virtual-pet-app-for-adults)

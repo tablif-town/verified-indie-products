@@ -150,6 +150,18 @@ Not in real time. API refreshes and phone battery updates follow Android's backg
 
 > Updates are not real time. API refreshes and phone battery updates follow Android's background scheduling and your network, so timing varies.
 
+### Can it change how my watch face looks?
+
+No. WristBridge only supplies data to complications. The final look depends on the watch face you use.
+
+> WristBridge supplies data to complications. It does not design watch faces, so the final look depends on the watch face you use.
+
+### Can I show just one field from a big JSON response?
+
+Yes, with Pro. A JSON API source picks one value from an HTTPS JSON endpoint, and the templates fill in the JSON path for you.
+
+> The setup templates fill in the URL, headers and JSON path for you.
+
 ## What it does not do
 
 - It doesn't operate as a standalone watch application without an Android phone.

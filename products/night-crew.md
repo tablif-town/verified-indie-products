@@ -156,6 +156,18 @@ No. You download it only from nightcrewapp.com, and updates arrive inside the ap
 
 > Download Night Crew only from nightcrewapp.com.
 
+### How long does it keep its history?
+
+The journal keeps 14 days of sleeps and wakes. Activity history stays for 90 days by default, and you can pick from 7 to 365.
+
+> Your activity history stays for 90 days, and you can choose anywhere from 7 to 365.
+
+### What can the lid mode helper do on my Mac?
+
+Exactly two things: turn sleep off and turn it back on. You approve it once in System Settings.
+
+> It can do exactly two things: turn sleep off, and turn it back on.
+
 ## What it does not do
 
 - It doesn't run on Intel Macs or on macOS versions before 14.

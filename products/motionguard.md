@@ -246,6 +246,12 @@ The phone. The watch only mirrors the phone's last known status, and its alerts 
 
 > The phone remains authoritative, and watch delivery depends on connectivity.
 
+### Is MotionGuard an emergency monitoring service?
+
+No. It is a focused alerting tool that sounds an alarm on the phone. Nobody is watching or calling for help.
+
+> It does not prevent theft, track a device, provide emergency monitoring, or guarantee remote alerts.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.
@@ -267,6 +273,7 @@ The phone. The watch only mirrors the phone's last known status, and its alerts 
 ## Longer reads
 
 - [How to set a phone motion alarm without false alarms](https://answers.delivery/motionguard/alarm-if-someone-picks-up-my-phone)
+- [How to get an alert when someone unplugs your phone](https://answers.delivery/motionguard/alert-when-phone-is-unplugged-from-charger)
 - [How to pick a free anti theft alarm app for Android](https://answers.delivery/motionguard/anti-theft-alarm-app-for-android-free)
 - [How to set up a charger removal alert on Android](https://answers.delivery/motionguard/charger-removal-alert)
 - [A phone motion alarm for hotel rooms and shared rooms](https://answers.delivery/motionguard/for-travelers-who-leave-the-phone-charging-on-a-hotel-)

@@ -126,6 +126,12 @@ Do not count on it. A ranking position on Upbiddr does not guarantee traffic, cu
 
 > It does not guarantee quality, safety, ownership, traffic, customers or search-engine results.
 
+### What do the Today, Week and Month rankings show?
+
+They rank cards by the increases applied during that UTC period, while all-time rankings use each card's current value.
+
+> Today, Week and Month rankings focus on increases applied during the relevant UTC period.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.
@@ -135,6 +141,8 @@ Do not count on it. A ranking position on Upbiddr does not guarantee traffic, cu
 ## Longer reads
 
 - [Where to promote your startup with no audience yet](https://answers.delivery/upbiddr/for-founders-asking-where-to-promote-a-startup-when-th)
+- [For mobile app developers promoting a new app](https://answers.delivery/upbiddr/for-mobile-app-developers-looking-for-ways-to-promote-)
+- [How to set up a link in bio page for a creator](https://answers.delivery/upbiddr/how-to-set-up-a-link-in-bio-page-for-a-creator)
 - [How to showcase a new project online](https://answers.delivery/upbiddr/how-to-showcase-my-new-project-online)
 - [How to find free Product Hunt alternatives for a launch](https://answers.delivery/upbiddr/product-hunt-alternatives-free)
 - [Where can I promote my app for free online](https://answers.delivery/upbiddr/where-can-i-promote-my-app-for-free)

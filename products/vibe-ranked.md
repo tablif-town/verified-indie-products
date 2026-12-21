@@ -72,6 +72,12 @@ Yes. There are head-to-head comparison pages that show each tool's rank, pricing
 
 > Head-to-head comparisons
 
+### Does it cover new model releases?
+
+Yes. A New this week section lists recent releases and updates with dates.
+
+> New this week
+
 ## What it does not do
 
 - It doesn't calculate separate scores for specific job leaderboards.
@@ -81,6 +87,7 @@ Yes. There are head-to-head comparison pages that show each tool's rank, pricing
 ## Longer reads
 
 - [How to choose the right AI coding agent for software builds](https://answers.delivery/vibe-ranked/how-to-find-top-ai-coding-agents)
+- [How to compare Lovable vs Bolt pricing before you pay](https://answers.delivery/vibe-ranked/lovable-vs-bolt-pricing)
 
 ---
 

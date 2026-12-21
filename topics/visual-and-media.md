@@ -1,6 +1,6 @@
 # Visual and media
 
-28 verified products. Part of [Verified indie products](../README.md).
+30 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -22,6 +22,8 @@
   [facts](../products/grainform.md) · [answers](https://answers.delivery/grainform) · [office](https://tablif.com/town/26c4d635-b7a4-4bfb-a5dc-d08031304428)
 - **[Haphazard Martians](https://martians.playlandnam.space/)**: Build rovers. Crash rovers. Rovers are your friends now  
   [office](https://tablif.com/town/d0ad101b-4b8c-485b-896c-60c5734abfa7)
+- **[Magi2AI](https://magi2ai.video)**: Generate short videos with dialogue and sound from text or images  
+  [office](https://tablif.com/town/f4aa663b-945f-4b47-b811-415a64b34bd9)
 - **[Mixify](https://github.com/scisims12/Mixify)**: Your music, your vibe — open source Android music player  
   [facts](../products/mixify.md) · [answers](https://answers.delivery/mixify) · [office](https://tablif.com/town/c742eaaf-9d7d-4fcd-9a8a-f53bc4570a9d)
 - **[Modelfy 3D](https://modelfy.art/)**: AI Image-to-3D & Text-to-3D Model Generator with Clean Mesh & PBR Textures  
@@ -35,7 +37,7 @@
 - **[Pixel Pak](https://mipixel.co.uk/pixel-pak)**: The pixel art editor in your pocket. Free to start  
   [facts](../products/pixel-pak.md) · [answers](https://answers.delivery/pixel-pak) · [race](https://darkhorsepick.com/piskel-vs-lospec-pixel-editor-vs-dotpict-for-game-ready-pixel-art) · [office](https://tablif.com/town/5258b0dc-4071-4cd5-8248-94edb09637d3)
 - **[Quixary](https://quixary.com/)**: AI image studio: cutout, 8K upscale, relight, generate. Pay  
-  [office](https://tablif.com/town/3886affa-2094-488c-ba2b-003dc21710f9)
+  [facts](../products/quixary.md) · [answers](https://answers.delivery/quixary) · [office](https://tablif.com/town/3886affa-2094-488c-ba2b-003dc21710f9)
 - **[Qwen3 TTS](https://qwen3tts.com)**: Fast Multilingual AI Text-to-Speech & Voice Design Studio Powered by Qwen3-TTS  
   [office](https://tablif.com/town/870c241c-5dbd-4520-b81d-066c8980c0cf)
 - **[qwenimage-21](https://qwenimage-21.org/)**: Turn every idea into a vivid image.  
@@ -46,6 +48,8 @@
   [facts](../products/southparkmaker.md) · [answers](https://answers.delivery/southparkmaker) · [office](https://tablif.com/town/e0a04fb2-a0f9-48cc-b959-2728faffd2ee)
 - **[Standup Town](https://standup.town/)**: Standup Town: a daily standup for projects. What shipped, what's next, where you're stuck. Other founders see it and answer.  
   [office](https://tablif.com/town/122a442b-5784-4d24-8235-57b1a93260f1)
+- **[Sundive](https://sundive.vercel.app/)**: Race from desert canyons to the Moon in your browser  
+  [office](https://tablif.com/town/28d9452b-d46d-4abf-a651-613d5a0fe190)
 - **[Temp Mail](https://temp-mail.app)**  
   [facts](../products/temp-mail.md) · [answers](https://answers.delivery/temp-mail) · [office](https://tablif.com/town/45cd907a-7b53-48bc-ae7a-ca96d140716b)
 - **[Terndesk](https://terndesk.com/hello/producthunt)**: Fast keyboard-first email with a CLI. Your mail stays local.  

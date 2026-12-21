@@ -263,6 +263,7 @@ Yes. You choose the content that refreshes automatically, and it runs when your 
 ## Longer reads
 
 - [A weekly checklist to keep your offline library tidy](https://answers.delivery/fetchahead/a-weekly-checklist-to-keep-your-offline-library-tidy)
+- [How to know which saved pages will open offline](https://answers.delivery/fetchahead/check-if-saved-pages-work-offline-android)
 - [Checklist for moving off Pocket to a free app](https://answers.delivery/fetchahead/checklist-for-moving-off-pocket-to-a-free-app)
 - [Getting work files ready for a site with no signal](https://answers.delivery/fetchahead/getting-work-files-ready-for-a-site-with-no-signal)
 - [How to save a public video file to watch offline](https://answers.delivery/fetchahead/how-to-save-a-public-video-file-to-watch-offline)
@@ -273,6 +274,7 @@ Yes. You choose the content that refreshes automatically, and it runs when your 
 - [How to pick a Pocket alternative on Android](https://answers.delivery/fetchahead/pocket-alternative-android)
 - [How to read on a commute with patchy signal](https://answers.delivery/fetchahead/read-articles-offline-on-subway-android)
 - [How to set up a read later app on Android](https://answers.delivery/fetchahead/read-later-app-android)
+- [How to keep up with your feeds when you are offline](https://answers.delivery/fetchahead/read-rss-feeds-offline-android)
 - [How to keep offline docs readable when a refresh fails](https://answers.delivery/fetchahead/save-documentation-offline-for-android)
 - [How to keep study material usable without wifi](https://answers.delivery/fetchahead/save-pdfs-and-pages-for-studying-offline)
 

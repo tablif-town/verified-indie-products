@@ -132,6 +132,30 @@ On your own devices. There is no account and no developer cloud, and requests go
 
 > Profiles and action settings are stored on your devices.
 
+### Can I check a gesture before it fires a real action?
+
+Yes. Test mode shows a confidence score and tells you when a movement was rejected, so you can practice first.
+
+> Gesture test mode with confidence and rejection feedback
+
+## What it does not do
+
+- It doesn't do watch timers, launch watch apps or relay actions through the phone in this release.
+
+  > Watch timers, watch app launching, and phone relay actions are not available in this release.
+
+- It doesn't sync secret header values to the watch yet.
+
+  > Secret header values are not synced to the watch in this release.
+
+- It doesn't fire actions straight from the Tile or the complication; those only open gesture mode or show status.
+
+  > The Tile and complication do not execute configured actions directly.
+
+- It doesn't work as an emergency, medical, accessibility or security system.
+
+  > FlickDeck is a shortcut utility, not an emergency, medical, accessibility, or security system.
+
 ## Longer reads
 
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)

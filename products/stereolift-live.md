@@ -300,6 +300,18 @@ Yes, on Windows and Ubuntu, if you turn it on. It is off by default.
 
 > Choose whether StereoLift Live opens when you sign in to Windows or Ubuntu. It is off by default.
 
+### Is there a version for iPhone or Apple TV?
+
+Not yet. You can join the Discord to hear when public TestFlight testing opens for iPhone and Apple TV.
+
+> Join our Discord to be notified when public TestFlight testing opens for iPhone and Apple TV.
+
+### Can I control it with my hands instead of controllers?
+
+Yes. The Quest app has hand-tracked controls: you pinch to select, move and resize the screen with your hands, and open the menu from your hand.
+
+> A short guide in the headset teaches the controls: pinch to select, move and resize the screen, and open the menu from your hand.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

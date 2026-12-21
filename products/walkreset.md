@@ -132,6 +132,18 @@ No. It is a Wear OS app, so it needs a Wear OS watch.
 
 > WalkReset puts recurring walking break reminders directly on your Wear OS watch
 
+### What if my watch has no step counter?
+
+Then the walk check will not work. Walking verification needs a compatible step-counter sensor and the Activity Recognition permission.
+
+> Walking verification requires a compatible step-counter sensor and Activity Recognition permission.
+
+### Can I do the walk on a treadmill or inside the office?
+
+Yes, as long as the watch counts the steps. The check uses the step counter, not location or route tracking.
+
+> It does not use location, route tracking, heart rate, microphone or camera data.
+
 ## What it does not do
 
 - It doesn't provide medical treatment or operate as a medical device.

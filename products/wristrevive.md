@@ -366,6 +366,18 @@ It points you to what to test next and offers Everyday Lite, a reversible checkl
 
 > Instead of promising a one-tap battery fix, it helps you see what the evidence supports and what to test next.
 
+### Can I use the watch normally during a Revive Scan?
+
+Yes. A Revive Scan watches battery behavior over 12 or 24 hours and accounts for charging, reboots and software changes.
+
+> WristRevive accounts for interruptions such as charging, reboots and software changes.
+
+### Can I compare two watch faces?
+
+Yes. Measure a baseline with one face, switch to the other, and run the matched comparison.
+
+> Find out whether a change appears helpful, unhelpful or inconclusive without relying on guesswork.
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

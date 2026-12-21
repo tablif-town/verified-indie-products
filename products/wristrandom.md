@@ -84,6 +84,12 @@ Yes, with Pro. It keeps a local result history on the watch.
 
 > Local result history
 
+### Can I use it for a raffle or a bet with money on it?
+
+No. It is made for casual picks, and its randomness is not cryptographic or gambling-certified.
+
+> Its randomization is not cryptographic, gambling-certified, security-audited, or suitable for safety-critical decisions.
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.
@@ -100,6 +106,7 @@ Yes, with Pro. It keeps a local result history on the watch.
 
 ## Longer reads
 
+- [How to split a list into random teams from your watch](https://answers.delivery/wristrandom/split-a-list-into-random-teams)
 - [How to roll dice on a Wear OS watch at the table](https://answers.delivery/wristrandom/wear-os-dice-roller)
 
 ## Raced against well-known names

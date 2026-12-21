@@ -324,6 +324,12 @@ Yes. Keep a session running while you move, and the session minimum shows the lo
 
 > track session min, max, average, and duration
 
+### Does it work as a light meter for a kitchen worktop?
+
+Yes, for a quick check. Hold your wrist flat over the worktop and read the live lux value.
+
+> Live lux reading from the watch ambient light sensor
+
 ## What it does not do
 
 - It isn't a certified professional light meter.
@@ -361,6 +367,7 @@ Yes. Keep a session running while you move, and the session minimum shows the lo
 - [Light checklist for viewing a flat before you rent](https://answers.delivery/wristlux/light-checklist-for-viewing-a-flat-before-you-rent)
 - [How to check if your desk is bright enough to work](https://answers.delivery/wristlux/light-meter-app-for-wear-os-watch)
 - [How to match a plant light chart to real lux readings](https://answers.delivery/wristlux/light-meter-for-plants-chart)
+- [How to check the lux for a monstera at home](https://answers.delivery/wristlux/lux-for-monstera)
 - [How accurate is a lux meter app on a watch](https://answers.delivery/wristlux/lux-meter-app-accuracy)
 - [How to get a foot-candle reading without a meter](https://answers.delivery/wristlux/measure-lux-and-foot-candles-without-a-meter)
 - [How to use your watch as a light meter with no phone app](https://answers.delivery/wristlux/wear-os-ambient-light-meter-app)
