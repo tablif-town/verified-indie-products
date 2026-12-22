@@ -365,6 +365,18 @@ You can save it, share it or report it. The team says it is working on other way
 
 > For now, the interaction is limited to saving, sharing and reporting
 
+### Will I see the content rules when I sign up?
+
+Yes. The rules can be viewed by adding "/terms" to the site's url, and are shown when you create an account, and later you can find them in Settings under Terms of Use.
+
+> it's always available when users create a new account
+
+### Does Randomverse record where its visitors come from?
+
+Yes, in general terms. The team uses collected information to run the platform and to understand how it is used, including where people are discovering it from. To prioritize upcoming features and UX improvements.
+
+> including where our community is discovering it from.
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

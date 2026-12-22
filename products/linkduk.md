@@ -1,6 +1,6 @@
 # Linkduk
 
-Whatsapp first link in bio for freelancers
+Free link-in-bio catalogue for Pakistani sellers
 
 - **Site:** [linkduk.com](https://linkduk.com/)
 - **Topic:** [Marketing and sales](../topics/marketing-and-sales.md)

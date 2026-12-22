@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-21",
-  "count": 307,
+  "updated": "2026-12-22",
+  "count": 324,
   "products": [
     {
       "id": "574045",
@@ -136,6 +136,19 @@
       "office": "https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468"
     },
     {
+      "id": "216981",
+      "name": "AI Tech Viral",
+      "url": "https://aitechviral.com/",
+      "tagline": "Where AI Trends Go Viral.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-10-09",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/d54a338a-d9ab-43a9-ac4b-a81fecd5dbed"
+    },
+    {
       "id": "576717",
       "name": "AI Tool Grove",
       "url": "https://aitoolgrove.com",
@@ -147,6 +160,19 @@
       "answers": "https://answers.delivery/ai-tool-grove",
       "races": [],
       "office": "https://tablif.com/town/b46418d0-a1a0-4014-a2ce-82ed2b73dcb2"
+    },
+    {
+      "id": "216993",
+      "name": "AI X Collection",
+      "url": "https://aixcollection.com/",
+      "tagline": "Unlock the Power of Curated AI.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-10-09",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/239bc496-3eef-4cd4-9934-522a273a76c4"
     },
     {
       "id": "168129",
@@ -217,6 +243,19 @@
       "answers": "https://answers.delivery/albertcode-swe",
       "races": [],
       "office": "https://tablif.com/town/606d697a-ce10-497b-a79c-a59dbfc53d17"
+    },
+    {
+      "id": "611669",
+      "name": "Aligno",
+      "url": "https://aligno.ai/",
+      "tagline": "The product OS for teams building with AI",
+      "topic": "Startup",
+      "firstSeen": "2026-12-18",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/8962ac7e-f910-453c-b4d6-94ab4473f631"
     },
     {
       "id": "518532",
@@ -1262,6 +1301,19 @@
       "office": "https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff"
     },
     {
+      "id": "646225",
+      "name": "Free Songs Maker",
+      "url": "https://freesongsmaker.com",
+      "tagline": null,
+      "topic": "Industry",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/7fee8e5a-c276-4fa3-a51f-493a1afe7e3c"
+    },
+    {
       "id": "233945",
       "name": "FreeCreate",
       "url": "https://freecreate.app",
@@ -1755,6 +1807,19 @@
       "office": "https://tablif.com/town/459b24ae-efcc-4cbf-a23a-d5fda0480f49"
     },
     {
+      "id": "646209",
+      "name": "KitRepo",
+      "url": "https://kitrepo.com",
+      "tagline": null,
+      "topic": "Work and office",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/6ce83421-3a0c-4db6-97ed-ce7e1c8c3adb"
+    },
+    {
       "id": "518108",
       "name": "Kvizar",
       "url": "https://kvizar.com/",
@@ -1803,6 +1868,19 @@
       "office": "https://tablif.com/town/169c15e5-66c3-42b3-a007-10dbe29e9700"
     },
     {
+      "id": "257341",
+      "name": "Latest AI Updates",
+      "url": "https://latestaiupdates.com/",
+      "tagline": "Stay Updated. Lead with AI.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-10-25",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/7638cf3e-cba7-4a43-9e7f-a071e38a7c17"
+    },
+    {
       "id": "576467",
       "name": "Launch Roundup",
       "url": "https://launchroundup.com",
@@ -1845,7 +1923,7 @@
       "id": "158156",
       "name": "Linkduk",
       "url": "https://linkduk.com/",
-      "tagline": "Whatsapp first link in bio for freelancers",
+      "tagline": "Free link-in-bio catalogue for Pakistani sellers",
       "topic": "Marketing and sales",
       "firstSeen": "2026-09-17",
       "verifiedAt": "2026-12-08",
@@ -2214,8 +2292,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-19",
       "verifiedAt": "2026-12-19",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/muse-video-2.md",
+      "answers": "https://answers.delivery/muse-video-2",
       "races": [],
       "office": "https://tablif.com/town/1cd1a57a-7ff5-47d1-81be-df04be4328b0"
     },
@@ -2231,6 +2309,19 @@
       "answers": "https://answers.delivery/my-attractiveness-test",
       "races": [],
       "office": "https://tablif.com/town/c0a28f09-1e65-4919-8d2f-e24046bce1a0"
+    },
+    {
+      "id": "593743",
+      "name": "my BragBook",
+      "url": "https://mybragbook.app/",
+      "tagline": "A career journal to save your wins as they happen",
+      "topic": "Industry",
+      "firstSeen": "2026-12-17",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/ccc5242c-695b-4615-935e-d2b30046f79f"
     },
     {
       "id": "584732",
@@ -2660,6 +2751,19 @@
       "office": "https://tablif.com/town/8a2ba875-190e-4aec-bd36-612a32b26569"
     },
     {
+      "id": "644264",
+      "name": "PresellKit",
+      "url": "https://presellkit.com",
+      "tagline": "AI Advertorial Generator & Listicle Pre-Sell Page Builder for DTC Product Ads",
+      "topic": "Industry",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/8a4d6947-4340-4c14-83fc-a88e2bba450e"
+    },
+    {
       "id": "203580",
       "name": "PressDeck",
       "url": "https://play.google.com/store/apps/details?id=com.quazmoz.pressdeck",
@@ -3045,6 +3149,32 @@
       "office": "https://tablif.com/town/4943ea91-7a2c-4682-9044-54322e386d3b"
     },
     {
+      "id": "328125",
+      "name": "SaaS Crawler",
+      "url": "https://saascrawler.com/",
+      "tagline": "Crawl the SaaS Market and Find the Best Software Tools for A",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/bee05032-044d-40b2-a5b6-903788827a61"
+    },
+    {
+      "id": "646384",
+      "name": "SaaS Dune",
+      "url": "https://saasdune.com",
+      "tagline": null,
+      "topic": "Work and office",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/26fd368d-5257-43c1-a451-33cdf8c3c609"
+    },
+    {
       "id": "407869",
       "name": "SaaS Emailer",
       "url": "https://saasemailer.com/",
@@ -3056,6 +3186,58 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/22670a73-8701-4c91-8c48-1125466b863c"
+    },
+    {
+      "id": "315011",
+      "name": "SaaS Field",
+      "url": "https://saasfield.com/",
+      "tagline": "The smarter way to discover SaaS.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-15",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2cf31455-d060-4e2e-84b6-b75be946ba56"
+    },
+    {
+      "id": "645939",
+      "name": "SaaS Landmark",
+      "url": "https://saaslandmark.com",
+      "tagline": "Find software for planning, launching, and growing a business.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2781e563-7e75-45f1-92c3-ebc41ef9f55a"
+    },
+    {
+      "id": "646751",
+      "name": "SaaS Meadow",
+      "url": "https://saasmeadow.com",
+      "tagline": null,
+      "topic": "Industry",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/5e03b52b-4048-42f1-8c01-1777d22a6879"
+    },
+    {
+      "id": "328118",
+      "name": "SaaS Networker",
+      "url": "https://saasnetworker.com/",
+      "tagline": "Connect to the Best SaaS Tools and Software Products Across",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/71febe25-9aab-4310-9d32-407f24a96168"
     },
     {
       "id": "576591",
@@ -3186,6 +3368,19 @@
       "answers": "https://answers.delivery/serionflow",
       "races": [],
       "office": "https://tablif.com/town/9674de48-0157-4a8c-b191-a43de397d126"
+    },
+    {
+      "id": "549401",
+      "name": "ShareAll",
+      "url": "https://shareall.in/",
+      "tagline": "Proposal, contract and invoice software for freelance",
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-13",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/1e81f7b7-5e4b-4612-bfbb-2a592888ed8d"
     },
     {
       "id": "184190",
@@ -3496,7 +3691,7 @@
       "id": "570687",
       "name": "Stop Shipping. Start Selling.",
       "url": "https://www.stopshippingstartselling.online/",
-      "tagline": "A 30-day marketing game for builders stuck at $0",
+      "tagline": "A doomsday switch marketing game that only charges you for the day you DON´T do it",
       "topic": "Startup",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-20",
@@ -3748,6 +3943,32 @@
         }
       ],
       "office": "https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda"
+    },
+    {
+      "id": "328080",
+      "name": "Tool Dynamo",
+      "url": "https://tooldynamo.com/",
+      "tagline": "Powerful Software Discovery for Teams and Professionals.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/6a218cf5-169d-4cb8-a699-5a24e41b5221"
+    },
+    {
+      "id": "328072",
+      "name": "Tool Find Dir",
+      "url": "https://toolfinddir.com/",
+      "tagline": "Right Tool. Less Time.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-21",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2a8b29b3-15b2-4f21-95d3-f09fa489637d"
     },
     {
       "id": "576592",

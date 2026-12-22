@@ -1,9 +1,11 @@
 # Startup
 
-11 verified products. Part of [Verified indie products](../README.md).
+12 verified products. Part of [Verified indie products](../README.md).
 
 - **[AIOHM White Label](https://aiohm.org/white-label)**: White-label AI marketing platform for agencies and consultants  
   [facts](../products/aiohm-white-label.md) · [answers](https://answers.delivery/aiohm-white-label) · [office](https://tablif.com/town/326181bd-56b5-411d-992b-2caa23d335e8)
+- **[Aligno](https://aligno.ai/)**: The product OS for teams building with AI  
+  [office](https://tablif.com/town/8962ac7e-f910-453c-b4d6-94ab4473f631)
 - **[Bretzel SEO](https://bretzel-seo.fr/)**: All-in-one local SEO toolkit for agencies and freelancers  
   [facts](../products/bretzel-seo.md) · [answers](https://answers.delivery/bretzel-seo) · [race](https://darkhorsepick.com/brightlocal-vs-local-falcon-vs-site-analyzer-for-local-seo-client-audits) · [race](https://darkhorsepick.com/semrush-vs-ahrefs-vs-se-ranking-for-freelancers-with-many-local-clients) · [office](https://tablif.com/town/dc109927-2c84-4657-8798-23a2fc0fc225)
 - **[ChessGPT](https://chess-gpt-two.vercel.app/)**: Play tournament-grade chess against any model in your ChatGPT account  
@@ -22,5 +24,5 @@
   [facts](../products/saas-rune.md) · [answers](https://answers.delivery/saas-rune) · [office](https://tablif.com/town/bda73373-86cf-4c0c-8979-d15adfa75c6e)
 - **[SpinBuild](https://spinbuild.ai/)**: Turn your ideas into full-stack apps with AI  
   [facts](../products/spinbuild.md) · [answers](https://answers.delivery/spinbuild) · [office](https://tablif.com/town/a27b2836-8096-4ab2-bdc8-b4f594f662b0)
-- **[Stop Shipping. Start Selling.](https://www.stopshippingstartselling.online/)**: A 30-day marketing game for builders stuck at $0  
+- **[Stop Shipping. Start Selling.](https://www.stopshippingstartselling.online/)**: A doomsday switch marketing game that only charges you for the day you DON´T do it  
   [office](https://tablif.com/town/19f6cecc-ef32-4cc1-9ef4-00496d71cdee)

@@ -312,6 +312,18 @@ Yes. The site is marked 18+ only.
 
 > © 2026 The Codex AI. 18+ only.
 
+### Can I share a story universe with friends?
+
+Yes. You can bundle characters and lore into a shareable universe, with spoiler shields for the parts you want hidden.
+
+> Bundle characters and lore into shareable story universes with granular spoiler shields and 1-click community adoption.
+
+### Is there a community where I can ask questions?
+
+Yes. There is a Discord server for players and the developers.
+
+> Join The Codex AI Community Discord
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.

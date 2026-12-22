@@ -198,6 +198,12 @@ No. The QR codes are generated without third-party tracking redirect domains, so
 
 > Generate high-resolution, vector-crisp QR codes instantly for URLs, Wi-Fi networks, and contact vCards without relying on third-party tracking redirect domains.
 
+### Can I make a QR code for a contact card?
+
+Yes. Besides URLs and Wi-Fi networks, the generator makes QR codes for contact vCards.
+
+> QR codes instantly for URLs, Wi-Fi networks, and contact vCards
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

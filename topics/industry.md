@@ -1,6 +1,6 @@
 # Industry
 
-51 verified products. Part of [Verified indie products](../README.md).
+55 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
 
@@ -45,6 +45,8 @@
   [facts](../products/fashion-try-on-ai.md) · [answers](https://answers.delivery/fashion-try-on-ai) · [race](https://darkhorsepick.com/fashn-vs-botika-vs-doji-for-designing-outfits-from-fabric) · [office](https://tablif.com/town/48ec248d-0050-4a7c-9cbf-781004b8238a)
 - **[Fish Voice](https://fishvoices.com)**: Expressive Multilingual AI Text-to-Speech & Zero-Shot Voice Cloning  
   [facts](../products/fish-voice.md) · [answers](https://answers.delivery/fish-voice) · [office](https://tablif.com/town/24b7cb45-5965-4855-9ef3-548723981ad2)
+- **[Free Songs Maker](https://freesongsmaker.com)**  
+  [office](https://tablif.com/town/7fee8e5a-c276-4fa3-a51f-493a1afe7e3c)
 
 ## G
 
@@ -86,7 +88,9 @@
 - **[Muart API](https://muart.ai)**: Unified Multimodal AI Media API Gateway & Remote MCP Server for AI Agents  
   [office](https://tablif.com/town/76f87eef-aa2d-45e3-807f-7735cb280f9d)
 - **[Muse Video 2](https://muse-video-2.net)**  
-  [office](https://tablif.com/town/1cd1a57a-7ff5-47d1-81be-df04be4328b0)
+  [facts](../products/muse-video-2.md) · [answers](https://answers.delivery/muse-video-2) · [office](https://tablif.com/town/1cd1a57a-7ff5-47d1-81be-df04be4328b0)
+- **[my BragBook](https://mybragbook.app/)**: A career journal to save your wins as they happen  
+  [office](https://tablif.com/town/ccc5242c-695b-4615-935e-d2b30046f79f)
 
 ## O
 
@@ -97,6 +101,8 @@
 
 - **[Patch](https://patchaudio.app/)**: A complete pro audio suite for Omarchy  
   [facts](../products/patch.md) · [answers](https://answers.delivery/patch) · [office](https://tablif.com/town/d207356a-22bc-4ce7-bd62-ecafeef5c289)
+- **[PresellKit](https://presellkit.com)**: AI Advertorial Generator & Listicle Pre-Sell Page Builder for DTC Product Ads  
+  [office](https://tablif.com/town/8a4d6947-4340-4c14-83fc-a88e2bba450e)
 - **[PSL Scale](https://pslscale.com/)**: PSL Scale is an AI-powered facial attractiveness evaluation tool.  
   [facts](../products/psl-scale.md) · [answers](https://answers.delivery/psl-scale) · [office](https://tablif.com/town/8c2c3563-5b4a-47b6-8ba1-24609a7cb331)
 
@@ -124,6 +130,8 @@
 
 ## S
 
+- **[SaaS Meadow](https://saasmeadow.com)**  
+  [office](https://tablif.com/town/5e03b52b-4048-42f1-8c01-1777d22a6879)
 - **[Shoptimist](https://shoptimist.co/)**: Shoptimist is curated Amazon. Amazon is a great place to shop. It is not a great place to browse. Find the best products.  
   [facts](../products/shoptimist.md) · [answers](https://answers.delivery/shoptimist) · [office](https://tablif.com/town/b02dcacc-6538-4e79-8c53-36785c8884dc)
 - **[Shot Tempo](https://shottempo.com/)**: Motion graphics templates, customized in your browser.  

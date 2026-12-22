@@ -378,6 +378,18 @@ Yes. Measure a baseline with one face, switch to the other, and run the matched 
 
 > Find out whether a change appears helpful, unhelpful or inconclusive without relying on guesswork.
 
+### Can I show my results to a repair shop?
+
+Yes. With the optional phone app you can export diagnostics as JSON or CSV and share the file.
+
+> export diagnostics as JSON or CSV when you choose
+
+### What should I test first?
+
+Start with a Revive Scan to see when drain runs above your watch's own baseline, then test one suspect setting with the Idle Drain Test.
+
+> Identify elevated-drain periods against your watch
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

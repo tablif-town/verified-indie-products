@@ -165,8 +165,10 @@ No. It keeps the score; it is not an officiating service.
 ## Longer reads
 
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)
+- [How to turn your Wear OS watch into a tennis score counter](https://answers.delivery/rallycue/how-to-turn-your-wear-os-watch-into-a-tennis-score-counter)
 - [How to keep tennis score on a Samsung watch](https://answers.delivery/rallycue/tennis-score-app-samsung-watch)
 - [How to follow tennis score keeping rules point by point](https://answers.delivery/rallycue/tennis-score-keeping-rules)
+- [How tennis tiebreak scoring works, point by point](https://answers.delivery/rallycue/tennis-tiebreak-scoring)
 
 ## Raced against well-known names
 

@@ -144,6 +144,18 @@ The platform keeps running under the perpetual licence. Further updates, customi
 
 > Further updates, customization and growth support can be renewed, or handled through our AI concierge service.
 
+### How much does AI Concierge cost?
+
+€1,000 a month, available after a qualification call.
+
+> AI Concierge is available separately at €1,000 per month after a qualification call.
+
+### Is there an affiliate programme?
+
+Yes. Affiliates earn 30% of every payment a referral keeps, with payouts from €10 to PayPal or Stripe.
+
+> 30% of every payment they keep, month after month. Payouts from €10 to PayPal or Stripe.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

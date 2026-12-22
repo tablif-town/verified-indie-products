@@ -198,6 +198,12 @@ Yes. You can leave your email for occasional dispatches as the project goes on.
 
 > Leave your email to be part of the tribe as the story unfolds.
 
+### What is AIOHM and how is it linked to AdiSaan?
+
+AIOHM is the platform the founder is building along with Muse. AdiSaan is where he tests in public what that platform can do.
+
+> AdiSaan lets me test, in public, what that platform can do
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.
@@ -218,6 +224,7 @@ Yes. You can leave your email for occasional dispatches as the project goes on.
 - [How to compare million dollar ideas from people and AI](https://answers.delivery/adisaan/how-to-compare-million-dollar-ideas-from-people-and-ai)
 - [How to make a million euro, as people imagine it](https://answers.delivery/adisaan/how-to-make-a-million-euro)
 - [How to make a million from nothing, a plan template](https://answers.delivery/adisaan/how-to-make-a-million-from-nothing-a-plan-template)
+- [How to rest without feeling guilty on a day off](https://answers.delivery/adisaan/how-to-rest-without-feeling-guilty)
 - [How to study how ordinary people imagine the future](https://answers.delivery/adisaan/read-open-ended-answers-on-how-people-imagine-the-future)
 - [Where to answer a big life question in your own words](https://answers.delivery/adisaan/where-to-share-my-answer-to-a-big-life-question)
 

@@ -132,6 +132,12 @@ They rank cards by the increases applied during that UTC period, while all-time 
 
 > Today, Week and Month rankings focus on increases applied during the relevant UTC period.
 
+### What are leaderboards?
+
+Leaderboards show the results of completed periods, so you can see which cards led a day, week or month that has ended.
+
+> Leaderboards show completed periods.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

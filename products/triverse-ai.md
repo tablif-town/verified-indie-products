@@ -12,7 +12,7 @@ Each answer comes with the sentence it is based on, quoted from the product's ow
 
 ### How can I request a refund for a billing issue?
 
-You can request a refund by emailing your account email and order details to customer support.
+You can request a refund by emailing your account email and order details to customer support contact&&#35;64;triverse.ai.
 
 > If you run into a billing issue or would like to request a refund, please contact us at contact&&#35;64;triverse.ai with your account email and order details.
 

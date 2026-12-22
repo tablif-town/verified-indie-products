@@ -269,6 +269,7 @@ Yes. You choose the content that refreshes automatically, and it runs when your 
 - [How to save a public video file to watch offline](https://answers.delivery/fetchahead/how-to-save-a-public-video-file-to-watch-offline)
 - [How to save a webpage offline on Android from Chrome](https://answers.delivery/fetchahead/how-to-save-a-webpage-offline-on-android-from-chrome)
 - [How to save web pages for offline reading on Android before a trip](https://answers.delivery/fetchahead/how-to-save-web-pages-for-offline-reading-on-android)
+- [How to send links from any Android app to an offline pack](https://answers.delivery/fetchahead/how-to-send-links-from-any-android-app-to-an-offline-pack)
 - [Offline reading on Android during a rural field week](https://answers.delivery/fetchahead/offline-reading-on-android-during-a-rural-field-week)
 - [How to stop losing saved articles across tabs and apps](https://answers.delivery/fetchahead/organize-saved-offline-articles-into-packs)
 - [How to pick a Pocket alternative on Android](https://answers.delivery/fetchahead/pocket-alternative-android)
@@ -277,6 +278,7 @@ Yes. You choose the content that refreshes automatically, and it runs when your 
 - [How to keep up with your feeds when you are offline](https://answers.delivery/fetchahead/read-rss-feeds-offline-android)
 - [How to keep offline docs readable when a refresh fails](https://answers.delivery/fetchahead/save-documentation-offline-for-android)
 - [How to keep study material usable without wifi](https://answers.delivery/fetchahead/save-pdfs-and-pages-for-studying-offline)
+- [What to put in an offline pack before a long flight](https://answers.delivery/fetchahead/what-to-put-in-an-offline-pack-before-a-long-flight)
 
 ## Raced against well-known names
 

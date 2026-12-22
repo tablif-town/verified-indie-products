@@ -154,6 +154,8 @@ Yes. Brands can sponsor the race from $55 for four weeks, which adds a name and 
 
 - [For indie hackers planning a product launch](https://answers.delivery/runsspace/for-indie-hackers-planning-a-product-launch)
 - [How to launch a side project for free without ads](https://answers.delivery/runsspace/how-to-launch-a-side-project-for-free)
+- [How to pick a new product launch platform that lasts](https://answers.delivery/runsspace/new-product-launch-platform)
+- [How to recover when your product launch fails](https://answers.delivery/runsspace/product-launch-fails)
 - [How to use a startup directories list in 2026](https://answers.delivery/runsspace/startup-directories-list-2026)
 - [Where to submit your startup and keep getting seen](https://answers.delivery/runsspace/submit-your-startup)
 

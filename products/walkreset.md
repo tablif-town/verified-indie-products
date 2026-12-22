@@ -144,6 +144,12 @@ Yes, as long as the watch counts the steps. The check uses the step counter, not
 
 > It does not use location, route tracking, heart rate, microphone or camera data.
 
+### Is WalkReset a medical app?
+
+No. It is a general wellness and productivity tool, not a medical device or treatment.
+
+> WalkReset is a general wellness and productivity utility, not a medical device or medical treatment.
+
 ## What it does not do
 
 - It doesn't provide medical treatment or operate as a medical device.

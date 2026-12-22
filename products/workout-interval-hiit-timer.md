@@ -138,6 +138,18 @@ No round counter is described. It times the AMRAP block, from 1 to 60 minutes, a
 
 > AMRAP: one block from 1 to 60 minutes
 
+### Can I use it while wearing gloves?
+
+Yes. The cues are vibrations, so you can follow the workout without touching or reading the screen.
+
+> Handy with gloves on, outdoors, or whenever looking at the screen is awkward
+
+### How much does Pro cost?
+
+It is a one-time purchase, and the price depends on your country. The app shows your local price before Google Play asks you to confirm.
+
+> The app shows your local price before Google Play asks you to confirm.
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.

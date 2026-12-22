@@ -106,6 +106,8 @@ No. It is made for casual picks, and its randomness is not cryptographic or gamb
 
 ## Longer reads
 
+- [How to set up a random name picker from a list](https://answers.delivery/wristrandom/how-to-set-up-a-random-name-picker-from-a-list)
+- [How to use a spin the wheel decision maker on your watch](https://answers.delivery/wristrandom/spin-the-wheel-decision-maker)
 - [How to split a list into random teams from your watch](https://answers.delivery/wristrandom/split-a-list-into-random-teams)
 - [How to roll dice on a Wear OS watch at the table](https://answers.delivery/wristrandom/wear-os-dice-roller)
 

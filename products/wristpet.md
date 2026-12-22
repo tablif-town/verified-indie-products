@@ -132,6 +132,12 @@ Not that the listing mentions. WristPet is built for Android phones and Wear OS 
 
 > Complete goals on Android or Wear OS
 
+### Can I use it on my phone without a smartwatch?
+
+Yes. You can complete goals on the phone, and the watch is an optional quick way to tick them off.
+
+> Complete goals on your phone or with one tap on your Wear OS watch
+
 ## What it does not do
 
 - It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.

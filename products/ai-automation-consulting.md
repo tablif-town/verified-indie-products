@@ -354,6 +354,18 @@ One. The package is a scoped workflow stack with a model layer, one business int
 
 > A scoped AI workflow stack with the right model layer, one business integration, and a real production use case.
 
+### Can agents be checked against policy rules before they act?
+
+Yes, that pattern is part of the agent work. Quinn's own release crew includes a guardrails agent that combines policy rules with a classifier.
+
+> policy rules + classifier
+
+### Is any of the engineering work public on GitHub?
+
+Yes. Public work on GitHub is offered as proof of how the engineering is done, alongside articles and videos.
+
+> Public work that shows the shape of the engineering, not just the sales copy.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

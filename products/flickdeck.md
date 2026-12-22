@@ -160,7 +160,9 @@ Yes. Test mode shows a confidence score and tells you when a movement was reject
 
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)
 - [How to create a Home Assistant webhook for a watch app](https://answers.delivery/flickdeck/how-to-create-a-home-assistant-webhook-for-a-watch-app)
+- [How to run a webhook from your watch with a gesture](https://answers.delivery/flickdeck/run-webhook-from-smartwatch-wrist-gesture)
 - [Running Home Assistant scenes from a watch with full hands](https://answers.delivery/flickdeck/running-home-assistant-scenes-from-a-watch-with-full-hands)
+- [How to trigger Home Assistant from your Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch)
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)
 - [How to use gesture control on a Wear OS watch](https://answers.delivery/flickdeck/wear-os-gesture-control)
 - [Wear OS wrist gestures map template for your routines](https://answers.delivery/flickdeck/wear-os-wrist-gestures-map-template-for-your-routines)

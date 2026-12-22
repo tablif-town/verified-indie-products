@@ -258,6 +258,18 @@ Yes. Home cooks list frozen sambousa and pastries ready to fry, along with daily
 
 > سمبوسة ومعجنات جاهزة للقلي
 
+### Can I find house cleaning services on Laqeeni?
+
+Yes. There is a house cleaning category for deep and regular cleaning, and its card shows a starting price of about 99 riyals.
+
+> تنظيف منازل تنظيف عميق ودوري من حوالي ٩٩ ريال
+
+### Can I find a tailor for alterations, not just new clothes?
+
+Yes. The tailor category covers both making and altering clothes, with a starting price of about 120 riyals on its card.
+
+> خياط تفصيل وتعديل ملابس من حوالي ١٢٠ ريال
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.

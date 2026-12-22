@@ -1,6 +1,6 @@
 # Work and office
 
-34 verified products. Part of [Verified indie products](../README.md).
+36 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Queue Master](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)**: Batch CSVs & queue prompts in your AI tabs or own API  
   [facts](../products/ai-queue-master.md) · [answers](https://answers.delivery/ai-queue-master) · [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
@@ -38,6 +38,8 @@
   [facts](../products/invoicekit-by-roohsites.md) · [answers](https://answers.delivery/invoicekit-by-roohsites) · [office](https://tablif.com/town/45f795ef-1f4a-4f3a-a887-8386ed5d9dbd)
 - **[KDCI](https://kdci.co/)**: Great Teams, Delivered.  
   [facts](../products/kdci.md) · [answers](https://answers.delivery/kdci) · [office](https://tablif.com/town/5d599b64-7f63-4a00-9133-df315f5e3353)
+- **[KitRepo](https://kitrepo.com)**  
+  [office](https://tablif.com/town/6ce83421-3a0c-4db6-97ed-ce7e1c8c3adb)
 - **[MorningZero](https://morningzero.com/)**: Every email account you own, in one AI-sorted inbox.  
   [facts](../products/morningzero.md) · [answers](https://answers.delivery/morningzero) · [office](https://tablif.com/town/68e1e8cd-8f78-4392-80ff-1f47beda25a9)
 - **[OHM events Agency](https://ohm.events)**  
@@ -54,6 +56,8 @@
   [facts](../products/productmanagementjobcom.md) · [answers](https://answers.delivery/productmanagementjobcom) · [office](https://tablif.com/town/401d60ab-1614-4f3f-94dc-55f58ae79dc6)
 - **[Road to Area 51 Wiki](https://roadtoarea51.net)**  
   [facts](../products/road-to-area-51-wiki.md) · [answers](https://answers.delivery/road-to-area-51-wiki) · [office](https://tablif.com/town/10378009-bb51-437b-8820-08a2aae749a4)
+- **[SaaS Dune](https://saasdune.com)**  
+  [office](https://tablif.com/town/26fd368d-5257-43c1-a451-33cdf8c3c609)
 - **[SiteFolio](https://sitefolio.app/)**: Your CV as a page people actually open.  
   [facts](../products/sitefolio.md) · [answers](https://answers.delivery/sitefolio) · [office](https://tablif.com/town/f49a2cdd-1389-4534-8860-c2960ab7f22b)
 - **[SkynetAccessibility Scanner](https://www.skynettechnologies.com/accessibility-scanning-and-monitoring)**: WCAG Auto Accessibility Audit with AI Remediation  

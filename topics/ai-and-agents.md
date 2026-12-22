@@ -1,6 +1,6 @@
 # AI and agents
 
-26 verified products. Part of [Verified indie products](../README.md).
+27 verified products. Part of [Verified indie products](../README.md).
 
 - **[AELDER](https://aelder.dev)**  
   [facts](../products/aelder.md) · [answers](https://answers.delivery/aelder) · [office](https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4)
@@ -40,6 +40,8 @@
   [facts](../products/rivet.md) · [answers](https://answers.delivery/rivet) · [office](https://tablif.com/town/ec550186-6d5d-49d1-a2c4-d4554cb30864)
 - **[Semlith](https://semlith.com/)**: Local search over your code and documents for AI agents.  
   [facts](../products/semlith.md) · [answers](https://answers.delivery/semlith) · [office](https://tablif.com/town/bc0796c4-a095-4f2e-aaa6-02103d107c90)
+- **[ShareAll](https://shareall.in/)**: Proposal, contract and invoice software for freelance  
+  [office](https://tablif.com/town/1e81f7b7-5e4b-4612-bfbb-2a592888ed8d)
 - **[SocialSpider AI](https://socialspider.ai/)**: Create, schedule, and grow social content with AI  
   [facts](../products/socialspider-ai.md) · [answers](https://answers.delivery/socialspider-ai) · [office](https://tablif.com/town/804f38c0-22bc-4939-add1-9c1a80a4791b)
 - **[Sofuu](https://sofuu.xyz/)**: The general purpose Runtime for AI  

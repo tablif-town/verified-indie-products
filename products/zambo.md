@@ -273,9 +273,11 @@ Yes. Either pass includes ZAMBOT Sparks access, ProvibeCode audit access and a B
 ## Longer reads
 
 - [How to keep a long AI task going across days](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/ai-chat-continuation)
+- [How to add a ChatGPT MCP connector for real tasks](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/chatgpt-mcp-connector)
 - [Client handover checklist for AI-assisted work](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/client-handover-checklist-for-ai-assisted-work)
 - [How do you verify AI generated code before using it](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/how-do-you-verify-ai-generated-code-before-using-it)
 - [How to add an MCP server to Claude in seconds](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/how-to-add-an-mcp-server-to-claude-in-seconds)
+- [How to share a Claude chat with your team and keep going](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/share-claude-chat-with-team)
 - [Can you transfer ChatGPT chat history to Claude](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/transfer-chatgpt-chat-history-to-claude)
 - [AI code reviews and changelogs for solo developers](https://answers.delivery/zambo/for-developers-conducting-repository-audits-and-code-r)
 - [Showing clients the steps behind AI-made work](https://answers.delivery/zambo/for-freelancers-and-agencies-who-deliver-ai-made-work-)

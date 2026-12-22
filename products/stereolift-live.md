@@ -340,6 +340,7 @@ Yes. The Quest app has hand-tracked controls: you pinch to select, move and resi
 - [How to convert your PC desktop to 3D on Meta Quest](https://answers.delivery/stereolift-live/how-to-convert-pc-desktop-to-3d-on-meta-quest)
 - [How to get a Quest 3 ready for desktop viewing](https://answers.delivery/stereolift-live/how-to-get-a-quest-3-ready-for-desktop-viewing)
 - [How to link your Quest headset to your account and PC](https://answers.delivery/stereolift-live/how-to-link-your-quest-headset-to-your-account-and-pc)
+- [How to play 360 video with a Quest 3 360 video player](https://answers.delivery/stereolift-live/how-to-play-360-video-with-a-quest-3-360-video-player)
 - [How to report a PC to Quest streaming problem](https://answers.delivery/stereolift-live/how-to-report-a-pc-to-quest-streaming-problem)
 - [How to switch between 2D control and 3D viewing](https://answers.delivery/stereolift-live/how-to-switch-between-2d-control-and-3d-viewing)
 - [How to watch flat PC videos with 3D depth on a Quest](https://answers.delivery/stereolift-live/how-to-view-pc-desktop-in-3d-on-meta-quest)
@@ -348,6 +349,7 @@ Yes. The Quest app has hand-tracked controls: you pinch to select, move and resi
 - [How to stream your PC to a Quest without the cloud](https://answers.delivery/stereolift-live/stream-pc-desktop-to-meta-quest-over-local-network)
 - [How to use a large virtual PC screen in your Quest](https://answers.delivery/stereolift-live/view-pc-screen-in-3d-vr-headset)
 - [Virtual Desktop alternative checklist for Linux PCs](https://answers.delivery/stereolift-live/virtual-desktop-alternative-checklist-for-linux-pcs)
+- [How to watch 3D Blu-ray on Meta Quest 3](https://answers.delivery/stereolift-live/watch-3d-blu-ray-on-meta-quest-3)
 - [When the living room TV is taken for the evening](https://answers.delivery/stereolift-live/when-the-living-room-tv-is-taken-for-the-evening)
 
 ## Raced against well-known names

@@ -1,11 +1,11 @@
 # Verified indie products
 
-A list of **307** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
+A list of **324** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
 
 Each entry has the product, its one-line description, and where to read more about it:
 
-- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (264 products)
-- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (264 products)
+- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (265 products)
+- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (265 products)
 - **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (60 products)
 - **office**: its office in Tablif Town
 
@@ -15,42 +15,42 @@ The whole list as data: [`products.json`](products.json).
 
 | Topic | Products | Newest |
 | --- | ---: | --- |
-| [AI and agents](topics/ai-and-agents.md) | 26 | Vibe Console, Nano Banana 3, StockGenie AI |
+| [AI and agents](topics/ai-and-agents.md) | 27 | ShareAll, Vibe Console, Nano Banana 3 |
 | [Constraints and privacy](topics/constraints-and-privacy.md) | 2 | Particle Gateway, MicutVault |
 | [Data](topics/data.md) | 4 | NookSaaS, GeoAlarm, Provetale |
 | [Desktop and utilities](topics/desktop-and-utilities.md) | 25 | 2048 Cupcakes, Free Audio to Text AI, Wallpaper Maker AI |
 | [Developer](topics/developer.md) | 22 | My Attractiveness Test, Free Party Jukebox, WarmyBiz |
 | [Education](topics/education.md) | 13 | Laqeeni Web, Banana Pro AI, AI Tool Grove |
-| [Industry](topics/industry.md) | 51 | AI Music Generator, Shot Tempo, Muse Video 2 |
-| [Marketing and sales](topics/marketing-and-sales.md) | 35 | Stack Directory, SaaS Range, Mostashaar |
+| [Industry](topics/industry.md) | 55 | SaaS Meadow, Free Songs Maker, PresellKit |
+| [Marketing and sales](topics/marketing-and-sales.md) | 44 | SaaS Networker, SaaS Landmark, SaaS Crawler |
 | [Personal](topics/personal.md) | 51 | PoseLoop, You Are Doing Okay, Tool Pavilion |
-| [Startup](topics/startup.md) | 11 | Stop Shipping. Start Selling., SaaS Rune, SaaS Roam |
+| [Startup](topics/startup.md) | 12 | Aligno, Stop Shipping. Start Selling., SaaS Rune |
 | [Visual and media](topics/visual-and-media.md) | 30 | Magi2AI, Sundive, Standup Town |
-| [Work and office](topics/work-and-office.md) | 34 | Piu, InviteCove, PerkSaaS |
+| [Work and office](topics/work-and-office.md) | 36 | SaaS Dune, KitRepo, Piu |
 | [More products](topics/more-products.md) | 3 | postersize ai, dirtool, Cala HQ |
 
 ## Newly verified
 
+- **[SaaS Networker](https://saasnetworker.com/)**: Connect to the Best SaaS Tools and Software Products Across  
+  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/71febe25-9aab-4310-9d32-407f24a96168)
+- **[SaaS Meadow](https://saasmeadow.com)**  
+  [Industry](topics/industry.md) · [office](https://tablif.com/town/5e03b52b-4048-42f1-8c01-1777d22a6879)
+- **[SaaS Dune](https://saasdune.com)**  
+  [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/26fd368d-5257-43c1-a451-33cdf8c3c609)
+- **[Free Songs Maker](https://freesongsmaker.com)**  
+  [Industry](topics/industry.md) · [office](https://tablif.com/town/7fee8e5a-c276-4fa3-a51f-493a1afe7e3c)
+- **[KitRepo](https://kitrepo.com)**  
+  [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/6ce83421-3a0c-4db6-97ed-ce7e1c8c3adb)
+- **[SaaS Landmark](https://saaslandmark.com)**: Find software for planning, launching, and growing a business.  
+  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/2781e563-7e75-45f1-92c3-ebc41ef9f55a)
+- **[PresellKit](https://presellkit.com)**: AI Advertorial Generator & Listicle Pre-Sell Page Builder for DTC Product Ads  
+  [Industry](topics/industry.md) · [office](https://tablif.com/town/8a4d6947-4340-4c14-83fc-a88e2bba450e)
+- **[Aligno](https://aligno.ai/)**: The product OS for teams building with AI  
+  [Startup](topics/startup.md) · [office](https://tablif.com/town/8962ac7e-f910-453c-b4d6-94ab4473f631)
+- **[my BragBook](https://mybragbook.app/)**: A career journal to save your wins as they happen  
+  [Industry](topics/industry.md) · [office](https://tablif.com/town/ccc5242c-695b-4615-935e-d2b30046f79f)
 - **[Piu](https://askpiu.com/)**: AI assistant for iPhone that answers with tappable cards  
   [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/e905bf85-847d-45c6-92c4-bcb40d8ad082)
-- **[InviteCove](https://invitecove.com/)**: Digital invitations with animated envelopes & family RSVPs  
-  [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/79ba5eff-8b75-43ee-8133-d8f0966af697)
-- **[Stack Directory](https://stackdirectory.com/)**: Where Productivity Stacks Up  
-  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/553103b3-c0c7-43ee-854f-d6f1c03c7971)
-- **[Magi2AI](https://magi2ai.video)**: Generate short videos with dialogue and sound from text or images  
-  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/f4aa663b-945f-4b47-b811-415a64b34bd9)
-- **[AI Music Generator](https://ai-music-generator.io)**: Turn lyrics or a description into a song or instrumental and download an MP3.  
-  [Industry](topics/industry.md) · [office](https://tablif.com/town/fcd65fe4-25e9-4653-824a-11319c5496fb)
-- **[Shot Tempo](https://shottempo.com/)**: Motion graphics templates, customized in your browser.  
-  [Industry](topics/industry.md) · [office](https://tablif.com/town/093f7c70-5c7a-4017-a0bc-419eaa18e61d)
-- **[Sundive](https://sundive.vercel.app/)**: Race from desert canyons to the Moon in your browser  
-  [Visual and media](topics/visual-and-media.md) · [office](https://tablif.com/town/28d9452b-d46d-4abf-a651-613d5a0fe190)
-- **[Stop Shipping. Start Selling.](https://www.stopshippingstartselling.online/)**: A 30-day marketing game for builders stuck at $0  
-  [Startup](topics/startup.md) · [office](https://tablif.com/town/19f6cecc-ef32-4cc1-9ef4-00496d71cdee)
-- **[Vibe Console](https://vibeconsole.dev/)**: Your AI agent team on Mac and iPhone  
-  [AI and agents](topics/ai-and-agents.md) · [office](https://tablif.com/town/940aad54-3aae-46e1-8cbd-14abca9d1b11)
-- **[Muse Video 2](https://muse-video-2.net)**  
-  [Industry](topics/industry.md) · [office](https://tablif.com/town/1cd1a57a-7ff5-47d1-81be-df04be4328b0)
 
 ## Add your product
 

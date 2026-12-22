@@ -162,6 +162,18 @@ Yes, with Pro. A JSON API source picks one value from an HTTPS JSON endpoint, an
 
 > The setup templates fill in the URL, headers and JSON path for you.
 
+### Where do the API requests come from?
+
+From your phone. Requests go only to the endpoints you set up, and there is no WristBridge cloud server for your values.
+
+> API requests run on your phone and go only to the endpoints you set up.
+
+### Are there ads in the phone app?
+
+Only an optional rewarded ad you can choose to watch for 24 hours of Pro. There are no banner, interstitial or app-open ads.
+
+> WristBridge has no banner, interstitial or app-open ads, and no ads on the watch.
+
 ## What it does not do
 
 - It doesn't operate as a standalone watch application without an Android phone.

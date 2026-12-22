@@ -293,6 +293,18 @@ No. Core watch logging works without a phone connection.
 
 > Core watch workout logging works without a phone connection.
 
+### Is FlexLog built for strength training only?
+
+Yes. It is made for logging strength workouts: exercises, sets, reps and weight.
+
+> FlexLog is built for strength-training workout logging, not medical monitoring.
+
+### Can I check my workout status without opening the app?
+
+Yes. The FlexLog Tile gives quick access, and supported watch-face complications show workout status.
+
+> Use the FlexLog Tile for quick access and supported watch-face complications for workout status
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

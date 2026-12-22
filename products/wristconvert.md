@@ -107,7 +107,9 @@ Check the result another way first. The app asks you to verify results before us
 ## Longer reads
 
 - [How to convert cups to ml while you cook](https://answers.delivery/wristconvert/cups-to-ml-conversion)
+- [How to pick US gallon vs imperial gallon in a converter](https://answers.delivery/wristconvert/how-to-pick-us-gallon-vs-imperial-gallon-in-a-converter)
 - [Metric to imperial converter app for your wrist](https://answers.delivery/wristconvert/metric-to-imperial-converter-app)
+- [How to do a psi to bar conversion at the tire pump](https://answers.delivery/wristconvert/psi-to-bar-conversion)
 
 ## Raced against well-known names
 
