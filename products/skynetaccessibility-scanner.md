@@ -1,12 +1,12 @@
-# SkynetAccessibility Scanner
+# Free PDF Accessibility Checker
 
-WCAG Auto Accessibility Audit with AI Remediation
+PDF/UA Compliance Testing & Accessibility Issue Detection
 
-- **Site:** [skynettechnologies.com/accessibility-scanning-and-monitoring](https://www.skynettechnologies.com/accessibility-scanning-and-monitoring)
+- **Site:** [skynettechnologies.com/pdf-accessibility-checker](https://www.skynettechnologies.com/pdf-accessibility-checker)
 - **Topic:** [Work and office](../topics/work-and-office.md)
 - **Ownership verified:** 2026-11-20
 
-An automated website accessibility scanner and monitor enables organizations to proactively manage website accessibility through centralized testing, compliance tracking, and ongoing monitoring. An automated accessibility audit generates a detailed report, an accessibility score, and finding accessibility gaps. AI accessibility remediation recommendations help teams prioritize issues and streamline remediation. Built for development, QA, compliance, and digital teams, it provides visibility into accessibility risks, measures progress over time, and supports the delivery of more inclusive digital experiences. It aligns with major accessibility regulations and standards. Features •Scheduled monitoring (weekly, monthly, or quarterly). •Report available with AI accessibility remediation recommendations. •Sitemap-based page monitoring. •Desktop and mobile accessibility testing. •Compliance tracking dashboard. •Supports WCAG 2.0, 2.1, 2.2, ADA, Section 508, EAA (EN 301 549), AODA, and more. •Supports 190 plus languages. •10-day free trial available. Pricing Single-Site Plans •Small Site (up to 100 pages): $9 / month •Medium Site (up to 250 pages): $19 / month •Large Site (up to 1,000 pages): $89 / month •Extra Large Site (up to 2,500 pages): $199 / month Multi-Site Plans •Silver (3 websites, up to 1,500 pages): $129 / month •Gold (5 websites, up to 2,500 pages): $219 / month •Platinum (10 websites, up to 5,000 pages): $399 / month
+A free PDF accessibility scanning tool evaluates documents, reports, forms, brochures, and handbooks. It checks essential accessibility elements such as tagging, reading order, alt text, tables, hyperlinks, and metadata, while providing a compliance score against WCAG 2.1, 2.2 AA, PDF/UA, and other global standards. Suitable for organizations across business, government, education, healthcare, finance, nonprofit, and other sectors.
 
 ## Longer reads
 

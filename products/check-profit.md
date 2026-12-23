@@ -30,6 +30,12 @@ Documents are processed with Anthropic's Claude under terms that strictly prohib
 
 > They are analyzed with Anthropic's Claude under terms that don't allow training, so they are not used to train AI models.
 
+### Do I need the seller's tax returns to get a report?
+
+No, they are optional. The check is much stronger with them.
+
+> Tax returns and bank statements make the check much stronger.
+
 ## What it does not do
 
 - It doesn't provide certified Quality of Earnings reports, formal audits, or legal advice.
@@ -43,6 +49,10 @@ Documents are processed with Anthropic's Claude under terms that strictly prohib
 ## Longer reads
 
 - [How to verify seller add-backs before buying a business](https://answers.delivery/check-profit/how-to-check-seller-add-backs-small-business)
+
+## Raced against well-known names
+
+- [Midwest CPA vs Bedrock vs WebAcquisition for checking a small deal before an offer, and the dark horse](https://darkhorsepick.com/midwest-cpa-vs-bedrock-vs-webacquisition-for-checking-a-small-deal-before-an-offer)
 
 ---
 

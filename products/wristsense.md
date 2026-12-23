@@ -90,6 +90,12 @@ English, German, Spanish, Italian, Japanese and Korean.
 
 > WristSense is available in English, German, Spanish, Italian, Japanese and Korean.
 
+### Is the light meter free?
+
+No. Ambient light in lux is part of WristSense Pro, a one-time purchase that costs $1.99 according to the maker.
+
+> $1.99 one-time.
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.

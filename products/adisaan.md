@@ -222,6 +222,8 @@ AIOHM is the platform the founder is building along with Muse. AdiSaan is where 
 - [For Romanian taxpayers choosing where their 3.5% goes](https://answers.delivery/adisaan/for-romanian-taxpayers-who-want-to-direct-part-of-thei)
 - [Can you make a million dollars in one year](https://answers.delivery/adisaan/how-make-a-million-dollars-in-one-year)
 - [How to compare million dollar ideas from people and AI](https://answers.delivery/adisaan/how-to-compare-million-dollar-ideas-from-people-and-ai)
+- [How to decide between two equally good options](https://answers.delivery/adisaan/how-to-decide-between-two-equally-good-options)
+- [How to finish a rough draft and ship it today](https://answers.delivery/adisaan/how-to-finish-a-rough-draft-and-ship-it-today)
 - [How to make a million euro, as people imagine it](https://answers.delivery/adisaan/how-to-make-a-million-euro)
 - [How to make a million from nothing, a plan template](https://answers.delivery/adisaan/how-to-make-a-million-from-nothing-a-plan-template)
 - [How to rest without feeling guilty on a day off](https://answers.delivery/adisaan/how-to-rest-without-feeling-guilty)

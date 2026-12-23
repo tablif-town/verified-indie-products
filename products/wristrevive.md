@@ -390,6 +390,12 @@ Start with a Revive Scan to see when drain runs above your watch's own baseline,
 
 > Identify elevated-drain periods against your watch
 
+### Can I try the Idle Drain Test for free?
+
+No. The Idle Drain Test comes with the one-time Pro purchase, which the founder lists at $1.99. Your first conclusive Revive Scan is free.
+
+> $1.99 one-time for WristRevive Pro
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

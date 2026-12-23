@@ -386,6 +386,7 @@ Yes. Give each type of vehicle or person its own named counter and tap as they p
 - [How to name and organise eight counters on a watch](https://answers.delivery/tally-counter-app-for-wear-os/how-to-name-and-organise-eight-counters-on-a-watch)
 - [How to set up a traffic counting app on your watch](https://answers.delivery/tally-counter-app-for-wear-os/how-to-set-up-a-traffic-counting-app-on-your-watch)
 - [How to do a quick stock count with your hands full](https://answers.delivery/tally-counter-app-for-wear-os/inventory-counter-app-for-wear-os)
+- [Keeping pickleball scores on a watch during open play](https://answers.delivery/tally-counter-app-for-wear-os/keeping-pickleball-scores-on-a-watch-during-open-play)
 - [Keeping several counts going at a community event](https://answers.delivery/tally-counter-app-for-wear-os/keeping-several-counts-going-at-a-community-event)
 - [Keeping track of knitting rows and pattern repeats](https://answers.delivery/tally-counter-app-for-wear-os/keeping-track-of-knitting-rows-and-pattern-repeats)
 - [How to keep a daily prayer count with rounds](https://answers.delivery/tally-counter-app-for-wear-os/prayer-tracker-app)

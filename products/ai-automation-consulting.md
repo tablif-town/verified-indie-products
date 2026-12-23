@@ -366,6 +366,12 @@ Yes. Public work on GitHub is offered as proof of how the engineering is done, a
 
 > Public work that shows the shape of the engineering, not just the sales copy.
 
+### Are there videos that show how these systems get built?
+
+Yes. The YouTube channel has hands-on walkthroughs of AI agents, self-hosted infrastructure and development workflows.
+
+> Hands-on walkthroughs of AI agents, self-hosted infrastructure, and real development workflows.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.
@@ -386,6 +392,7 @@ Yes. Public work on GitHub is offered as proof of how the engineering is done, a
 
 ## Longer reads
 
+- [How to get AI agent observability before production](https://answers.delivery/ai-automation-consulting/ai-agent-observability)
 - [AI governance checklist for teams running LLMs](https://answers.delivery/ai-automation-consulting/ai-governance-checklist-for-teams-running-llms)
 - [How to use an AI readiness assessment template](https://answers.delivery/ai-automation-consulting/ai-readiness-assessment-template)
 - [Checklist for handing an AI system to your own team](https://answers.delivery/ai-automation-consulting/checklist-for-handing-an-ai-system-to-your-own-team)

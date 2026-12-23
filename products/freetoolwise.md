@@ -1,12 +1,12 @@
-# MCP Config Validator
+# FreeToolWise PDF Redact
 
-Validate mcp.json & mask .env secrets 100% locally
+True permanent PDF redaction in browser RAM — zero uploads
 
-- **Site:** [freetoolwise.com/tools/mcp-config-validator](https://www.freetoolwise.com/tools/mcp-config-validator)
+- **Site:** [freetoolwise.com/tools/pdf-redact](https://www.freetoolwise.com/tools/pdf-redact)
 - **Topic:** [Developer](../topics/developer.md)
 - **Ownership verified:** 2026-11-27
 
-Never paste claude\_desktop\_config.json,cursor/mcp.json, orenv keys into cloud validators. MCP Config Validator checks Claude Desktop, Cursor, and VS Code MCP schemas 100% locally in browser RAM, catches Windows npx ENOENT issues and insecure HTTP endpoints, flags hardcoded secrets, and masks them in 1 click. Paired with our localenv Secret Masker and ChatGPT Formatting Cleaner — zero uploads, no signup, free forever.
+Drawing a black box over PDF text leaves hidden text copy-pasteable underneath. FreeToolWise PDF Redact permanently burns redacted areas into rasterized pages right inside your browser RAM using pdf-lib and HTML5 Canvas — zero cloud uploads, zero watermarks, and no account required. Part of FreeToolWise's 11-tool zero-upload PDF suite (Compress, Merge, Split, Unlock, Protect) and 274+ free privacy-first browser tools.
 
 ## Quick answers
 

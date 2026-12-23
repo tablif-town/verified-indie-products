@@ -12,10 +12,10 @@
   [facts](../products/dmgkit.md) · [answers](https://answers.delivery/dmgkit) · [office](https://tablif.com/town/c6c96646-a0a6-46f7-9e1f-53cc59d04565)
 - **[Free Party Jukebox](https://holdahug.com/party)**: Let Guests Request Songs With a QR Code  
   [facts](../products/holdahug.md) · [answers](https://answers.delivery/holdahug) · [office](https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff)
+- **[FreeToolWise PDF Redact](https://www.freetoolwise.com/tools/pdf-redact)**: True permanent PDF redaction in browser RAM — zero uploads  
+  [facts](../products/freetoolwise.md) · [answers](https://answers.delivery/freetoolwise) · [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
 - **[kafkaesque](https://github.com/nikhil25803/kafkaesque)**: A lightweight Kafka observability tool and monitoring system  
   [facts](../products/kafkaesque.md) · [answers](https://answers.delivery/kafkaesque) · [race](https://darkhorsepick.com/kafdrop-vs-akhq-vs-burrow-for-read-only-kafka-monitoring) · [office](https://tablif.com/town/b45b36d4-2dce-47b7-8745-480c63d2e36d)
-- **[MCP Config Validator](https://www.freetoolwise.com/tools/mcp-config-validator)**: Validate mcp.json & mask .env secrets 100% locally  
-  [facts](../products/freetoolwise.md) · [answers](https://answers.delivery/freetoolwise) · [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
 - **[Muchhad Quiz](https://muchhad-quiz.cc.cd/)**: Kahoot killer: Free, no-signup live quizzes for 150+ players  
   [office](https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b)
 - **[My Attractiveness Test](https://myattractivenesstest.org)**  

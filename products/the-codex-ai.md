@@ -324,6 +324,12 @@ Yes. There is a Discord server for players and the developers.
 
 > Join The Codex AI Community Discord
 
+### Will the AI write lines for my character?
+
+It tries not to. A guard layer stops the model from speaking fake player dialogue, and you can trim a reply in one click.
+
+> Multi-layer sanitization preventing the AI from hijacking player actions, speaking fake player dialogue, or appending forced choices with instant 1-click dialogue trimming.
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.

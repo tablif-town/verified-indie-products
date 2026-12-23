@@ -246,6 +246,12 @@ Yes. You choose the content that refreshes automatically, and it runs when your 
 
 > Choose content to refresh automatically when your connection, storage and battery settings allow.
 
+### Does a saved page look the same as it does online?
+
+Not always. Web content can be cleaned up into a Reader view or kept in another supported offline form, depending on the page.
+
+> Captured web content can be normalized into a clean Reader view or preserved using another supported offline representation.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-22",
-  "count": 324,
+  "updated": "2026-12-23",
+  "count": 340,
   "products": [
     {
       "id": "574045",
@@ -31,6 +31,19 @@
       "office": "https://tablif.com/town/33a80ef5-8ffb-4fef-a184-2d701a523653"
     },
     {
+      "id": "611704",
+      "name": "Aanyu",
+      "url": "https://aanyu.app/",
+      "tagline": "Free, ad-free browser games for preschoolers",
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-18",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/8a1ed3b1-c19d-498c-b7c4-3205e83e475b"
+    },
+    {
       "id": "289338",
       "name": "ABrush",
       "url": "https://abrush.ai/en",
@@ -42,6 +55,19 @@
       "answers": "https://answers.delivery/abrush",
       "races": [],
       "office": "https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5"
+    },
+    {
+      "id": "216995",
+      "name": "Acid Tools",
+      "url": "https://acidtools.com/",
+      "tagline": "Find Tools. Boost Productivity.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-10-09",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/0e37722f-96b4-43e5-8f49-256f647d0f3e"
     },
     {
       "id": "298433",
@@ -104,8 +130,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-20",
       "verifiedAt": "2026-12-20",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/ai-music-generator.md",
+      "answers": "https://answers.delivery/ai-music-generator",
       "races": [],
       "office": "https://tablif.com/town/fcd65fe4-25e9-4653-824a-11319c5496fb"
     },
@@ -173,6 +199,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/239bc496-3eef-4cd4-9934-522a273a76c4"
+    },
+    {
+      "id": "216991",
+      "name": "AIGC 160",
+      "url": "https://aigc160.com/",
+      "tagline": "Create Smarter. Explore Further.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-10-09",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/43b13fa1-8af0-458b-ba42-e3d186ac1466"
     },
     {
       "id": "168129",
@@ -310,6 +349,19 @@
       "office": "https://tablif.com/town/86e8f79b-011e-4654-806a-813a77212809"
     },
     {
+      "id": "633091",
+      "name": "AskLeads",
+      "url": "https://askleads.site/",
+      "tagline": "Find people already asking for what you built",
+      "topic": "Industry",
+      "firstSeen": "2026-12-20",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/df24976c-57fc-4b93-955c-0b78659cf8a1"
+    },
+    {
       "id": "133556",
       "name": "Assay",
       "url": "https://getassay.io/",
@@ -352,6 +404,19 @@
       "answers": "https://answers.delivery/baby-name-combiner",
       "races": [],
       "office": "https://tablif.com/town/44e9f507-ff46-4e14-8d0c-99e787032a5e"
+    },
+    {
+      "id": "641627",
+      "name": "BackDrop_",
+      "url": "https://sublimearts.io/en/shop/backdrop",
+      "tagline": "A see-through, click-through video layer for Windows",
+      "topic": "Industry",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/44d3d450-4bd2-4250-ade4-0ce43356f35e"
     },
     {
       "id": "586900",
@@ -595,7 +660,12 @@
       "verifiedAt": "2026-12-15",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/check-profit.md",
       "answers": "https://answers.delivery/check-profit",
-      "races": [],
+      "races": [
+        {
+          "title": "Midwest CPA vs Bedrock vs WebAcquisition for checking a small deal before an offer, and the dark horse",
+          "url": "https://darkhorsepick.com/midwest-cpa-vs-bedrock-vs-webacquisition-for-checking-a-small-deal-before-an-offer"
+        }
+      ],
       "office": "https://tablif.com/town/38ee2945-f20b-4419-8e33-28f104f5b4c1"
     },
     {
@@ -768,6 +838,19 @@
       "answers": "https://answers.delivery/cooup",
       "races": [],
       "office": "https://tablif.com/town/4a60e0e0-05c5-46ae-a1a9-02763e6fd638"
+    },
+    {
+      "id": "663119",
+      "name": "Creatiosoft Poker",
+      "url": "https://creatiosoft.com",
+      "tagline": "White label poker software for poker clubs, casinos and sweepstakes platforms",
+      "topic": "More products",
+      "firstSeen": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2cedd715-e20d-463a-8e7c-243ec0f4ee10"
     },
     {
       "id": "171998",
@@ -1301,6 +1384,24 @@
       "office": "https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff"
     },
     {
+      "id": "149493",
+      "name": "Free PDF Accessibility Checker",
+      "url": "https://www.skynettechnologies.com/pdf-accessibility-checker",
+      "tagline": "PDF/UA Compliance Testing & Accessibility Issue Detection",
+      "topic": "Work and office",
+      "firstSeen": "2026-09-14",
+      "verifiedAt": "2026-11-20",
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/skynetaccessibility-scanner.md",
+      "answers": "https://answers.delivery/skynetaccessibility-scanner",
+      "races": [
+        {
+          "title": "Pope Tech vs Equalize Digital vs AccessibilityChecker.org for monitoring a small website for accessibility issues on a small budget, and the dark horse",
+          "url": "https://darkhorsepick.com/pope-tech-vs-equalize-digital-vs-accessibilitychecker-org-for-budget-accessibility-monitoring"
+        }
+      ],
+      "office": "https://tablif.com/town/114713f7-46b8-4a32-b0c1-69c1b38d39bd"
+    },
+    {
       "id": "646225",
       "name": "Free Songs Maker",
       "url": "https://freesongsmaker.com",
@@ -1325,6 +1426,19 @@
       "answers": "https://answers.delivery/freecreate",
       "races": [],
       "office": "https://tablif.com/town/bd81d04d-34c5-4d4a-b6d8-08acd8d42335"
+    },
+    {
+      "id": "301081",
+      "name": "FreeToolWise PDF Redact",
+      "url": "https://www.freetoolwise.com/tools/pdf-redact",
+      "tagline": "True permanent PDF redaction in browser RAM — zero uploads",
+      "topic": "Developer",
+      "firstSeen": "2026-11-11",
+      "verifiedAt": "2026-11-27",
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freetoolwise.md",
+      "answers": "https://answers.delivery/freetoolwise",
+      "races": [],
+      "office": "https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9"
     },
     {
       "id": "278876",
@@ -1543,6 +1657,19 @@
       "answers": "https://answers.delivery/heigin",
       "races": [],
       "office": "https://tablif.com/town/e505c5d8-55b7-4dc0-b9b2-91f2f691bb4c"
+    },
+    {
+      "id": "633159",
+      "name": "Highlights",
+      "url": "https://gethighlights.in/",
+      "tagline": "A daily photo journal for the days between big events",
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-20",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/de4bb12a-62e1-4b4f-8a57-5d598658d8a9"
     },
     {
       "id": "264106",
@@ -1844,6 +1971,10 @@
       "answers": "https://answers.delivery/laqeeni",
       "races": [
         {
+          "title": "Floward vs Saadeddin vs FNP for a custom birthday cake in Riyadh, and the dark horse",
+          "url": "https://darkhorsepick.com/floward-vs-saadeddin-vs-fnp-for-a-custom-birthday-cake-in-riyadh"
+        },
+        {
           "title": "Google Business Profile vs Zid vs Haraj for getting customers to find and contact a home business in Saudi Arabia, and the dark horse",
           "url": "https://darkhorsepick.com/google-business-profile-vs-zid-vs-haraj-for-a-saudi-home-business"
         },
@@ -1933,6 +2064,19 @@
       "office": "https://tablif.com/town/664c84c7-24ab-4e24-987f-8a3687b22bc3"
     },
     {
+      "id": "641676",
+      "name": "Listen al-Gaib: Text to Speech",
+      "url": "https://singgih.co/listen-al-gaib",
+      "tagline": "Turn Any Book into an Offline Audiobook",
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/ba185fdf-3298-4a0d-9343-529c7988c48e"
+    },
+    {
       "id": "444126",
       "name": "ListHelm",
       "url": "https://listhelm.com",
@@ -1979,8 +2123,8 @@
       "topic": "Visual and media",
       "firstSeen": "2026-12-20",
       "verifiedAt": "2026-12-20",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/magi2ai.md",
+      "answers": "https://answers.delivery/magi2ai",
       "races": [],
       "office": "https://tablif.com/town/f4aa663b-945f-4b47-b811-415a64b34bd9"
     },
@@ -2063,19 +2207,6 @@
       "office": "https://tablif.com/town/c0f049ce-e1d9-43bb-a3c8-a9324cc8cc41"
     },
     {
-      "id": "301081",
-      "name": "MCP Config Validator",
-      "url": "https://www.freetoolwise.com/tools/mcp-config-validator",
-      "tagline": "Validate mcp.json & mask .env secrets 100% locally",
-      "topic": "Developer",
-      "firstSeen": "2026-11-11",
-      "verifiedAt": "2026-11-27",
-      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freetoolwise.md",
-      "answers": "https://answers.delivery/freetoolwise",
-      "races": [],
-      "office": "https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9"
-    },
-    {
       "id": "209405",
       "name": "Meet Anvi",
       "url": "https://meetanvi.com/",
@@ -2113,6 +2244,19 @@
       "answers": "https://answers.delivery/menlo-business-insurance-cost-calculator",
       "races": [],
       "office": "https://tablif.com/town/22163cd6-a2cb-4f11-ac6c-5f3c62a671e7"
+    },
+    {
+      "id": "642576",
+      "name": "Meridian Family",
+      "url": "https://kukirin-ui.github.io/meridian-site/",
+      "tagline": "Five offline-first Android apps powered by one shared local AI core. No cloud dependency.",
+      "topic": "Industry",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/fcc84665-b757-4c13-98c9-a2a978c8ec89"
     },
     {
       "id": "462803",
@@ -2257,6 +2401,19 @@
         }
       ],
       "office": "https://tablif.com/town/01f2fcdd-2bec-477e-b658-28875a6cb736"
+    },
+    {
+      "id": "648836",
+      "name": "MotionUIKit",
+      "url": "https://motionuikit.io/",
+      "tagline": "The design engineer’s eye your AI agent never had",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/052c22d8-8cbb-40a3-bcae-e4f827253ee4"
     },
     {
       "id": "586654",
@@ -2601,7 +2758,7 @@
       "id": "280864",
       "name": "PavoAI",
       "url": "https://pavoai.net/",
-      "tagline": "One idea, every model, one finished video",
+      "tagline": "Create polished AI videos with Veo, Kling, Sora and more",
       "topic": "Visual and media",
       "firstSeen": "2026-11-04",
       "verifiedAt": "2026-11-12",
@@ -2679,6 +2836,19 @@
       "answers": "https://answers.delivery/picttool",
       "races": [],
       "office": "https://tablif.com/town/975cb92e-2146-4070-9a00-bd90815661e4"
+    },
+    {
+      "id": "661242",
+      "name": "Ping Founder",
+      "url": "https://pingfounder.com/",
+      "tagline": "Cold email startup founders with real research behind it",
+      "topic": "Industry",
+      "firstSeen": "2026-12-22",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/95bd64ac-982b-4c4c-8a09-f49c3f5eb3c6"
     },
     {
       "id": "593185",
@@ -3403,8 +3573,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-18",
       "verifiedAt": "2026-12-20",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/shot-tempo.md",
+      "answers": "https://answers.delivery/shot-tempo",
       "races": [],
       "office": "https://tablif.com/town/093f7c70-5c7a-4017-a0bc-419eaa18e61d"
     },
@@ -3433,24 +3603,6 @@
       "answers": "https://answers.delivery/size-it-up",
       "races": [],
       "office": "https://tablif.com/town/0c212f51-fc2b-4a24-9641-37fa29926461"
-    },
-    {
-      "id": "149493",
-      "name": "SkynetAccessibility Scanner",
-      "url": "https://www.skynettechnologies.com/accessibility-scanning-and-monitoring",
-      "tagline": "WCAG Auto Accessibility Audit with AI Remediation",
-      "topic": "Work and office",
-      "firstSeen": "2026-09-14",
-      "verifiedAt": "2026-11-20",
-      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/skynetaccessibility-scanner.md",
-      "answers": "https://answers.delivery/skynetaccessibility-scanner",
-      "races": [
-        {
-          "title": "Pope Tech vs Equalize Digital vs AccessibilityChecker.org for monitoring a small website for accessibility issues on a small budget, and the dark horse",
-          "url": "https://darkhorsepick.com/pope-tech-vs-equalize-digital-vs-accessibilitychecker-org-for-budget-accessibility-monitoring"
-        }
-      ],
-      "office": "https://tablif.com/town/114713f7-46b8-4a32-b0c1-69c1b38d39bd"
     },
     {
       "id": "273130",
@@ -3495,6 +3647,19 @@
       "answers": "https://answers.delivery/socialspider-ai",
       "races": [],
       "office": "https://tablif.com/town/804f38c0-22bc-4939-add1-9c1a80a4791b"
+    },
+    {
+      "id": "659593",
+      "name": "Software Outpost",
+      "url": "https://softwareoutpost.com",
+      "tagline": null,
+      "topic": "Work and office",
+      "firstSeen": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/a88901b4-3aab-4a3e-88b5-189b693d0f63"
     },
     {
       "id": "268568",
@@ -3608,8 +3773,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-15",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/stack-directory.md",
+      "answers": "https://answers.delivery/stack-directory",
       "races": [],
       "office": "https://tablif.com/town/553103b3-c0c7-43ee-854f-d6f1c03c7971"
     },
@@ -3971,6 +4136,45 @@
       "office": "https://tablif.com/town/2a8b29b3-15b2-4f21-95d3-f09fa489637d"
     },
     {
+      "id": "328102",
+      "name": "Tool Ignite",
+      "url": "https://toolignite.com/",
+      "tagline": "Spark Your Search for the Best SaaS Tools and Software.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/3ac7e66f-d4ee-4ad9-b21a-1e0a75038584"
+    },
+    {
+      "id": "328081",
+      "name": "Tool Journey",
+      "url": "https://tooljourney.com/",
+      "tagline": "The Smarter Way to Find Software.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/7c28ee0e-50ed-4aa6-85c0-9d08c1b5a8a4"
+    },
+    {
+      "id": "316545",
+      "name": "Tool Networker",
+      "url": "https://toolnetworker.com/",
+      "tagline": "Tool Networker is a comprehensive software directory built for professionals to discover and evaluate SaaS tools, web applications, and soft",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-16",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/323810ad-ac2b-431c-89d7-ed0dc9ad173d"
+    },
+    {
       "id": "576592",
       "name": "Tool Pavilion",
       "url": "https://toolpavilion.com",
@@ -3995,6 +4199,19 @@
       "answers": "https://answers.delivery/tool-terrace",
       "races": [],
       "office": "https://tablif.com/town/3081a59d-f677-4b5e-937f-a1944d1fc6fe"
+    },
+    {
+      "id": "328117",
+      "name": "Toolkit Index",
+      "url": "https://toolkitindex.com/",
+      "tagline": "Toolkit Index is a comprehensive software directory designed to help professionals find and select the right digital products without the no",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-22",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/b56780d9-d778-4883-b28b-eb34a86c9c32"
     },
     {
       "id": "245569",
@@ -4476,6 +4693,10 @@
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/wristrandom.md",
       "answers": "https://answers.delivery/wristrandom",
       "races": [
+        {
+          "title": "D&D Beyond vs Roll20 vs Foundry Virtual Tabletop for rolling dice from your wrist, and the dark horse",
+          "url": "https://darkhorsepick.com/dnd-beyond-vs-roll20-vs-foundry-for-rolling-dice-from-your-wrist"
+        },
         {
           "title": "Wheel of Names vs Picker Wheel vs RANDOM.ORG for making a quick random pick from a Wear OS watch, and the dark horse",
           "url": "https://darkhorsepick.com/wheel-of-names-vs-picker-wheel-vs-random-org-for-quick-picks-on-a-wear-os-watch"

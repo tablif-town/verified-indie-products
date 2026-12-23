@@ -1,6 +1,6 @@
 # Desktop and utilities
 
-25 verified products. Part of [Verified indie products](../README.md).
+26 verified products. Part of [Verified indie products](../README.md).
 
 - **[2048 Cupcakes](https://2048cupcakes.win)**  
   [office](https://tablif.com/town/6706ab59-f3fa-4a02-97d2-5d95ea24ca16)
@@ -26,6 +26,8 @@
   [facts](../products/feelmymac.md) · [answers](https://answers.delivery/feelmymac) · [office](https://tablif.com/town/e4648504-9dc4-4897-b911-7d6d6f47fdc8)
 - **[Free Audio to Text AI](https://freeaudiototextai.com)**  
   [office](https://tablif.com/town/f58f7eab-e23a-434d-b620-079285502f7e)
+- **[Highlights](https://gethighlights.in/)**: A daily photo journal for the days between big events  
+  [office](https://tablif.com/town/de4bb12a-62e1-4b4f-8a57-5d598658d8a9)
 - **[IconCraft for Mac](https://iconcraft.co/)**: Rename and re-icon any Mac app, reversibly  
   [facts](../products/iconcraft-for-mac.md) · [answers](https://answers.delivery/iconcraft-for-mac) · [office](https://tablif.com/town/963b6bd5-89c9-49c1-bb05-cc5fa8a133d3)
 - **[Menlo Business Insurance Cost Calculator](https://menloinsurance.com)**  

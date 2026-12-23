@@ -348,6 +348,12 @@ It sends Android an ordinary camera request, so your phone opens its camera app 
 
 > the app fires an ordinary camera intent with no lock-screen bypass
 
+### Will the screenshot shortcut work on Android 10?
+
+No. That action needs Android 11 or later. The other shortcuts are not tied to that version.
+
+> take a screenshot on Android 11 and later
+
 ## What it does not do
 
 - It doesn't remap the power button.

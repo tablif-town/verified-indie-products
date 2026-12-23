@@ -272,6 +272,7 @@ No. It is a focused alerting tool that sounds an alarm on the phone. Nobody is w
 
 ## Longer reads
 
+- [A pre-arm checklist for a phone motion alarm](https://answers.delivery/motionguard/a-pre-arm-checklist-for-a-phone-motion-alarm)
 - [How to set a phone motion alarm without false alarms](https://answers.delivery/motionguard/alarm-if-someone-picks-up-my-phone)
 - [How to get an alert when someone unplugs your phone](https://answers.delivery/motionguard/alert-when-phone-is-unplugged-from-charger)
 - [How to pick a free anti theft alarm app for Android](https://answers.delivery/motionguard/anti-theft-alarm-app-for-android-free)

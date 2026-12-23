@@ -144,6 +144,12 @@ No. It keeps the score; it is not an officiating service.
 
 > RallyCue is a scorekeeping utility, not an officiating service.
 
+### Does the watch show who is serving?
+
+Yes. You choose the first server when the match starts, and the score and serving context stay on screen through the match.
+
+> Start a match, choose the first server, and keep the current score and serving context visible on your watch throughout play.
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.
@@ -164,6 +170,7 @@ No. It keeps the score; it is not an officiating service.
 
 ## Longer reads
 
+- [A tennis score keeper app for Wear OS players](https://answers.delivery/rallycue/for-tennis-players-looking-for-a-tennis-score-keeper-a)
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)
 - [How to turn your Wear OS watch into a tennis score counter](https://answers.delivery/rallycue/how-to-turn-your-wear-os-watch-into-a-tennis-score-counter)
 - [How to keep tennis score on a Samsung watch](https://answers.delivery/rallycue/tennis-score-app-samsung-watch)

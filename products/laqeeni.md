@@ -270,6 +270,18 @@ Yes. The tailor category covers both making and altering clothes, with a startin
 
 > خياط تفصيل وتعديل ملابس من حوالي ١٢٠ ريال
 
+### Do the movers also take furniture apart and put it back together?
+
+Yes. The furniture moving category is described as moving plus dismantling and fitting, and there is a separate category for taking apart and fitting bedrooms, kitchens and wardrobes.
+
+> نقل عفش نقل وفك وتركيب
+
+### Is water tank cleaning listed?
+
+Yes. There is a category for cleaning ground and roof water tanks under craftsmen and home services.
+
+> تنظيف خزانات خزانات أرضية وعلوية
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.
@@ -304,6 +316,7 @@ Yes. The tailor category covers both making and altering clothes, with a startin
 
 ## Raced against well-known names
 
+- [Floward vs Saadeddin vs FNP for a custom birthday cake in Riyadh, and the dark horse](https://darkhorsepick.com/floward-vs-saadeddin-vs-fnp-for-a-custom-birthday-cake-in-riyadh)
 - [Google Business Profile vs Zid vs Haraj for getting customers to find and contact a home business in Saudi Arabia, and the dark horse](https://darkhorsepick.com/google-business-profile-vs-zid-vs-haraj-for-a-saudi-home-business)
 - [Haraj vs OpenSooq vs Sufrat Albait for finding home cooks, occasion vendors and local pros you can message directly, and the dark horse](https://darkhorsepick.com/haraj-vs-opensooq-vs-sufrat-albait-for-riyadh-home-businesses)
 

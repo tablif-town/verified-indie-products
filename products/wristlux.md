@@ -330,6 +330,12 @@ Yes, for a quick check. Hold your wrist flat over the worktop and read the live 
 
 > Live lux reading from the watch ambient light sensor
 
+### Is there a free version of WristLux?
+
+No. The store page lists one price, $0.99, paid once.
+
+> Price: 0.99 USD
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

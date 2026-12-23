@@ -204,6 +204,18 @@ Yes. Besides URLs and Wi-Fi networks, the generator makes QR codes for contact v
 
 > QR codes instantly for URLs, Wi-Fi networks, and contact vCards
 
+### Does the word counter show keyword density?
+
+Yes. Alongside words, characters, sentences and reading time, it shows keyword density as you type.
+
+> Count words, characters, sentences, reading duration, and keyword density in real-time.
+
+### Can I make a PDF file smaller?
+
+Yes. The PDF tools can re-compress PDF byte streams in your browser.
+
+> re-compress PDF byte streams directly in your browser
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

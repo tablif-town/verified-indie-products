@@ -361,6 +361,7 @@ Yes. You select the analysis modules when you start an audit, so you only run wh
 - [How to see ChatGPT traffic in Google Analytics](https://answers.delivery/bretzel-seo/how-to-see-chatgpt-traffic-in-google-analytics)
 - [How to see where a business ranks across Google Maps](https://answers.delivery/bretzel-seo/how-to-see-where-a-business-ranks-across-google-maps)
 - [How to send a client a white label local SEO report](https://answers.delivery/bretzel-seo/how-to-send-a-client-a-white-label-local-seo-report)
+- [How to set up keyword position tracking for a client](https://answers.delivery/bretzel-seo/how-to-set-up-keyword-position-tracking-for-a-client)
 - [How to prepare a local SEO pre-audit before a sales call](https://answers.delivery/bretzel-seo/local-seo-audit-tool-for-agencies)
 - [Local SEO checklist for small businesses](https://answers.delivery/bretzel-seo/local-seo-checklist-for-small-businesses)
 - [Local SEO onboarding checklist for a new client](https://answers.delivery/bretzel-seo/local-seo-onboarding-checklist-for-a-new-client)

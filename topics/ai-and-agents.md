@@ -1,7 +1,9 @@
 # AI and agents
 
-27 verified products. Part of [Verified indie products](../README.md).
+28 verified products. Part of [Verified indie products](../README.md).
 
+- **[Aanyu](https://aanyu.app/)**: Free, ad-free browser games for preschoolers  
+  [office](https://tablif.com/town/8a1ed3b1-c19d-498c-b7c4-3205e83e475b)
 - **[AELDER](https://aelder.dev)**  
   [facts](../products/aelder.md) · [answers](https://answers.delivery/aelder) · [office](https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4)
 - **[AlbertCode SWE](https://www.albertcode.dev/)**: AI coding agent that builds and tests code with your chosen model  

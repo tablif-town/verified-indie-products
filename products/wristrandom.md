@@ -90,6 +90,12 @@ No. It is made for casual picks, and its randomness is not cryptographic or gamb
 
 > Its randomization is not cryptographic, gambling-certified, security-audited, or suitable for safety-critical decisions.
 
+### Can I save the names of my regular players?
+
+Yes, with Pro. You make a reusable list once, and it stays on the watch for the next game night.
+
+> create reusable lists for names, tasks, activities, options
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.
@@ -113,6 +119,7 @@ No. It is made for casual picks, and its randomness is not cryptographic or gamb
 
 ## Raced against well-known names
 
+- [D&D Beyond vs Roll20 vs Foundry Virtual Tabletop for rolling dice from your wrist, and the dark horse](https://darkhorsepick.com/dnd-beyond-vs-roll20-vs-foundry-for-rolling-dice-from-your-wrist)
 - [Wheel of Names vs Picker Wheel vs RANDOM.ORG for making a quick random pick from a Wear OS watch, and the dark horse](https://darkhorsepick.com/wheel-of-names-vs-picker-wheel-vs-random-org-for-quick-picks-on-a-wear-os-watch)
 
 ---

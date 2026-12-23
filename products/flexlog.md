@@ -305,6 +305,12 @@ Yes. The FlexLog Tile gives quick access, and supported watch-face complications
 
 > Use the FlexLog Tile for quick access and supported watch-face complications for workout status
 
+### Is the watch data on my phone a full backup?
+
+No. The phone shows recent watch summaries and template names read-only, which is not a full backup of watch history.
+
+> The synced watch summaries are not a full backup of watch history.
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

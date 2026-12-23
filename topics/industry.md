@@ -1,16 +1,20 @@
 # Industry
 
-55 verified products. Part of [Verified indie products](../README.md).
+59 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
 
 ## A
 
 - **[AI Music Generator](https://ai-music-generator.io)**: Turn lyrics or a description into a song or instrumental and download an MP3.  
-  [office](https://tablif.com/town/fcd65fe4-25e9-4653-824a-11319c5496fb)
+  [facts](../products/ai-music-generator.md) · [answers](https://answers.delivery/ai-music-generator) · [office](https://tablif.com/town/fcd65fe4-25e9-4653-824a-11319c5496fb)
+- **[AskLeads](https://askleads.site/)**: Find people already asking for what you built  
+  [office](https://tablif.com/town/df24976c-57fc-4b93-955c-0b78659cf8a1)
 
 ## B
 
+- **[BackDrop\_](https://sublimearts.io/en/shop/backdrop)**: A see-through, click-through video layer for Windows  
+  [office](https://tablif.com/town/44d3d450-4bd2-4250-ade4-0ce43356f35e)
 - **[BuyMePizza](https://buymepizza.com/)**: Accept crypto tips with 0% fees. 100% direct to your wallet  
   [facts](../products/buymepizza.md) · [answers](https://answers.delivery/buymepizza) · [office](https://tablif.com/town/813d0715-5b82-46a9-9b8d-65f42b7d1b64)
 
@@ -75,12 +79,14 @@
 ## L
 
 - **[Laqeeni](https://laqeeni.sa/)**: Laqeeni connects you with home cooks, event stylists, designers, trainers and local businesses. Message them directly on WhatsApp. Free, no commission.  
-  [facts](../products/laqeeni.md) · [answers](https://answers.delivery/laqeeni) · [race](https://darkhorsepick.com/google-business-profile-vs-zid-vs-haraj-for-a-saudi-home-business) · [race](https://darkhorsepick.com/haraj-vs-opensooq-vs-sufrat-albait-for-riyadh-home-businesses) · [office](https://tablif.com/town/bb01c4a0-a3ec-4d20-bc46-0a0924e66026)
+  [facts](../products/laqeeni.md) · [answers](https://answers.delivery/laqeeni) · [race](https://darkhorsepick.com/floward-vs-saadeddin-vs-fnp-for-a-custom-birthday-cake-in-riyadh) · [race](https://darkhorsepick.com/google-business-profile-vs-zid-vs-haraj-for-a-saudi-home-business) · [race](https://darkhorsepick.com/haraj-vs-opensooq-vs-sufrat-albait-for-riyadh-home-businesses) · [office](https://tablif.com/town/bb01c4a0-a3ec-4d20-bc46-0a0924e66026)
 
 ## M
 
 - **[Mapitt](https://mapitt.com)**  
   [facts](../products/mapitt.md) · [answers](https://answers.delivery/mapitt) · [office](https://tablif.com/town/b550c134-1fec-4b6c-b847-5d219bac25cd)
+- **[Meridian Family](https://kukirin-ui.github.io/meridian-site/)**: Five offline-first Android apps powered by one shared local AI core. No cloud dependency.  
+  [office](https://tablif.com/town/fcc84665-b757-4c13-98c9-a2a978c8ec89)
 - **[Mianjingku (面经库)](https://mianjingku.com)**: 按公司和岗位整理的校招、实习面经和面试题，覆盖互联网、银行、央国企、快消、四大等。  
   [office](https://tablif.com/town/22edd448-303b-4be2-8794-5a7af976868b)
 - **[MingList](https://minglist.top/)**: Free local classifieds. Your email stays private.  
@@ -101,6 +107,8 @@
 
 - **[Patch](https://patchaudio.app/)**: A complete pro audio suite for Omarchy  
   [facts](../products/patch.md) · [answers](https://answers.delivery/patch) · [office](https://tablif.com/town/d207356a-22bc-4ce7-bd62-ecafeef5c289)
+- **[Ping Founder](https://pingfounder.com/)**: Cold email startup founders with real research behind it  
+  [office](https://tablif.com/town/95bd64ac-982b-4c4c-8a09-f49c3f5eb3c6)
 - **[PresellKit](https://presellkit.com)**: AI Advertorial Generator & Listicle Pre-Sell Page Builder for DTC Product Ads  
   [office](https://tablif.com/town/8a4d6947-4340-4c14-83fc-a88e2bba450e)
 - **[PSL Scale](https://pslscale.com/)**: PSL Scale is an AI-powered facial attractiveness evaluation tool.  
@@ -135,7 +143,7 @@
 - **[Shoptimist](https://shoptimist.co/)**: Shoptimist is curated Amazon. Amazon is a great place to shop. It is not a great place to browse. Find the best products.  
   [facts](../products/shoptimist.md) · [answers](https://answers.delivery/shoptimist) · [office](https://tablif.com/town/b02dcacc-6538-4e79-8c53-36785c8884dc)
 - **[Shot Tempo](https://shottempo.com/)**: Motion graphics templates, customized in your browser.  
-  [office](https://tablif.com/town/093f7c70-5c7a-4017-a0bc-419eaa18e61d)
+  [facts](../products/shot-tempo.md) · [answers](https://answers.delivery/shot-tempo) · [office](https://tablif.com/town/093f7c70-5c7a-4017-a0bc-419eaa18e61d)
 - **[SmartApp.az](https://smartapp.az/en)**: All-in-one platform for POS, inventory, and CRM  
   [facts](../products/smartappaz.md) · [answers](https://answers.delivery/smartappaz) · [race](https://darkhorsepick.com/ggleap-vs-senet-vs-gizmo-for-console-lounges-with-food) · [office](https://tablif.com/town/e2a6f522-f12a-4cc1-994d-67242d97b599)
 - **[Spring Prompt](https://springprompt.com/)**: Self-improving prompt evals: score, rewrite & cut model costs (MCP, CI, SDK)  

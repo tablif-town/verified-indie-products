@@ -138,6 +138,18 @@ Leaderboards show the results of completed periods, so you can see which cards l
 
 > Leaderboards show completed periods.
 
+### Does Upbiddr take over or sell my project?
+
+No. Your project stays on its own site, store or repository; Upbiddr gives it a card and a place in the rankings.
+
+> it does not take over the project, sell its offers or verify its operator.
+
+### Can I list a browser extension?
+
+Yes. Cards can point to any external project, and extensions already appear in the rankings.
+
+> SmoothRec is a chrome extension for screen recordings
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

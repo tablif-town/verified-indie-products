@@ -276,6 +276,7 @@ Yes. Either pass includes ZAMBOT Sparks access, ProvibeCode audit access and a B
 - [How to add a ChatGPT MCP connector for real tasks](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/chatgpt-mcp-connector)
 - [Client handover checklist for AI-assisted work](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/client-handover-checklist-for-ai-assisted-work)
 - [How do you verify AI generated code before using it](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/how-do-you-verify-ai-generated-code-before-using-it)
+- [How to add a custom MCP server to Cursor](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/how-to-add-a-custom-mcp-server-to-cursor)
 - [How to add an MCP server to Claude in seconds](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/how-to-add-an-mcp-server-to-claude-in-seconds)
 - [How to share a Claude chat with your team and keep going](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/share-claude-chat-with-team)
 - [Can you transfer ChatGPT chat history to Claude](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/transfer-chatgpt-chat-history-to-claude)

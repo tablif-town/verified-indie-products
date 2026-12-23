@@ -1,6 +1,6 @@
 # PavoAI
 
-One idea, every model, one finished video
+Create polished AI videos with Veo, Kling, Sora and more
 
 - **Site:** [pavoai.net](https://pavoai.net/)
 - **Topic:** [Visual and media](../topics/visual-and-media.md)

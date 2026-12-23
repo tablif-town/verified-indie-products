@@ -187,6 +187,7 @@ Exactly two things: turn sleep off and turn it back on. You approve it once in S
 - [Caffeinate on Mac not working during long agent runs](https://answers.delivery/night-crew/caffeinate-mac-not-working)
 - [How to control Claude Code from your phone](https://answers.delivery/night-crew/control-claude-code-from-phone)
 - [MacBook lid closed with no external monitor](https://answers.delivery/night-crew/for-macbook-users-who-want-the-lid-closed-without-an-e)
+- [How to stop your Mac sleeping during a Codex run](https://answers.delivery/night-crew/how-to-stop-your-mac-sleeping-during-a-codex-run)
 - [How to keep a MacBook awake on battery](https://answers.delivery/night-crew/keep-macbook-awake-on-battery)
 - [How to close your MacBook while Claude Code is running](https://answers.delivery/night-crew/keep-macbook-awake-with-lid-closed-claude-code)
 - [How to run Claude Code overnight on a MacBook](https://answers.delivery/night-crew/run-claude-code-overnight)

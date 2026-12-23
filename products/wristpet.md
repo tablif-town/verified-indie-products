@@ -138,6 +138,18 @@ Yes. You can complete goals on the phone, and the watch is an optional quick way
 
 > Complete goals on your phone or with one tap on your Wear OS watch
 
+### Are there ads in the app?
+
+No. The listing says there are no ads.
+
+> It requires no account and has no ads, analytics, subscription, or custom cloud backend.
+
+### Can I look back at how earlier days went?
+
+Yes. You can review your habit history and recent progress in the app.
+
+> Review habit history and recent progress
+
 ## What it does not do
 
 - It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.

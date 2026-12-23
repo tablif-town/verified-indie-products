@@ -150,6 +150,18 @@ It is a one-time purchase, and the price depends on your country. The app shows 
 
 > The app shows your local price before Google Play asks you to confirm.
 
+### What does the watch show when my wrist is down?
+
+A low-power ambient screen that updates once a minute, while the timer keeps running in the background.
+
+> A low-power ambient screen updates once a minute
+
+### Does it track heart rate or calories?
+
+Not that the listing describes. It is a timer with vibration cues, Tile and complication, and keeps presets and settings on the watch.
+
+> Free includes every ready-made workout, all vibration cues, the Tile, the complication and 1 saved preset.
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.

@@ -318,6 +318,12 @@ The presets are 1, 2, 3 and 5 hPa. If none fits, you can type a custom value ins
 
 > Presets are 1/2/3/5 hPa, custom 0.5–10 hPa in 0.5 steps.
 
+### Does BaroGuard repair Samsung's altimeter?
+
+No. It is a separate app that reads the watch's barometer and shows its own numbers.
+
+> BaroGuard uses the watch’s barometer to show live readings
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.

@@ -414,6 +414,7 @@ Yes, in general terms. The team uses collected information to run the platform a
 - [Privacy checklist before you sign up for a social app](https://answers.delivery/randomverse/privacy-checklist-before-you-sign-up-for-a-social-app)
 - [Reporting an upsetting post and getting back to browsing](https://answers.delivery/randomverse/reporting-an-upsetting-post-and-getting-back-to-browsing)
 - [How to browse social posts without signing up first](https://answers.delivery/randomverse/social-media-feeds-feel-repetitive-and-predictable)
+- [Social media for introverts who would rather watch](https://answers.delivery/randomverse/social-media-for-introverts)
 - [How to Find a Social Media Feed Without an Algorithm](https://answers.delivery/randomverse/social-media-without-algorithm)
 - [How to find a StumbleUpon alternative for random finds](https://answers.delivery/randomverse/stumbleupon-alternatives)
 - [What a week without ranked social feeds feels like](https://answers.delivery/randomverse/what-a-week-without-ranked-social-feeds-feels-like)

@@ -150,6 +150,18 @@ No. It is a general wellness and productivity tool, not a medical device or trea
 
 > WalkReset is a general wellness and productivity utility, not a medical device or medical treatment.
 
+### Can I buy or restore Lifetime Pro without a phone?
+
+Yes. Purchase and restore run on the watch, like the rest of the app.
+
+> reminders, controls, progress, settings, purchase and restore work without a phone companion
+
+### How long does it keep my break history?
+
+With Lifetime Pro you choose 30, 90 or 180 days, or keep it indefinitely. The history stays on the watch.
+
+> Lifetime Pro also includes optional Strict overdue reminders and your choice of 30, 90, 180-day or indefinite history retention.
+
 ## What it does not do
 
 - It doesn't provide medical treatment or operate as a medical device.

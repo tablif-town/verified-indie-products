@@ -90,6 +90,12 @@ Check the result another way first. The app asks you to verify results before us
 
 > Verify results independently before using them for safety-critical, medical, legal, financial, or certified engineering decisions.
 
+### Can I switch from kilograms to pounds and back?
+
+Yes. One tap swaps the two units, so the same pair works in both directions.
+
+> Swap units with one tap
+
 ## What it does not do
 
 - It doesn't convert currencies or show live exchange rates.
