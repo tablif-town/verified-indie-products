@@ -336,6 +336,12 @@ No. The store page lists one price, $0.99, paid once.
 
 > Price: 0.99 USD
 
+### Does it keep readings from past days?
+
+The listing only mentions stats for the session and the latest saved reading. Write down any number you want to compare later.
+
+> Session min, max, average, and duration
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

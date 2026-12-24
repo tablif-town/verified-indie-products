@@ -162,6 +162,12 @@ With Lifetime Pro you choose 30, 90 or 180 days, or keep it indefinitely. The hi
 
 > Lifetime Pro also includes optional Strict overdue reminders and your choice of 30, 90, 180-day or indefinite history retention.
 
+### Can I change the five-minute or 300-step target?
+
+The listing describes one standard challenge of five minutes and 300 steps and does not mention changing it.
+
+> A standard WalkReset challenge requires both five minutes and 300 steps
+
 ## What it does not do
 
 - It doesn't provide medical treatment or operate as a medical device.

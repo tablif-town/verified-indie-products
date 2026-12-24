@@ -150,6 +150,12 @@ Yes. You choose the first server when the match starts, and the score and servin
 
 > Start a match, choose the first server, and keep the current score and serving context visible on your watch throughout play.
 
+### What can I say when I tap Listen?
+
+Short tennis scoring phrases. The recognizer is limited to a set of tennis score calls, not free speech.
+
+> it uses on-device speech recognition for constrained tennis scoring phrases
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.

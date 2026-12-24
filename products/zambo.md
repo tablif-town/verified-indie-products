@@ -280,6 +280,7 @@ Yes. Either pass includes ZAMBOT Sparks access, ProvibeCode audit access and a B
 - [How to add an MCP server to Claude in seconds](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/how-to-add-an-mcp-server-to-claude-in-seconds)
 - [How to share a Claude chat with your team and keep going](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/share-claude-chat-with-team)
 - [Can you transfer ChatGPT chat history to Claude](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/transfer-chatgpt-chat-history-to-claude)
+- [Using a Grok MCP connector for a client price check](https://answers.delivery/zambo-the-verifiable-work-layer-for-ai/using-a-grok-mcp-connector-for-a-client-price-check)
 - [AI code reviews and changelogs for solo developers](https://answers.delivery/zambo/for-developers-conducting-repository-audits-and-code-r)
 - [Showing clients the steps behind AI-made work](https://answers.delivery/zambo/for-freelancers-and-agencies-who-deliver-ai-made-work-)
 - [How to move work between AI chats without starting over](https://answers.delivery/zambo/how-to-move-work-between-ai-models-without-losing-context)

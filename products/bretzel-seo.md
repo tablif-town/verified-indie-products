@@ -367,6 +367,7 @@ Yes. You select the analysis modules when you start an audit, so you only run wh
 - [Local SEO onboarding checklist for a new client](https://answers.delivery/bretzel-seo/local-seo-onboarding-checklist-for-a-new-client)
 - [Local SEO report template for client hand-offs](https://answers.delivery/bretzel-seo/local-seo-report-template-for-client-hand-offs)
 - [Monthly local SEO check-in checklist for one client](https://answers.delivery/bretzel-seo/monthly-local-seo-check-in-checklist-for-one-client)
+- [Selling local SEO services to a restaurant owner](https://answers.delivery/bretzel-seo/selling-local-seo-services-to-a-restaurant-owner)
 - [Why a local bakery's Google listing brings few calls](https://answers.delivery/bretzel-seo/why-a-local-bakerys-google-listing-brings-few-calls)
 
 ## Raced against well-known names

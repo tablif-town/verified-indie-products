@@ -36,6 +36,12 @@ No, they are optional. The check is much stronger with them.
 
 > Tax returns and bank statements make the check much stronger.
 
+### Does Check Profit replace a Quality of Earnings report?
+
+No. It is a quick first check. SBA purchases of $3 million or more require a full QoE report.
+
+> It's not a Quality of Earnings report and not an audit.
+
 ## What it does not do
 
 - It doesn't provide certified Quality of Earnings reports, formal audits, or legal advice.

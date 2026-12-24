@@ -216,6 +216,12 @@ Yes. The PDF tools can re-compress PDF byte streams in your browser.
 
 > re-compress PDF byte streams directly in your browser
 
+### How does the password generator create passwords?
+
+It uses a cryptographically secure random number generator that runs in your browser.
+
+> Generate high-entropy random passwords using client-side cryptographic CSPRNG.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

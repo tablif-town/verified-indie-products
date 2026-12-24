@@ -348,6 +348,12 @@ Yes. Give each type of vehicle or person its own named counter and tap as they p
 
 > Count laps, reps, people and more from your Wear OS watch
 
+### What is the highest target I can set?
+
+10,000. Targets are optional, so you can also just count.
+
+> Set an optional target of up to 10,000
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

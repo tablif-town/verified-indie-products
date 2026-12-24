@@ -406,6 +406,7 @@ Yes. The YouTube channel has hands-on walkthroughs of AI agents, self-hosted inf
 - [How to pick the first AI workflow to put in production](https://answers.delivery/ai-automation-consulting/how-to-scope-the-first-production-ai-workflow)
 - [How to set up an AI DevOps agent with review gates](https://answers.delivery/ai-automation-consulting/how-to-set-up-an-ai-devops-agent-with-review-gates)
 - [How to move an AI prototype into production](https://answers.delivery/ai-automation-consulting/how-to-transition-ai-prototype-to-production)
+- [How to set up LLM evaluation before changes ship](https://answers.delivery/ai-automation-consulting/llm-evaluation)
 - [How MCP agents work across cloud and internal tools](https://answers.delivery/ai-automation-consulting/mcp-agents-explained)
 - [How to make an AI demo safe enough for real users](https://answers.delivery/ai-automation-consulting/move-ai-prototype-to-production)
 - [How to self-host an open source memory for AI agents](https://answers.delivery/ai-automation-consulting/open-source-memory-for-ai-agents)

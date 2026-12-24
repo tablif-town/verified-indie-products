@@ -1,6 +1,6 @@
 # Developer
 
-22 verified products. Part of [Verified indie products](../README.md).
+21 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI & Automation Consulting](https://consultant.quinnfavo.com/)**: AI infrastructure, DevOps automation, and LLM workflow consulting.  
   [facts](../products/ai-automation-consulting.md) · [answers](https://answers.delivery/ai-automation-consulting) · [race](https://darkhorsepick.com/alpacked-vs-acosom-vs-kevin-leary-for-ai-infrastructure-handoff) · [race](https://darkhorsepick.com/toptal-vs-arc-vs-contra-for-a-scoped-ai-project-your-team-will-own) · [office](https://tablif.com/town/7ac422a9-3005-444e-8b5c-717410d25b6d)
@@ -10,8 +10,6 @@
   [facts](../products/devtools-hub.md) · [answers](https://answers.delivery/devtools-hub) · [office](https://tablif.com/town/bf466514-259a-4ddc-92b3-9f4c847f2902)
 - **[DMGKit](https://dmgkit.app/)**: Mac app distribution, made simple.  
   [facts](../products/dmgkit.md) · [answers](https://answers.delivery/dmgkit) · [office](https://tablif.com/town/c6c96646-a0a6-46f7-9e1f-53cc59d04565)
-- **[Free Party Jukebox](https://holdahug.com/party)**: Let Guests Request Songs With a QR Code  
-  [facts](../products/holdahug.md) · [answers](https://answers.delivery/holdahug) · [office](https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff)
 - **[FreeToolWise PDF Redact](https://www.freetoolwise.com/tools/pdf-redact)**: True permanent PDF redaction in browser RAM — zero uploads  
   [facts](../products/freetoolwise.md) · [answers](https://answers.delivery/freetoolwise) · [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
 - **[kafkaesque](https://github.com/nikhil25803/kafkaesque)**: A lightweight Kafka observability tool and monitoring system  

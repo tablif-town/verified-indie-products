@@ -1,9 +1,11 @@
 # Data
 
-4 verified products. Part of [Verified indie products](../README.md).
+5 verified products. Part of [Verified indie products](../README.md).
 
 - **[GeoAlarm](https://play.google.com/store/apps/details?id=com.relacosm.geospatialalarm)**: Fell asleep on the bus? Wake up at your stop  
   [facts](../products/geoalarm.md) · [answers](https://answers.delivery/geoalarm) · [office](https://tablif.com/town/375f56b4-1f47-439e-adfb-1558070aa60a)
+- **[GhostMail](https://ghostquantum.loc.cc/ghostmail.html)**: Self-hosted email campaigns — your list, your server  
+  [office](https://tablif.com/town/3f910567-7b97-4240-b503-f6585558726c)
 - **[NookSaaS](https://nooksaas.com)**  
   [facts](../products/nooksaas.md) · [answers](https://answers.delivery/nooksaas) · [office](https://tablif.com/town/6e50f284-d371-4ce3-98cb-2d2498a70c4d)
 - **[Provetale](https://provetale.com/)**: Evidence-backed reports that track what changes  

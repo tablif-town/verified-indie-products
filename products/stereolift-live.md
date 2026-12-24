@@ -330,6 +330,7 @@ Yes. The Quest app has hand-tracked controls: you pinch to select, move and resi
 
 - [How to pick an AI 2D to 3D converter for live screens](https://answers.delivery/stereolift-live/2d-to-3d-converter-ai)
 - [How to get 3D desktop viewing from an 8GB graphics card](https://answers.delivery/stereolift-live/3d-desktop-on-quest-with-an-8gb-graphics-card)
+- [A Skybox VR alternative for 3D and 360 video on Quest](https://answers.delivery/stereolift-live/a-skybox-vr-alternative-for-3d-and-360-video-on-quest)
 - [Can you watch movies in 3D on a Meta Quest 3](https://answers.delivery/stereolift-live/can-you-watch-movies-in-3d-on-meta-quest-3)
 - [Checklist before your first 3D session on a Quest](https://answers.delivery/stereolift-live/checklist-before-your-first-3d-session-on-a-quest)
 - [How to choose between live 3D and converting a video](https://answers.delivery/stereolift-live/convert-pc-screen-stream-to-3d-vr)
@@ -355,6 +356,7 @@ Yes. The Quest app has hand-tracked controls: you pinch to select, move and resi
 
 ## Raced against well-known names
 
+- [SKYBOX VR Video Player vs 4XVR Video Player vs 2D Player for connecting a Quest 3 to a NAS at home and playing the videos stored on it, and the dark horse](https://darkhorsepick.com/skybox-vs-4xvr-vs-2d-player-for-playing-nas-videos-on-quest-3)
 - [Virtual Desktop vs Immersed vs ALVR for getting the desktop of a Linux PC into a Meta Quest headset, and the dark horse](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-alvr-for-a-linux-pc-and-quest-3)
 - [Virtual Desktop vs Immersed vs Owl3D for watching your PC screen in live 3D on a Quest, and the dark horse](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-owl3d-for-live-3d-desktop-on-quest)
 

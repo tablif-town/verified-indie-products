@@ -419,6 +419,7 @@ No. The Idle Drain Test comes with the one-time Pro purchase, which the founder 
 - [A weekly template for reviewing your watch battery](https://answers.delivery/wristrevive/a-weekly-template-for-reviewing-your-watch-battery)
 - [Checking a used watch's battery in the first week](https://answers.delivery/wristrevive/checking-a-used-watchs-battery-in-the-first-week)
 - [Checklist to prepare a fair one-hour battery test](https://answers.delivery/wristrevive/checklist-to-prepare-a-fair-one-hour-battery-test)
+- [How to tell if always on display consumes battery](https://answers.delivery/wristrevive/does-always-on-display-consume-battery)
 - [How to try battery-saving settings you can undo later](https://answers.delivery/wristrevive/does-always-on-display-drain-smartwatch-battery)
 - [How to check if a new watch face is costing you battery](https://answers.delivery/wristrevive/does-my-watch-face-drain-battery)
 - [Galaxy Watch battery drain after an update, day by day](https://answers.delivery/wristrevive/galaxy-watch-battery-drain-after-an-update-day-by-day)

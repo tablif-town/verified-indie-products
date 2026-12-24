@@ -190,6 +190,7 @@ Exactly two things: turn sleep off and turn it back on. You approve it once in S
 - [How to stop your Mac sleeping during a Codex run](https://answers.delivery/night-crew/how-to-stop-your-mac-sleeping-during-a-codex-run)
 - [How to keep a MacBook awake on battery](https://answers.delivery/night-crew/keep-macbook-awake-on-battery)
 - [How to close your MacBook while Claude Code is running](https://answers.delivery/night-crew/keep-macbook-awake-with-lid-closed-claude-code)
+- [Keeping a Gemini CLI run alive on a MacBook](https://answers.delivery/night-crew/keeping-a-gemini-cli-run-alive-on-a-macbook)
 - [How to run Claude Code overnight on a MacBook](https://answers.delivery/night-crew/run-claude-code-overnight)
 
 ## Raced against well-known names

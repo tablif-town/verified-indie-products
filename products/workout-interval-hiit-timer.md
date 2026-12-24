@@ -162,6 +162,12 @@ Not that the listing describes. It is a timer with vibration cues, Tile and comp
 
 > Free includes every ready-made workout, all vibration cues, the Tile, the complication and 1 saved preset.
 
+### If I leave the app mid-workout, how do I get back?
+
+Tap the app, the ongoing notification, the Tile or the complication. Each one takes you back to the running workout.
+
+> The app, the notification, the Tile and the complication all take you back to the active workout
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.

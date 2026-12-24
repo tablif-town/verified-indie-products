@@ -228,10 +228,12 @@ AIOHM is the platform the founder is building along with Muse. AdiSaan is where 
 - [How to make a million from nothing, a plan template](https://answers.delivery/adisaan/how-to-make-a-million-from-nothing-a-plan-template)
 - [How to rest without feeling guilty on a day off](https://answers.delivery/adisaan/how-to-rest-without-feeling-guilty)
 - [How to study how ordinary people imagine the future](https://answers.delivery/adisaan/read-open-ended-answers-on-how-people-imagine-the-future)
+- [Starting a project before you feel ready](https://answers.delivery/adisaan/starting-a-project-before-you-feel-ready)
 - [Where to answer a big life question in your own words](https://answers.delivery/adisaan/where-to-share-my-answer-to-a-big-life-question)
 
 ## Raced against well-known names
 
+- [Day One vs Stoic vs Paired for a question you answer with others, and the dark horse](https://darkhorsepick.com/day-one-vs-stoic-vs-paired-for-a-question-you-answer-with-others)
 - [LMArena vs Quora vs Poe for seeing how people and AI answer the same question, and the dark horse](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers)
 
 ---

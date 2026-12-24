@@ -90,6 +90,12 @@ Notes, links, snippets, reminders to yourself and supported content shared from 
 
 > Capture notes, links, snippets, reminders to yourself, and supported content shared from other Android apps.
 
+### Do I have to pick a destination each time I save something?
+
+No. A capture goes into the Local Inbox first, and you decide later where it should go.
+
+> choosing a destination does not have to interrupt the moment of capture
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.

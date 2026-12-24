@@ -1,6 +1,6 @@
 # Work and office
 
-37 verified products. Part of [Verified indie products](../README.md).
+38 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Queue Master](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)**: Batch CSVs & queue prompts in your AI tabs or own API  
   [facts](../products/ai-queue-master.md) · [answers](https://answers.delivery/ai-queue-master) · [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
@@ -26,6 +26,8 @@
   [facts](../products/fetchahead.md) · [answers](https://answers.delivery/fetchahead) · [race](https://darkhorsepick.com/instapaper-vs-raindrop-io-vs-wallabag-for-offline-reading) · [office](https://tablif.com/town/bff0af66-4241-4be0-ae0b-d641e86d9084)
 - **[FixmyPDFs](https://fixmypdfs.cc/)**: Free online PDF editor with no uploads and no watermarks.  
   [facts](../products/fixmypdfs-free-online-pdf-editor.md) · [answers](https://answers.delivery/fixmypdfs-free-online-pdf-editor) · [office](https://tablif.com/town/1e16c673-9d35-4b2f-a382-9cb2a549ac7a)
+- **[FlashQR](https://flashs.online/)**: Free QR Code Generator  
+  [office](https://tablif.com/town/26b567e2-7f7c-484d-b1fe-cb06a0347c0f)
 - **[FlickDeck](https://play.google.com/store/apps/details?id=com.quazmoz.flickdeck)**: Trigger webhooks and Home Assistant with a wrist flick  
   [facts](../products/flickdeck.md) · [answers](https://answers.delivery/flickdeck) · [race](https://darkhorsepick.com/home-assistant-vs-tasker-vs-http-shortcuts-for-wear-os-triggers) · [office](https://tablif.com/town/48d709a7-1e8e-423c-84b1-0cfa5998ec93)
 - **[Free PDF Accessibility Checker](https://www.skynettechnologies.com/pdf-accessibility-checker)**: PDF/UA Compliance Testing & Accessibility Issue Detection  
@@ -35,7 +37,7 @@
 - **[Image Compressor Now](https://imagecompressornow.com/)**: Compress images free in your browser. Nothing is uploaded.  
   [facts](../products/image-compressor-now.md) · [answers](https://answers.delivery/image-compressor-now) · [office](https://tablif.com/town/6bf88276-7eb9-4731-a463-8b563a6fec02)
 - **[InviteCove](https://invitecove.com/)**: Digital invitations with animated envelopes & family RSVPs  
-  [office](https://tablif.com/town/79ba5eff-8b75-43ee-8133-d8f0966af697)
+  [facts](../products/invitecove.md) · [answers](https://answers.delivery/invitecove) · [office](https://tablif.com/town/79ba5eff-8b75-43ee-8133-d8f0966af697)
 - **[InvoiceKit by RoohSites](https://invoice.roohsites.com/)**: Professional invoices. No signup. No subscription.  
   [facts](../products/invoicekit-by-roohsites.md) · [answers](https://answers.delivery/invoicekit-by-roohsites) · [office](https://tablif.com/town/45f795ef-1f4a-4f3a-a887-8386ed5d9dbd)
 - **[KDCI](https://kdci.co/)**: Great Teams, Delivered.  
@@ -51,7 +53,7 @@
 - **[PerkSaaS](https://perksaas.com)**: Discover employee rewards, recognition, and benefits software.  
   [facts](../products/perksaas.md) · [answers](https://answers.delivery/perksaas) · [office](https://tablif.com/town/59c11b4c-0079-4d31-89e7-1b37dc9cff8d)
 - **[Piu](https://askpiu.com/)**: AI assistant for iPhone that answers with tappable cards  
-  [office](https://tablif.com/town/e905bf85-847d-45c6-92c4-bcb40d8ad082)
+  [facts](../products/piu.md) · [answers](https://answers.delivery/piu) · [office](https://tablif.com/town/e905bf85-847d-45c6-92c4-bcb40d8ad082)
 - **[PlanBrix](https://www.planbrix.online/)**: Run your creator business, all in one place.  
   [facts](../products/planbrix.md) · [answers](https://answers.delivery/planbrix) · [office](https://tablif.com/town/fc5d4588-6136-4f35-8048-0d54ab131dd7)
 - **[ProductManagementJob.com](https://productmanagementjob.com/)**: Free ATS Resume Score for Product Managers  

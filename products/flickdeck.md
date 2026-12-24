@@ -138,6 +138,12 @@ Yes. Test mode shows a confidence score and tells you when a movement was reject
 
 > Gesture test mode with confidence and rejection feedback
 
+### Can I fire an action straight from the Tile or complication?
+
+No. The Tile gets you to gesture mode quickly and the complication shows status and opens the app, but neither runs a configured action by itself.
+
+> The Tile and complication do not execute configured actions directly.
+
 ## What it does not do
 
 - It doesn't do watch timers, launch watch apps or relay actions through the phone in this release.

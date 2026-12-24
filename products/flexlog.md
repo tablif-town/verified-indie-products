@@ -311,6 +311,12 @@ No. The phone shows recent watch summaries and template names read-only, which i
 
 > The synced watch summaries are not a full backup of watch history.
 
+### Does FlexLog keep my workouts in its own cloud?
+
+No. There is no developer-hosted workout cloud; logs stay on the device where you created them.
+
+> FlexLog does not provide a developer-hosted workout cloud or automatic cross-device history backup.
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.

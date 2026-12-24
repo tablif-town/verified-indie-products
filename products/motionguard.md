@@ -252,6 +252,12 @@ No. It is a focused alerting tool that sounds an alarm on the phone. Nobody is w
 
 > It does not prevent theft, track a device, provide emergency monitoring, or guarantee remote alerts.
 
+### How do I know the alarm is actually armed?
+
+The app keeps the active monitoring state on screen, and an ongoing notification stays up while it runs.
+
+> MotionGuard keeps the active monitoring state visible and can be disarmed from the app or ongoing notification.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

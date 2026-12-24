@@ -1,11 +1,13 @@
 # Desktop and utilities
 
-26 verified products. Part of [Verified indie products](../README.md).
+28 verified products. Part of [Verified indie products](../README.md).
 
 - **[2048 Cupcakes](https://2048cupcakes.win)**  
   [office](https://tablif.com/town/6706ab59-f3fa-4a02-97d2-5d95ea24ca16)
 - **[AP Stats Calculator](https://www.apstatscalculator.com/)**: Free AP Statistics calculators with step-by-step solutions  
   [facts](../products/ap-stats-calculator.md) · [answers](https://answers.delivery/ap-stats-calculator) · [office](https://tablif.com/town/314d3f98-61c2-4561-a9eb-456207a5fd75)
+- **[Bauble](https://bauble.page/)**: Dress your website for Christmas with one line of code  
+  [office](https://tablif.com/town/13f9fa49-c765-4421-b347-3e5daaa5accf)
 - **[Body Type Calculator](https://bodytypecalc.net)**  
   [facts](../products/body-type-calculator.md) · [answers](https://answers.delivery/body-type-calculator) · [office](https://tablif.com/town/bc4548b6-4643-430d-9ab7-140c821c413e)
 - **[Bottleneck Calculator](https://abottleneckcalculator.com/)**: Bottleneck Calculator: Find the Part That’s Slowing Your PC  
@@ -20,6 +22,8 @@
   [office](https://tablif.com/town/02c92c15-210d-4998-8e34-344e1aca059f)
 - **[ChatMakky](https://www.chatmakky.com/)**: All-in-one AI platform: AI agents, broadcasts, booking, websites, shop, CRM and voice AI  
   [facts](../products/chatmakky.md) · [answers](https://answers.delivery/chatmakky) · [office](https://tablif.com/town/29c85577-1b67-46ad-b355-cb564b6663f3)
+- **[ChatUnwrapped](https://whatsapp-chat-wrapped.vercel.app/)**: Spotify Wrapped for your WhatsApp chats, 100% offline  
+  [office](https://tablif.com/town/2a8277f7-ef48-4835-87c5-2edda87bdd95)
 - **[Disk Census](https://diskcensus.com/)**: A Mac disk cleaner that works with your AI agents  
   [facts](../products/disk-census.md) · [answers](https://answers.delivery/disk-census) · [office](https://tablif.com/town/7b01e1e1-78d1-478d-b913-a549d07eaf78)
 - **[FeelMyMac](https://feelmymac.thehighjack.it/)**: Lets you feel different textures through your Mac’s trackpad  
@@ -41,7 +45,7 @@
 - **[Small Text Generator](https://smalltextgenerator.live)**  
   [facts](../products/small-text-generator.md) · [answers](https://answers.delivery/small-text-generator) · [office](https://tablif.com/town/44e4e234-3d01-49d6-a53d-c85060236784)
 - **[StereoLift Live](https://stereolift.live/)**: your desktop in real 3D, live on your Quest  
-  [facts](../products/stereolift-live.md) · [answers](https://answers.delivery/stereolift-live) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-alvr-for-a-linux-pc-and-quest-3) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-owl3d-for-live-3d-desktop-on-quest) · [office](https://tablif.com/town/d8d583e7-523f-49e3-9a46-da29c3d65d10)
+  [facts](../products/stereolift-live.md) · [answers](https://answers.delivery/stereolift-live) · [race](https://darkhorsepick.com/skybox-vs-4xvr-vs-2d-player-for-playing-nas-videos-on-quest-3) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-alvr-for-a-linux-pc-and-quest-3) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-owl3d-for-live-3d-desktop-on-quest) · [office](https://tablif.com/town/d8d583e7-523f-49e3-9a46-da29c3d65d10)
 - **[Tally Counter App for Wear OS](https://play.google.com/store/apps/details?id=com.simplecounter)**: Count laps, reps, people and more from your Wear OS watch  
   [facts](../products/tally-counter-app-for-wear-os.md) · [answers](https://answers.delivery/tally-counter-app-for-wear-os) · [race](https://darkhorsepick.com/knitcompanion-vs-knitrino-vs-ribblr-for-counting-rows-from-a-wear-os-watch) · [race](https://darkhorsepick.com/tallies-vs-multi-counter-vs-smart-counter-for-wear-os-counting) · [office](https://tablif.com/town/b2e048ea-f240-406b-8005-075ac23946cd)
 - **[Wallpaper Maker AI](https://wallpapermakerai.com)**  

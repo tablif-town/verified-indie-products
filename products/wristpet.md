@@ -150,6 +150,12 @@ Yes. You can review your habit history and recent progress in the app.
 
 > Review habit history and recent progress
 
+### Can I see full statistics on the watch?
+
+No. Full statistics live in the phone app; the watch shows synced goals and today's progress.
+
+> The Android phone app is required for setup, habit management, customization, and full statistics.
+
 ## What it does not do
 
 - It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.

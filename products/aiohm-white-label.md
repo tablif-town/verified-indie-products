@@ -175,6 +175,7 @@ Yes. Affiliates earn 30% of every payment a referral keeps, with payouts from â‚
 - [How to white label an agency operating system](https://answers.delivery/aiohm-white-label/how-to-white-label-an-agency-operating-system)
 - [How to fix redirect\_uri\_mismatch in Google OAuth](https://answers.delivery/aiohm-white-label/redirect-uri-mismatch-google-oauth)
 - [How to run self hosted marketing automation for clients](https://answers.delivery/aiohm-white-label/self-hosted-marketing-automation)
+- [How to pick a social media post approval tool](https://answers.delivery/aiohm-white-label/social-media-post-approval-tool)
 - [What to look for in a white label AI chatbot platform](https://answers.delivery/aiohm-white-label/white-label-ai-chatbot-platform)
 
 ---

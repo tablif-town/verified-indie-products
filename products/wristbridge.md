@@ -196,6 +196,7 @@ Only an optional rewarded ad you can choose to watch for 24 hours of Pro. There 
 
 - [A GitHub Actions watcher that lives on your wrist](https://answers.delivery/wristbridge/github-actions-watcher)
 - [Home Assistant on a Galaxy Watch face, read at a glance](https://answers.delivery/wristbridge/home-assistant-galaxy-watch)
+- [How to make a Wear OS custom tile with your own values](https://answers.delivery/wristbridge/how-to-make-a-wear-os-custom-tile-with-your-own-values)
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)
 - [How to see your phone's charge on a Galaxy Watch](https://answers.delivery/wristbridge/show-phone-battery-on-galaxy-watch)
 - [How to choose between Wear OS complication types](https://answers.delivery/wristbridge/wear-os-complication-types)

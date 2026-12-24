@@ -1,11 +1,13 @@
 # AI and agents
 
-28 verified products. Part of [Verified indie products](../README.md).
+29 verified products. Part of [Verified indie products](../README.md).
 
 - **[Aanyu](https://aanyu.app/)**: Free, ad-free browser games for preschoolers  
   [office](https://tablif.com/town/8a1ed3b1-c19d-498c-b7c4-3205e83e475b)
 - **[AELDER](https://aelder.dev)**  
   [facts](../products/aelder.md) · [answers](https://answers.delivery/aelder) · [office](https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4)
+- **[AIScrubber](https://aiscrubber.poorvithmp.com/)**: Mask secrets, EXIF & hidden chars before pasting to AI  
+  [office](https://tablif.com/town/c96165a8-deba-4329-abc8-1f4fa6c8656d)
 - **[AlbertCode SWE](https://www.albertcode.dev/)**: AI coding agent that builds and tests code with your chosen model  
   [facts](../products/albertcode-swe.md) · [answers](https://answers.delivery/albertcode-swe) · [office](https://tablif.com/town/606d697a-ce10-497b-a79c-a59dbfc53d17)
 - **[everyagent.si](https://everyagent.si/)**: The Global Super Intelligence AI Agent & MCP Registry  
@@ -43,7 +45,7 @@
 - **[Semlith](https://semlith.com/)**: Local search over your code and documents for AI agents.  
   [facts](../products/semlith.md) · [answers](https://answers.delivery/semlith) · [office](https://tablif.com/town/bc0796c4-a095-4f2e-aaa6-02103d107c90)
 - **[ShareAll](https://shareall.in/)**: Proposal, contract and invoice software for freelance  
-  [office](https://tablif.com/town/1e81f7b7-5e4b-4612-bfbb-2a592888ed8d)
+  [facts](../products/shareall.md) · [answers](https://answers.delivery/shareall) · [office](https://tablif.com/town/1e81f7b7-5e4b-4612-bfbb-2a592888ed8d)
 - **[SocialSpider AI](https://socialspider.ai/)**: Create, schedule, and grow social content with AI  
   [facts](../products/socialspider-ai.md) · [answers](https://answers.delivery/socialspider-ai) · [office](https://tablif.com/town/804f38c0-22bc-4939-add1-9c1a80a4791b)
 - **[Sofuu](https://sofuu.xyz/)**: The general purpose Runtime for AI  
@@ -53,8 +55,8 @@
 - **[StockGenie AI](https://stockgenieai.app)**  
   [office](https://tablif.com/town/a4f419c6-4b3d-476e-b9be-98cbadaad531)
 - **[The Codex AI](https://thecodexai.com/)**: Immersive multimodal AI storytelling & roleplay sandbox  
-  [facts](../products/the-codex-ai.md) · [answers](https://answers.delivery/the-codex-ai) · [race](https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay) · [race](https://darkhorsepick.com/sillytavern-vs-agnai-vs-risuai-for-roleplay-in-the-browser) · [office](https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24)
+  [facts](../products/the-codex-ai.md) · [answers](https://answers.delivery/the-codex-ai) · [race](https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay) · [race](https://darkhorsepick.com/kindroid-vs-nomi-vs-novelai-for-long-memory-roleplay) · [race](https://darkhorsepick.com/sillytavern-vs-agnai-vs-risuai-for-roleplay-in-the-browser) · [office](https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24)
 - **[Vibe Console](https://vibeconsole.dev/)**: Your AI agent team on Mac and iPhone  
-  [office](https://tablif.com/town/940aad54-3aae-46e1-8cbd-14abca9d1b11)
+  [facts](../products/vibe-console.md) · [answers](https://answers.delivery/vibe-console) · [office](https://tablif.com/town/940aad54-3aae-46e1-8cbd-14abca9d1b11)
 - **[Zambo: The verifiable work layer for AI](https://zambo.dev/)**: Zambo, by Brennan Zambo: the verifiable work layer for AI. AER-1 receipts.  
   [facts](../products/zambo.md) · [answers](https://answers.delivery/zambo) · [race](https://darkhorsepick.com/langsmith-vs-langfuse-vs-helicone-for-client-proof) · [race](https://darkhorsepick.com/zapier-mcp-vs-composio-vs-pipedream-for-one-time-ai-tool-access) · [office](https://tablif.com/town/9c321314-f71a-453a-ab69-71c3387ecdd8)

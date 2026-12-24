@@ -354,6 +354,12 @@ No. That action needs Android 11 or later. The other shortcuts are not tied to t
 
 > take a screenshot on Android 11 and later
 
+### Will a double-press shortcut slow down my volume button?
+
+A little. A single press still changes the volume, but after a short delay on that button.
+
+> Single presses still change the volume, with a short delay on a button that also has a double-tap shortcut.
+
 ## What it does not do
 
 - It doesn't remap the power button.

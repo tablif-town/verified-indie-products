@@ -252,6 +252,12 @@ Not always. Web content can be cleaned up into a Reader view or kept in another 
 
 > Captured web content can be normalized into a clean Reader view or preserved using another supported offline representation.
 
+### Why might one saved item open fully offline and another only partly?
+
+It depends on the type of content and the form FetchAhead managed to save it in. The app shows what is actually stored on the phone.
+
+> Offline availability depends on the content type and the representation FetchAhead was able to save.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

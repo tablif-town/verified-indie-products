@@ -282,6 +282,12 @@ Yes. There is a category for cleaning ground and roof water tanks under craftsme
 
 > تنظيف خزانات خزانات أرضية وعلوية
 
+### Are the prices shown on category cards fixed?
+
+No. They are rough starting points. The work, the price and the payment are agreed directly between you and the business.
+
+> الاتفاق على الشغل والسعر والدفع يكون مباشرة بينك وبين النشاط
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.

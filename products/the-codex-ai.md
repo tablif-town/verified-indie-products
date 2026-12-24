@@ -330,6 +330,12 @@ It tries not to. A guard layer stops the model from speaking fake player dialogu
 
 > Multi-layer sanitization preventing the AI from hijacking player actions, speaking fake player dialogue, or appending forced choices with instant 1-click dialogue trimming.
 
+### Can I play a choose your own adventure story?
+
+Yes. CYOA is one of the modes, next to Director and Roleplay.
+
+> CYOA, Director, and Roleplay modes
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.
@@ -368,6 +374,7 @@ It tries not to. A guard layer stops the model from speaking fake player dialogu
 ## Raced against well-known names
 
 - [Character.AI vs AI Dungeon vs NovelAI for AI roleplay and storytelling with your own API key, and the dark horse](https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay)
+- [Kindroid vs Nomi vs NovelAI for long memory roleplay, and the dark horse](https://darkhorsepick.com/kindroid-vs-nomi-vs-novelai-for-long-memory-roleplay)
 - [SillyTavern vs Agnaistic vs RisuAI for running character roleplay from a browser tab instead of a local install, and the dark horse](https://darkhorsepick.com/sillytavern-vs-agnai-vs-risuai-for-roleplay-in-the-browser)
 
 ---

@@ -1,6 +1,6 @@
 # Visual and media
 
-31 verified products. Part of [Verified indie products](../README.md).
+32 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -8,6 +8,8 @@
   [facts](../products/ai-tattoo-creator.md) · [answers](https://answers.delivery/ai-tattoo-creator) · [office](https://tablif.com/town/b17fcc4d-8f80-425f-8665-d1e075bfd468)
 - **[aiMakeVideo](https://aimakevideo.com/)**: Free AI video & image studio: Text/Image to video  
   [facts](../products/aimakevideo.md) · [answers](https://answers.delivery/aimakevideo) · [office](https://tablif.com/town/44b4226a-1823-45d2-aa84-c9564b5452d7)
+- **[Aralo](https://aralo.vercel.app/)**: A whole Mac browser in 9.9 MB  
+  [office](https://tablif.com/town/0e869e37-f78c-492a-9583-80ae6fc2d2a7)
 - **[Check Profit](https://getcheckprofit.com/)**: Check if a small business' profit is real before you buy  
   [facts](../products/check-profit.md) · [answers](https://answers.delivery/check-profit) · [race](https://darkhorsepick.com/midwest-cpa-vs-bedrock-vs-webacquisition-for-checking-a-small-deal-before-an-offer) · [office](https://tablif.com/town/38ee2945-f20b-4419-8e33-28f104f5b4c1)
 - **[Clipzula](https://www.clipzula.com/)**: AI turns live streams and long videos into viral shorts  

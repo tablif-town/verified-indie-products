@@ -150,6 +150,12 @@ Yes. Cards can point to any external project, and extensions already appear in t
 
 > SmoothRec is a chrome extension for screen recordings
 
+### Does the Free or Sponsored label mean Upbiddr checked the project?
+
+No. The label only shows whether cash was applied; it is not a quality score or a verification.
+
+> The label explains participation; it is not a quality score or verification.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.
@@ -168,6 +174,7 @@ Yes. Cards can point to any external project, and extensions already appear in t
 ## Raced against well-known names
 
 - [DevHunt vs BetaList vs Launching Next for listing a website or project somewhere that gives a followed link without paying, and the dark horse](https://darkhorsepick.com/devhunt-vs-betalist-vs-launching-next-for-free-dofollow-backlinks)
+- [Linktree vs Carrd vs Lnk.Bio for putting your links on one free page that search engines can follow and strangers can come across, and the dark horse](https://darkhorsepick.com/linktree-vs-carrd-vs-lnk-bio-for-a-link-page-that-gets-you-found)
 
 ---
 

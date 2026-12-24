@@ -1,6 +1,6 @@
 # Mostashaar
 
-AI in the service of Jordanian legislation
+Mostashaar writes and analyses contracts, analyses cases and answers legal questions in Arabic, English and French — not a substitute for a lawyer
 
 - **Site:** [mostashaar.com/en](https://mostashaar.com/en)
 - **Topic:** [Marketing and sales](../topics/marketing-and-sales.md)

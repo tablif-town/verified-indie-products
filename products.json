@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-23",
-  "count": 340,
+  "updated": "2026-12-24",
+  "count": 356,
   "products": [
     {
       "id": "574045",
@@ -81,6 +81,10 @@
       "answers": "https://answers.delivery/adisaan",
       "races": [
         {
+          "title": "Day One vs Stoic vs Paired for a question you answer with others, and the dark horse",
+          "url": "https://darkhorsepick.com/day-one-vs-stoic-vs-paired-for-a-question-you-answer-with-others"
+        },
+        {
           "title": "LMArena vs Quora vs Poe for seeing how people and AI answer the same question, and the dark horse",
           "url": "https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers"
         }
@@ -99,6 +103,19 @@
       "answers": "https://answers.delivery/aelder",
       "races": [],
       "office": "https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4"
+    },
+    {
+      "id": "693433",
+      "name": "AgentOffice Kit",
+      "url": "https://agentoffice-kit.vercel.app/",
+      "tagline": "A virtual office for AI agents, with human approval",
+      "topic": "Industry",
+      "firstSeen": "2026-12-23",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/f1ed4c44-6cf4-47ef-a0aa-9001cecd8ce3"
     },
     {
       "id": "137226",
@@ -169,8 +186,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-10-09",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/ai-tech-viral.md",
+      "answers": "https://answers.delivery/ai-tech-viral",
       "races": [],
       "office": "https://tablif.com/town/d54a338a-d9ab-43a9-ac4b-a81fecd5dbed"
     },
@@ -271,6 +288,19 @@
       "office": "https://tablif.com/town/bd685820-e79a-4e74-bde2-834d573c8f4c"
     },
     {
+      "id": "660895",
+      "name": "AIScrubber",
+      "url": "https://aiscrubber.poorvithmp.com/",
+      "tagline": "Mask secrets, EXIF & hidden chars before pasting to AI",
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-22",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/c96165a8-deba-4329-abc8-1f4fa6c8656d"
+    },
+    {
       "id": "234218",
       "name": "AlbertCode SWE",
       "url": "https://www.albertcode.dev/",
@@ -321,6 +351,19 @@
       "answers": "https://answers.delivery/ap-stats-calculator",
       "races": [],
       "office": "https://tablif.com/town/314d3f98-61c2-4561-a9eb-456207a5fd75"
+    },
+    {
+      "id": "642086",
+      "name": "Aralo",
+      "url": "https://aralo.vercel.app/",
+      "tagline": "A whole Mac browser in 9.9 MB",
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/0e869e37-f78c-492a-9583-80ae6fc2d2a7"
     },
     {
       "id": "245471",
@@ -448,6 +491,19 @@
         }
       ],
       "office": "https://tablif.com/town/52666727-439f-4ead-875e-aa6769a570b0"
+    },
+    {
+      "id": "641465",
+      "name": "Bauble",
+      "url": "https://bauble.page/",
+      "tagline": "Dress your website for Christmas with one line of code",
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-21",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/13f9fa49-c765-4421-b347-3e5daaa5accf"
     },
     {
       "id": "259699",
@@ -649,6 +705,19 @@
       "answers": "https://answers.delivery/chatmakky",
       "races": [],
       "office": "https://tablif.com/town/29c85577-1b67-46ad-b355-cb564b6663f3"
+    },
+    {
+      "id": "693022",
+      "name": "ChatUnwrapped",
+      "url": "https://whatsapp-chat-wrapped.vercel.app/",
+      "tagline": "Spotify Wrapped for your WhatsApp chats, 100% offline",
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-23",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2a8277f7-ef48-4835-87c5-2edda87bdd95"
     },
     {
       "id": "518193",
@@ -1060,6 +1129,19 @@
       "office": "https://tablif.com/town/96e70ed2-2275-4c0d-9fc2-09d3f0312da9"
     },
     {
+      "id": "557320",
+      "name": "Encria",
+      "url": "https://encria.app/",
+      "tagline": "Turn handwritten notes into text on iPhone and iPad",
+      "topic": "Industry",
+      "firstSeen": "2026-12-14",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/1b2870dc-7ddb-4d1d-8fa8-16cf3021965e"
+    },
+    {
       "id": "297915",
       "name": "Estackly",
       "url": "https://estackly.com/",
@@ -1257,6 +1339,19 @@
       "office": "https://tablif.com/town/1e16c673-9d35-4b2f-a382-9cb2a549ac7a"
     },
     {
+      "id": "661156",
+      "name": "FlashQR",
+      "url": "https://flashs.online/",
+      "tagline": "Free QR Code Generator",
+      "topic": "Work and office",
+      "firstSeen": "2026-12-22",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/26b567e2-7f7c-484d-b1fe-cb06a0347c0f"
+    },
+    {
       "id": "228125",
       "name": "Flexlio 3.0",
       "url": "https://flexlio.co.uk/",
@@ -1369,19 +1464,6 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/f58f7eab-e23a-434d-b620-079285502f7e"
-    },
-    {
-      "id": "566941",
-      "name": "Free Party Jukebox",
-      "url": "https://holdahug.com/party",
-      "tagline": "Let Guests Request Songs With a QR Code",
-      "topic": "Developer",
-      "firstSeen": "2026-12-15",
-      "verifiedAt": "2026-12-16",
-      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/holdahug.md",
-      "answers": "https://answers.delivery/holdahug",
-      "races": [],
-      "office": "https://tablif.com/town/548bba4d-8c52-45a6-8b2e-e9f65c173aff"
     },
     {
       "id": "149493",
@@ -1522,6 +1604,19 @@
       "answers": "https://answers.delivery/getclip",
       "races": [],
       "office": "https://tablif.com/town/14b4de79-9fdf-4a29-8f00-26111bf5d81c"
+    },
+    {
+      "id": "661227",
+      "name": "GhostMail",
+      "url": "https://ghostquantum.loc.cc/ghostmail.html",
+      "tagline": "Self-hosted email campaigns — your list, your server",
+      "topic": "Data",
+      "firstSeen": "2026-12-22",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/3f910567-7b97-4240-b503-f6585558726c"
     },
     {
       "id": "241299",
@@ -1783,8 +1878,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-16",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/invitecove.md",
+      "answers": "https://answers.delivery/invitecove",
       "races": [],
       "office": "https://tablif.com/town/79ba5eff-8b75-43ee-8133-d8f0966af697"
     },
@@ -1995,7 +2090,12 @@
       "verifiedAt": "2026-12-18",
       "facts": null,
       "answers": null,
-      "races": [],
+      "races": [
+        {
+          "title": "Salla vs Zid vs Shopify for a small Saudi shop that sells on WhatsApp, and the dark horse",
+          "url": "https://darkhorsepick.com/salla-vs-zid-vs-shopify-for-a-small-saudi-shop-that-sells-on-whatsapp"
+        }
+      ],
       "office": "https://tablif.com/town/169c15e5-66c3-42b3-a007-10dbe29e9700"
     },
     {
@@ -2371,7 +2471,7 @@
       "id": "507183",
       "name": "Mostashaar",
       "url": "https://mostashaar.com/en",
-      "tagline": "AI in the service of Jordanian legislation",
+      "tagline": "Mostashaar writes and analyses contracts, analyses cases and answers legal questions in Arabic, English and French — not a substitute for a lawyer",
       "topic": "Marketing and sales",
       "firstSeen": "2026-12-10",
       "verifiedAt": "2026-12-14",
@@ -2475,8 +2575,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-17",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/my-bragbook.md",
+      "answers": "https://answers.delivery/my-bragbook",
       "races": [],
       "office": "https://tablif.com/town/ccc5242c-695b-4615-935e-d2b30046f79f"
     },
@@ -2638,6 +2738,19 @@
       "office": "https://tablif.com/town/da728658-f2cb-485c-b8b9-4cf34bc37378"
     },
     {
+      "id": "694202",
+      "name": "OpenNames",
+      "url": "https://opennames.vercel.app/",
+      "tagline": "Give your AI real domain and package data",
+      "topic": "More products",
+      "firstSeen": "2026-12-23",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/ea73ba2d-4856-4725-ba53-71d7b9b64161"
+    },
+    {
       "id": "464321",
       "name": "Oplema",
       "url": "https://oplema.com",
@@ -2773,6 +2886,19 @@
       "office": "https://tablif.com/town/52202f4d-e3e3-41d2-9c82-bfc7b9113e3e"
     },
     {
+      "id": "611630",
+      "name": "PeanutProfit",
+      "url": "https://peanutprofit.com/",
+      "tagline": "Find a product. Launch it. Know if it made money.",
+      "topic": "More products",
+      "firstSeen": "2026-12-18",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/df2fddfb-36bc-4bb9-a733-c40c5ca6817e"
+    },
+    {
       "id": "390122",
       "name": "PerfOS",
       "url": "https://perfos.pl/",
@@ -2858,8 +2984,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-17",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/piu.md",
+      "answers": "https://answers.delivery/piu",
       "races": [],
       "office": "https://tablif.com/town/e905bf85-847d-45c6-92c4-bcb40d8ad082"
     },
@@ -3547,8 +3673,8 @@
       "topic": "AI and agents",
       "firstSeen": "2026-12-13",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/shareall.md",
+      "answers": "https://answers.delivery/shareall",
       "races": [],
       "office": "https://tablif.com/town/1e81f7b7-5e4b-4612-bfbb-2a592888ed8d"
     },
@@ -3564,6 +3690,19 @@
       "answers": "https://answers.delivery/shoptimist",
       "races": [],
       "office": "https://tablif.com/town/b02dcacc-6538-4e79-8c53-36785c8884dc"
+    },
+    {
+      "id": "706155",
+      "name": "Shorts Factory",
+      "url": "https://ghost-quantum-ai.vercel.app",
+      "tagline": null,
+      "topic": "More products",
+      "firstSeen": "2026-12-23",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/b2f8f7cd-95a9-4d34-a4b1-f68d99915db6"
     },
     {
       "id": "612222",
@@ -3686,6 +3825,19 @@
       "answers": "https://answers.delivery/somnus",
       "races": [],
       "office": "https://tablif.com/town/0714c7de-c625-46cc-9e62-e7b6b0104661"
+    },
+    {
+      "id": "662164",
+      "name": "Sondine",
+      "url": "https://sondine.app/",
+      "tagline": "The open-source Granola for everything you hear",
+      "topic": "More products",
+      "firstSeen": "2026-12-22",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/aa925d25-3a48-4479-a560-7028e9b3db78"
     },
     {
       "id": "257697",
@@ -3828,6 +3980,10 @@
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/stereolift-live.md",
       "answers": "https://answers.delivery/stereolift-live",
       "races": [
+        {
+          "title": "SKYBOX VR Video Player vs 4XVR Video Player vs 2D Player for connecting a Quest 3 to a NAS at home and playing the videos stored on it, and the dark horse",
+          "url": "https://darkhorsepick.com/skybox-vs-4xvr-vs-2d-player-for-playing-nas-videos-on-quest-3"
+        },
         {
           "title": "Virtual Desktop vs Immersed vs ALVR for getting the desktop of a Linux PC into a Meta Quest headset, and the dark horse",
           "url": "https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-alvr-for-a-linux-pc-and-quest-3"
@@ -4085,6 +4241,10 @@
           "url": "https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay"
         },
         {
+          "title": "Kindroid vs Nomi vs NovelAI for long memory roleplay, and the dark horse",
+          "url": "https://darkhorsepick.com/kindroid-vs-nomi-vs-novelai-for-long-memory-roleplay"
+        },
+        {
           "title": "SillyTavern vs Agnaistic vs RisuAI for running character roleplay from a browser tab instead of a local install, and the dark horse",
           "url": "https://darkhorsepick.com/sillytavern-vs-agnai-vs-risuai-for-roleplay-in-the-browser"
         }
@@ -4175,6 +4335,19 @@
       "office": "https://tablif.com/town/323810ad-ac2b-431c-89d7-ed0dc9ad173d"
     },
     {
+      "id": "296180",
+      "name": "Tool Parade",
+      "url": "https://toolparade.com/",
+      "tagline": "A Curated Parade of the Best SaaS Tools and Software.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-09",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/02c9dd5e-fdc5-4389-9aa0-c79537fe4540"
+    },
+    {
       "id": "576592",
       "name": "Tool Pavilion",
       "url": "https://toolpavilion.com",
@@ -4186,6 +4359,32 @@
       "answers": "https://answers.delivery/tool-pavilion",
       "races": [],
       "office": "https://tablif.com/town/1d679531-9cf4-457d-9dfa-b0b849d973db"
+    },
+    {
+      "id": "328127",
+      "name": "Tool Prism",
+      "url": "https://toolprism.com/",
+      "tagline": "Clarity in a World of Tools.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/7e8e5c3c-4e35-4269-9015-b0c410ae59c6"
+    },
+    {
+      "id": "328093",
+      "name": "Tool Signal",
+      "url": "https://toolsignal.com/",
+      "tagline": "Tune Into Better Tools.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-23",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/314b577a-67dc-44b4-8606-3a584581cf43"
     },
     {
       "id": "576716",
@@ -4212,6 +4411,32 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/b56780d9-d778-4883-b28b-eb34a86c9c32"
+    },
+    {
+      "id": "328121",
+      "name": "Tools List HQ",
+      "url": "https://toolslisthq.com/",
+      "tagline": "The Headquarters for AI Tools.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2f2af2c8-0bd8-42a8-978f-e73075a561e4"
+    },
+    {
+      "id": "328090",
+      "name": "Tools Under Radar",
+      "url": "https://toolsunderradar.com/",
+      "tagline": "Discover Tomorrow’s Tools, Today.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2dfd49bc-ff92-454f-8141-44c0527f809f"
     },
     {
       "id": "245569",
@@ -4337,6 +4562,10 @@
         {
           "title": "DevHunt vs BetaList vs Launching Next for listing a website or project somewhere that gives a followed link without paying, and the dark horse",
           "url": "https://darkhorsepick.com/devhunt-vs-betalist-vs-launching-next-for-free-dofollow-backlinks"
+        },
+        {
+          "title": "Linktree vs Carrd vs Lnk.Bio for putting your links on one free page that search engines can follow and strangers can come across, and the dark horse",
+          "url": "https://darkhorsepick.com/linktree-vs-carrd-vs-lnk-bio-for-a-link-page-that-gets-you-found"
         }
       ],
       "office": "https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755"
@@ -4401,8 +4630,8 @@
       "topic": "AI and agents",
       "firstSeen": "2026-12-13",
       "verifiedAt": "2026-12-20",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/vibe-console.md",
+      "answers": "https://answers.delivery/vibe-console",
       "races": [],
       "office": "https://tablif.com/town/940aad54-3aae-46e1-8cbd-14abca9d1b11"
     },

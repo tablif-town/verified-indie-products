@@ -1,11 +1,13 @@
 # Industry
 
-59 verified products. Part of [Verified indie products](../README.md).
+61 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
 
 ## A
 
+- **[AgentOffice Kit](https://agentoffice-kit.vercel.app/)**: A virtual office for AI agents, with human approval  
+  [office](https://tablif.com/town/f1ed4c44-6cf4-47ef-a0aa-9001cecd8ce3)
 - **[AI Music Generator](https://ai-music-generator.io)**: Turn lyrics or a description into a song or instrumental and download an MP3.  
   [facts](../products/ai-music-generator.md) · [answers](https://answers.delivery/ai-music-generator) · [office](https://tablif.com/town/fcd65fe4-25e9-4653-824a-11319c5496fb)
 - **[AskLeads](https://askleads.site/)**: Find people already asking for what you built  
@@ -34,6 +36,8 @@
 
 ## E
 
+- **[Encria](https://encria.app/)**: Turn handwritten notes into text on iPhone and iPad  
+  [office](https://tablif.com/town/1b2870dc-7ddb-4d1d-8fa8-16cf3021965e)
 - **[Estackly](https://estackly.com/)**: Your own online store, set up in an afternoon  
   [facts](../products/estackly.md) · [answers](https://answers.delivery/estackly) · [race](https://darkhorsepick.com/dukaan-vs-instamojo-vs-zoho-commerce-for-selling-in-india-us-and-uk) · [office](https://tablif.com/town/922936c1-2192-410a-b9fb-7de315be3a11)
 - **[EV Plug Finder](https://evplugfinder.com/)**: Find the right EV charger. Fast.  
@@ -96,7 +100,7 @@
 - **[Muse Video 2](https://muse-video-2.net)**  
   [facts](../products/muse-video-2.md) · [answers](https://answers.delivery/muse-video-2) · [office](https://tablif.com/town/1cd1a57a-7ff5-47d1-81be-df04be4328b0)
 - **[my BragBook](https://mybragbook.app/)**: A career journal to save your wins as they happen  
-  [office](https://tablif.com/town/ccc5242c-695b-4615-935e-d2b30046f79f)
+  [facts](../products/my-bragbook.md) · [answers](https://answers.delivery/my-bragbook) · [office](https://tablif.com/town/ccc5242c-695b-4615-935e-d2b30046f79f)
 
 ## O
 

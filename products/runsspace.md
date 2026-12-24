@@ -136,6 +136,18 @@ Yes. Brands can sponsor the race from $55 for four weeks, which adds a name and 
 
 > A sponsor line. From $55 for 4 race weeks: a name and a link under the race.
 
+### Can I launch here if I already launched on Product Hunt?
+
+Yes. A product that launched somewhere else can still race on runs.space.
+
+> Can a product that already launched elsewhere, such as on Product Hunt, still launch on runs.space?
+
+### How many free launches does one account get?
+
+Up to 2 a week. They come out of 20 free pads shared by everyone, and both reset on Monday.
+
+> Up to 2 free launches per account each week, each racing to 500 fuel.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

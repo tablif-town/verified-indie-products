@@ -1,6 +1,6 @@
 # Marketing and sales
 
-51 verified products. Part of [Verified indie products](../README.md).
+56 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
@@ -9,9 +9,9 @@
 - **[Acid Tools](https://acidtools.com/)**: Find Tools. Boost Productivity.  
   [office](https://tablif.com/town/0e37722f-96b4-43e5-8f49-256f647d0f3e)
 - **[AdiSaan](https://adisaan.com/)**: An open observatory where people and AI models answer honest questions side by side  
-  [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
+  [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/day-one-vs-stoic-vs-paired-for-a-question-you-answer-with-others) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
 - **[AI Tech Viral](https://aitechviral.com/)**: Where AI Trends Go Viral.  
-  [office](https://tablif.com/town/d54a338a-d9ab-43a9-ac4b-a81fecd5dbed)
+  [facts](../products/ai-tech-viral.md) · [answers](https://answers.delivery/ai-tech-viral) · [office](https://tablif.com/town/d54a338a-d9ab-43a9-ac4b-a81fecd5dbed)
 - **[AI X Collection](https://aixcollection.com/)**: Unlock the Power of Curated AI.  
   [office](https://tablif.com/town/239bc496-3eef-4cd4-9934-522a273a76c4)
 - **[AIGC 160](https://aigc160.com/)**: Create Smarter. Explore Further.  
@@ -83,7 +83,7 @@
 
 - **[MIZAN SEO](https://www.mizanseo.com/)**: All In one SEO Tools and intellegence  
   [facts](../products/mizan-seo.md) · [answers](https://answers.delivery/mizan-seo) · [office](https://tablif.com/town/6260a1ac-7c1a-4b62-831d-db7f319d2e32)
-- **[Mostashaar](https://mostashaar.com/en)**: AI in the service of Jordanian legislation  
+- **[Mostashaar](https://mostashaar.com/en)**: Mostashaar writes and analyses contracts, analyses cases and answers legal questions in Arabic, English and French — not a substitute for a lawyer  
   [facts](../products/mostashaar.md) · [answers](https://answers.delivery/mostashaar) · [office](https://tablif.com/town/55c10883-88a7-4af2-8151-1a2c5725fa9f)
 - **[MotionUIKit](https://motionuikit.io/)**: The design engineer’s eye your AI agent never had  
   [office](https://tablif.com/town/052c22d8-8cbb-40a3-bcae-e4f827253ee4)
@@ -139,13 +139,23 @@
   [office](https://tablif.com/town/7c28ee0e-50ed-4aa6-85c0-9d08c1b5a8a4)
 - **[Tool Networker](https://toolnetworker.com/)**: Tool Networker is a comprehensive software directory built for professionals to discover and evaluate SaaS tools, web applications, and soft  
   [office](https://tablif.com/town/323810ad-ac2b-431c-89d7-ed0dc9ad173d)
+- **[Tool Parade](https://toolparade.com/)**: A Curated Parade of the Best SaaS Tools and Software.  
+  [office](https://tablif.com/town/02c9dd5e-fdc5-4389-9aa0-c79537fe4540)
+- **[Tool Prism](https://toolprism.com/)**: Clarity in a World of Tools.  
+  [office](https://tablif.com/town/7e8e5c3c-4e35-4269-9015-b0c410ae59c6)
+- **[Tool Signal](https://toolsignal.com/)**: Tune Into Better Tools.  
+  [office](https://tablif.com/town/314b577a-67dc-44b4-8606-3a584581cf43)
 - **[Toolkit Index](https://toolkitindex.com/)**: Toolkit Index is a comprehensive software directory designed to help professionals find and select the right digital products without the no  
   [office](https://tablif.com/town/b56780d9-d778-4883-b28b-eb34a86c9c32)
+- **[Tools List HQ](https://toolslisthq.com/)**: The Headquarters for AI Tools.  
+  [office](https://tablif.com/town/2f2af2c8-0bd8-42a8-978f-e73075a561e4)
+- **[Tools Under Radar](https://toolsunderradar.com/)**: Discover Tomorrow’s Tools, Today.  
+  [office](https://tablif.com/town/2dfd49bc-ff92-454f-8141-44c0527f809f)
 
 ## U
 
 - **[Upbiddr](https://www.upbiddr.com/)**: Showcase your project with a free profile and Ranking Card  
-  [facts](../products/upbiddr.md) · [answers](https://answers.delivery/upbiddr) · [race](https://darkhorsepick.com/devhunt-vs-betalist-vs-launching-next-for-free-dofollow-backlinks) · [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
+  [facts](../products/upbiddr.md) · [answers](https://answers.delivery/upbiddr) · [race](https://darkhorsepick.com/devhunt-vs-betalist-vs-launching-next-for-free-dofollow-backlinks) · [race](https://darkhorsepick.com/linktree-vs-carrd-vs-lnk-bio-for-a-link-page-that-gets-you-found) · [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
 
 ## V
 

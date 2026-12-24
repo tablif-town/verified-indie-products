@@ -96,6 +96,12 @@ No. Ambient light in lux is part of WristSense Pro, a one-time purchase that cos
 
 > $1.99 one-time.
 
+### Can I see the lowest, average and highest reading?
+
+Yes, with Pro. A measurement session shows all three next to a live trend chart.
+
+> Minimum, average and maximum session statistics
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.

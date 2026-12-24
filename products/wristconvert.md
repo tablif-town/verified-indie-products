@@ -96,6 +96,12 @@ Yes. One tap swaps the two units, so the same pair works in both directions.
 
 > Swap units with one tap
 
+### Does it remember the last value I converted?
+
+Yes. Recent pairs open again with the number you entered last time.
+
+> reopen recent pairs with the source value remembered
+
 ## What it does not do
 
 - It doesn't convert currencies or show live exchange rates.

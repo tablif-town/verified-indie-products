@@ -11,7 +11,7 @@
 - **[FrontendGeek](https://frontendgeek.com/)**: Curated preparation hub for frontend interviews  
   [facts](../products/frontendgeek.md) · [answers](https://answers.delivery/frontendgeek) · [office](https://tablif.com/town/74ba4753-63f7-43f6-b42a-3859cd2330b0)
 - **[Laqeeni Web](https://laqeeniweb.com)**: Websites for small businesses in Saudi Arabia: see a free sample of your site before you pay, and order on WhatsApp.  
-  [office](https://tablif.com/town/169c15e5-66c3-42b3-a007-10dbe29e9700)
+  [race](https://darkhorsepick.com/salla-vs-zid-vs-shopify-for-a-small-saudi-shop-that-sells-on-whatsapp) · [office](https://tablif.com/town/169c15e5-66c3-42b3-a007-10dbe29e9700)
 - **[Launch Roundup](https://launchroundup.com)**: Browse recent software launches and new product listings from independent makers.  
   [facts](../products/launch-roundup.md) · [answers](https://answers.delivery/launch-roundup) · [office](https://tablif.com/town/605243c8-74c1-40cb-bf96-998a2ca173e1)
 - **[ListHelm](https://listhelm.com)**: AI crosslisting and inventory software for resellers and warehouses  

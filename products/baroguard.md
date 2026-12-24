@@ -324,6 +324,12 @@ No. It is a separate app that reads the watch's barometer and shows its own numb
 
 > BaroGuard uses the watch’s barometer to show live readings
 
+### Can I start from zero at the bottom of a hill?
+
+Yes. Set the starting point to zero and read how far you have climbed.
+
+> Enter a known altitude or set your starting point to zero.
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.
