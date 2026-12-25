@@ -184,6 +184,7 @@ Exactly two things: turn sleep off and turn it back on. You approve it once in S
 
 ## Longer reads
 
+- [Amphetamine alternative on Mac for AI coding agents](https://answers.delivery/night-crew/amphetamine-alternative-on-mac-for-ai-coding-agents)
 - [Caffeinate on Mac not working during long agent runs](https://answers.delivery/night-crew/caffeinate-mac-not-working)
 - [How to control Claude Code from your phone](https://answers.delivery/night-crew/control-claude-code-from-phone)
 - [MacBook lid closed with no external monitor](https://answers.delivery/night-crew/for-macbook-users-who-want-the-lid-closed-without-an-e)

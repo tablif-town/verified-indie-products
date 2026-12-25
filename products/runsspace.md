@@ -148,6 +148,12 @@ Up to 2 a week. They come out of 20 free pads shared by everyone, and both reset
 
 > Up to 2 free launches per account each week, each racing to 500 fuel.
 
+### What is a Launch Pass?
+
+One extra launch for $5, usable at any time with no expiry. It comes with a free day in the Spotlight.
+
+> A Launch Pass ($5) is one extra launch, any time, no expiry.
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

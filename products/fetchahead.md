@@ -258,6 +258,12 @@ It depends on the type of content and the form FetchAhead managed to save it in.
 
 > Offline availability depends on the content type and the representation FetchAhead was able to save.
 
+### Can I start with a single page and add more later?
+
+Yes. You save one page first and widen the capture with Smart Scope when you need more context around it.
+
+> Start with one page and expand the capture when you need more context.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

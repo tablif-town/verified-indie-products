@@ -102,6 +102,12 @@ Yes. Recent pairs open again with the number you entered last time.
 
 > reopen recent pairs with the source value remembered
 
+### Can I change the order of my favourites?
+
+Yes, on the watch. The order matters, because the first three can appear in the Tile.
+
+> Reorder them on the watch
+
 ## What it does not do
 
 - It doesn't convert currencies or show live exchange rates.

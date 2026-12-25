@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-24",
-  "count": 356,
+  "updated": "2026-12-25",
+  "count": 375,
   "products": [
     {
       "id": "574045",
@@ -205,6 +205,19 @@
       "office": "https://tablif.com/town/b46418d0-a1a0-4014-a2ce-82ed2b73dcb2"
     },
     {
+      "id": "217002",
+      "name": "AI Toolz",
+      "url": "https://aitoolzs.com/",
+      "tagline": "Smarter Tools. Simplified Discovery.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-10-09",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/22d52859-ec55-4a95-a5d2-a4a0a4c64333"
+    },
+    {
       "id": "216993",
       "name": "AI X Collection",
       "url": "https://aixcollection.com/",
@@ -212,8 +225,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-10-09",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/ai-x-collection.md",
+      "answers": "https://answers.delivery/ai-x-collection",
       "races": [],
       "office": "https://tablif.com/town/239bc496-3eef-4cd4-9934-522a273a76c4"
     },
@@ -353,6 +366,32 @@
       "office": "https://tablif.com/town/314d3f98-61c2-4561-a9eb-456207a5fd75"
     },
     {
+      "id": "727563",
+      "name": "App Hub List",
+      "url": "https://apphublist.com",
+      "tagline": "Find SaaS tools, web apps, and digital products by category, price, and use case.",
+      "topic": "More products",
+      "firstSeen": "2026-12-25",
+      "verifiedAt": "2026-12-25",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/533af7c8-ce4c-4f92-9490-e83d4be6c797"
+    },
+    {
+      "id": "262845",
+      "name": "Appa List",
+      "url": "https://appalist.com/",
+      "tagline": "Find tools. Boost productivity.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-10-27",
+      "verifiedAt": "2026-12-25",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/3fa48c64-aee8-4cfd-8562-9ad48ce8d12f"
+    },
+    {
       "id": "642086",
       "name": "Aralo",
       "url": "https://aralo.vercel.app/",
@@ -381,7 +420,7 @@
     {
       "id": "469020",
       "name": "Arthavi",
-      "url": "https://app.arthavi.com/",
+      "url": "https://arthavi.com/",
       "tagline": "Arthavi is a free, privacy-first portfolio tracker built for Indian families to monitor investments and net worth in one dashboard. I NPS, PMS/AIF, ULIPs & more",
       "topic": "Personal",
       "firstSeen": "2026-12-08",
@@ -488,6 +527,10 @@
         {
           "title": "Altimeter for Wear OS vs Barometer Plus vs WatchBarometer for checking air pressure and altitude on your watch, and the dark horse",
           "url": "https://darkhorsepick.com/altimeter-for-wear-os-vs-barometer-plus-vs-watchbarometer-for-pressure-on-your-watch"
+        },
+        {
+          "title": "Strava vs AllTrails vs Gaia GPS for seeing how much you have climbed, live on a Wear OS watch, without planning a route, and the dark horse",
+          "url": "https://darkhorsepick.com/strava-vs-alltrails-vs-gaia-gps-for-tracking-elevation-gain-on-your-wrist"
         }
       ],
       "office": "https://tablif.com/town/52666727-439f-4ead-875e-aa6769a570b0"
@@ -601,6 +644,19 @@
       "answers": "https://answers.delivery/buymepizza",
       "races": [],
       "office": "https://tablif.com/town/813d0715-5b82-46a9-9b8d-65f42b7d1b64"
+    },
+    {
+      "id": "724684",
+      "name": "BYDFi",
+      "url": "https://bydfi.com",
+      "tagline": "BYDFi brings cryptocurrency markets, price charts and trading tools together on web and mobile.",
+      "topic": "More products",
+      "firstSeen": "2026-12-25",
+      "verifiedAt": "2026-12-25",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/578fec1d-e925-4a78-9579-7b41348460d4"
     },
     {
       "id": "289319",
@@ -870,6 +926,19 @@
       "office": "https://tablif.com/town/9da9f55f-89a6-499d-bda8-e81079c52d53"
     },
     {
+      "id": "581526",
+      "name": "Color Glow",
+      "url": "https://play.google.com/store/apps/details?id=com.colorglow",
+      "tagline": "Your watch screen is a flashlight — white, warm, or color",
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-16",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/f7b466cf-79db-4899-a3ee-86c7fddddcd7"
+    },
+    {
       "id": "244008",
       "name": "Confessit.lol",
       "url": "https://confessit.lol/",
@@ -907,6 +976,19 @@
       "answers": "https://answers.delivery/cooup",
       "races": [],
       "office": "https://tablif.com/town/4a60e0e0-05c5-46ae-a1a9-02763e6fd638"
+    },
+    {
+      "id": "567005",
+      "name": "CountCue",
+      "url": "https://play.google.com/store/apps/details?id=com.countcue",
+      "tagline": "Multiple named timers on your wrist, with haptic cues",
+      "topic": "Developer",
+      "firstSeen": "2026-12-15",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/f0fa9ff4-4fc5-4c90-ac16-5ecbf61f9732"
     },
     {
       "id": "663119",
@@ -1083,6 +1165,19 @@
         }
       ],
       "office": "https://tablif.com/town/b6078dd0-e233-49c0-8fb0-8fb02392d127"
+    },
+    {
+      "id": "593996",
+      "name": "DriftCue",
+      "url": "https://play.google.com/store/apps/details?id=com.quazmoz.driftcue",
+      "tagline": "Gentle posture cues when your phone angle drifts too low",
+      "topic": "Personal",
+      "firstSeen": "2026-12-17",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/0481085f-7f00-4820-b59a-93bebdd41dee"
     },
     {
       "id": "395556",
@@ -1285,6 +1380,19 @@
         }
       ],
       "office": "https://tablif.com/town/bff0af66-4241-4be0-ae0b-d641e86d9084"
+    },
+    {
+      "id": "489205",
+      "name": "FidgetDrop",
+      "url": "https://play.google.com/store/apps/details?id=com.quazmoz.fidgetdrop",
+      "tagline": "Your phone is a fidget toy — 54 haptic fidgets, no ads",
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-09",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/92f1d453-7818-4746-b3f2-010ad5a6003f"
     },
     {
       "id": "584733",
@@ -1609,7 +1717,7 @@
       "id": "661227",
       "name": "GhostMail",
       "url": "https://ghostquantum.loc.cc/ghostmail.html",
-      "tagline": "Self-hosted email campaigns — your list, your server",
+      "tagline": "Building GhostMail — self-hosted email you pay for once, on your own server.",
       "topic": "Data",
       "firstSeen": "2026-12-22",
       "verifiedAt": "2026-12-23",
@@ -1700,6 +1808,19 @@
       "answers": "https://answers.delivery/groupblaster",
       "races": [],
       "office": "https://tablif.com/town/23bc58c7-ce9e-447e-bbfb-266620436af7"
+    },
+    {
+      "id": "677751",
+      "name": "Growtine",
+      "url": "https://growtine.com/",
+      "tagline": "Growtine is an AI growth team for technical founders. It does the work, from strategy to SEO and conversion, and you approve what matters.",
+      "topic": "More products",
+      "firstSeen": "2026-12-22",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/11b8338f-1edf-424b-9564-de8d3d592d6e"
     },
     {
       "id": "317972",
@@ -1941,6 +2062,19 @@
       "office": "https://tablif.com/town/2e3e885c-5c10-46e9-9379-472401d2b26c"
     },
     {
+      "id": "715396",
+      "name": "Jumpro",
+      "url": "https://wangchujiang.com/jumpro/",
+      "tagline": "Quick Navigation Menu",
+      "topic": "More products",
+      "firstSeen": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/c1e72648-a95a-4b42-9028-62b59f41f659"
+    },
+    {
       "id": "286706",
       "name": "kafkaesque",
       "url": "https://github.com/nikhil25803/kafkaesque",
@@ -2036,8 +2170,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-21",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/kitrepo.md",
+      "answers": "https://answers.delivery/kitrepo",
       "races": [],
       "office": "https://tablif.com/town/6ce83421-3a0c-4db6-97ed-ce7e1c8c3adb"
     },
@@ -2106,8 +2240,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-10-25",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/latest-ai-updates.md",
+      "answers": "https://answers.delivery/latest-ai-updates",
       "races": [],
       "office": "https://tablif.com/town/7638cf3e-cba7-4a43-9e7f-a071e38a7c17"
     },
@@ -2642,6 +2776,19 @@
       "office": "https://tablif.com/town/6e50f284-d371-4ce3-98cb-2d2498a70c4d"
     },
     {
+      "id": "129101",
+      "name": "NoonLaunch",
+      "url": "https://noonlaunch.com/",
+      "tagline": "Free, weeklong product launches with lasting exposure and SEO boost",
+      "topic": "AI and agents",
+      "firstSeen": "2026-09-08",
+      "verifiedAt": "2026-12-25",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/2b6f8c49-7139-4cd3-a16f-49434277b92a"
+    },
+    {
       "id": "405793",
       "name": "NotchClippy",
       "url": "https://www.notchclippy.com/",
@@ -2690,7 +2837,12 @@
       "verifiedAt": "2026-12-02",
       "facts": null,
       "answers": null,
-      "races": [],
+      "races": [
+        {
+          "title": "The Events Calendar vs Amelia vs Events Manager for free event and room booking, and the dark horse",
+          "url": "https://darkhorsepick.com/the-events-calendar-vs-amelia-vs-events-manager-for-free-event-and-room-booking"
+        }
+      ],
       "office": "https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b"
     },
     {
@@ -3034,6 +3186,19 @@
       "office": "https://tablif.com/town/ebd379f8-2d20-4739-a60b-5aa5a0c4947c"
     },
     {
+      "id": "592395",
+      "name": "PosteAhora",
+      "url": "https://posteahora.com/",
+      "tagline": "Let AI agents run your social media",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-12-17",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/a406d7d8-17fd-4ea1-bc94-639aeef94714"
+    },
+    {
       "id": "506745",
       "name": "postersize ai",
       "url": "https://postersize.org",
@@ -3054,8 +3219,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-21",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/presellkit.md",
+      "answers": "https://answers.delivery/presellkit",
       "races": [],
       "office": "https://tablif.com/town/8a4d6947-4340-4c14-83fc-a88e2bba450e"
     },
@@ -3076,6 +3241,19 @@
         }
       ],
       "office": "https://tablif.com/town/91f13245-1aa2-40d3-a131-f29269fdf618"
+    },
+    {
+      "id": "693648",
+      "name": "PrismDesk",
+      "url": "https://prismdesk.app/",
+      "tagline": "A second monitor and PC dashboard from your Android device",
+      "topic": "Personal",
+      "firstSeen": "2026-12-23",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/d5b43745-01b4-4547-bd11-7b492f3d0dda"
     },
     {
       "id": "187621",
@@ -3775,6 +3953,19 @@
       "office": "https://tablif.com/town/e2a6f522-f12a-4cc1-994d-67242d97b599"
     },
     {
+      "id": "693994",
+      "name": "Snugward",
+      "url": "https://snugward.site/",
+      "tagline": "Find leaked API keys on your Mac and clear out the junk",
+      "topic": "Data",
+      "firstSeen": "2026-12-23",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/856eba0a-661d-4d9c-bdbf-039bb89c00c3"
+    },
+    {
       "id": "251352",
       "name": "SocialSpider AI",
       "url": "https://socialspider.ai/",
@@ -4035,6 +4226,19 @@
       "office": "https://tablif.com/town/09f8cbba-e508-4cd6-b640-b21c8d503e96"
     },
     {
+      "id": "715219",
+      "name": "StudSheet",
+      "url": "https://studsheet.com/",
+      "tagline": "Measure the job, price it, and get the estimate signed",
+      "topic": "Industry",
+      "firstSeen": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/4ce02942-8393-4443-bc4f-d95165414d5b"
+    },
+    {
       "id": "183347",
       "name": "Stylino GR",
       "url": "https://stylino.gr/",
@@ -4046,6 +4250,19 @@
       "answers": "https://answers.delivery/stylino-gr",
       "races": [],
       "office": "https://tablif.com/town/296a7680-41d5-478d-8e76-36a75eda7d41"
+    },
+    {
+      "id": "694427",
+      "name": "SubmitBench",
+      "url": "https://submitbench.com/",
+      "tagline": "1000+ audited backlink directories & launch workbench",
+      "topic": "More products",
+      "firstSeen": "2026-12-23",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/162a6a5a-d4b1-4ffe-ada7-43d8042efef3"
     },
     {
       "id": "611920",
@@ -4290,8 +4507,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-19",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/tool-find-dir.md",
+      "answers": "https://answers.delivery/tool-find-dir",
       "races": [],
       "office": "https://tablif.com/town/2a8b29b3-15b2-4f21-95d3-f09fa489637d"
     },
@@ -4400,6 +4617,19 @@
       "office": "https://tablif.com/town/3081a59d-f677-4b5e-937f-a1944d1fc6fe"
     },
     {
+      "id": "718893",
+      "name": "Tool Trailhead",
+      "url": "https://tooltrailhead.com",
+      "tagline": "Find tools that help you scope, design and build a project from its first steps.",
+      "topic": "More products",
+      "firstSeen": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/7b69bfa9-5d2e-45c7-92ef-3c7b458335ee"
+    },
+    {
       "id": "328117",
       "name": "Toolkit Index",
       "url": "https://toolkitindex.com/",
@@ -4477,6 +4707,19 @@
         }
       ],
       "office": "https://tablif.com/town/43d7b78b-63d1-4623-86b4-a5a16d767555"
+    },
+    {
+      "id": "328097",
+      "name": "Top Trend Tools",
+      "url": "https://toptrendtools.com/",
+      "tagline": "Curated tools that actually matter.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/dccb0d4e-378a-41ec-ad2a-1a1d2a106c25"
     },
     {
       "id": "227804",
@@ -4752,6 +4995,19 @@
       "answers": "https://answers.delivery/warmybiz",
       "races": [],
       "office": "https://tablif.com/town/c5a56c17-0995-4ca6-84e6-c3f1accfa7cd"
+    },
+    {
+      "id": "467771",
+      "name": "WearRelay",
+      "url": "https://play.google.com/store/apps/details?id=com.quazmoz.wearrelay",
+      "tagline": "iPhone notifications on your Wear OS watch",
+      "topic": "Industry",
+      "firstSeen": "2026-12-08",
+      "verifiedAt": "2026-12-24",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/c2002cce-3103-498a-9793-ce7fa8701a38"
     },
     {
       "id": "133413",

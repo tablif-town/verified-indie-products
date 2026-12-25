@@ -342,6 +342,12 @@ The listing only mentions stats for the session and the latest saved reading. Wr
 
 > Session min, max, average, and duration
 
+### Can it measure how bright my screen is?
+
+Not really. It reads the light falling on the watch, and screen brightness is a different measurement.
+
+> Live lux reading from the watch ambient light sensor
+
 ## What it does not do
 
 - It isn't a certified professional light meter.

@@ -258,6 +258,12 @@ The app keeps the active monitoring state on screen, and an ongoing notification
 
 > MotionGuard keeps the active monitoring state visible and can be disarmed from the app or ongoing notification.
 
+### Do I need a smartwatch to use it?
+
+No. The alarm runs on the phone. A compatible Wear OS watch is an optional extra that shows the phone's status.
+
+> Pair a compatible Wear OS watch to view the phone's latest known MotionGuard status
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

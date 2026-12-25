@@ -168,6 +168,12 @@ Tap the app, the ongoing notification, the Tile or the complication. Each one ta
 
 > The app, the notification, the Tile and the complication all take you back to the active workout
 
+### Does the app collect analytics?
+
+No. There are no analytics SDKs, no ads and no account.
+
+> No account, no ads and no analytics SDKs.
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.

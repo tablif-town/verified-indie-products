@@ -102,6 +102,12 @@ $1.99, paid once, according to the maker. There is no subscription.
 
 > $1.99 one-time.
 
+### Is the wheel free?
+
+No. The visual wheel is part of Pro. Dice, coin flips and random numbers are free.
+
+> One-time Pro unlocks custom saved lists, team splitting, the visual wheel
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.

@@ -368,6 +368,7 @@ Yes. CYOA is one of the modes, next to Director and Roleplay.
 - [How to keep AI characters in one room from sounding alike](https://answers.delivery/the-codex-ai/make-ai-characters-in-a-group-chat-sound-different)
 - [Picking up last night's roleplay on the train](https://answers.delivery/the-codex-ai/picking-up-last-nights-roleplay-on-the-train)
 - [Questions to answer before you pay for a roleplay plan](https://answers.delivery/the-codex-ai/questions-to-answer-before-you-pay-for-a-roleplay-plan)
+- [How to run SillyTavern on phone or move to a browser](https://answers.delivery/the-codex-ai/run-sillytavern-on-phone)
 - [Seeing how a character's trust in you changes](https://answers.delivery/the-codex-ai/seeing-how-a-characters-trust-in-you-changes)
 - [Ways to run AI character roleplay on your own terms](https://answers.delivery/the-codex-ai/ways-to-run-ai-character-roleplay-on-your-own-terms)
 

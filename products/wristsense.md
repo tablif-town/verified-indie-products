@@ -102,6 +102,12 @@ Yes, with Pro. A measurement session shows all three next to a live trend chart.
 
 > Minimum, average and maximum session statistics
 
+### Can I send my readings to someone?
+
+Yes. Pro has shareable text summaries, and one is only shared when you choose to share it.
+
+> A session summary is shared only when you choose Share summary
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.

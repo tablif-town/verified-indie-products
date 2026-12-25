@@ -144,6 +144,12 @@ No. The Tile gets you to gesture mode quickly and the complication shows status 
 
 > The Tile and complication do not execute configured actions directly.
 
+### Can it start a timer or open an app on my watch?
+
+No. Watch timers, launching watch apps and phone relay actions are not part of the current release. Actions are webhook or Home Assistant webhook calls.
+
+> Watch timers, watch app launching, and phone relay actions are not available in this release.
+
 ## What it does not do
 
 - It doesn't do watch timers, launch watch apps or relay actions through the phone in this release.

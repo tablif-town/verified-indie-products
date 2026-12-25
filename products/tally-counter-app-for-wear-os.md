@@ -354,6 +354,12 @@ Yes. Give each type of vehicle or person its own named counter and tap as they p
 
 > Set an optional target of up to 10,000
 
+### Can I see how close I am to my target?
+
+Yes. An arc around the edge of the screen fills up as the count gets nearer.
+
+> A progress arc around the edge of the counter screen fills as the count approaches the target
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

@@ -42,6 +42,12 @@ No. It is a quick first check. SBA purchases of $3 million or more require a ful
 
 > It's not a Quality of Earnings report and not an audit.
 
+### Does a person look at my documents?
+
+No. The whole check is automatic.
+
+> No person reviews your documents or the report.
+
 ## What it does not do
 
 - It doesn't provide certified Quality of Earnings reports, formal audits, or legal advice.

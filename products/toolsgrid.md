@@ -222,6 +222,12 @@ It uses a cryptographically secure random number generator that runs in your bro
 
 > Generate high-entropy random passwords using client-side cryptographic CSPRNG.
 
+### Is it safe to paste API keys into the developer tools?
+
+The developer tools process what you paste locally, but ToolsGrid itself advises against pasting real passwords or production secrets into any online tool.
+
+> As a general rule, avoid pasting real passwords or production secrets into any online tool.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

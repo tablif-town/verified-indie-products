@@ -199,6 +199,7 @@ Only an optional rewarded ad you can choose to watch for 24 hours of Pro. There 
 - [How to make a Wear OS custom tile with your own values](https://answers.delivery/wristbridge/how-to-make-a-wear-os-custom-tile-with-your-own-values)
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)
 - [How to see your phone's charge on a Galaxy Watch](https://answers.delivery/wristbridge/show-phone-battery-on-galaxy-watch)
+- [Tasker on Wear OS, sending one variable to the watch face](https://answers.delivery/wristbridge/tasker-on-wear-os-sending-one-variable-to-the-watch-face)
 - [How to choose between Wear OS complication types](https://answers.delivery/wristbridge/wear-os-complication-types)
 - [How to make custom complications on Wear OS](https://answers.delivery/wristbridge/wear-os-custom-complications)
 

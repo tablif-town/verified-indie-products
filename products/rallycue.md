@@ -156,6 +156,12 @@ Short tennis scoring phrases. The recognizer is limited to a set of tennis score
 
 > it uses on-device speech recognition for constrained tennis scoring phrases
 
+### Is my voice sent to a cloud service?
+
+No. Speech recognition runs on the device, and the app has no third-party speech SDK.
+
+> The current app does not include ads, analytics, or a third-party speech SDK.
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.

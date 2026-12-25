@@ -1,6 +1,6 @@
 # Personal
 
-51 verified products. Part of [Verified indie products](../README.md).
+53 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [Y](#y)
 
@@ -10,7 +10,7 @@
   [facts](../products/aion-2-pets.md) · [answers](https://answers.delivery/aion-2-pets) · [office](https://tablif.com/town/900df8b3-7236-4493-9511-c15d10874a54)
 - **[AIPICKS.CA](https://aipicks.ca/)**: AI Sports Picks & AI Betting Predictions for UFC, NHL. more  
   [race](https://darkhorsepick.com/rithmm-vs-edge-ai-vs-ai-tennis-predictions-for-pay-per-pick-table-tennis) · [office](https://tablif.com/town/bd685820-e79a-4e74-bde2-834d573c8f4c)
-- **[Arthavi](https://app.arthavi.com/)**: Arthavi is a free, privacy-first portfolio tracker built for Indian families to monitor investments and net worth in one dashboard. I NPS, PMS/AIF, ULIPs & more  
+- **[Arthavi](https://arthavi.com/)**: Arthavi is a free, privacy-first portfolio tracker built for Indian families to monitor investments and net worth in one dashboard. I NPS, PMS/AIF, ULIPs & more  
   [office](https://tablif.com/town/86e8f79b-011e-4654-806a-813a77212809)
 
 ## B
@@ -18,7 +18,7 @@
 - **[Baby Name Combiner](https://babynamecombiner.com)**: Blend two parents' names into one baby name  
   [facts](../products/baby-name-combiner.md) · [answers](https://answers.delivery/baby-name-combiner) · [office](https://tablif.com/town/44e9f507-ff46-4e14-8d0c-99e787032a5e)
 - **[BaroGuard](https://play.google.com/store/apps/details?id=com.quazmoz.baroguard)**: Pressure trends, altitude and climb rate on Wear OS  
-  [facts](../products/baroguard.md) · [answers](https://answers.delivery/baroguard) · [race](https://darkhorsepick.com/altimeter-for-wear-os-vs-barometer-plus-vs-watchbarometer-for-pressure-on-your-watch) · [office](https://tablif.com/town/52666727-439f-4ead-875e-aa6769a570b0)
+  [facts](../products/baroguard.md) · [answers](https://answers.delivery/baroguard) · [race](https://darkhorsepick.com/altimeter-for-wear-os-vs-barometer-plus-vs-watchbarometer-for-pressure-on-your-watch) · [race](https://darkhorsepick.com/strava-vs-alltrails-vs-gaia-gps-for-tracking-elevation-gain-on-your-wrist) · [office](https://tablif.com/town/52666727-439f-4ead-875e-aa6769a570b0)
 
 ## C
 
@@ -39,6 +39,8 @@
 
 - **[DailyClue](https://dailyclue.fun/)**: Three free daily puzzles. Play each once a day.  
   [facts](../products/dailyclue.md) · [answers](https://answers.delivery/dailyclue) · [race](https://darkhorsepick.com/nerdle-vs-puzzmo-vs-weaver-games-for-no-signup-daily-puzzles) · [office](https://tablif.com/town/4253f0a0-dc41-4c5f-bd54-693cdb7accda)
+- **[DriftCue](https://play.google.com/store/apps/details?id=com.quazmoz.driftcue)**: Gentle posture cues when your phone angle drifts too low  
+  [office](https://tablif.com/town/0481085f-7f00-4820-b59a-93bebdd41dee)
 
 ## E
 
@@ -106,6 +108,8 @@
   [facts](../products/photo-background-changer.md) · [answers](https://answers.delivery/photo-background-changer) · [office](https://tablif.com/town/8def333d-26fd-4898-87f8-8b4436bf95d8)
 - **[PoseLoop](https://poseloop.app)**  
   [facts](../products/poseloop.md) · [answers](https://answers.delivery/poseloop) · [office](https://tablif.com/town/ebd379f8-2d20-4739-a60b-5aa5a0c4947c)
+- **[PrismDesk](https://prismdesk.app/)**: A second monitor and PC dashboard from your Android device  
+  [office](https://tablif.com/town/d5b43745-01b4-4547-bd11-7b492f3d0dda)
 
 ## Q
 

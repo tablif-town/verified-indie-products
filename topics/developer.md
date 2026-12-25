@@ -1,11 +1,13 @@
 # Developer
 
-21 verified products. Part of [Verified indie products](../README.md).
+22 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI & Automation Consulting](https://consultant.quinnfavo.com/)**: AI infrastructure, DevOps automation, and LLM workflow consulting.  
   [facts](../products/ai-automation-consulting.md) · [answers](https://answers.delivery/ai-automation-consulting) · [race](https://darkhorsepick.com/alpacked-vs-acosom-vs-kevin-leary-for-ai-infrastructure-handoff) · [race](https://darkhorsepick.com/toptal-vs-arc-vs-contra-for-a-scoped-ai-project-your-team-will-own) · [office](https://tablif.com/town/7ac422a9-3005-444e-8b5c-717410d25b6d)
 - **[check-host.one](https://check-host.one/)**: Check host availability from 100+ countries  
   [facts](../products/check-hostone.md) · [answers](https://answers.delivery/check-hostone) · [race](https://darkhorsepick.com/check-host-net-vs-ping-pe-vs-globalping-for-is-it-down-checks) · [office](https://tablif.com/town/8cec8f2d-5e00-43b8-8632-3ff521e4a502)
+- **[CountCue](https://play.google.com/store/apps/details?id=com.countcue)**: Multiple named timers on your wrist, with haptic cues  
+  [office](https://tablif.com/town/f0fa9ff4-4fc5-4c90-ac16-5ecbf61f9732)
 - **[DevTools Hub](https://www.devstoolshub.com/)**: 163 free dev tools that never leave your browser  
   [facts](../products/devtools-hub.md) · [answers](https://answers.delivery/devtools-hub) · [office](https://tablif.com/town/bf466514-259a-4ddc-92b3-9f4c847f2902)
 - **[DMGKit](https://dmgkit.app/)**: Mac app distribution, made simple.  

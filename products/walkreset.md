@@ -168,6 +168,12 @@ The listing describes one standard challenge of five minutes and 300 steps and d
 
 > A standard WalkReset challenge requires both five minutes and 300 steps
 
+### Will it buzz me at night?
+
+Not on the free routine, which only runs from 08:00 to 22:00. With Pro you set your own hours, including overnight schedules.
+
+> Custom schedules can run overnight when the end time falls on the following day.
+
 ## What it does not do
 
 - It doesn't provide medical treatment or operate as a medical device.

@@ -1,6 +1,6 @@
 # AI and agents
 
-29 verified products. Part of [Verified indie products](../README.md).
+31 verified products. Part of [Verified indie products](../README.md).
 
 - **[Aanyu](https://aanyu.app/)**: Free, ad-free browser games for preschoolers  
   [office](https://tablif.com/town/8a1ed3b1-c19d-498c-b7c4-3205e83e475b)
@@ -14,6 +14,8 @@
   [facts](../products/everyagentsi.md) · [answers](https://answers.delivery/everyagentsi) · [office](https://tablif.com/town/11836660-b314-47b3-bd9e-aca6e4bc7434)
 - **[Ferrata Labs](https://www.ferratalabs.ai/)**: We build Enterprise AI agents that do the actual work  
   [facts](../products/ferrata-labs.md) · [answers](https://answers.delivery/ferrata-labs) · [office](https://tablif.com/town/40d5cb22-c5e0-4cbd-8c02-d24d28822507)
+- **[FidgetDrop](https://play.google.com/store/apps/details?id=com.quazmoz.fidgetdrop)**: Your phone is a fidget toy — 54 haptic fidgets, no ads  
+  [office](https://tablif.com/town/92f1d453-7818-4746-b3f2-010ad5a6003f)
 - **[FlowpyDisk](https://flowpydisk.com/)**: AI Workspaces for your teams  
   [facts](../products/flowpydisk.md) · [answers](https://answers.delivery/flowpydisk) · [office](https://tablif.com/town/1317d60e-d525-4eeb-9811-c3b2352607d2)
 - **[Foldif](https://foldif.com/)**: Turn your ChatGPT, Claude & Gemini chats into searchable knowledge  
@@ -32,6 +34,8 @@
   [facts](../products/nano-banana-3.md) · [answers](https://answers.delivery/nano-banana-3) · [office](https://tablif.com/town/59671537-3c6c-4427-a68c-17f68cb87dbc)
 - **[Night Crew](https://nightcrewapp.com/)**: Keep your Mac awake only while coding agents work lid closed  
   [facts](../products/night-crew.md) · [answers](https://answers.delivery/night-crew) · [race](https://darkhorsepick.com/claude-code-remote-control-vs-happy-vs-termius-for-working-from-your-phone-with-the-mac-locked) · [race](https://darkhorsepick.com/keepingyouawake-vs-lungo-vs-theine-for-ai-coding-agents) · [office](https://tablif.com/town/960913f3-1fda-4e07-bb5f-8e54c91de4f3)
+- **[NoonLaunch](https://noonlaunch.com/)**: Free, weeklong product launches with lasting exposure and SEO boost  
+  [office](https://tablif.com/town/2b6f8c49-7139-4cd3-a16f-49434277b92a)
 - **[Notra](https://www.usenotra.com/)**: Notra is a GEO tool that helps you rank in AI Search.  
   [facts](../products/notra.md) · [answers](https://answers.delivery/notra) · [office](https://tablif.com/town/f65bcc63-2ab0-479c-8f58-ab389dca4a60)
 - **[OkAiHub](https://okaihub.com/)**: AI tools: get discovered. Find what's next.  

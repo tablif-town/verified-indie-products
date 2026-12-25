@@ -43,11 +43,11 @@
 - **[KDCI](https://kdci.co/)**: Great Teams, Delivered.  
   [facts](../products/kdci.md) · [answers](https://answers.delivery/kdci) · [office](https://tablif.com/town/5d599b64-7f63-4a00-9133-df315f5e3353)
 - **[KitRepo](https://kitrepo.com)**  
-  [office](https://tablif.com/town/6ce83421-3a0c-4db6-97ed-ce7e1c8c3adb)
+  [facts](../products/kitrepo.md) · [answers](https://answers.delivery/kitrepo) · [office](https://tablif.com/town/6ce83421-3a0c-4db6-97ed-ce7e1c8c3adb)
 - **[MorningZero](https://morningzero.com/)**: Every email account you own, in one AI-sorted inbox.  
   [facts](../products/morningzero.md) · [answers](https://answers.delivery/morningzero) · [office](https://tablif.com/town/68e1e8cd-8f78-4392-80ff-1f47beda25a9)
 - **[OHM events Agency](https://ohm.events)**  
-  [office](https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b)
+  [race](https://darkhorsepick.com/the-events-calendar-vs-amelia-vs-events-manager-for-free-event-and-room-booking) · [office](https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b)
 - **[Paperwing](https://github.com/rohanvijaykumar/paperwing)**: The free, open-source alternative to Adobe Acrobat  
   [facts](../products/paperwing.md) · [answers](https://answers.delivery/paperwing) · [office](https://tablif.com/town/180eae0a-344c-4656-ab56-5cbb4fae91e5)
 - **[PerkSaaS](https://perksaas.com)**: Discover employee rewards, recognition, and benefits software.  

@@ -156,6 +156,12 @@ No. Full statistics live in the phone app; the watch shows synced goals and toda
 
 > The Android phone app is required for setup, habit management, customization, and full statistics.
 
+### What does the Wear OS Tile show?
+
+Your daily progress, so you can check how the day is going with a swipe from the watch face.
+
+> View daily progress with a Wear OS Tile
+
 ## What it does not do
 
 - It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.

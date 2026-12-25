@@ -360,6 +360,12 @@ A little. A single press still changes the volume, but after a short delay on th
 
 > Single presses still change the volume, with a short delay on a button that also has a double-tap shortcut.
 
+### Can it take a long, scrolling screenshot?
+
+It asks Android for the normal system screenshot. Any scroll or extend option after that comes from your phone.
+
+> PressDeck asks Android to perform the screenshot
+
 ## What it does not do
 
 - It doesn't remap the power button.

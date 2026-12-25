@@ -351,6 +351,7 @@ No. There is no developer-hosted workout cloud; logs stay on the device where yo
 - [How to keep a workout log on Android without an account](https://answers.delivery/flexlog/offline-workout-tracker-for-android-2)
 - [How to pick up a gym session after an interruption](https://answers.delivery/flexlog/pause-and-resume-a-gym-workout-on-a-smartwatch)
 - [Restarting a lifting habit after months away](https://answers.delivery/flexlog/restarting-a-lifting-habit-after-months-away)
+- [How to find a free Strong app alternative for lifting](https://answers.delivery/flexlog/strong-app-alternative-free)
 - [How to know if you lifted more than last session](https://answers.delivery/flexlog/track-lifting-progress-on-a-watch)
 - [How to train without carrying your phone around](https://answers.delivery/flexlog/track-strength-training-without-a-phone)
 

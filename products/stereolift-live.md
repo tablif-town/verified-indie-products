@@ -312,6 +312,12 @@ Yes. The Quest app has hand-tracked controls: you pinch to select, move and resi
 
 > A short guide in the headset teaches the controls: pinch to select, move and resize the screen, and open the menu from your hand.
 
+### Which macOS version do I need?
+
+macOS 15 or later, on a Mac with Apple Silicon. Intel Macs aren't covered.
+
+> It needs macOS 15 or later on Apple Silicon.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

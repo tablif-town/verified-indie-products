@@ -288,6 +288,12 @@ No. They are rough starting points. The work, the price and the payment are agre
 
 > الاتفاق على الشغل والسعر والدفع يكون مباشرة بينك وبين النشاط
 
+### Is Laqeeni itself a registered business?
+
+Yes. The site shows a Saudi commercial registration in Riyadh and says it is a store verified by the Saudi Business Center.
+
+> متجر موثّق من المركز السعودي للأعمال
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.

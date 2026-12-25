@@ -409,6 +409,7 @@ Yes, in general terms. The team uses collected information to run the platform a
 - [How to keep the discovered posts you want to see again](https://answers.delivery/randomverse/how-to-keep-the-random-posts-you-want-to-see-again)
 - [How to read everyday posts from people in other countries](https://answers.delivery/randomverse/how-to-see-everyday-posts-from-people-in-other-countries)
 - [How to see which countries your posts reached](https://answers.delivery/randomverse/how-to-see-which-countries-your-posts-reached)
+- [How to set up a profile on a discovery social app](https://answers.delivery/randomverse/how-to-set-up-a-profile-on-a-discovery-social-app)
 - [What to expect from a new algorithm-free social app](https://answers.delivery/randomverse/new-social-media-without-algorithm)
 - [Preparing a video post when there is no length limit](https://answers.delivery/randomverse/preparing-a-video-post-when-there-is-no-length-limit)
 - [Privacy checklist before you sign up for a social app](https://answers.delivery/randomverse/privacy-checklist-before-you-sign-up-for-a-social-app)

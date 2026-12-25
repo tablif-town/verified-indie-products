@@ -401,6 +401,7 @@ Yes. The YouTube channel has hands-on walkthroughs of AI agents, self-hosted inf
 - [How to give AI agents access to internal tools safely](https://answers.delivery/ai-automation-consulting/give-ai-agents-safe-access-to-internal-tools)
 - [How to audit the AI automations you already run](https://answers.delivery/ai-automation-consulting/how-to-audit-the-ai-automations-you-already-run)
 - [How to give each AI agent one job and a budget](https://answers.delivery/ai-automation-consulting/how-to-give-each-ai-agent-one-job-and-a-budget)
+- [How to plan an air-gapped LLM deployment](https://answers.delivery/ai-automation-consulting/how-to-plan-an-air-gapped-llm-deployment)
 - [How to prepare for a free AI architecture call](https://answers.delivery/ai-automation-consulting/how-to-prepare-for-a-free-ai-architecture-call)
 - [How to split AI workloads between private and API models](https://answers.delivery/ai-automation-consulting/how-to-route-ai-workloads-between-private-and-frontier-models-under-co)
 - [How to pick the first AI workflow to put in production](https://answers.delivery/ai-automation-consulting/how-to-scope-the-first-production-ai-workflow)

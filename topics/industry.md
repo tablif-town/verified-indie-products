@@ -1,6 +1,6 @@
 # Industry
 
-61 verified products. Part of [Verified indie products](../README.md).
+63 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
 
@@ -114,7 +114,7 @@
 - **[Ping Founder](https://pingfounder.com/)**: Cold email startup founders with real research behind it  
   [office](https://tablif.com/town/95bd64ac-982b-4c4c-8a09-f49c3f5eb3c6)
 - **[PresellKit](https://presellkit.com)**: AI Advertorial Generator & Listicle Pre-Sell Page Builder for DTC Product Ads  
-  [office](https://tablif.com/town/8a4d6947-4340-4c14-83fc-a88e2bba450e)
+  [facts](../products/presellkit.md) · [answers](https://answers.delivery/presellkit) · [office](https://tablif.com/town/8a4d6947-4340-4c14-83fc-a88e2bba450e)
 - **[PSL Scale](https://pslscale.com/)**: PSL Scale is an AI-powered facial attractiveness evaluation tool.  
   [facts](../products/psl-scale.md) · [answers](https://answers.delivery/psl-scale) · [office](https://tablif.com/town/8c2c3563-5b4a-47b6-8ba1-24609a7cb331)
 
@@ -156,6 +156,8 @@
   [facts](../products/spritemo.md) · [answers](https://answers.delivery/spritemo) · [office](https://tablif.com/town/2786d148-945f-448d-a668-c6274b00d9ca)
 - **[StartsNest](https://startsnest.site/)**: Finance & Business Ideas for Startups  
   [office](https://tablif.com/town/ce4592e2-48bc-47d1-9fef-42b81cb85e02)
+- **[StudSheet](https://studsheet.com/)**: Measure the job, price it, and get the estimate signed  
+  [office](https://tablif.com/town/4ce02942-8393-4443-bc4f-d95165414d5b)
 - **[Stylino GR](https://stylino.gr/)**: One search, every fashion store shipping to Greece  
   [facts](../products/stylino-gr.md) · [answers](https://answers.delivery/stylino-gr) · [office](https://tablif.com/town/296a7680-41d5-478d-8e76-36a75eda7d41)
 - **[SupaGym](https://supagym.app/)**: Gym management system for member and payment control  
@@ -181,6 +183,8 @@
 
 - **[Warehouse Racking and Shelving Systems – AME Racking Company](https://ameracking.sa)**  
   [office](https://tablif.com/town/0094763c-a4af-4629-97bc-216f469bb7ba)
+- **[WearRelay](https://play.google.com/store/apps/details?id=com.quazmoz.wearrelay)**: iPhone notifications on your Wear OS watch  
+  [office](https://tablif.com/town/c2002cce-3103-498a-9793-ce7fa8701a38)
 - **[Whisper Web](https://whisperweb.art)**: Fast Online AI Speech-to-Text Transcription & Subtitle Generator in Your Browser  
   [facts](../products/whisper-web.md) · [answers](https://answers.delivery/whisper-web) · [office](https://tablif.com/town/a48d8826-4380-4e84-b6d5-5404225e3ab7)
 

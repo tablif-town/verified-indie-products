@@ -330,6 +330,12 @@ Yes. Set the starting point to zero and read how far you have climbed.
 
 > Enter a known altitude or set your starting point to zero.
 
+### Does a climb session continue when the screen dims?
+
+No. Ambient mode does not keep a session running, so leave the app open.
+
+> ambient mode does not keep a session running
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.
@@ -386,6 +392,7 @@ Yes. Set the starting point to zero and read how far you have climbed.
 ## Raced against well-known names
 
 - [Altimeter for Wear OS vs Barometer Plus vs WatchBarometer for checking air pressure and altitude on your watch, and the dark horse](https://darkhorsepick.com/altimeter-for-wear-os-vs-barometer-plus-vs-watchbarometer-for-pressure-on-your-watch)
+- [Strava vs AllTrails vs Gaia GPS for seeing how much you have climbed, live on a Wear OS watch, without planning a route, and the dark horse](https://darkhorsepick.com/strava-vs-alltrails-vs-gaia-gps-for-tracking-elevation-gain-on-your-wrist)
 
 ---
 

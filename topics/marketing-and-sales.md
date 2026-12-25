@@ -1,8 +1,8 @@
 # Marketing and sales
 
-56 verified products. Part of [Verified indie products](../README.md).
+60 verified products. Part of [Verified indie products](../README.md).
 
-[A](#a) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
+[A](#a) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
 ## A
 
@@ -12,10 +12,14 @@
   [facts](../products/adisaan.md) · [answers](https://answers.delivery/adisaan) · [race](https://darkhorsepick.com/day-one-vs-stoic-vs-paired-for-a-question-you-answer-with-others) · [race](https://darkhorsepick.com/lmarena-vs-quora-vs-poe-for-human-vs-ai-answers) · [office](https://tablif.com/town/91672e7e-96e1-4ded-b56e-0f9d7c465fd2)
 - **[AI Tech Viral](https://aitechviral.com/)**: Where AI Trends Go Viral.  
   [facts](../products/ai-tech-viral.md) · [answers](https://answers.delivery/ai-tech-viral) · [office](https://tablif.com/town/d54a338a-d9ab-43a9-ac4b-a81fecd5dbed)
+- **[AI Toolz](https://aitoolzs.com/)**: Smarter Tools. Simplified Discovery.  
+  [office](https://tablif.com/town/22d52859-ec55-4a95-a5d2-a4a0a4c64333)
 - **[AI X Collection](https://aixcollection.com/)**: Unlock the Power of Curated AI.  
-  [office](https://tablif.com/town/239bc496-3eef-4cd4-9934-522a273a76c4)
+  [facts](../products/ai-x-collection.md) · [answers](https://answers.delivery/ai-x-collection) · [office](https://tablif.com/town/239bc496-3eef-4cd4-9934-522a273a76c4)
 - **[AIGC 160](https://aigc160.com/)**: Create Smarter. Explore Further.  
   [office](https://tablif.com/town/43b13fa1-8af0-458b-ba42-e3d186ac1466)
+- **[Appa List](https://appalist.com/)**: Find tools. Boost productivity.  
+  [office](https://tablif.com/town/3fa48c64-aee8-4cfd-8562-9ad48ce8d12f)
 - **[AuraLoop](https://www.aura.net.za/)**: Review discovery platform for genuine business reviews  
   [facts](../products/auraloop.md) · [answers](https://answers.delivery/auraloop) · [office](https://tablif.com/town/5d079c0a-f157-4023-b115-fa3fa0c651cd)
 
@@ -69,7 +73,7 @@
 ## L
 
 - **[Latest AI Updates](https://latestaiupdates.com/)**: Stay Updated. Lead with AI.  
-  [office](https://tablif.com/town/7638cf3e-cba7-4a43-9e7f-a071e38a7c17)
+  [facts](../products/latest-ai-updates.md) · [answers](https://answers.delivery/latest-ai-updates) · [office](https://tablif.com/town/7638cf3e-cba7-4a43-9e7f-a071e38a7c17)
 - **[launchese](https://launchese.com)**  
   [facts](../products/launchese.md) · [answers](https://answers.delivery/launchese) · [office](https://tablif.com/town/61cb2547-7fc4-49bf-abe5-431d409d121d)
 - **[Lead Pipeline Pro](https://leads.integrators.cc/)**: Turn raw business data into ready-to-contact leads  
@@ -94,6 +98,11 @@
   [facts](../products/olympus-coder.md) · [answers](https://answers.delivery/olympus-coder) · [race](https://darkhorsepick.com/conductor-vs-zed-vs-warp-for-running-several-coding-agents) · [office](https://tablif.com/town/6af5a411-1102-4088-a467-7f5b51585c93)
 - **[overads.io](https://overads.io/)**: Marketing and GTM that run while you sleep  
   [facts](../products/overadsio.md) · [answers](https://answers.delivery/overadsio) · [office](https://tablif.com/town/e9d979df-8311-43a3-88f9-13e628d55231)
+
+## P
+
+- **[PosteAhora](https://posteahora.com/)**: Let AI agents run your social media  
+  [office](https://tablif.com/town/a406d7d8-17fd-4ea1-bc94-639aeef94714)
 
 ## R
 
@@ -132,7 +141,7 @@
 - **[Tool Dynamo](https://tooldynamo.com/)**: Powerful Software Discovery for Teams and Professionals.  
   [office](https://tablif.com/town/6a218cf5-169d-4cb8-a699-5a24e41b5221)
 - **[Tool Find Dir](https://toolfinddir.com/)**: Right Tool. Less Time.  
-  [office](https://tablif.com/town/2a8b29b3-15b2-4f21-95d3-f09fa489637d)
+  [facts](../products/tool-find-dir.md) · [answers](https://answers.delivery/tool-find-dir) · [office](https://tablif.com/town/2a8b29b3-15b2-4f21-95d3-f09fa489637d)
 - **[Tool Ignite](https://toolignite.com/)**: Spark Your Search for the Best SaaS Tools and Software.  
   [office](https://tablif.com/town/3ac7e66f-d4ee-4ad9-b21a-1e0a75038584)
 - **[Tool Journey](https://tooljourney.com/)**: The Smarter Way to Find Software.  
@@ -151,6 +160,8 @@
   [office](https://tablif.com/town/2f2af2c8-0bd8-42a8-978f-e73075a561e4)
 - **[Tools Under Radar](https://toolsunderradar.com/)**: Discover Tomorrow’s Tools, Today.  
   [office](https://tablif.com/town/2dfd49bc-ff92-454f-8141-44c0527f809f)
+- **[Top Trend Tools](https://toptrendtools.com/)**: Curated tools that actually matter.  
+  [office](https://tablif.com/town/dccb0d4e-378a-41ec-ad2a-1a1d2a106c25)
 
 ## U
 

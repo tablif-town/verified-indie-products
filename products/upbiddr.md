@@ -156,6 +156,12 @@ No. The label only shows whether cash was applied; it is not a quality score or 
 
 > The label explains participation; it is not a quality score or verification.
 
+### What should a good card include?
+
+A clear title, a description, the destination link and the right category, so visitors understand what the card presents.
+
+> Add a clear title, description and destination.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

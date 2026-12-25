@@ -96,6 +96,12 @@ No. A capture goes into the Local Inbox first, and you decide later where it sho
 
 > choosing a destination does not have to interrupt the moment of capture
 
+### Do I need Pro to save to Markdown files?
+
+No. The Local Inbox and Markdown files are free. Pro is only for sending captures to an HTTPS webhook.
+
+> Local Inbox and Markdown files are free.
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.
