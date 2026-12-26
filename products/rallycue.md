@@ -162,6 +162,12 @@ No. Speech recognition runs on the device, and the app has no third-party speech
 
 > The current app does not include ads, analytics, or a third-party speech SDK.
 
+### Is RallyCue Pro a subscription?
+
+No. Pro is an optional one-time lifetime purchase.
+
+> RallyCue Pro is an optional one-time lifetime purchase
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.

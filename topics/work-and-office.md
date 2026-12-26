@@ -1,15 +1,19 @@
 # Work and office
 
-38 verified products. Part of [Verified indie products](../README.md).
+40 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Queue Master](https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai)**: Batch CSVs & queue prompts in your AI tabs or own API  
   [facts](../products/ai-queue-master.md) · [answers](https://answers.delivery/ai-queue-master) · [office](https://tablif.com/town/6cc84aaf-ba42-453f-8065-0b29228cecc1)
 - **[Andro.io MCP](https://mcp.andro.io/)**: Google Play app data for your Claude or ChatGPT agent  
   [facts](../products/androio-mcp.md) · [answers](https://answers.delivery/androio-mcp) · [office](https://tablif.com/town/570a5c61-14d6-4b42-9986-7651448fec9d)
+- **[App Maproom](https://appmaproom.com)**  
+  [office](https://tablif.com/town/d542e724-9507-45a0-972f-e6c9a6fa5e5f)
 - **[Ariftly](https://ariftly.io)**  
   [facts](../products/ariftly.md) · [answers](https://answers.delivery/ariftly) · [office](https://tablif.com/town/cdaea6e9-893f-48af-b0b0-520b6847a6ea)
 - **[Assay](https://getassay.io/)**: Every call gets caught, in or out. What matters gets through  
   [facts](../products/assay.md) · [answers](https://answers.delivery/assay) · [race](https://darkhorsepick.com/rosie-vs-goodcall-vs-frontdesk-for-scoring-sales-calls) · [office](https://tablif.com/town/3f16922e-fd00-48ce-90bb-0b30cb0a3e1d)
+- **[Birthday Song With Name](https://birthdaysongwithname.com)**  
+  [office](https://tablif.com/town/ffe31a78-2b99-4239-8209-98c532a2166a)
 - **[BookingMachine](https://bookingmachine.io/)**: Quote-first booking for local service businesses  
   [facts](../products/bookingmachine.md) · [answers](https://answers.delivery/bookingmachine) · [office](https://tablif.com/town/d236d431-56ab-41b7-8f83-2a23a5522ad4)
 - **[CloakAI](https://cloakai.me/)**: The invisible AI copilot for live job interviews.  
@@ -23,7 +27,7 @@
 - **[DonePDF – Free PDF Tools](https://donepdf.com/)**: Free online PDF tools. No signup. No watermark.  
   [facts](../products/donepdf-free-pdf-tools.md) · [answers](https://answers.delivery/donepdf-free-pdf-tools) · [race](https://darkhorsepick.com/pdf-candy-vs-pdf2go-vs-sejda-for-private-free-pdf-tools) · [office](https://tablif.com/town/b6078dd0-e233-49c0-8fb0-8fb02392d127)
 - **[FetchAhead](https://play.google.com/store/apps/details?id=com.quazmoz.fetchahead)**: Save pages, files and feeds offline before you lose signal  
-  [facts](../products/fetchahead.md) · [answers](https://answers.delivery/fetchahead) · [race](https://darkhorsepick.com/instapaper-vs-raindrop-io-vs-wallabag-for-offline-reading) · [office](https://tablif.com/town/bff0af66-4241-4be0-ae0b-d641e86d9084)
+  [facts](../products/fetchahead.md) · [answers](https://answers.delivery/fetchahead) · [race](https://darkhorsepick.com/instapaper-vs-raindrop-io-vs-wallabag-for-offline-reading) · [race](https://darkhorsepick.com/offline-browser-vs-httrack-vs-website-saver-for-packing-pages-offline-on-android) · [office](https://tablif.com/town/bff0af66-4241-4be0-ae0b-d641e86d9084)
 - **[FixmyPDFs](https://fixmypdfs.cc/)**: Free online PDF editor with no uploads and no watermarks.  
   [facts](../products/fixmypdfs-free-online-pdf-editor.md) · [answers](https://answers.delivery/fixmypdfs-free-online-pdf-editor) · [office](https://tablif.com/town/1e16c673-9d35-4b2f-a382-9cb2a549ac7a)
 - **[FlashQR](https://flashs.online/)**: Free QR Code Generator  
@@ -47,7 +51,7 @@
 - **[MorningZero](https://morningzero.com/)**: Every email account you own, in one AI-sorted inbox.  
   [facts](../products/morningzero.md) · [answers](https://answers.delivery/morningzero) · [office](https://tablif.com/town/68e1e8cd-8f78-4392-80ff-1f47beda25a9)
 - **[OHM events Agency](https://ohm.events)**  
-  [race](https://darkhorsepick.com/the-events-calendar-vs-amelia-vs-events-manager-for-free-event-and-room-booking) · [office](https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b)
+  [facts](../products/ohm-events-agency.md) · [answers](https://answers.delivery/ohm-events-agency) · [race](https://darkhorsepick.com/the-events-calendar-vs-amelia-vs-events-manager-for-free-event-and-room-booking) · [office](https://tablif.com/town/35ef9d0e-fad3-4f78-baea-8287d2aa510b)
 - **[Paperwing](https://github.com/rohanvijaykumar/paperwing)**: The free, open-source alternative to Adobe Acrobat  
   [facts](../products/paperwing.md) · [answers](https://answers.delivery/paperwing) · [office](https://tablif.com/town/180eae0a-344c-4656-ab56-5cbb4fae91e5)
 - **[PerkSaaS](https://perksaas.com)**: Discover employee rewards, recognition, and benefits software.  

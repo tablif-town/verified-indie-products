@@ -429,6 +429,7 @@ No. The Idle Drain Test comes with the one-time Pro purchase, which the founder 
 - [How to export your watch battery data to a CSV file](https://answers.delivery/wristrevive/how-to-export-your-watch-battery-data-to-a-csv-file)
 - [How to get a conclusive result from a battery scan](https://answers.delivery/wristrevive/how-to-get-a-conclusive-result-from-a-battery-scan)
 - [How to review your watch battery history on a phone](https://answers.delivery/wristrevive/how-to-review-your-watch-battery-history-on-a-phone)
+- [How to test battery saver mode on a Pixel Watch 3](https://answers.delivery/wristrevive/how-to-test-battery-saver-mode-on-a-pixel-watch-3)
 - [How to test Galaxy Watch battery drain overnight](https://answers.delivery/wristrevive/how-to-test-galaxy-watch-battery-drain-overnight)
 - [How to tell a worn watch battery from a settings problem](https://answers.delivery/wristrevive/is-my-smartwatch-battery-worn-out-or-is-it-my-settings)
 - [How to measure LTE smartwatch battery life yourself](https://answers.delivery/wristrevive/lte-smartwatch-battery-life)

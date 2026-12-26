@@ -186,6 +186,7 @@ Not on the free routine, which only runs from 08:00 to 22:00. With Pro you set y
 
 ## Longer reads
 
+- [How to take a 5 minute walk every 30 minutes](https://answers.delivery/walkreset/5-minute-walk-every-30-minutes)
 - [For people who want an hourly reminder to move](https://answers.delivery/walkreset/for-people-looking-for-an-hourly-reminder-to-move-on-t)
 - [How to break up sitting all day at a desk](https://answers.delivery/walkreset/how-to-break-up-sitting-all-day)
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)

@@ -31,7 +31,7 @@
 - **[FeelMyMac](https://feelmymac.thehighjack.it/)**: Lets you feel different textures through your Mac’s trackpad  
   [facts](../products/feelmymac.md) · [answers](https://answers.delivery/feelmymac) · [office](https://tablif.com/town/e4648504-9dc4-4897-b911-7d6d6f47fdc8)
 - **[Free Audio to Text AI](https://freeaudiototextai.com)**  
-  [office](https://tablif.com/town/f58f7eab-e23a-434d-b620-079285502f7e)
+  [facts](../products/free-audio-to-text-ai.md) · [answers](https://answers.delivery/free-audio-to-text-ai) · [office](https://tablif.com/town/f58f7eab-e23a-434d-b620-079285502f7e)
 - **[Highlights](https://gethighlights.in/)**: A daily photo journal for the days between big events  
   [office](https://tablif.com/town/de4bb12a-62e1-4b4f-8a57-5d598658d8a9)
 - **[IconCraft for Mac](https://iconcraft.co/)**: Rename and re-icon any Mac app, reversibly  
@@ -43,7 +43,7 @@
 - **[NotchClippy](https://www.notchclippy.com/)**: Clipboard, screenshots, notes and files in your Mac's notch  
   [facts](../products/notchclippy.md) · [answers](https://answers.delivery/notchclippy) · [office](https://tablif.com/town/0e78d3f9-b25c-41d1-aebb-93af45342159)
 - **[PressDeck](https://play.google.com/store/apps/details?id=com.quazmoz.pressdeck)**: Turn Android volume buttons into useful shortcuts  
-  [facts](../products/pressdeck.md) · [answers](https://answers.delivery/pressdeck) · [race](https://darkhorsepick.com/volume-button-changer-vs-almighty-volume-keys-vs-volume-button-action-modifier-for-button-shortcuts) · [office](https://tablif.com/town/91f13245-1aa2-40d3-a131-f29269fdf618)
+  [facts](../products/pressdeck.md) · [answers](https://answers.delivery/pressdeck) · [race](https://darkhorsepick.com/volume-button-changer-vs-almighty-volume-keys-vs-volume-button-action-modifier-for-button-shortcuts) · [race](https://darkhorsepick.com/volumee-vs-skip-tracks-vs-skiptrack-for-skipping-songs-with-volume-buttons) · [office](https://tablif.com/town/91f13245-1aa2-40d3-a131-f29269fdf618)
 - **[Small Text Generator](https://smalltextgenerator.live)**  
   [facts](../products/small-text-generator.md) · [answers](https://answers.delivery/small-text-generator) · [office](https://tablif.com/town/44e4e234-3d01-49d6-a53d-c85060236784)
 - **[StereoLift Live](https://stereolift.live/)**: your desktop in real 3D, live on your Quest  

@@ -360,6 +360,12 @@ Yes. An arc around the edge of the screen fills up as the count gets nearer.
 
 > A progress arc around the edge of the counter screen fills as the count approaches the target
 
+### Can I keep stitches and rows in separate counters?
+
+Yes. You can name up to eight counters, so one can hold stitch groups and another the rows.
+
+> Create up to eight named counters
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.

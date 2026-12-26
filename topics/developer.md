@@ -1,6 +1,6 @@
 # Developer
 
-22 verified products. Part of [Verified indie products](../README.md).
+25 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI & Automation Consulting](https://consultant.quinnfavo.com/)**: AI infrastructure, DevOps automation, and LLM workflow consulting.  
   [facts](../products/ai-automation-consulting.md) · [answers](https://answers.delivery/ai-automation-consulting) · [race](https://darkhorsepick.com/alpacked-vs-acosom-vs-kevin-leary-for-ai-infrastructure-handoff) · [race](https://darkhorsepick.com/toptal-vs-arc-vs-contra-for-a-scoped-ai-project-your-team-will-own) · [office](https://tablif.com/town/7ac422a9-3005-444e-8b5c-717410d25b6d)
@@ -16,6 +16,8 @@
   [facts](../products/freetoolwise.md) · [answers](https://answers.delivery/freetoolwise) · [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
 - **[kafkaesque](https://github.com/nikhil25803/kafkaesque)**: A lightweight Kafka observability tool and monitoring system  
   [facts](../products/kafkaesque.md) · [answers](https://answers.delivery/kafkaesque) · [race](https://darkhorsepick.com/kafdrop-vs-akhq-vs-burrow-for-read-only-kafka-monitoring) · [office](https://tablif.com/town/b45b36d4-2dce-47b7-8745-480c63d2e36d)
+- **[MigraineCast](https://migrainecast.app)**  
+  [office](https://tablif.com/town/9c72b39b-94a8-462f-bc90-a3763687c4bc)
 - **[Muchhad Quiz](https://muchhad-quiz.cc.cd/)**: Kahoot killer: Free, no-signup live quizzes for 150+ players  
   [office](https://tablif.com/town/dcdfa7f7-c024-472e-929c-957e1ed8db1b)
 - **[My Attractiveness Test](https://myattractivenesstest.org)**  
@@ -32,6 +34,8 @@
   [facts](../products/quay-term.md) · [answers](https://answers.delivery/quay-term) · [office](https://tablif.com/town/99e5f9a5-74a1-46cd-9c74-76d043734592)
 - **[SaaS Emailer](https://saasemailer.com/)**: Simple email marketing for your SaaS  
   [office](https://tablif.com/town/22670a73-8701-4c91-8c48-1125466b863c)
+- **[SILENT PART](https://silent-part.vercel.app/)**: A 5.00s fuse ignites on typing so you can't self-censor  
+  [office](https://tablif.com/town/71509397-15fa-4b69-a4b0-c4663ef2a453)
 - **[Spicrawl](https://spicrawl.com/)**  
   [facts](../products/spicrawl.md) · [answers](https://answers.delivery/spicrawl) · [office](https://tablif.com/town/62843118-3a27-4db3-9658-aade5cdb6ad5)
 - **[Supervisor](https://supervisor.gg/)**: AI-powered content moderation API for Discord and web apps  
@@ -44,5 +48,7 @@
   [facts](../products/warmybiz.md) · [answers](https://answers.delivery/warmybiz) · [office](https://tablif.com/town/c5a56c17-0995-4ca6-84e6-c3f1accfa7cd)
 - **[WristConvert](https://play.google.com/store/apps/details?id=com.quazmoz.wristconvert)**: 81 units in 11 categories, converted on your Wear OS watch  
   [facts](../products/wristconvert.md) · [answers](https://answers.delivery/wristconvert) · [race](https://darkhorsepick.com/unit-converter-vs-convert-units-vs-unit-converter-pro-plus-for-an-offline-unit-converter-on-your-watch) · [office](https://tablif.com/town/dd1fd3c2-8e58-4b40-9099-f620484d5c47)
+- **[X Wrapped 2026 (Unofficial)](https://x-wrapped-2026-general-td.vercel.app/)**: Turn your year on X into a shareable card  
+  [office](https://tablif.com/town/93c4546e-08b9-47c8-b495-850ac90939c0)
 - **[모아키트 MoaKit](https://moakit.win/)**: Little tools, less hassle ✨Handy web tools, made simple!  
   [facts](../products/moakit.md) · [answers](https://answers.delivery/moakit) · [office](https://tablif.com/town/76038aca-d3bc-48da-845e-9783ccdd2b87)

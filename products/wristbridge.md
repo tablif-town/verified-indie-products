@@ -174,6 +174,12 @@ Only an optional rewarded ad you can choose to watch for 24 hours of Pro. There 
 
 > WristBridge has no banner, interstitial or app-open ads, and no ads on the watch.
 
+### Can I change the value on my watch face during the day?
+
+Yes. A custom value is your own text or number, and you can edit it on the phone whenever you like.
+
+> type your own text or number and change it whenever you like.
+
 ## What it does not do
 
 - It doesn't operate as a standalone watch application without an Android phone.

@@ -1,6 +1,6 @@
 # AI and agents
 
-31 verified products. Part of [Verified indie products](../README.md).
+32 verified products. Part of [Verified indie products](../README.md).
 
 - **[Aanyu](https://aanyu.app/)**: Free, ad-free browser games for preschoolers  
   [office](https://tablif.com/town/8a1ed3b1-c19d-498c-b7c4-3205e83e475b)
@@ -50,6 +50,8 @@
   [facts](../products/semlith.md) · [answers](https://answers.delivery/semlith) · [office](https://tablif.com/town/bc0796c4-a095-4f2e-aaa6-02103d107c90)
 - **[ShareAll](https://shareall.in/)**: Proposal, contract and invoice software for freelance  
   [facts](../products/shareall.md) · [answers](https://answers.delivery/shareall) · [office](https://tablif.com/town/1e81f7b7-5e4b-4612-bfbb-2a592888ed8d)
+- **[SkeletIQ](https://skeletiq.com/)**: Turn an idea or a repo into a spec your AI agent can follow  
+  [office](https://tablif.com/town/2bd5dfa8-d733-4b5d-90e6-be539f8fdd25)
 - **[SocialSpider AI](https://socialspider.ai/)**: Create, schedule, and grow social content with AI  
   [facts](../products/socialspider-ai.md) · [answers](https://answers.delivery/socialspider-ai) · [office](https://tablif.com/town/804f38c0-22bc-4939-add1-9c1a80a4791b)
 - **[Sofuu](https://sofuu.xyz/)**: The general purpose Runtime for AI  
@@ -57,7 +59,7 @@
 - **[Somnus](https://somnus.world/)**: Claude, GPT, Gemini and more in one desktop AI agent  
   [facts](../products/somnus.md) · [answers](https://answers.delivery/somnus) · [office](https://tablif.com/town/0714c7de-c625-46cc-9e62-e7b6b0104661)
 - **[StockGenie AI](https://stockgenieai.app)**  
-  [office](https://tablif.com/town/a4f419c6-4b3d-476e-b9be-98cbadaad531)
+  [facts](../products/stockgenie-ai.md) · [answers](https://answers.delivery/stockgenie-ai) · [office](https://tablif.com/town/a4f419c6-4b3d-476e-b9be-98cbadaad531)
 - **[The Codex AI](https://thecodexai.com/)**: Immersive multimodal AI storytelling & roleplay sandbox  
   [facts](../products/the-codex-ai.md) · [answers](https://answers.delivery/the-codex-ai) · [race](https://darkhorsepick.com/character-ai-vs-ai-dungeon-vs-novelai-for-byok-roleplay) · [race](https://darkhorsepick.com/kindroid-vs-nomi-vs-novelai-for-long-memory-roleplay) · [race](https://darkhorsepick.com/sillytavern-vs-agnai-vs-risuai-for-roleplay-in-the-browser) · [office](https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24)
 - **[Vibe Console](https://vibeconsole.dev/)**: Your AI agent team on Mac and iPhone  

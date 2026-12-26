@@ -388,6 +388,7 @@ Not really. It reads the light falling on the watch, and screen brightness is a 
 - [How to match a plant light chart to real lux readings](https://answers.delivery/wristlux/light-meter-for-plants-chart)
 - [Light requirements for succulents indoors, measured](https://answers.delivery/wristlux/light-requirements-for-succulents-indoors)
 - [How to check the lux for a monstera at home](https://answers.delivery/wristlux/lux-for-monstera)
+- [What lux level for reading is enough, and how to check it](https://answers.delivery/wristlux/lux-level-for-reading)
 - [How accurate is a lux meter app on a watch](https://answers.delivery/wristlux/lux-meter-app-accuracy)
 - [How to get a foot-candle reading without a meter](https://answers.delivery/wristlux/measure-lux-and-foot-candles-without-a-meter)
 - [How to use your watch as a light meter with no phone app](https://answers.delivery/wristlux/wear-os-ambient-light-meter-app)

@@ -162,6 +162,12 @@ Your daily progress, so you can check how the day is going with a swipe from the
 
 > View daily progress with a Wear OS Tile
 
+### Does it count how many times I have done a habit in total?
+
+Yes. Along with current and longest streaks, it tracks total completions.
+
+> Track current streaks, best streaks, and total completions
+
 ## What it does not do
 
 - It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.

@@ -102,6 +102,12 @@ No. The Local Inbox and Markdown files are free. Pro is only for sending capture
 
 > Local Inbox and Markdown files are free.
 
+### Is Pro a subscription?
+
+No. It is an optional one-time purchase through Google Play.
+
+> ThoughtFerry Pro is an optional one-time Google Play purchase that adds HTTPS webhook destinations.
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.

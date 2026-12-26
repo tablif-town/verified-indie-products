@@ -171,6 +171,7 @@ One extra launch for $5, usable at any time with no expiry. It comes with a free
 ## Longer reads
 
 - [For indie hackers planning a product launch](https://answers.delivery/runsspace/for-indie-hackers-planning-a-product-launch)
+- [How to get first users for your app with no audience](https://answers.delivery/runsspace/how-to-get-first-users-for-app)
 - [How to launch a side project for free without ads](https://answers.delivery/runsspace/how-to-launch-a-side-project-for-free)
 - [How to launch your SaaS in a weekly launch race](https://answers.delivery/runsspace/how-to-launch-your-saas-in-a-weekly-launch-race)
 - [How to pick a new product launch platform that lasts](https://answers.delivery/runsspace/new-product-launch-platform)

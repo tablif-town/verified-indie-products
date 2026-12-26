@@ -1,6 +1,6 @@
 # Marketing and sales
 
-60 verified products. Part of [Verified indie products](../README.md).
+67 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
@@ -17,9 +17,15 @@
 - **[AI X Collection](https://aixcollection.com/)**: Unlock the Power of Curated AI.  
   [facts](../products/ai-x-collection.md) · [answers](https://answers.delivery/ai-x-collection) · [office](https://tablif.com/town/239bc496-3eef-4cd4-9934-522a273a76c4)
 - **[AIGC 160](https://aigc160.com/)**: Create Smarter. Explore Further.  
-  [office](https://tablif.com/town/43b13fa1-8af0-458b-ba42-e3d186ac1466)
+  [facts](../products/aigc-160.md) · [answers](https://answers.delivery/aigc-160) · [office](https://tablif.com/town/43b13fa1-8af0-458b-ba42-e3d186ac1466)
+- **[App Networker](https://appnetworker.com/)**: Your Network for Discovering the Best SaaS Tools and Web App  
+  [office](https://tablif.com/town/389c7a24-d804-481d-91ad-d41d5bf605c7)
 - **[Appa List](https://appalist.com/)**: Find tools. Boost productivity.  
   [office](https://tablif.com/town/3fa48c64-aee8-4cfd-8562-9ad48ce8d12f)
+- **[Appsy Tools](https://appsytools.com/)**: Smarter Tools. Better Workflow.  
+  [office](https://tablif.com/town/6cc791ab-89c0-4d18-9957-91fd887b9de2)
+- **[Ash list](https://ashlist.com/)**: Smarter Tools, Faster Workflow  
+  [office](https://tablif.com/town/8f98bbbe-a841-4673-95af-ee73aef0d70e)
 - **[AuraLoop](https://www.aura.net.za/)**: Review discovery platform for genuine business reviews  
   [facts](../products/auraloop.md) · [answers](https://answers.delivery/auraloop) · [office](https://tablif.com/town/5d079c0a-f157-4023-b115-fa3fa0c651cd)
 
@@ -145,7 +151,7 @@
 - **[Tool Ignite](https://toolignite.com/)**: Spark Your Search for the Best SaaS Tools and Software.  
   [office](https://tablif.com/town/3ac7e66f-d4ee-4ad9-b21a-1e0a75038584)
 - **[Tool Journey](https://tooljourney.com/)**: The Smarter Way to Find Software.  
-  [office](https://tablif.com/town/7c28ee0e-50ed-4aa6-85c0-9d08c1b5a8a4)
+  [facts](../products/tool-journey.md) · [answers](https://answers.delivery/tool-journey) · [office](https://tablif.com/town/7c28ee0e-50ed-4aa6-85c0-9d08c1b5a8a4)
 - **[Tool Networker](https://toolnetworker.com/)**: Tool Networker is a comprehensive software directory built for professionals to discover and evaluate SaaS tools, web applications, and soft  
   [office](https://tablif.com/town/323810ad-ac2b-431c-89d7-ed0dc9ad173d)
 - **[Tool Parade](https://toolparade.com/)**: A Curated Parade of the Best SaaS Tools and Software.  
@@ -162,6 +168,12 @@
   [office](https://tablif.com/town/2dfd49bc-ff92-454f-8141-44c0527f809f)
 - **[Top Trend Tools](https://toptrendtools.com/)**: Curated tools that actually matter.  
   [office](https://tablif.com/town/dccb0d4e-378a-41ec-ad2a-1a1d2a106c25)
+- **[Toshi List](https://toshilist.com/)**: Curated tools that actually matter.  
+  [office](https://tablif.com/town/5d18467d-c72b-45e2-a76c-8e3b953571d3)
+- **[TrekSaaS](https://treksaas.com)**: Discover project planning, documentation and operations software for teams tackling multi-step work.  
+  [office](https://tablif.com/town/0bce74b6-2f56-44ea-8101-ea065ac8c598)
+- **[Trustiner](https://trustiner.com/)**: Verified Tools. Trusted Results.  
+  [office](https://tablif.com/town/d9ff1194-3aba-4808-9f9d-d897b8e6ce08)
 
 ## U
 
@@ -170,6 +182,8 @@
 
 ## V
 
+- **[VideoEffect](https://videoeffect.org)**: AI video effects and editing tools in one browser workspace.  
+  [office](https://tablif.com/town/abc73be9-e2c2-4936-a362-e727695c78b6)
 - **[Vyne](https://vyne.si/)**: A network for founders where your SI Avatar meets theirs.  
   [facts](../products/vyne.md) · [answers](https://answers.delivery/vyne) · [office](https://tablif.com/town/3bf41479-8f0c-4f51-9a2e-6655871c122c)
 

@@ -162,6 +162,12 @@ A clear title, a description, the destination link and the right category, so vi
 
 > Add a clear title, description and destination.
 
+### Can I see how many people clicked my card?
+
+Yes. Each card shows views of the card and clicks on the target link.
+
+> Target link clicks
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

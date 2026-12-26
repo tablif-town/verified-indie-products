@@ -318,6 +318,12 @@ macOS 15 or later, on a Mac with Apple Silicon. Intel Macs aren't covered.
 
 > It needs macOS 15 or later on Apple Silicon.
 
+### Where do I download the Mac installer?
+
+From your StereoLift Live account. Later updates come through Check for updates in the app.
+
+> On a Mac, download the installer from your Live account and get later updates through Check for updates.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

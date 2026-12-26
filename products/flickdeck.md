@@ -150,6 +150,12 @@ No. Watch timers, launching watch apps and phone relay actions are not part of t
 
 > Watch timers, watch app launching, and phone relay actions are not available in this release.
 
+### Can I make it ask before running a risky action?
+
+Yes. You can require a confirmation before risky actions, and confirmations are included in the free version.
+
+> Confirmation before risky actions
+
 ## What it does not do
 
 - It doesn't do watch timers, launch watch apps or relay actions through the phone in this release.

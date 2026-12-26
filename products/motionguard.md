@@ -264,6 +264,12 @@ No. The alarm runs on the phone. A compatible Wear OS watch is an optional extra
 
 > Pair a compatible Wear OS watch to view the phone's latest known MotionGuard status
 
+### Does the motion alarm need internet to work?
+
+No. Core motion monitoring runs locally on the phone, with no account or MotionGuard cloud service behind it.
+
+> Core motion monitoring runs locally
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

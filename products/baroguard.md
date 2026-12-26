@@ -365,6 +365,7 @@ No. Ambient mode does not keep a session running, so leave the app open.
 - [Checks to run when a pressure reading looks wrong](https://answers.delivery/baroguard/checks-to-run-when-a-pressure-reading-looks-wrong)
 - [Deer hunting log template with barometric pressure](https://answers.delivery/baroguard/deer-hunting-log-template-with-barometric-pressure)
 - [How to estimate altitude on your watch with no signal](https://answers.delivery/baroguard/estimate-altitude-without-gps-on-wear-os)
+- [What to do when your Galaxy Watch altimeter is not working](https://answers.delivery/baroguard/galaxy-watch-altimeter-not-working)
 - [How many stairs equal 1000 feet of elevation gain](https://answers.delivery/baroguard/how-many-stairs-equal-1000-feet-of-elevation-gain)
 - [How to calibrate a watch barometer to a known reading](https://answers.delivery/baroguard/how-to-calibrate-a-watch-barometer-to-a-known-reading)
 - [How to put air pressure on your watch face and Tile](https://answers.delivery/baroguard/how-to-put-air-pressure-on-your-watch-face-and-tile)

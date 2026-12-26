@@ -396,6 +396,7 @@ Yes. The YouTube channel has hands-on walkthroughs of AI agents, self-hosted inf
 - [AI governance checklist for teams running LLMs](https://answers.delivery/ai-automation-consulting/ai-governance-checklist-for-teams-running-llms)
 - [How to use an AI readiness assessment template](https://answers.delivery/ai-automation-consulting/ai-readiness-assessment-template)
 - [Checklist for handing an AI system to your own team](https://answers.delivery/ai-automation-consulting/checklist-for-handing-an-ai-system-to-your-own-team)
+- [Deciding whether to move an LLM onto an on-premise server](https://answers.delivery/ai-automation-consulting/deciding-whether-to-move-an-llm-onto-an-on-premise-server)
 - [How to fix a RAG system that gives wrong answers](https://answers.delivery/ai-automation-consulting/fix-enterprise-rag-retrieval-failures)
 - [For engineering teams with an AI prototype that has to ship](https://answers.delivery/ai-automation-consulting/for-engineering-teams-moving-ai-experiments-or-prototy)
 - [How to give AI agents access to internal tools safely](https://answers.delivery/ai-automation-consulting/give-ai-agents-safe-access-to-internal-tools)

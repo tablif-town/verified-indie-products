@@ -60,6 +60,7 @@ No. The whole check is automatic.
 
 ## Longer reads
 
+- [How to calculate SDE from a tax return, step by step](https://answers.delivery/check-profit/how-to-calculate-sde-from-tax-return)
 - [How to verify seller add-backs before buying a business](https://answers.delivery/check-profit/how-to-check-seller-add-backs-small-business)
 
 ## Raced against well-known names

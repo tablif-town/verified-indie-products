@@ -1,9 +1,11 @@
 # More products
 
-14 verified products. Part of [Verified indie products](../README.md).
+16 verified products. Part of [Verified indie products](../README.md).
 
 - **[App Hub List](https://apphublist.com)**: Find SaaS tools, web apps, and digital products by category, price, and use case.  
   [office](https://tablif.com/town/533af7c8-ce4c-4f92-9490-e83d4be6c797)
+- **[audx](https://audx.site/)**: UI Sound Effects for React & Web Apps  
+  [office](https://tablif.com/town/9d343dc9-2e19-4074-9239-a3377b1ad422)
 - **[BYDFi](https://bydfi.com)**: BYDFi brings cryptocurrency markets, price charts and trading tools together on web and mobile.  
   [office](https://tablif.com/town/578fec1d-e925-4a78-9579-7b41348460d4)
 - **[Cala HQ](https://calahq.com/)**: Simple time-off tracking for small teams  
@@ -22,6 +24,8 @@
   [office](https://tablif.com/town/df2fddfb-36bc-4bb9-a733-c40c5ca6817e)
 - **[postersize ai](https://postersize.org)**  
   [facts](../products/postersize-ai.md) · [answers](https://answers.delivery/postersize-ai) · [office](https://tablif.com/town/8a2ba875-190e-4aec-bd36-612a32b26569)
+- **[saveitshipit](https://microsoftedge.microsoft.com/addons/detail/saveitshipit/llpagcfppjcikbbbhlifeckbgahnoaej)**: Save online form responses and attachments privately  
+  [office](https://tablif.com/town/ecfc591f-e8c2-4b0f-8a7c-03b19f3aab37)
 - **[Shorts Factory](https://ghost-quantum-ai.vercel.app)**  
   [office](https://tablif.com/town/b2f8f7cd-95a9-4d34-a4b1-f68d99915db6)
 - **[Sondine](https://sondine.app/)**: The open-source Granola for everything you hear  

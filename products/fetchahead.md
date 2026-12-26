@@ -264,6 +264,12 @@ Yes. You save one page first and widen the capture with Smart Scope when you nee
 
 > Start with one page and expand the capture when you need more context.
 
+### Is it only for travel?
+
+No. A pack can be for a trip, a commute, a study session, a work project or any time you expect weak connectivity.
+
+> Build a pack for a trip, commute, study session, work project or any situation where connectivity may be limited.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.
@@ -301,6 +307,7 @@ Yes. You save one page first and widen the capture with Smart Scope when you nee
 ## Raced against well-known names
 
 - [Instapaper vs Raindrop.io vs wallabag for saving pages to read offline before you lose signal, and the dark horse](https://darkhorsepick.com/instapaper-vs-raindrop-io-vs-wallabag-for-offline-reading)
+- [Offline Browser vs HTTrack vs Website Saver for Save the pages, PDFs and feeds you need, and know they will open offline., and the dark horse](https://darkhorsepick.com/offline-browser-vs-httrack-vs-website-saver-for-packing-pages-offline-on-android)
 
 ---
 

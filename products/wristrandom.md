@@ -124,6 +124,7 @@ No. The visual wheel is part of Pro. Dice, coin flips and random numbers are fre
 
 ## Longer reads
 
+- [How to choose who goes first in a game fairly](https://answers.delivery/wristrandom/how-to-choose-who-goes-first-in-a-game)
 - [How to set up a random name picker from a list](https://answers.delivery/wristrandom/how-to-set-up-a-random-name-picker-from-a-list)
 - [How to use a spin the wheel decision maker on your watch](https://answers.delivery/wristrandom/spin-the-wheel-decision-maker)
 - [How to split a list into random teams from your watch](https://answers.delivery/wristrandom/split-a-list-into-random-teams)

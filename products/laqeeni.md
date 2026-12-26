@@ -294,6 +294,12 @@ Yes. The site shows a Saudi commercial registration in Riyadh and says it is a s
 
 > متجر موثّق من المركز السعودي للأعمال
 
+### Do interior designers show a starting price on their profile?
+
+No, not for now. You ask the designer for a price on WhatsApp.
+
+> Only on WhatsApp for now: interior designer profiles don't show a starting price, customers ask the designer on WhatsApp.
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.

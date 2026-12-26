@@ -127,6 +127,7 @@ Yes. Pro has shareable text summaries, and one is only shared when you choose to
 - [How to use a barometer app on a Wear OS watch](https://answers.delivery/wristsense/barometer-app-for-wear-os)
 - [How to use a decibel meter on a Galaxy Watch](https://answers.delivery/wristsense/decibel-meter-galaxy-watch)
 - [Galaxy Watch compass calibration when the heading is off](https://answers.delivery/wristsense/galaxy-watch-compass-calibration)
+- [How to measure light for plants at home in lux](https://answers.delivery/wristsense/how-to-measure-light-for-plants)
 - [How to use your watch as a spirit level at home](https://answers.delivery/wristsense/how-to-use-your-watch-as-a-spirit-level-at-home)
 
 ## Raced against well-known names

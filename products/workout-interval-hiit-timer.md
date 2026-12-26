@@ -186,6 +186,7 @@ No. There are no analytics SDKs, no ads and no account.
 
 ## Longer reads
 
+- [How to time an AMRAP with a timer app on your watch](https://answers.delivery/workout-interval-hiit-timer/amrap-timer-app)
 - [How to time boxing rounds from your wrist](https://answers.delivery/workout-interval-hiit-timer/boxing-round-timer-app)
 - [An EMOM timer app you can feel on your wrist](https://answers.delivery/workout-interval-hiit-timer/emom-timer-app)
 - [A circuit training timer app that runs on your watch](https://answers.delivery/workout-interval-hiit-timer/for-people-looking-for-a-circuit-training-timer-app-wh)

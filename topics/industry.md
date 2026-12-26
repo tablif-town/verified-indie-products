@@ -1,6 +1,6 @@
 # Industry
 
-63 verified products. Part of [Verified indie products](../README.md).
+64 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
 
@@ -156,6 +156,8 @@
   [facts](../products/spritemo.md) · [answers](https://answers.delivery/spritemo) · [office](https://tablif.com/town/2786d148-945f-448d-a668-c6274b00d9ca)
 - **[StartsNest](https://startsnest.site/)**: Finance & Business Ideas for Startups  
   [office](https://tablif.com/town/ce4592e2-48bc-47d1-9fef-42b81cb85e02)
+- **[Stranger Slip](https://stranger-slip.vercel.app/)**: A retro thermal printer for anonymous stranger notes  
+  [office](https://tablif.com/town/327819d9-751f-42c5-87e7-a0eb7707a2ad)
 - **[StudSheet](https://studsheet.com/)**: Measure the job, price it, and get the estimate signed  
   [office](https://tablif.com/town/4ce02942-8393-4443-bc4f-d95165414d5b)
 - **[Stylino GR](https://stylino.gr/)**: One search, every fashion store shipping to Greece  

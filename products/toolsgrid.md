@@ -228,6 +228,12 @@ The developer tools process what you paste locally, but ToolsGrid itself advises
 
 > As a general rule, avoid pasting real passwords or production secrets into any online tool.
 
+### Does the pay raise calculator show monthly pay?
+
+Yes. It gives the new annual salary, a monthly breakdown and the hourly rate, adjusted for inflation.
+
+> Calculate pay raises, new annual salaries, monthly breakdowns, and hourly rates with real-time inflation erosion adjustments.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

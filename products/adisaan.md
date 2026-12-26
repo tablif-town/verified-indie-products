@@ -204,6 +204,12 @@ AIOHM is the platform the founder is building along with Muse. AdiSaan is where 
 
 > AdiSaan lets me test, in public, what that platform can do
 
+### How many questions can I answer at the moment?
+
+Thirteen, as of 22 December 2026. They are all open at the same time.
+
+> All open questions below are accepting answers simultaneously.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.
