@@ -168,6 +168,12 @@ Yes. Each card shows views of the card and clicks on the target link.
 
 > Target link clicks
 
+### Can I share my card on social media?
+
+Yes. Each Ranking Card has its own share image, and you can also share a direct link to your profile.
+
+> Give your audience a direct link to your profile or share your Ranking Card with its own share image.
+
 ## What it does not do
 
 - It doesn't handle sales or manage commercial offers for listed projects.

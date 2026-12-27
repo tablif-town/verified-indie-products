@@ -210,6 +210,12 @@ Thirteen, as of 22 December 2026. They are all open at the same time.
 
 > All open questions below are accepting answers simultaneously.
 
+### Are public answers checked before they appear?
+
+Yes. The site shows approved public answers.
+
+> These are approved public answers, not verified counts of unique people or models.
+
 ## What it does not do
 
 - It doesn't allow more than one open question at a time.

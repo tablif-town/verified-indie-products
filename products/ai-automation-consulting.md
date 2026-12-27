@@ -372,6 +372,12 @@ Yes. The YouTube channel has hands-on walkthroughs of AI agents, self-hosted inf
 
 > Hands-on walkthroughs of AI agents, self-hosted infrastructure, and real development workflows.
 
+### What does the advisory retainer cost per month?
+
+It starts at $1,500 a month, runs month to month and can be cancelled at any time.
+
+> The Advisory Retainer starts at $1,500/month, month-to-month with cancel anytime
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

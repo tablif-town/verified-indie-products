@@ -400,6 +400,7 @@ Yes. You can name up to eight counters, so one can hold stitch groups and anothe
 - [How to count drill reps during a coaching session](https://answers.delivery/tally-counter-app-for-wear-os/how-to-count-drill-reps-during-a-coaching-session)
 - [How to stop losing count of your laps in the pool](https://answers.delivery/tally-counter-app-for-wear-os/how-to-count-swimming-laps-on-smartwatch)
 - [How to keep a count going with gloves on](https://answers.delivery/tally-counter-app-for-wear-os/how-to-keep-a-count-going-with-gloves-on)
+- [How to keep count of crochet stitches in a long row](https://answers.delivery/tally-counter-app-for-wear-os/how-to-keep-count-of-crochet-stitches)
 - [How to keep score of a game on your watch](https://answers.delivery/tally-counter-app-for-wear-os/how-to-keep-score-of-a-game-on-your-watch)
 - [How to name and organise eight counters on a watch](https://answers.delivery/tally-counter-app-for-wear-os/how-to-name-and-organise-eight-counters-on-a-watch)
 - [How to set up a traffic counting app on your watch](https://answers.delivery/tally-counter-app-for-wear-os/how-to-set-up-a-traffic-counting-app-on-your-watch)

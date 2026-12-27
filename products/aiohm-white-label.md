@@ -156,6 +156,12 @@ Yes. Affiliates earn 30% of every payment a referral keeps, with payouts from â‚
 
 > 30% of every payment they keep, month after month. Payouts from â‚¬10 to PayPal or Stripe.
 
+### Does the white-label licence expire?
+
+No. It is perpetual, so the platform keeps running. Updates are included for the first year.
+
+> The licence is perpetual, so it never expires.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

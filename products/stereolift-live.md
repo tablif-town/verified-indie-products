@@ -324,6 +324,12 @@ From your StereoLift Live account. Later updates come through Check for updates 
 
 > On a Mac, download the installer from your Live account and get later updates through Check for updates.
 
+### Does the headset app need an update before a Mac connects?
+
+Yes. A Mac only connects to the updated Quest app, which you get through Meta.
+
+> Update Quest through Meta; a Mac connects only to the updated Quest app.
+
 ## What it does not do
 
 - It doesn't provide real-time interaction without delay in 3D viewing mode.

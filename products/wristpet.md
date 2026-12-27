@@ -168,6 +168,12 @@ Yes. Along with current and longest streaks, it tracks total completions.
 
 > Track current streaks, best streaks, and total completions
 
+### Is it suitable for children?
+
+It is rated Everyone on Google Play. Setup and habit management happen in the phone app, so a younger child may need help getting started.
+
+> Content rating: Everyone
+
 ## What it does not do
 
 - It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.

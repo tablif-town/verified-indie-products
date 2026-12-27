@@ -15,7 +15,7 @@
 - **[Clipzula](https://www.clipzula.com/)**: AI turns live streams and long videos into viral shorts  
   [facts](../products/clipzula.md) · [answers](https://answers.delivery/clipzula) · [office](https://tablif.com/town/2379d436-033b-48eb-8d29-984eacfee2d4)
 - **[Fine Voice](https://finevoice.org)**  
-  [office](https://tablif.com/town/97a12fec-03cc-406a-af91-ae5a6a4ca305)
+  [facts](../products/fine-voice.md) · [answers](https://answers.delivery/fine-voice) · [office](https://tablif.com/town/97a12fec-03cc-406a-af91-ae5a6a4ca305)
 - **[FreeCreate](https://freecreate.app)**  
   [facts](../products/freecreate.md) · [answers](https://answers.delivery/freecreate) · [office](https://tablif.com/town/bd81d04d-34c5-4d4a-b6d8-08acd8d42335)
 - **[GeekArt Writing](https://www.geekart.ai/en)**: Shape your draft with AI, without losing control.  

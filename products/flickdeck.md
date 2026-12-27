@@ -156,6 +156,12 @@ Yes. You can require a confirmation before risky actions, and confirmations are 
 
 > Confirmation before risky actions
 
+### How do I know whether an action actually went through?
+
+By feel. The watch gives haptic feedback for success, failure, a rejected gesture and changes in session status.
+
+> Haptic feedback for success, failure, rejection, and session status
+
 ## What it does not do
 
 - It doesn't do watch timers, launch watch apps or relay actions through the phone in this release.

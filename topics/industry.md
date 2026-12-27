@@ -54,7 +54,7 @@
 - **[Fish Voice](https://fishvoices.com)**: Expressive Multilingual AI Text-to-Speech & Zero-Shot Voice Cloning  
   [facts](../products/fish-voice.md) · [answers](https://answers.delivery/fish-voice) · [office](https://tablif.com/town/24b7cb45-5965-4855-9ef3-548723981ad2)
 - **[Free Songs Maker](https://freesongsmaker.com)**  
-  [office](https://tablif.com/town/7fee8e5a-c276-4fa3-a51f-493a1afe7e3c)
+  [facts](../products/free-songs-maker.md) · [answers](https://answers.delivery/free-songs-maker) · [office](https://tablif.com/town/7fee8e5a-c276-4fa3-a51f-493a1afe7e3c)
 
 ## G
 
@@ -96,7 +96,7 @@
 - **[MingList](https://minglist.top/)**: Free local classifieds. Your email stays private.  
   [facts](../products/minglist.md) · [answers](https://answers.delivery/minglist) · [office](https://tablif.com/town/2b546529-ebc3-45e6-916b-178066406c72)
 - **[Muart API](https://muart.ai)**: Unified Multimodal AI Media API Gateway & Remote MCP Server for AI Agents  
-  [office](https://tablif.com/town/76f87eef-aa2d-45e3-807f-7735cb280f9d)
+  [facts](../products/muart-api.md) · [answers](https://answers.delivery/muart-api) · [office](https://tablif.com/town/76f87eef-aa2d-45e3-807f-7735cb280f9d)
 - **[Muse Video 2](https://muse-video-2.net)**  
   [facts](../products/muse-video-2.md) · [answers](https://answers.delivery/muse-video-2) · [office](https://tablif.com/town/1cd1a57a-7ff5-47d1-81be-df04be4328b0)
 - **[my BragBook](https://mybragbook.app/)**: A career journal to save your wins as they happen  

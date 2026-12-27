@@ -300,6 +300,12 @@ No, not for now. You ask the designer for a price on WhatsApp.
 
 > Only on WhatsApp for now: interior designer profiles don't show a starting price, customers ask the designer on WhatsApp.
 
+### Can I find a painter, and how is painting priced?
+
+Yes. The painters category covers walls, ceilings and villas, and its card shows prices from about 8 riyals per square metre.
+
+> دهّانين جدران، أسقف، فلل من حوالي ٨ ريال للمتر
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.

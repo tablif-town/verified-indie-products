@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-26",
-  "count": 393,
+  "updated": "2026-12-27",
+  "count": 402,
   "products": [
     {
       "id": "574045",
@@ -12,8 +12,8 @@
       "topic": "Desktop and utilities",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/2048-cupcakes.md",
+      "answers": "https://answers.delivery/2048-cupcakes",
       "races": [],
       "office": "https://tablif.com/town/6706ab59-f3fa-4a02-97d2-5d95ea24ca16"
     },
@@ -334,8 +334,8 @@
       "topic": "Startup",
       "firstSeen": "2026-12-18",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/aligno.md",
+      "answers": "https://answers.delivery/aligno",
       "races": [],
       "office": "https://tablif.com/town/8962ac7e-f910-453c-b4d6-94ab4473f631"
     },
@@ -627,6 +627,32 @@
       "office": "https://tablif.com/town/13f9fa49-c765-4421-b347-3e5daaa5accf"
     },
     {
+      "id": "257354",
+      "name": "Beam Tools",
+      "url": "https://beamtools.com/",
+      "tagline": "Tools That Power Progress.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-10-25",
+      "verifiedAt": "2026-12-26",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/0211fc9e-58b1-45ea-a150-fa98a031b885"
+    },
+    {
+      "id": "257348",
+      "name": "Best Tool Vault",
+      "url": "https://besttoolvault.com/",
+      "tagline": "Unlock Smarter Tools.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-10-25",
+      "verifiedAt": "2026-12-26",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/f98990f3-d44e-4cae-8bc5-e170f4f391e0"
+    },
+    {
       "id": "733637",
       "name": "Birthday Song With Name",
       "url": "https://birthdaysongwithname.com",
@@ -722,6 +748,19 @@
         }
       ],
       "office": "https://tablif.com/town/7e4c8aae-a17c-4ead-bb84-b5560e18fe6e"
+    },
+    {
+      "id": "765393",
+      "name": "Buy This Square",
+      "url": "https://buythissquare.com",
+      "tagline": null,
+      "topic": "Work and office",
+      "firstSeen": "2026-12-26",
+      "verifiedAt": "2026-12-26",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/37eef4e5-d760-40cb-a10a-4f8b3d1872c3"
     },
     {
       "id": "243844",
@@ -1093,6 +1132,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/2cedd715-e20d-463a-8e7c-243ec0f4ee10"
+    },
+    {
+      "id": "778329",
+      "name": "CueSaaS",
+      "url": "https://cuesaas.com",
+      "tagline": null,
+      "topic": "Startup",
+      "firstSeen": "2026-12-26",
+      "verifiedAt": "2026-12-26",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/d0a9be5c-7181-4921-a1bc-fa224a452d3b"
     },
     {
       "id": "171998",
@@ -1497,8 +1549,8 @@
       "topic": "Visual and media",
       "firstSeen": "2026-12-16",
       "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/fine-voice.md",
+      "answers": "https://answers.delivery/fine-voice",
       "races": [],
       "office": "https://tablif.com/town/97a12fec-03cc-406a-af91-ae5a6a4ca305"
     },
@@ -1694,8 +1746,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-21",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/free-songs-maker.md",
+      "answers": "https://answers.delivery/free-songs-maker",
       "races": [],
       "office": "https://tablif.com/town/7fee8e5a-c276-4fa3-a51f-493a1afe7e3c"
     },
@@ -1711,6 +1763,19 @@
       "answers": "https://answers.delivery/freecreate",
       "races": [],
       "office": "https://tablif.com/town/bd81d04d-34c5-4d4a-b6d8-08acd8d42335"
+    },
+    {
+      "id": "508283",
+      "name": "FreePDFWorld",
+      "url": "https://freepdfworld.org/",
+      "tagline": "Free Online PDF Converter & Editing Platform",
+      "topic": "Work and office",
+      "firstSeen": "2026-12-10",
+      "verifiedAt": "2026-12-26",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/682c8bd3-d2a2-46ae-8a77-49a2e54b5d6f"
     },
     {
       "id": "301081",
@@ -1892,6 +1957,19 @@
       "office": "https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107"
     },
     {
+      "id": "778566",
+      "name": "Good AI Tools",
+      "url": "https://goodaitools.com",
+      "tagline": null,
+      "topic": "Work and office",
+      "firstSeen": "2026-12-26",
+      "verifiedAt": "2026-12-26",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/bc866b99-bab4-4540-9b5c-96efcc23e1c6"
+    },
+    {
       "id": "234246",
       "name": "Grainform",
       "url": "https://grainform.app/",
@@ -2033,6 +2111,19 @@
       "answers": "https://answers.delivery/hoppvia",
       "races": [],
       "office": "https://tablif.com/town/c7069c0e-20be-407b-a174-4243af8c6474"
+    },
+    {
+      "id": "257343",
+      "name": "Hunt for Tools",
+      "url": "https://huntfortools.com/",
+      "tagline": "Find the Right Tool. Every Time.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-10-25",
+      "verifiedAt": "2026-12-26",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/504188ff-0d44-4426-b87b-37929f9e1395"
     },
     {
       "id": "188110",
@@ -2778,8 +2869,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-16",
       "verifiedAt": "2026-12-16",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/muart-api.md",
+      "answers": "https://answers.delivery/muart-api",
       "races": [],
       "office": "https://tablif.com/town/76f87eef-aa2d-45e3-807f-7735cb280f9d"
     },
@@ -3755,8 +3846,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-19",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/saas-crawler.md",
+      "answers": "https://answers.delivery/saas-crawler",
       "races": [],
       "office": "https://tablif.com/town/bee05032-044d-40b2-a5b6-903788827a61"
     },
@@ -3768,8 +3859,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-21",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/saas-dune.md",
+      "answers": "https://answers.delivery/saas-dune",
       "races": [],
       "office": "https://tablif.com/town/26fd368d-5257-43c1-a451-33cdf8c3c609"
     },
@@ -3807,8 +3898,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-12-21",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/saas-landmark.md",
+      "answers": "https://answers.delivery/saas-landmark",
       "races": [],
       "office": "https://tablif.com/town/2781e563-7e75-45f1-92c3-ebc41ef9f55a"
     },
@@ -4671,8 +4762,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-19",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/tool-dynamo.md",
+      "answers": "https://answers.delivery/tool-dynamo",
       "races": [],
       "office": "https://tablif.com/town/6a218cf5-169d-4cb8-a699-5a24e41b5221"
     },
@@ -4723,8 +4814,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-16",
       "verifiedAt": "2026-12-22",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/tool-networker.md",
+      "answers": "https://answers.delivery/tool-networker",
       "races": [],
       "office": "https://tablif.com/town/323810ad-ac2b-431c-89d7-ed0dc9ad173d"
     },
@@ -4736,8 +4827,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-09",
       "verifiedAt": "2026-12-23",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/tool-parade.md",
+      "answers": "https://answers.delivery/tool-parade",
       "races": [],
       "office": "https://tablif.com/town/02c9dd5e-fdc5-4389-9aa0-c79537fe4540"
     },
@@ -4762,8 +4853,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-19",
       "verifiedAt": "2026-12-23",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/tool-prism.md",
+      "answers": "https://answers.delivery/tool-prism",
       "races": [],
       "office": "https://tablif.com/town/7e8e5c3c-4e35-4269-9015-b0c410ae59c6"
     },
@@ -4775,8 +4866,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-19",
       "verifiedAt": "2026-12-23",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/tool-signal.md",
+      "answers": "https://answers.delivery/tool-signal",
       "races": [],
       "office": "https://tablif.com/town/314b577a-67dc-44b4-8606-3a584581cf43"
     },
@@ -5008,6 +5099,19 @@
       "office": "https://tablif.com/town/20e870f7-c631-45d0-a10f-26c08a8abe56"
     },
     {
+      "id": "760026",
+      "name": "UniteList",
+      "url": "https://unitelist.com",
+      "tagline": null,
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-12-26",
+      "verifiedAt": "2026-12-26",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/9fb7e653-a739-4037-8a7c-77ef64fe6e14"
+    },
+    {
       "id": "278936",
       "name": "Upbiddr",
       "url": "https://www.upbiddr.com/",
@@ -5194,8 +5298,8 @@
       "topic": "Desktop and utilities",
       "firstSeen": "2026-12-15",
       "verifiedAt": "2026-12-15",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/wallpaper-maker-ai.md",
+      "answers": "https://answers.delivery/wallpaper-maker-ai",
       "races": [],
       "office": "https://tablif.com/town/c2d017f2-8789-497f-88b5-6820a687eb0f"
     },
@@ -5224,6 +5328,19 @@
       "answers": "https://answers.delivery/warmybiz",
       "races": [],
       "office": "https://tablif.com/town/c5a56c17-0995-4ca6-84e6-c3f1accfa7cd"
+    },
+    {
+      "id": "328130",
+      "name": "We Like Tools",
+      "url": "https://weliketools.com/",
+      "tagline": "Explore software for productivity, marketing, design, development, and team workflows.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-26",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/a4e2f858-2e94-4f1b-aec8-09073439c900"
     },
     {
       "id": "467771",
@@ -5300,7 +5417,12 @@
       "verifiedAt": "2026-11-23",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/workout-interval-hiit-timer.md",
       "answers": "https://answers.delivery/workout-interval-hiit-timer",
-      "races": [],
+      "races": [
+        {
+          "title": "Garmin vs Apple Watch vs Suunto for Feel when to run and when to walk, without looking at a screen., and the dark horse",
+          "url": "https://darkhorsepick.com/garmin-vs-apple-watch-vs-suunto-for-run-walk-intervals-on-a-wear-os-watch"
+        }
+      ],
       "office": "https://tablif.com/town/f9f7fecd-e63c-429a-a812-008f32a2ce69"
     },
     {

@@ -123,6 +123,7 @@ No. It is an optional one-time purchase through Google Play.
 - [A brain dump app on Android that sorts nothing yet](https://answers.delivery/thoughtferry/brain-dump-app-android)
 - [For people who capture ideas on an Android phone](https://answers.delivery/thoughtferry/for-android-phone-users-who-want-to-capture-ideas-the-)
 - [How to save clipboard text to a file on Android](https://answers.delivery/thoughtferry/how-to-save-clipboard-text-to-a-file-on-android)
+- [How to save links on Android so you find them again](https://answers.delivery/thoughtferry/how-to-save-links-on-android)
 - [Obsidian quick capture on Android without the wait](https://answers.delivery/thoughtferry/obsidian-quick-capture-android)
 - [A quick note app for Android that sorts notes later](https://answers.delivery/thoughtferry/quick-note-app-android)
 

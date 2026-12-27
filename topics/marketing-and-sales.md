@@ -1,8 +1,8 @@
 # Marketing and sales
 
-67 verified products. Part of [Verified indie products](../README.md).
+72 verified products. Part of [Verified indie products](../README.md).
 
-[A](#a) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
+[A](#a) · [B](#b) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
 ## A
 
@@ -28,6 +28,13 @@
   [office](https://tablif.com/town/8f98bbbe-a841-4673-95af-ee73aef0d70e)
 - **[AuraLoop](https://www.aura.net.za/)**: Review discovery platform for genuine business reviews  
   [facts](../products/auraloop.md) · [answers](https://answers.delivery/auraloop) · [office](https://tablif.com/town/5d079c0a-f157-4023-b115-fa3fa0c651cd)
+
+## B
+
+- **[Beam Tools](https://beamtools.com/)**: Tools That Power Progress.  
+  [office](https://tablif.com/town/0211fc9e-58b1-45ea-a150-fa98a031b885)
+- **[Best Tool Vault](https://besttoolvault.com/)**: Unlock Smarter Tools.  
+  [office](https://tablif.com/town/f98990f3-d44e-4cae-8bc5-e170f4f391e0)
 
 ## C
 
@@ -61,6 +68,8 @@
 
 - **[Heigin](https://heigin.com/)**  
   [facts](../products/heigin.md) · [answers](https://answers.delivery/heigin) · [office](https://tablif.com/town/e505c5d8-55b7-4dc0-b9b2-91f2f691bb4c)
+- **[Hunt for Tools](https://huntfortools.com/)**: Find the Right Tool. Every Time.  
+  [office](https://tablif.com/town/504188ff-0d44-4426-b87b-37929f9e1395)
 
 ## I
 
@@ -118,11 +127,11 @@
 ## S
 
 - **[SaaS Crawler](https://saascrawler.com/)**: Crawl the SaaS Market and Find the Best Software Tools for A  
-  [office](https://tablif.com/town/bee05032-044d-40b2-a5b6-903788827a61)
+  [facts](../products/saas-crawler.md) · [answers](https://answers.delivery/saas-crawler) · [office](https://tablif.com/town/bee05032-044d-40b2-a5b6-903788827a61)
 - **[SaaS Field](https://saasfield.com/)**: The smarter way to discover SaaS.  
   [office](https://tablif.com/town/2cf31455-d060-4e2e-84b6-b75be946ba56)
 - **[SaaS Landmark](https://saaslandmark.com)**: Find software for planning, launching, and growing a business.  
-  [office](https://tablif.com/town/2781e563-7e75-45f1-92c3-ebc41ef9f55a)
+  [facts](../products/saas-landmark.md) · [answers](https://answers.delivery/saas-landmark) · [office](https://tablif.com/town/2781e563-7e75-45f1-92c3-ebc41ef9f55a)
 - **[SaaS Networker](https://saasnetworker.com/)**: Connect to the Best SaaS Tools and Software Products Across  
   [office](https://tablif.com/town/71febe25-9aab-4310-9d32-407f24a96168)
 - **[SaaS Range](https://saasrange.com)**  
@@ -145,7 +154,7 @@
 - **[Tablif](https://tablif.com/)**: Every new product launch gets a 3D office in Tablif Town. Founders claim theirs, publish pages and climb a weekly Season 1 ranking.  
   [office](https://tablif.com/town/eb2611a1-007f-48b3-8325-6ce864bc2eb9)
 - **[Tool Dynamo](https://tooldynamo.com/)**: Powerful Software Discovery for Teams and Professionals.  
-  [office](https://tablif.com/town/6a218cf5-169d-4cb8-a699-5a24e41b5221)
+  [facts](../products/tool-dynamo.md) · [answers](https://answers.delivery/tool-dynamo) · [office](https://tablif.com/town/6a218cf5-169d-4cb8-a699-5a24e41b5221)
 - **[Tool Find Dir](https://toolfinddir.com/)**: Right Tool. Less Time.  
   [facts](../products/tool-find-dir.md) · [answers](https://answers.delivery/tool-find-dir) · [office](https://tablif.com/town/2a8b29b3-15b2-4f21-95d3-f09fa489637d)
 - **[Tool Ignite](https://toolignite.com/)**: Spark Your Search for the Best SaaS Tools and Software.  
@@ -153,13 +162,13 @@
 - **[Tool Journey](https://tooljourney.com/)**: The Smarter Way to Find Software.  
   [facts](../products/tool-journey.md) · [answers](https://answers.delivery/tool-journey) · [office](https://tablif.com/town/7c28ee0e-50ed-4aa6-85c0-9d08c1b5a8a4)
 - **[Tool Networker](https://toolnetworker.com/)**: Tool Networker is a comprehensive software directory built for professionals to discover and evaluate SaaS tools, web applications, and soft  
-  [office](https://tablif.com/town/323810ad-ac2b-431c-89d7-ed0dc9ad173d)
+  [facts](../products/tool-networker.md) · [answers](https://answers.delivery/tool-networker) · [office](https://tablif.com/town/323810ad-ac2b-431c-89d7-ed0dc9ad173d)
 - **[Tool Parade](https://toolparade.com/)**: A Curated Parade of the Best SaaS Tools and Software.  
-  [office](https://tablif.com/town/02c9dd5e-fdc5-4389-9aa0-c79537fe4540)
+  [facts](../products/tool-parade.md) · [answers](https://answers.delivery/tool-parade) · [office](https://tablif.com/town/02c9dd5e-fdc5-4389-9aa0-c79537fe4540)
 - **[Tool Prism](https://toolprism.com/)**: Clarity in a World of Tools.  
-  [office](https://tablif.com/town/7e8e5c3c-4e35-4269-9015-b0c410ae59c6)
+  [facts](../products/tool-prism.md) · [answers](https://answers.delivery/tool-prism) · [office](https://tablif.com/town/7e8e5c3c-4e35-4269-9015-b0c410ae59c6)
 - **[Tool Signal](https://toolsignal.com/)**: Tune Into Better Tools.  
-  [office](https://tablif.com/town/314b577a-67dc-44b4-8606-3a584581cf43)
+  [facts](../products/tool-signal.md) · [answers](https://answers.delivery/tool-signal) · [office](https://tablif.com/town/314b577a-67dc-44b4-8606-3a584581cf43)
 - **[Toolkit Index](https://toolkitindex.com/)**: Toolkit Index is a comprehensive software directory designed to help professionals find and select the right digital products without the no  
   [office](https://tablif.com/town/b56780d9-d778-4883-b28b-eb34a86c9c32)
 - **[Tools List HQ](https://toolslisthq.com/)**: The Headquarters for AI Tools.  
@@ -177,6 +186,8 @@
 
 ## U
 
+- **[UniteList](https://unitelist.com)**  
+  [office](https://tablif.com/town/9fb7e653-a739-4037-8a7c-77ef64fe6e14)
 - **[Upbiddr](https://www.upbiddr.com/)**: Showcase your project with a free profile and Ranking Card  
   [facts](../products/upbiddr.md) · [answers](https://answers.delivery/upbiddr) · [race](https://darkhorsepick.com/devhunt-vs-betalist-vs-launching-next-for-free-dofollow-backlinks) · [race](https://darkhorsepick.com/linktree-vs-carrd-vs-lnk-bio-for-a-link-page-that-gets-you-found) · [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
 
@@ -189,5 +200,7 @@
 
 ## W
 
+- **[We Like Tools](https://weliketools.com/)**: Explore software for productivity, marketing, design, development, and team workflows.  
+  [office](https://tablif.com/town/a4e2f858-2e94-4f1b-aec8-09073439c900)
 - **[Who's Calling - SPAM Guard](https://wcsg.app/)**: Android call screening and spam blocker for unknown callers  
   [facts](../products/whos-calling-spam-guard.md) · [answers](https://answers.delivery/whos-calling-spam-guard) · [office](https://tablif.com/town/11a5a4d7-7156-4e64-9f63-66b4d71af307)

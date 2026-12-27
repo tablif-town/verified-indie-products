@@ -270,6 +270,12 @@ No. A pack can be for a trip, a commute, a study session, a work project or any 
 
 > Build a pack for a trip, commute, study session, work project or any situation where connectivity may be limited.
 
+### Where do saved files end up on my phone?
+
+Inside your packs in the app. You open them from there instead of digging through a downloads folder or old browser tabs.
+
+> keep everything grouped into useful packs instead of hunting through downloads and browser tabs
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

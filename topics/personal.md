@@ -165,7 +165,7 @@
 - **[Wings Chess](https://wingschess.com/)**: Learn chess with an AI coach that explains every move  
   [facts](../products/wings-chess.md) · [answers](https://answers.delivery/wings-chess) · [office](https://tablif.com/town/42fcd17c-d3d9-4364-9852-348db0d97b7d)
 - **[Workout Interval HIIT Timer](https://play.google.com/store/apps/details?id=com.quazmoz.intervaltimer)**: A Wear OS interval timer you feel instead of watch  
-  [facts](../products/workout-interval-hiit-timer.md) · [answers](https://answers.delivery/workout-interval-hiit-timer) · [office](https://tablif.com/town/f9f7fecd-e63c-429a-a812-008f32a2ce69)
+  [facts](../products/workout-interval-hiit-timer.md) · [answers](https://answers.delivery/workout-interval-hiit-timer) · [race](https://darkhorsepick.com/garmin-vs-apple-watch-vs-suunto-for-run-walk-intervals-on-a-wear-os-watch) · [office](https://tablif.com/town/f9f7fecd-e63c-429a-a812-008f32a2ce69)
 - **[WristPet](https://play.google.com/store/apps/details?id=com.quazmoz.wristpet)**: A habit tracker where your streaks grow a virtual pet  
   [facts](../products/wristpet.md) · [answers](https://answers.delivery/wristpet) · [race](https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits) · [race](https://darkhorsepick.com/habitica-vs-habitkit-vs-finch-for-a-habit-pet-without-an-account) · [office](https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288)
 - **[WristSense](https://play.google.com/store/apps/details?id=com.quazmoz.wristsense)**: See which sensors your Wear OS watch has, then use them  

@@ -270,6 +270,12 @@ No. Core motion monitoring runs locally on the phone, with no account or MotionG
 
 > Core motion monitoring runs locally
 
+### How long does the ad-based Pro pass last?
+
+8 hours. One rewarded ad, watched while the alarm is disarmed, unlocks Pro features for that time.
+
+> to unlock Pro features for 8 hours
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

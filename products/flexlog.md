@@ -345,6 +345,7 @@ No. There is no developer-hosted workout cloud; logs stay on the device where yo
 - [How to reach your gym log in one swipe on Wear OS](https://answers.delivery/flexlog/how-to-reach-your-gym-log-in-one-swipe-on-wear-os)
 - [How to save a copy of your phone workout log](https://answers.delivery/flexlog/how-to-save-a-copy-of-your-phone-workout-log)
 - [How to see your watch workouts on your Android phone](https://answers.delivery/flexlog/how-to-see-your-watch-workouts-on-your-android-phone)
+- [How to set up a gym log on an Android phone](https://answers.delivery/flexlog/how-to-set-up-a-gym-log-on-an-android-phone)
 - [How to track a workout and rest periods on Wear OS](https://answers.delivery/flexlog/how-to-track-a-workout-and-rest-periods-on-wear-os)
 - [How to turn a past workout into a reusable routine](https://answers.delivery/flexlog/how-to-turn-a-past-workout-into-a-reusable-routine)
 - [How to log gym sets when your phone has no signal](https://answers.delivery/flexlog/log-workouts-without-internet)

@@ -234,6 +234,12 @@ Yes. It gives the new annual salary, a monthly breakdown and the hourly rate, ad
 
 > Calculate pay raises, new annual salaries, monthly breakdowns, and hourly rates with real-time inflation erosion adjustments.
 
+### Can I ask for a tool that isn't there yet?
+
+Yes. You can request a new tool through the Contact page or by emailing support&&#35;64;toolsgrid.online.
+
+> If you find a bug, want to request an additional tool, or have thoughts on how we can improve an existing utility
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

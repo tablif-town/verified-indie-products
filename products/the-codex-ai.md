@@ -360,6 +360,7 @@ Yes. CYOA is one of the modes, next to Director and Roleplay.
 - [How to install the Android app during closed testing](https://answers.delivery/the-codex-ai/how-to-install-the-android-app-during-closed-testing)
 - [How to roleplay with AI models without filters](https://answers.delivery/the-codex-ai/how-to-roleplay-with-uncensored-ai-models)
 - [How to set up a group chat with several AI characters](https://answers.delivery/the-codex-ai/how-to-set-up-a-group-chat-with-several-ai-characters)
+- [How to write an AI roleplay system prompt](https://answers.delivery/the-codex-ai/how-to-write-an-ai-roleplay-system-prompt)
 - [How to import a SillyTavern character card](https://answers.delivery/the-codex-ai/import-character-card-sillytavern)
 - [Janitor AI alternatives for roleplay with no filter](https://answers.delivery/the-codex-ai/janitor-ai-alternatives-for-roleplay-with-no-filter)
 - [How to keep private roleplay logs unreadable to admins](https://answers.delivery/the-codex-ai/keep-ai-roleplay-chats-private-with-end-to-end-encryption)

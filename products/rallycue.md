@@ -168,6 +168,12 @@ No. Pro is an optional one-time lifetime purchase.
 
 > RallyCue Pro is an optional one-time lifetime purchase
 
+### How long does the microphone stay on after I tap Listen?
+
+Only for a short, visible session. Each listening session is bounded, and you can stop it at any time.
+
+> each listening session is bounded and user-visible
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.

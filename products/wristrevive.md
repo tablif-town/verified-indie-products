@@ -445,6 +445,7 @@ No. The Idle Drain Test comes with the one-time Pro purchase, which the founder 
 - [How to find out why your Wear OS watch battery drains so fast](https://answers.delivery/wristrevive/wear-os-watch-losing-charge-fast)
 - [How to learn what normal drain looks like on your watch](https://answers.delivery/wristrevive/what-is-normal-battery-drain-for-my-wear-os-watch)
 - [How to find the hours when your watch drains fastest](https://answers.delivery/wristrevive/what-time-of-day-does-my-watch-battery-drain-fastest)
+- [When a Michael Kors smartwatch battery dies fast](https://answers.delivery/wristrevive/when-a-michael-kors-smartwatch-battery-dies-fast)
 - [How to test if a setting really saves watch battery](https://answers.delivery/wristrevive/why-is-my-smartwatch-battery-draining-so-fast)
 
 ## Raced against well-known names
