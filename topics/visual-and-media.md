@@ -1,6 +1,6 @@
 # Visual and media
 
-32 verified products. Part of [Verified indie products](../README.md).
+33 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -58,6 +58,8 @@
   [facts](../products/temp-mail.md) · [answers](https://answers.delivery/temp-mail) · [office](https://tablif.com/town/45cd907a-7b53-48bc-ae7a-ca96d140716b)
 - **[Terndesk](https://terndesk.com/hello/producthunt)**: Fast keyboard-first email with a CLI. Your mail stays local.  
   [office](https://tablif.com/town/aefe4cc2-51b3-4cc2-a7e8-f2263d491b2f)
+- **[TheCompanyIndex](https://thecompanyindex.com)**  
+  [office](https://tablif.com/town/8a72bc27-0a76-4d5b-aeec-99d6f1e65a36)
 - **[Triverse AI](https://triverse.ai/)**: Generate 3D models from images and text with PBR maps  
   [facts](../products/triverse-ai.md) · [answers](https://answers.delivery/triverse-ai) · [office](https://tablif.com/town/73bf2e15-d446-499a-aad5-391a91902779)
 - **[Tunenoodle](https://tunenoodle.com/)**: Create AI music from text, lyrics, images or humming. Preview styles, extend or remix songs, and use free BPM, chord, speed, pitch and reverb tools.  

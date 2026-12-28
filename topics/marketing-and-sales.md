@@ -13,7 +13,7 @@
 - **[AI Tech Viral](https://aitechviral.com/)**: Where AI Trends Go Viral.  
   [facts](../products/ai-tech-viral.md) · [answers](https://answers.delivery/ai-tech-viral) · [office](https://tablif.com/town/d54a338a-d9ab-43a9-ac4b-a81fecd5dbed)
 - **[AI Toolz](https://aitoolzs.com/)**: Smarter Tools. Simplified Discovery.  
-  [office](https://tablif.com/town/22d52859-ec55-4a95-a5d2-a4a0a4c64333)
+  [facts](../products/ai-toolz.md) · [answers](https://answers.delivery/ai-toolz) · [office](https://tablif.com/town/22d52859-ec55-4a95-a5d2-a4a0a4c64333)
 - **[AI X Collection](https://aixcollection.com/)**: Unlock the Power of Curated AI.  
   [facts](../products/ai-x-collection.md) · [answers](https://answers.delivery/ai-x-collection) · [office](https://tablif.com/town/239bc496-3eef-4cd4-9934-522a273a76c4)
 - **[AIGC 160](https://aigc160.com/)**: Create Smarter. Explore Further.  
@@ -21,7 +21,7 @@
 - **[App Networker](https://appnetworker.com/)**: Your Network for Discovering the Best SaaS Tools and Web App  
   [office](https://tablif.com/town/389c7a24-d804-481d-91ad-d41d5bf605c7)
 - **[Appa List](https://appalist.com/)**: Find tools. Boost productivity.  
-  [office](https://tablif.com/town/3fa48c64-aee8-4cfd-8562-9ad48ce8d12f)
+  [facts](../products/appa-list.md) · [answers](https://answers.delivery/appa-list) · [office](https://tablif.com/town/3fa48c64-aee8-4cfd-8562-9ad48ce8d12f)
 - **[Appsy Tools](https://appsytools.com/)**: Smarter Tools. Better Workflow.  
   [office](https://tablif.com/town/6cc791ab-89c0-4d18-9957-91fd887b9de2)
 - **[Ash list](https://ashlist.com/)**: Smarter Tools, Faster Workflow  
@@ -129,7 +129,7 @@
 - **[SaaS Crawler](https://saascrawler.com/)**: Crawl the SaaS Market and Find the Best Software Tools for A  
   [facts](../products/saas-crawler.md) · [answers](https://answers.delivery/saas-crawler) · [office](https://tablif.com/town/bee05032-044d-40b2-a5b6-903788827a61)
 - **[SaaS Field](https://saasfield.com/)**: The smarter way to discover SaaS.  
-  [office](https://tablif.com/town/2cf31455-d060-4e2e-84b6-b75be946ba56)
+  [facts](../products/saas-field.md) · [answers](https://answers.delivery/saas-field) · [office](https://tablif.com/town/2cf31455-d060-4e2e-84b6-b75be946ba56)
 - **[SaaS Landmark](https://saaslandmark.com)**: Find software for planning, launching, and growing a business.  
   [facts](../products/saas-landmark.md) · [answers](https://answers.delivery/saas-landmark) · [office](https://tablif.com/town/2781e563-7e75-45f1-92c3-ebc41ef9f55a)
 - **[SaaS Networker](https://saasnetworker.com/)**: Connect to the Best SaaS Tools and Software Products Across  
@@ -172,7 +172,7 @@
 - **[Toolkit Index](https://toolkitindex.com/)**: Toolkit Index is a comprehensive software directory designed to help professionals find and select the right digital products without the no  
   [office](https://tablif.com/town/b56780d9-d778-4883-b28b-eb34a86c9c32)
 - **[Tools List HQ](https://toolslisthq.com/)**: The Headquarters for AI Tools.  
-  [office](https://tablif.com/town/2f2af2c8-0bd8-42a8-978f-e73075a561e4)
+  [facts](../products/tools-list-hq.md) · [answers](https://answers.delivery/tools-list-hq) · [office](https://tablif.com/town/2f2af2c8-0bd8-42a8-978f-e73075a561e4)
 - **[Tools Under Radar](https://toolsunderradar.com/)**: Discover Tomorrow’s Tools, Today.  
   [office](https://tablif.com/town/2dfd49bc-ff92-454f-8141-44c0527f809f)
 - **[Top Trend Tools](https://toptrendtools.com/)**: Curated tools that actually matter.  

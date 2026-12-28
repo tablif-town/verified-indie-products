@@ -162,6 +162,18 @@ No. It is perpetual, so the platform keeps running. Updates are included for the
 
 > The licence is perpetual, so it never expires.
 
+### Can I set my own prices for clients?
+
+Yes. Your client pricing is your decision.
+
+> You set your own client pricing throughout.
+
+### Is one client's data kept apart from another's?
+
+Yes. Each brand gets its own isolated environment.
+
+> Isolated brand environments, cross-tenant observability, ship readiness, and agency-level oversight.
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.

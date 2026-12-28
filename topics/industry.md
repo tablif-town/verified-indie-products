@@ -1,13 +1,13 @@
 # Industry
 
-64 verified products. Part of [Verified indie products](../README.md).
+67 verified products. Part of [Verified indie products](../README.md).
 
-[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [0-9](#0-9)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [X](#x) · [0-9](#0-9)
 
 ## A
 
 - **[AgentOffice Kit](https://agentoffice-kit.vercel.app/)**: A virtual office for AI agents, with human approval  
-  [office](https://tablif.com/town/f1ed4c44-6cf4-47ef-a0aa-9001cecd8ce3)
+  [facts](../products/agentoffice-kit.md) · [answers](https://answers.delivery/agentoffice-kit) · [office](https://tablif.com/town/f1ed4c44-6cf4-47ef-a0aa-9001cecd8ce3)
 - **[AI Music Generator](https://ai-music-generator.io)**: Turn lyrics or a description into a song or instrumental and download an MP3.  
   [facts](../products/ai-music-generator.md) · [answers](https://answers.delivery/ai-music-generator) · [office](https://tablif.com/town/fcd65fe4-25e9-4653-824a-11319c5496fb)
 - **[AskLeads](https://askleads.site/)**: Find people already asking for what you built  
@@ -22,6 +22,8 @@
 
 ## C
 
+- **[can.](https://getcan.app)**  
+  [office](https://tablif.com/town/33028164-c0f1-40fe-b349-67d469389bab)
 - **[CanvasSeed](https://canvasseed.com)**  
   [facts](../products/canvasseed.md) · [answers](https://answers.delivery/canvasseed) · [office](https://tablif.com/town/5ce782ba-255b-4a2a-8c18-4f078a7f37a4)
 - **[ContentsKeeper](https://contentskeeper.com/)**: Private on-device AI home inventory for insurance claims  
@@ -37,7 +39,7 @@
 ## E
 
 - **[Encria](https://encria.app/)**: Turn handwritten notes into text on iPhone and iPad  
-  [office](https://tablif.com/town/1b2870dc-7ddb-4d1d-8fa8-16cf3021965e)
+  [facts](../products/encria.md) · [answers](https://answers.delivery/encria) · [office](https://tablif.com/town/1b2870dc-7ddb-4d1d-8fa8-16cf3021965e)
 - **[Estackly](https://estackly.com/)**: Your own online store, set up in an afternoon  
   [facts](../products/estackly.md) · [answers](https://answers.delivery/estackly) · [race](https://darkhorsepick.com/dukaan-vs-instamojo-vs-zoho-commerce-for-selling-in-india-us-and-uk) · [office](https://tablif.com/town/922936c1-2192-410a-b9fb-7de315be3a11)
 - **[EV Plug Finder](https://evplugfinder.com/)**: Find the right EV charger. Fast.  
@@ -74,6 +76,8 @@
   [facts](../products/image-describer.md) · [answers](https://answers.delivery/image-describer) · [office](https://tablif.com/town/a17405c5-e72c-4a9c-aa46-ecd00e82db4d)
 - **[InviteVia](https://inviteviaapp.com/)**: Modern, interactive digital invitations for any event  
   [facts](../products/invitevia.md) · [answers](https://answers.delivery/invitevia) · [office](https://tablif.com/town/f93a920a-a545-4149-a0a0-b9bc292150ec)
+- **[ISTMX UI](https://ui.istmx.xyz/)**: Animated React components, with the source in your repo  
+  [office](https://tablif.com/town/dfec8f37-5e65-4e0e-b6ec-e1807bb47fe8)
 
 ## K
 
@@ -112,7 +116,7 @@
 - **[Patch](https://patchaudio.app/)**: A complete pro audio suite for Omarchy  
   [facts](../products/patch.md) · [answers](https://answers.delivery/patch) · [office](https://tablif.com/town/d207356a-22bc-4ce7-bd62-ecafeef5c289)
 - **[Ping Founder](https://pingfounder.com/)**: Cold email startup founders with real research behind it  
-  [office](https://tablif.com/town/95bd64ac-982b-4c4c-8a09-f49c3f5eb3c6)
+  [facts](../products/ping-founder.md) · [answers](https://answers.delivery/ping-founder) · [office](https://tablif.com/town/95bd64ac-982b-4c4c-8a09-f49c3f5eb3c6)
 - **[PresellKit](https://presellkit.com)**: AI Advertorial Generator & Listicle Pre-Sell Page Builder for DTC Product Ads  
   [facts](../products/presellkit.md) · [answers](https://answers.delivery/presellkit) · [office](https://tablif.com/town/8a4d6947-4340-4c14-83fc-a88e2bba450e)
 - **[PSL Scale](https://pslscale.com/)**: PSL Scale is an AI-powered facial attractiveness evaluation tool.  
@@ -189,6 +193,11 @@
   [office](https://tablif.com/town/c2002cce-3103-498a-9793-ce7fa8701a38)
 - **[Whisper Web](https://whisperweb.art)**: Fast Online AI Speech-to-Text Transcription & Subtitle Generator in Your Browser  
   [facts](../products/whisper-web.md) · [answers](https://answers.delivery/whisper-web) · [office](https://tablif.com/town/a48d8826-4380-4e84-b6d5-5404225e3ab7)
+
+## X
+
+- **[XCLIPS](https://github.com/Taidoe/XCLIPS)**: Turn X videos into a full reels-style feed  
+  [office](https://tablif.com/town/f8c44d67-0d9d-4694-b8c9-3726a8518ecb)
 
 ## 0-9
 

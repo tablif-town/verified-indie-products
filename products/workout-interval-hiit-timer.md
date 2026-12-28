@@ -190,6 +190,7 @@ No. There are no analytics SDKs, no ads and no account.
 - [How to time boxing rounds from your wrist](https://answers.delivery/workout-interval-hiit-timer/boxing-round-timer-app)
 - [An EMOM timer app you can feel on your wrist](https://answers.delivery/workout-interval-hiit-timer/emom-timer-app)
 - [A circuit training timer app that runs on your watch](https://answers.delivery/workout-interval-hiit-timer/for-people-looking-for-a-circuit-training-timer-app-wh)
+- [How to set up a HIIT timer on a Galaxy Watch](https://answers.delivery/workout-interval-hiit-timer/how-to-set-up-a-hiit-timer-on-a-galaxy-watch)
 - [How to use a jump rope interval timer on your wrist](https://answers.delivery/workout-interval-hiit-timer/jump-rope-interval-timer)
 - [How to run a Tabata timer on a Wear OS watch](https://answers.delivery/workout-interval-hiit-timer/tabata-timer-wear-os)
 - [How to run interval workouts with smartwatch haptic cues](https://answers.delivery/workout-interval-hiit-timer/wear-os-interval-timer-with-haptics)

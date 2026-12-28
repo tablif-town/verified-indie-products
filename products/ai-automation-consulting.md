@@ -378,6 +378,12 @@ It starts at $1,500 a month, runs month to month and can be cancelled at any tim
 
 > The Advisory Retainer starts at $1,500/month, month-to-month with cancel anytime
 
+### Do we need to buy GPUs first?
+
+No. GPU hardware only comes up when private inference is definitely part of the project.
+
+> GPU hardware is only needed when private inference is definitely part of the engagement
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

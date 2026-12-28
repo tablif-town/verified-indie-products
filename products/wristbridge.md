@@ -180,6 +180,12 @@ Yes. A custom value is your own text or number, and you can edit it on the phone
 
 > type your own text or number and change it whenever you like.
 
+### Can I see whether my phone is charging, as well as its percentage?
+
+Yes. The phone battery source shows the level and the charging state.
+
+> Phone battery: your phone's battery level and charging state.
+
 ## What it does not do
 
 - It doesn't operate as a standalone watch application without an Android phone.

@@ -322,6 +322,7 @@ Yes. The painters category covers walls, ceilings and villas, and its card shows
 - [How to agree a fair price with a technician directly](https://answers.delivery/laqeeni/agree-price-directly-with-a-technician-without-commission)
 - [CCTV installation checklist for a home in Riyadh](https://answers.delivery/laqeeni/cctv-installation-checklist-for-a-home-in-riyadh)
 - [How to check a home repair worker before you pay](https://answers.delivery/laqeeni/check-a-handyman-is-trustworthy-in-saudi-arabia)
+- [How to book deep cleaning for a house in Riyadh](https://answers.delivery/laqeeni/deep-cleaning-house-riyadh)
 - [How to find an event planner in Saudi Arabia](https://answers.delivery/laqeeni/event-planner-saudi-arabia)
 - [Event planning checklist for a Saudi home occasion](https://answers.delivery/laqeeni/event-planning-checklist-for-a-saudi-home-occasion)
 - [How to find a home baker for a custom cake](https://answers.delivery/laqeeni/find-a-home-baker-for-a-custom-cake-in-saudi-arabia)

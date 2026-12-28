@@ -255,6 +255,7 @@ Yes. You can request a new tool through the Contact page or by emailing support&
 - [Salary negotiation template with real raise numbers](https://answers.delivery/toolsgrid/salary-negotiation-template-with-real-raise-numbers)
 - [How to sign and fill a PDF without paying for a subscription](https://answers.delivery/toolsgrid/sign-pdf-online-free-without-subscription)
 - [How to remove pages from a PDF without uploading it](https://answers.delivery/toolsgrid/split-pdf-without-uploading)
+- [How to make a Wi-Fi QR code with a free generator](https://answers.delivery/toolsgrid/wifi-qr-code-generator)
 
 ## Raced against well-known names
 

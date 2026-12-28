@@ -1,6 +1,6 @@
 # Desktop and utilities
 
-29 verified products. Part of [Verified indie products](../README.md).
+30 verified products. Part of [Verified indie products](../README.md).
 
 - **[2048 Cupcakes](https://2048cupcakes.win)**  
   [facts](../products/2048-cupcakes.md) · [answers](https://answers.delivery/2048-cupcakes) · [office](https://tablif.com/town/6706ab59-f3fa-4a02-97d2-5d95ea24ca16)
@@ -23,9 +23,11 @@
 - **[ChatMakky](https://www.chatmakky.com/)**: All-in-one AI platform: AI agents, broadcasts, booking, websites, shop, CRM and voice AI  
   [facts](../products/chatmakky.md) · [answers](https://answers.delivery/chatmakky) · [office](https://tablif.com/town/29c85577-1b67-46ad-b355-cb564b6663f3)
 - **[ChatUnwrapped](https://whatsapp-chat-wrapped.vercel.app/)**: Spotify Wrapped for your WhatsApp chats, 100% offline  
-  [office](https://tablif.com/town/2a8277f7-ef48-4835-87c5-2edda87bdd95)
+  [facts](../products/chatunwrapped.md) · [answers](https://answers.delivery/chatunwrapped) · [office](https://tablif.com/town/2a8277f7-ef48-4835-87c5-2edda87bdd95)
 - **[Color Glow](https://play.google.com/store/apps/details?id=com.colorglow)**: Your watch screen is a flashlight — white, warm, or color  
   [office](https://tablif.com/town/f7b466cf-79db-4899-a3ee-86c7fddddcd7)
+- **[Concrete Cost Estimate](https://concretecostestimate.com)**: Free concrete cost calculator — yards, bags & total  
+  [office](https://tablif.com/town/5eef28b5-48cc-4247-8ad1-a8153789bcb2)
 - **[Disk Census](https://diskcensus.com/)**: A Mac disk cleaner that works with your AI agents  
   [facts](../products/disk-census.md) · [answers](https://answers.delivery/disk-census) · [office](https://tablif.com/town/7b01e1e1-78d1-478d-b913-a549d07eaf78)
 - **[FeelMyMac](https://feelmymac.thehighjack.it/)**: Lets you feel different textures through your Mac’s trackpad  

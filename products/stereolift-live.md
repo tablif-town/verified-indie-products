@@ -362,6 +362,7 @@ Yes. A Mac only connects to the updated Quest app, which you get through Meta.
 - [How to link your Quest headset to your account and PC](https://answers.delivery/stereolift-live/how-to-link-your-quest-headset-to-your-account-and-pc)
 - [How to play 360 video with a Quest 3 360 video player](https://answers.delivery/stereolift-live/how-to-play-360-video-with-a-quest-3-360-video-player)
 - [How to report a PC to Quest streaming problem](https://answers.delivery/stereolift-live/how-to-report-a-pc-to-quest-streaming-problem)
+- [How to stream a Mac to Meta Quest 3 in 2D or live 3D](https://answers.delivery/stereolift-live/how-to-stream-mac-to-meta-quest-3)
 - [How to switch between 2D control and 3D viewing](https://answers.delivery/stereolift-live/how-to-switch-between-2d-control-and-3d-viewing)
 - [How to watch flat PC videos with 3D depth on a Quest](https://answers.delivery/stereolift-live/how-to-view-pc-desktop-in-3d-on-meta-quest)
 - [Router checklist for streaming your PC to a Quest](https://answers.delivery/stereolift-live/router-checklist-for-streaming-your-pc-to-a-quest)

@@ -7,7 +7,7 @@
 - **[AELDER](https://aelder.dev)**  
   [facts](../products/aelder.md) · [answers](https://answers.delivery/aelder) · [office](https://tablif.com/town/e0549fab-d0df-43b1-b6f2-dacb484219f4)
 - **[AIScrubber](https://aiscrubber.poorvithmp.com/)**: Mask secrets, EXIF & hidden chars before pasting to AI  
-  [office](https://tablif.com/town/c96165a8-deba-4329-abc8-1f4fa6c8656d)
+  [facts](../products/aiscrubber.md) · [answers](https://answers.delivery/aiscrubber) · [office](https://tablif.com/town/c96165a8-deba-4329-abc8-1f4fa6c8656d)
 - **[AlbertCode SWE](https://www.albertcode.dev/)**: AI coding agent that builds and tests code with your chosen model  
   [facts](../products/albertcode-swe.md) · [answers](https://answers.delivery/albertcode-swe) · [office](https://tablif.com/town/606d697a-ce10-497b-a79c-a59dbfc53d17)
 - **[everyagent.si](https://everyagent.si/)**: The Global Super Intelligence AI Agent & MCP Registry  

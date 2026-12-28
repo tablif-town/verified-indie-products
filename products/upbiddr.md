@@ -187,6 +187,7 @@ Yes. Each Ranking Card has its own share image, and you can also share a direct 
 - [How to set up a link in bio page for a creator](https://answers.delivery/upbiddr/how-to-set-up-a-link-in-bio-page-for-a-creator)
 - [How to showcase a new project online](https://answers.delivery/upbiddr/how-to-showcase-my-new-project-online)
 - [How to find free Product Hunt alternatives for a launch](https://answers.delivery/upbiddr/product-hunt-alternatives-free)
+- [How to get a SaaS directory listing for free](https://answers.delivery/upbiddr/saas-directory-listing)
 - [Where can I promote my app for free online](https://answers.delivery/upbiddr/where-can-i-promote-my-app-for-free)
 
 ## Raced against well-known names

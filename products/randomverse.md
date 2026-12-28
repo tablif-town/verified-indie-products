@@ -377,6 +377,12 @@ Yes, in general terms. The team uses collected information to run the platform a
 
 > including where our community is discovering it from.
 
+### Can I tell the feed which topics I want more of?
+
+No. The feed is not personalized, so there is nothing to train.
+
+> without popularity contests or personalized feeds
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

@@ -396,6 +396,12 @@ No. The Idle Drain Test comes with the one-time Pro purchase, which the founder 
 
 > $1.99 one-time for WristRevive Pro
 
+### Will WristRevive run on a OnePlus Watch 3?
+
+It needs a supported Wear OS watch, and the listing does not name models. Open the Play Store on your watch to see if it can be installed.
+
+> A supported Wear OS watch is required for battery measurements.
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

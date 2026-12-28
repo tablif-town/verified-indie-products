@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-27",
-  "count": 402,
+  "updated": "2026-12-28",
+  "count": 408,
   "products": [
     {
       "id": "574045",
@@ -112,8 +112,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-23",
       "verifiedAt": "2026-12-23",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/agentoffice-kit.md",
+      "answers": "https://answers.delivery/agentoffice-kit",
       "races": [],
       "office": "https://tablif.com/town/f1ed4c44-6cf4-47ef-a0aa-9001cecd8ce3"
     },
@@ -212,8 +212,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-10-09",
       "verifiedAt": "2026-12-24",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/ai-toolz.md",
+      "answers": "https://answers.delivery/ai-toolz",
       "races": [],
       "office": "https://tablif.com/town/22d52859-ec55-4a95-a5d2-a4a0a4c64333"
     },
@@ -308,8 +308,8 @@
       "topic": "AI and agents",
       "firstSeen": "2026-12-22",
       "verifiedAt": "2026-12-24",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/aiscrubber.md",
+      "answers": "https://answers.delivery/aiscrubber",
       "races": [],
       "office": "https://tablif.com/town/c96165a8-deba-4329-abc8-1f4fa6c8656d"
     },
@@ -425,8 +425,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-10-27",
       "verifiedAt": "2026-12-25",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/appa-list.md",
+      "answers": "https://answers.delivery/appa-list",
       "races": [],
       "office": "https://tablif.com/town/3fa48c64-aee8-4cfd-8562-9ad48ce8d12f"
     },
@@ -854,6 +854,19 @@
       "office": "https://tablif.com/town/7094deb9-76fb-4dbb-a8fe-ac02756059f8"
     },
     {
+      "id": "798263",
+      "name": "can.",
+      "url": "https://getcan.app",
+      "tagline": null,
+      "topic": "Industry",
+      "firstSeen": "2026-12-27",
+      "verifiedAt": "2026-12-27",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/33028164-c0f1-40fe-b349-67d469389bab"
+    },
+    {
       "id": "150502",
       "name": "Canopy Arabian Astrology",
       "url": "https://www.canopyastro.com/",
@@ -900,8 +913,8 @@
       "topic": "Desktop and utilities",
       "firstSeen": "2026-12-23",
       "verifiedAt": "2026-12-24",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/chatunwrapped.md",
+      "answers": "https://answers.delivery/chatunwrapped",
       "races": [],
       "office": "https://tablif.com/town/2a8277f7-ef48-4835-87c5-2edda87bdd95"
     },
@@ -1067,6 +1080,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/f7b466cf-79db-4899-a3ee-86c7fddddcd7"
+    },
+    {
+      "id": "794728",
+      "name": "Concrete Cost Estimate",
+      "url": "https://concretecostestimate.com",
+      "tagline": "Free concrete cost calculator — yards, bags & total",
+      "topic": "Desktop and utilities",
+      "firstSeen": "2026-12-27",
+      "verifiedAt": "2026-12-27",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/5eef28b5-48cc-4247-8ad1-a8153789bcb2"
     },
     {
       "id": "244008",
@@ -1374,8 +1400,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-14",
       "verifiedAt": "2026-12-23",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/encria.md",
+      "answers": "https://answers.delivery/encria",
       "races": [],
       "office": "https://tablif.com/town/1b2870dc-7ddb-4d1d-8fa8-16cf3021965e"
     },
@@ -1881,8 +1907,8 @@
       "topic": "Data",
       "firstSeen": "2026-12-22",
       "verifiedAt": "2026-12-23",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/ghostmail.md",
+      "answers": "https://answers.delivery/ghostmail",
       "races": [],
       "office": "https://tablif.com/town/3f910567-7b97-4240-b503-f6585558726c"
     },
@@ -2230,6 +2256,19 @@
       "office": "https://tablif.com/town/45f795ef-1f4a-4f3a-a887-8386ed5d9dbd"
     },
     {
+      "id": "762896",
+      "name": "ISTMX UI",
+      "url": "https://ui.istmx.xyz/",
+      "tagline": "Animated React components, with the source in your repo",
+      "topic": "Industry",
+      "firstSeen": "2026-12-26",
+      "verifiedAt": "2026-12-28",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/dfec8f37-5e65-4e0e-b6ec-e1807bb47fe8"
+    },
+    {
       "id": "297867",
       "name": "itsfootball.club",
       "url": "https://itsfootball.club/",
@@ -2268,8 +2307,8 @@
       "topic": "More products",
       "firstSeen": "2026-12-24",
       "verifiedAt": "2026-12-24",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/jumpro.md",
+      "answers": "https://answers.delivery/jumpro",
       "races": [],
       "office": "https://tablif.com/town/c1e72648-a95a-4b42-9028-62b59f41f659"
     },
@@ -3109,8 +3148,8 @@
       "topic": "More products",
       "firstSeen": "2026-12-23",
       "verifiedAt": "2026-12-24",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/opennames.md",
+      "answers": "https://answers.delivery/opennames",
       "races": [],
       "office": "https://tablif.com/town/ea73ba2d-4856-4725-ba53-71d7b9b64161"
     },
@@ -3328,6 +3367,19 @@
       "office": "https://tablif.com/town/975cb92e-2146-4070-9a00-bd90815661e4"
     },
     {
+      "id": "727894",
+      "name": "PillPuzzle",
+      "url": "https://pillpuzzle.com/",
+      "tagline": "Daily med tracker for people with ADHD who forget their meds",
+      "topic": "More products",
+      "firstSeen": "2026-12-25",
+      "verifiedAt": "2026-12-27",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/0aee859b-b275-4ca8-a9ef-5a5a40267dab"
+    },
+    {
       "id": "661242",
       "name": "Ping Founder",
       "url": "https://pingfounder.com/",
@@ -3335,8 +3387,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-22",
       "verifiedAt": "2026-12-23",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/ping-founder.md",
+      "answers": "https://answers.delivery/ping-founder",
       "races": [],
       "office": "https://tablif.com/town/95bd64ac-982b-4c4c-8a09-f49c3f5eb3c6"
     },
@@ -3885,8 +3937,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-15",
       "verifiedAt": "2026-12-21",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/saas-field.md",
+      "answers": "https://answers.delivery/saas-field",
       "races": [],
       "office": "https://tablif.com/town/2cf31455-d060-4e2e-84b6-b75be946ba56"
     },
@@ -4106,8 +4158,8 @@
       "topic": "More products",
       "firstSeen": "2026-12-23",
       "verifiedAt": "2026-12-23",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/shorts-factory.md",
+      "answers": "https://answers.delivery/shorts-factory",
       "races": [],
       "office": "https://tablif.com/town/b2f8f7cd-95a9-4d34-a4b1-f68d99915db6"
     },
@@ -4215,8 +4267,8 @@
       "topic": "Data",
       "firstSeen": "2026-12-23",
       "verifiedAt": "2026-12-24",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/snugward.md",
+      "answers": "https://answers.delivery/snugward",
       "races": [],
       "office": "https://tablif.com/town/856eba0a-661d-4d9c-bdbf-039bb89c00c3"
     },
@@ -4280,8 +4332,8 @@
       "topic": "More products",
       "firstSeen": "2026-12-22",
       "verifiedAt": "2026-12-23",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/sondine.md",
+      "answers": "https://answers.delivery/sondine",
       "races": [],
       "office": "https://tablif.com/town/aa925d25-3a48-4479-a560-7028e9b3db78"
     },
@@ -4527,8 +4579,8 @@
       "topic": "More products",
       "firstSeen": "2026-12-23",
       "verifiedAt": "2026-12-24",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/submitbench.md",
+      "answers": "https://answers.delivery/submitbench",
       "races": [],
       "office": "https://tablif.com/town/162a6a5a-d4b1-4ffe-ada7-43d8042efef3"
     },
@@ -4737,6 +4789,19 @@
       "office": "https://tablif.com/town/6d170b5a-d8f0-4ce5-ae29-d14fb630aa24"
     },
     {
+      "id": "798264",
+      "name": "TheCompanyIndex",
+      "url": "https://thecompanyindex.com",
+      "tagline": null,
+      "topic": "Visual and media",
+      "firstSeen": "2026-12-27",
+      "verifiedAt": "2026-12-27",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/8a72bc27-0a76-4d5b-aeec-99d6f1e65a36"
+    },
+    {
       "id": "306605",
       "name": "ThoughtFerry",
       "url": "https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry",
@@ -4918,8 +4983,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-19",
       "verifiedAt": "2026-12-24",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/tools-list-hq.md",
+      "answers": "https://answers.delivery/tools-list-hq",
       "races": [],
       "office": "https://tablif.com/town/2f2af2c8-0bd8-42a8-978f-e73075a561e4"
     },
@@ -5592,6 +5657,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/93c4546e-08b9-47c8-b495-850ac90939c0"
+    },
+    {
+      "id": "732771",
+      "name": "XCLIPS",
+      "url": "https://github.com/Taidoe/XCLIPS",
+      "tagline": "Turn X videos into a full reels-style feed",
+      "topic": "Industry",
+      "firstSeen": "2026-12-25",
+      "verifiedAt": "2026-12-27",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/f8c44d67-0d9d-4694-b8c9-3726a8518ecb"
     },
     {
       "id": "598749",
