@@ -1,6 +1,6 @@
 # Visual and media
 
-33 verified products. Part of [Verified indie products](../README.md).
+34 verified products. Part of [Verified indie products](../README.md).
 
 - **[ABrush](https://abrush.ai/en)**: AI image generation inside Photoshop  
   [facts](../products/abrush.md) · [answers](https://answers.delivery/abrush) · [office](https://tablif.com/town/65888cbb-53ad-49ed-a495-fa03528ebce5)
@@ -24,6 +24,8 @@
   [facts](../products/grainform.md) · [answers](https://answers.delivery/grainform) · [office](https://tablif.com/town/26c4d635-b7a4-4bfb-a5dc-d08031304428)
 - **[Haphazard Martians](https://martians.playlandnam.space/)**: Build rovers. Crash rovers. Rovers are your friends now  
   [office](https://tablif.com/town/d0ad101b-4b8c-485b-896c-60c5734abfa7)
+- **[KlangKI – KI Song erstellen](https://kisongerstellen.com/)**: Create AI songs and music for free, without signing up.  
+  [office](https://tablif.com/town/b48e150e-2338-4aac-970f-bf245931e687)
 - **[Listen al-Gaib: Text to Speech](https://singgih.co/listen-al-gaib)**: Turn Any Book into an Offline Audiobook  
   [office](https://tablif.com/town/ba185fdf-3298-4a0d-9343-529c7988c48e)
 - **[Magi2AI](https://magi2ai.video)**: Generate short videos with dialogue and sound from text or images  

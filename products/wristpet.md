@@ -190,7 +190,9 @@ It is rated Everyone on Google Play. Setup and habit management happen in the ph
 - [A simpler Habitica alternative with a pet on your wrist](https://answers.delivery/wristpet/for-people-looking-for-a-habitica-alternative-that-is-)
 - [A Tamagotchi watch app that grows from your habits](https://answers.delivery/wristpet/for-people-searching-for-a-tamagotchi-watch-app-who-wa)
 - [A habit tracker app with a pet that grows as you go](https://answers.delivery/wristpet/habit-tracker-app-with-pet)
+- [How to use a habit tracker offline with no account](https://answers.delivery/wristpet/habit-tracker-offline)
 - [How to use a Wear OS habit tracker from your wrist](https://answers.delivery/wristpet/how-to-use-a-wear-os-habit-tracker-from-your-wrist)
+- [How to pick a streak app on Android that stays kind](https://answers.delivery/wristpet/streak-app-android)
 - [How to find a virtual pet app for adults that helps](https://answers.delivery/wristpet/virtual-pet-app-for-adults)
 
 ## Raced against well-known names

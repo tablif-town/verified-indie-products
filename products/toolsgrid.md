@@ -243,6 +243,7 @@ Yes. You can request a new tool through the Contact page or by emailing support&
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)
+- [How to convert multiple images to one PDF in a browser](https://answers.delivery/toolsgrid/convert-multiple-images-to-one-pdf)
 - [Fixing invalid JSON with a formatter and validator](https://answers.delivery/toolsgrid/fixing-invalid-json-with-a-formatter-and-validator)
 - [Job hunting with a cover letter for every application](https://answers.delivery/toolsgrid/for-job-seekers-who-need-a-resume-or-cover-letter-as-a)
 - [For writers who need Markdown turned into HTML](https://answers.delivery/toolsgrid/for-writers-developers-and-bloggers-who-need-markdown-)

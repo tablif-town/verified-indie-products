@@ -276,6 +276,18 @@ Inside your packs in the app. You open them from there instead of digging throug
 
 > keep everything grouped into useful packs instead of hunting through downloads and browser tabs
 
+### Do I need a browser to read what I saved?
+
+No. Saved material opens in the app's own offline Reader.
+
+> Open saved material in the offline Reader
+
+### Will automatic refresh run on a weak connection or low battery?
+
+Only when your settings allow. Refreshes wait for the connection, storage and battery conditions you choose.
+
+> Choose content to refresh automatically when your connection, storage and battery settings allow.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

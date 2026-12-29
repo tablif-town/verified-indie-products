@@ -162,6 +162,18 @@ By feel. The watch gives haptic feedback for success, failure, a rejected gestur
 
 > Haptic feedback for success, failure, rejection, and session status
 
+### Can I restore Pro on a new phone or watch?
+
+Yes. Purchases can be restored on compatible devices signed in with the Google Play account that bought Pro.
+
+> Purchases can be restored on compatible devices using the purchasing Google Play account.
+
+### Where do the webhook requests go?
+
+Only to the endpoints you set up, and only when you trigger an action. There is no developer-run server in the middle.
+
+> Webhook requests are sent only to endpoints you configure when you trigger an action.
+
 ## What it does not do
 
 - It doesn't do watch timers, launch watch apps or relay actions through the phone in this release.

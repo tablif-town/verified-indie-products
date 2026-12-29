@@ -1,8 +1,8 @@
 # Marketing and sales
 
-72 verified products. Part of [Verified indie products](../README.md).
+74 verified products. Part of [Verified indie products](../README.md).
 
-[A](#a) · [B](#b) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
+[A](#a) · [B](#b) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
 ## A
 
@@ -23,16 +23,16 @@
 - **[Appa List](https://appalist.com/)**: Find tools. Boost productivity.  
   [facts](../products/appa-list.md) · [answers](https://answers.delivery/appa-list) · [office](https://tablif.com/town/3fa48c64-aee8-4cfd-8562-9ad48ce8d12f)
 - **[Appsy Tools](https://appsytools.com/)**: Smarter Tools. Better Workflow.  
-  [office](https://tablif.com/town/6cc791ab-89c0-4d18-9957-91fd887b9de2)
+  [facts](../products/appsy-tools.md) · [answers](https://answers.delivery/appsy-tools) · [office](https://tablif.com/town/6cc791ab-89c0-4d18-9957-91fd887b9de2)
 - **[Ash list](https://ashlist.com/)**: Smarter Tools, Faster Workflow  
-  [office](https://tablif.com/town/8f98bbbe-a841-4673-95af-ee73aef0d70e)
+  [facts](../products/ash-list.md) · [answers](https://answers.delivery/ash-list) · [office](https://tablif.com/town/8f98bbbe-a841-4673-95af-ee73aef0d70e)
 - **[AuraLoop](https://www.aura.net.za/)**: Review discovery platform for genuine business reviews  
   [facts](../products/auraloop.md) · [answers](https://answers.delivery/auraloop) · [office](https://tablif.com/town/5d079c0a-f157-4023-b115-fa3fa0c651cd)
 
 ## B
 
 - **[Beam Tools](https://beamtools.com/)**: Tools That Power Progress.  
-  [office](https://tablif.com/town/0211fc9e-58b1-45ea-a150-fa98a031b885)
+  [facts](../products/beam-tools.md) · [answers](https://answers.delivery/beam-tools) · [office](https://tablif.com/town/0211fc9e-58b1-45ea-a150-fa98a031b885)
 - **[Best Tool Vault](https://besttoolvault.com/)**: Unlock Smarter Tools.  
   [office](https://tablif.com/town/f98990f3-d44e-4cae-8bc5-e170f4f391e0)
 
@@ -50,6 +50,8 @@
 
 ## F
 
+- **[FeedHire](https://feedhire.me/)**: Jobs from Reddit, Telegram & GitHub in one free feed  
+  [office](https://tablif.com/town/ff3088dd-804f-4811-b216-7f3df909ef8e)
 - **[Fismbot](https://fismbot.com/)**: AI-powered social content and email marketing platform  
   [facts](../products/fismbot.md) · [answers](https://answers.delivery/fismbot) · [office](https://tablif.com/town/0ef8d91c-5506-4a89-b059-f97f896294b0)
 - **[Flexlio 3.0](https://flexlio.co.uk/)**: Build, sync and export editable banner campaigns in Figma  
@@ -107,6 +109,11 @@
 - **[MotionUIKit](https://motionuikit.io/)**: The design engineer’s eye your AI agent never had  
   [office](https://tablif.com/town/052c22d8-8cbb-40a3-bcae-e4f827253ee4)
 
+## N
+
+- **[NearBot](https://nearbot.lockeddoor.ai/)**: 925,244 US businesses, 68 trades · 1,000,000+ AI visits · Fazier back-to-back &#35;1 · Free add: nearbotai.com/add  
+  [office](https://tablif.com/town/663b3d27-c779-48c8-b792-0997b2d45c77)
+
 ## O
 
 - **[Olympus Coder](https://github.com/martianacademy/olympus-coder)**: Open-source desktop & VPS workbench for 18+ AI coding agents  
@@ -133,7 +140,7 @@
 - **[SaaS Landmark](https://saaslandmark.com)**: Find software for planning, launching, and growing a business.  
   [facts](../products/saas-landmark.md) · [answers](https://answers.delivery/saas-landmark) · [office](https://tablif.com/town/2781e563-7e75-45f1-92c3-ebc41ef9f55a)
 - **[SaaS Networker](https://saasnetworker.com/)**: Connect to the Best SaaS Tools and Software Products Across  
-  [office](https://tablif.com/town/71febe25-9aab-4310-9d32-407f24a96168)
+  [facts](../products/saas-networker.md) · [answers](https://answers.delivery/saas-networker) · [office](https://tablif.com/town/71febe25-9aab-4310-9d32-407f24a96168)
 - **[SaaS Range](https://saasrange.com)**  
   [facts](../products/saas-range.md) · [answers](https://answers.delivery/saas-range) · [office](https://tablif.com/town/64b51d18-6cea-4915-addb-d45a2be24e07)
 - **[SaaSHunter](https://saashunter.si)**  
@@ -176,18 +183,18 @@
 - **[Tools Under Radar](https://toolsunderradar.com/)**: Discover Tomorrow’s Tools, Today.  
   [office](https://tablif.com/town/2dfd49bc-ff92-454f-8141-44c0527f809f)
 - **[Top Trend Tools](https://toptrendtools.com/)**: Curated tools that actually matter.  
-  [office](https://tablif.com/town/dccb0d4e-378a-41ec-ad2a-1a1d2a106c25)
+  [facts](../products/top-trend-tools.md) · [answers](https://answers.delivery/top-trend-tools) · [office](https://tablif.com/town/dccb0d4e-378a-41ec-ad2a-1a1d2a106c25)
 - **[Toshi List](https://toshilist.com/)**: Curated tools that actually matter.  
-  [office](https://tablif.com/town/5d18467d-c72b-45e2-a76c-8e3b953571d3)
+  [facts](../products/toshi-list.md) · [answers](https://answers.delivery/toshi-list) · [office](https://tablif.com/town/5d18467d-c72b-45e2-a76c-8e3b953571d3)
 - **[TrekSaaS](https://treksaas.com)**: Discover project planning, documentation and operations software for teams tackling multi-step work.  
   [office](https://tablif.com/town/0bce74b6-2f56-44ea-8101-ea065ac8c598)
 - **[Trustiner](https://trustiner.com/)**: Verified Tools. Trusted Results.  
-  [office](https://tablif.com/town/d9ff1194-3aba-4808-9f9d-d897b8e6ce08)
+  [facts](../products/trustiner.md) · [answers](https://answers.delivery/trustiner) · [office](https://tablif.com/town/d9ff1194-3aba-4808-9f9d-d897b8e6ce08)
 
 ## U
 
 - **[UniteList](https://unitelist.com)**  
-  [office](https://tablif.com/town/9fb7e653-a739-4037-8a7c-77ef64fe6e14)
+  [facts](../products/unitelist.md) · [answers](https://answers.delivery/unitelist) · [office](https://tablif.com/town/9fb7e653-a739-4037-8a7c-77ef64fe6e14)
 - **[Upbiddr](https://www.upbiddr.com/)**: Showcase your project with a free profile and Ranking Card  
   [facts](../products/upbiddr.md) · [answers](https://answers.delivery/upbiddr) · [race](https://darkhorsepick.com/devhunt-vs-betalist-vs-launching-next-for-free-dofollow-backlinks) · [race](https://darkhorsepick.com/linktree-vs-carrd-vs-lnk-bio-for-a-link-page-that-gets-you-found) · [office](https://tablif.com/town/b2f09e28-8dc3-4ed5-8b39-1e1c613ed755)
 

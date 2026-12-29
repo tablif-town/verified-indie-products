@@ -163,7 +163,7 @@
 - **[Stranger Slip](https://stranger-slip.vercel.app/)**: A retro thermal printer for anonymous stranger notes  
   [office](https://tablif.com/town/327819d9-751f-42c5-87e7-a0eb7707a2ad)
 - **[StudSheet](https://studsheet.com/)**: Measure the job, price it, and get the estimate signed  
-  [office](https://tablif.com/town/4ce02942-8393-4443-bc4f-d95165414d5b)
+  [facts](../products/studsheet.md) · [answers](https://answers.delivery/studsheet) · [office](https://tablif.com/town/4ce02942-8393-4443-bc4f-d95165414d5b)
 - **[Stylino GR](https://stylino.gr/)**: One search, every fashion store shipping to Greece  
   [facts](../products/stylino-gr.md) · [answers](https://answers.delivery/stylino-gr) · [office](https://tablif.com/town/296a7680-41d5-478d-8e76-36a75eda7d41)
 - **[SupaGym](https://supagym.app/)**: Gym management system for member and payment control  
@@ -190,7 +190,7 @@
 - **[Warehouse Racking and Shelving Systems – AME Racking Company](https://ameracking.sa)**  
   [office](https://tablif.com/town/0094763c-a4af-4629-97bc-216f469bb7ba)
 - **[WearRelay](https://play.google.com/store/apps/details?id=com.quazmoz.wearrelay)**: iPhone notifications on your Wear OS watch  
-  [office](https://tablif.com/town/c2002cce-3103-498a-9793-ce7fa8701a38)
+  [facts](../products/wearrelay.md) · [answers](https://answers.delivery/wearrelay) · [office](https://tablif.com/town/c2002cce-3103-498a-9793-ce7fa8701a38)
 - **[Whisper Web](https://whisperweb.art)**: Fast Online AI Speech-to-Text Transcription & Subtitle Generator in Your Browser  
   [facts](../products/whisper-web.md) · [answers](https://answers.delivery/whisper-web) · [office](https://tablif.com/town/a48d8826-4380-4e84-b6d5-5404225e3ab7)
 

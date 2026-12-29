@@ -186,6 +186,12 @@ Yes. The phone battery source shows the level and the charging state.
 
 > Phone battery: your phone's battery level and charging state.
 
+### Can a number fill a ring or an arc on the face?
+
+Yes, if your face has a slot for it. Ranged value and goal progress complications are supported.
+
+> Short text, long text, ranged value and goal progress complications, wherever your watch face supports them.
+
 ## What it does not do
 
 - It doesn't operate as a standalone watch application without an Android phone.
@@ -208,6 +214,7 @@ Yes. The phone battery source shows the level and the charging state.
 
 - [A GitHub Actions watcher that lives on your wrist](https://answers.delivery/wristbridge/github-actions-watcher)
 - [Home Assistant on a Galaxy Watch face, read at a glance](https://answers.delivery/wristbridge/home-assistant-galaxy-watch)
+- [How to customize a Galaxy Watch face with your own data](https://answers.delivery/wristbridge/how-to-customize-galaxy-watch-face)
 - [How to make a Wear OS custom tile with your own values](https://answers.delivery/wristbridge/how-to-make-a-wear-os-custom-tile-with-your-own-values)
 - [How to show phone battery on Wear OS watch face](https://answers.delivery/wristbridge/how-to-show-phone-battery-on-wear-os-watch-face)
 - [How to see your phone's charge on a Galaxy Watch](https://answers.delivery/wristbridge/show-phone-battery-on-galaxy-watch)

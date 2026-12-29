@@ -246,6 +246,7 @@ It works differently. Everyone answers the same question, and the answers are sh
 - [How to make a million euro, as people imagine it](https://answers.delivery/adisaan/how-to-make-a-million-euro)
 - [How to make a million from nothing, a plan template](https://answers.delivery/adisaan/how-to-make-a-million-from-nothing-a-plan-template)
 - [How to rest without feeling guilty on a day off](https://answers.delivery/adisaan/how-to-rest-without-feeling-guilty)
+- [How to tell someone something they don't want to hear](https://answers.delivery/adisaan/how-to-tell-someone-something-they-dont-want-to-hear)
 - [How to study how ordinary people imagine the future](https://answers.delivery/adisaan/read-open-ended-answers-on-how-people-imagine-the-future)
 - [Starting a project before you feel ready](https://answers.delivery/adisaan/starting-a-project-before-you-feel-ready)
 - [Where to answer a big life question in your own words](https://answers.delivery/adisaan/where-to-share-my-answer-to-a-big-life-question)

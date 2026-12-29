@@ -276,6 +276,18 @@ No. Core motion monitoring runs locally on the phone, with no account or MotionG
 
 > to unlock Pro features for 8 hours
 
+### What does the Wear OS Tile show?
+
+The phone's latest known MotionGuard status, so you can glance at your wrist instead of walking back to the phone.
+
+> view the phone's latest known MotionGuard status and access the status Tile
+
+### Does the free version buzz my watch when the alarm goes off?
+
+No. Wrist alerts after a trigger need Pro and watch notifications turned on. Free users can still see the status on the watch.
+
+> With Pro and watch notifications enabled, MotionGuard can send a best-effort wrist alert after a trigger.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.

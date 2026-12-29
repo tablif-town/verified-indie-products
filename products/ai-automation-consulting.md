@@ -384,6 +384,12 @@ No. GPU hardware only comes up when private inference is definitely part of the 
 
 > GPU hardware is only needed when private inference is definitely part of the engagement
 
+### Can the work happen inside our own AWS or Azure account?
+
+Yes, where possible. The work is done in the client's own environment, including AWS and Azure.
+
+> Work is done in the client's own environment where possible, including AWS, Azure, Kubernetes and Terraform
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.

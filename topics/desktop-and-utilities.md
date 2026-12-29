@@ -25,7 +25,7 @@
 - **[ChatUnwrapped](https://whatsapp-chat-wrapped.vercel.app/)**: Spotify Wrapped for your WhatsApp chats, 100% offline  
   [facts](../products/chatunwrapped.md) · [answers](https://answers.delivery/chatunwrapped) · [office](https://tablif.com/town/2a8277f7-ef48-4835-87c5-2edda87bdd95)
 - **[Color Glow](https://play.google.com/store/apps/details?id=com.colorglow)**: Your watch screen is a flashlight — white, warm, or color  
-  [office](https://tablif.com/town/f7b466cf-79db-4899-a3ee-86c7fddddcd7)
+  [facts](../products/color-glow.md) · [answers](https://answers.delivery/color-glow) · [office](https://tablif.com/town/f7b466cf-79db-4899-a3ee-86c7fddddcd7)
 - **[Concrete Cost Estimate](https://concretecostestimate.com)**: Free concrete cost calculator — yards, bags & total  
   [office](https://tablif.com/town/5eef28b5-48cc-4247-8ad1-a8153789bcb2)
 - **[Disk Census](https://diskcensus.com/)**: A Mac disk cleaner that works with your AI agents  

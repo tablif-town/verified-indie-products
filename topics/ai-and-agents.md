@@ -1,6 +1,6 @@
 # AI and agents
 
-32 verified products. Part of [Verified indie products](../README.md).
+33 verified products. Part of [Verified indie products](../README.md).
 
 - **[Aanyu](https://aanyu.app/)**: Free, ad-free browser games for preschoolers  
   [office](https://tablif.com/town/8a1ed3b1-c19d-498c-b7c4-3205e83e475b)
@@ -15,7 +15,7 @@
 - **[Ferrata Labs](https://www.ferratalabs.ai/)**: We build Enterprise AI agents that do the actual work  
   [facts](../products/ferrata-labs.md) · [answers](https://answers.delivery/ferrata-labs) · [office](https://tablif.com/town/40d5cb22-c5e0-4cbd-8c02-d24d28822507)
 - **[FidgetDrop](https://play.google.com/store/apps/details?id=com.quazmoz.fidgetdrop)**: Your phone is a fidget toy — 54 haptic fidgets, no ads  
-  [office](https://tablif.com/town/92f1d453-7818-4746-b3f2-010ad5a6003f)
+  [facts](../products/fidgetdrop.md) · [answers](https://answers.delivery/fidgetdrop) · [office](https://tablif.com/town/92f1d453-7818-4746-b3f2-010ad5a6003f)
 - **[FlowpyDisk](https://flowpydisk.com/)**: AI Workspaces for your teams  
   [facts](../products/flowpydisk.md) · [answers](https://answers.delivery/flowpydisk) · [office](https://tablif.com/town/1317d60e-d525-4eeb-9811-c3b2352607d2)
 - **[Foldif](https://foldif.com/)**: Turn your ChatGPT, Claude & Gemini chats into searchable knowledge  
@@ -35,7 +35,7 @@
 - **[Night Crew](https://nightcrewapp.com/)**: Keep your Mac awake only while coding agents work lid closed  
   [facts](../products/night-crew.md) · [answers](https://answers.delivery/night-crew) · [race](https://darkhorsepick.com/claude-code-remote-control-vs-happy-vs-termius-for-working-from-your-phone-with-the-mac-locked) · [race](https://darkhorsepick.com/keepingyouawake-vs-lungo-vs-theine-for-ai-coding-agents) · [office](https://tablif.com/town/960913f3-1fda-4e07-bb5f-8e54c91de4f3)
 - **[NoonLaunch](https://noonlaunch.com/)**: Free, weeklong product launches with lasting exposure and SEO boost  
-  [office](https://tablif.com/town/2b6f8c49-7139-4cd3-a16f-49434277b92a)
+  [facts](../products/noonlaunch.md) · [answers](https://answers.delivery/noonlaunch) · [office](https://tablif.com/town/2b6f8c49-7139-4cd3-a16f-49434277b92a)
 - **[Notra](https://www.usenotra.com/)**: Notra is a GEO tool that helps you rank in AI Search.  
   [facts](../products/notra.md) · [answers](https://answers.delivery/notra) · [office](https://tablif.com/town/f65bcc63-2ab0-479c-8f58-ab389dca4a60)
 - **[OkAiHub](https://okaihub.com/)**: AI tools: get discovered. Find what's next.  
@@ -44,6 +44,8 @@
   [facts](../products/optimator.md) · [answers](https://answers.delivery/optimator) · [office](https://tablif.com/town/c843adbe-29bc-4f88-8caa-4de2fa3f95e1)
 - **[Original free browser games (Warship Workshop, Bridge Stress](https://antgames.ai)**: Free original browser games (Warship Workshop, Bridge Stress Test, Scarecrow Smasher, Star Against the Dark) — no pay-to-win, no sign-up, plays in the browser.  
   [office](https://tablif.com/town/876aeaaf-4cdb-4957-927e-d44cf87aa284)
+- **[Pet Passport](https://www.pet-passport.in/)**: A private passport for your pet's whole life  
+  [office](https://tablif.com/town/41f5d4e0-784b-4d57-b05f-93811070ea2b)
 - **[Rivet](https://github.com/Kaiser0733/rivet)**: AI coding agent that runs on your Android phone  
   [facts](../products/rivet.md) · [answers](https://answers.delivery/rivet) · [office](https://tablif.com/town/ec550186-6d5d-49d1-a2c4-d4554cb30864)
 - **[Semlith](https://semlith.com/)**: Local search over your code and documents for AI agents.  
@@ -51,7 +53,7 @@
 - **[ShareAll](https://shareall.in/)**: Proposal, contract and invoice software for freelance  
   [facts](../products/shareall.md) · [answers](https://answers.delivery/shareall) · [office](https://tablif.com/town/1e81f7b7-5e4b-4612-bfbb-2a592888ed8d)
 - **[SkeletIQ](https://skeletiq.com/)**: Turn an idea or a repo into a spec your AI agent can follow  
-  [office](https://tablif.com/town/2bd5dfa8-d733-4b5d-90e6-be539f8fdd25)
+  [facts](../products/skeletiq.md) · [answers](https://answers.delivery/skeletiq) · [office](https://tablif.com/town/2bd5dfa8-d733-4b5d-90e6-be539f8fdd25)
 - **[SocialSpider AI](https://socialspider.ai/)**: Create, schedule, and grow social content with AI  
   [facts](../products/socialspider-ai.md) · [answers](https://answers.delivery/socialspider-ai) · [office](https://tablif.com/town/804f38c0-22bc-4939-add1-9c1a80a4791b)
 - **[Sofuu](https://sofuu.xyz/)**: The general purpose Runtime for AI  

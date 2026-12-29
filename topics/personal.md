@@ -1,6 +1,6 @@
 # Personal
 
-53 verified products. Part of [Verified indie products](../README.md).
+54 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [Y](#y)
 
@@ -11,7 +11,7 @@
 - **[AIPICKS.CA](https://aipicks.ca/)**: AI Sports Picks & AI Betting Predictions for UFC, NHL. more  
   [race](https://darkhorsepick.com/rithmm-vs-edge-ai-vs-ai-tennis-predictions-for-pay-per-pick-table-tennis) · [office](https://tablif.com/town/bd685820-e79a-4e74-bde2-834d573c8f4c)
 - **[Arthavi](https://arthavi.com/)**: Arthavi is a free, privacy-first portfolio tracker built for Indian families to monitor investments and net worth in one dashboard. I NPS, PMS/AIF, ULIPs & more  
-  [office](https://tablif.com/town/86e8f79b-011e-4654-806a-813a77212809)
+  [facts](../products/arthavi.md) · [answers](https://answers.delivery/arthavi) · [office](https://tablif.com/town/86e8f79b-011e-4654-806a-813a77212809)
 
 ## B
 
@@ -40,7 +40,7 @@
 - **[DailyClue](https://dailyclue.fun/)**: Three free daily puzzles. Play each once a day.  
   [facts](../products/dailyclue.md) · [answers](https://answers.delivery/dailyclue) · [race](https://darkhorsepick.com/nerdle-vs-puzzmo-vs-weaver-games-for-no-signup-daily-puzzles) · [office](https://tablif.com/town/4253f0a0-dc41-4c5f-bd54-693cdb7accda)
 - **[DriftCue](https://play.google.com/store/apps/details?id=com.quazmoz.driftcue)**: Gentle posture cues when your phone angle drifts too low  
-  [office](https://tablif.com/town/0481085f-7f00-4820-b59a-93bebdd41dee)
+  [facts](../products/driftcue.md) · [answers](https://answers.delivery/driftcue) · [office](https://tablif.com/town/0481085f-7f00-4820-b59a-93bebdd41dee)
 
 ## E
 
@@ -91,6 +91,8 @@
   [facts](../products/mars-rally-championship.md) · [answers](https://answers.delivery/mars-rally-championship) · [office](https://tablif.com/town/195b035d-bd14-45af-bd0b-fac7463736ae)
 - **[Meet Anvi](https://meetanvi.com/)**: Fun offline preschool learning  
   [facts](../products/meet-anvi.md) · [answers](https://answers.delivery/meet-anvi) · [office](https://tablif.com/town/6d114838-9071-4992-b04c-80ad4b1abe1c)
+- **[MoreGlyph](https://moreglyph.app/)**: 10,339 animated icons, one shortcut away  
+  [office](https://tablif.com/town/2aa6b3e8-9927-47b2-afa9-d69582409703)
 
 ## N
 
@@ -109,7 +111,7 @@
 - **[PoseLoop](https://poseloop.app)**  
   [facts](../products/poseloop.md) · [answers](https://answers.delivery/poseloop) · [office](https://tablif.com/town/ebd379f8-2d20-4739-a60b-5aa5a0c4947c)
 - **[PrismDesk](https://prismdesk.app/)**: A second monitor and PC dashboard from your Android device  
-  [office](https://tablif.com/town/d5b43745-01b4-4547-bd11-7b492f3d0dda)
+  [facts](../products/prismdesk.md) · [answers](https://answers.delivery/prismdesk) · [office](https://tablif.com/town/d5b43745-01b4-4547-bd11-7b492f3d0dda)
 
 ## Q
 

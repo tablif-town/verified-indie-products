@@ -1,12 +1,12 @@
-# FreeToolWise PDF Redact
+# AI Prompt PII Redactor
 
-True permanent PDF redaction in browser RAM — zero uploads
+Mask secrets before pasting into ChatGPT & Claude locally
 
-- **Site:** [freetoolwise.com/tools/pdf-redact](https://www.freetoolwise.com/tools/pdf-redact)
+- **Site:** [freetoolwise.com/tools/ai-prompt-pii-redactor](https://www.freetoolwise.com/tools/ai-prompt-pii-redactor)
 - **Topic:** [Developer](../topics/developer.md)
 - **Ownership verified:** 2026-11-27
 
-Drawing a black box over PDF text leaves hidden text copy-pasteable underneath. FreeToolWise PDF Redact permanently burns redacted areas into rasterized pages right inside your browser RAM using pdf-lib and HTML5 Canvas — zero cloud uploads, zero watermarks, and no account required. Part of FreeToolWise's 11-tool zero-upload PDF suite (Compress, Merge, Split, Unlock, Protect) and 274+ free privacy-first browser tools.
+Mask emails, API keys, passwords, credit cards, and client names locally in your browser before pasting prompts into ChatGPT, Claude, or Gemini — then restore real values in 1 click. Runs 100% client-side with zero server uploads, no account signup, and no paywalls.
 
 ## Quick answers
 

@@ -1,8 +1,8 @@
 # Work and office
 
-43 verified products. Part of [Verified indie products](../README.md).
+47 verified products. Part of [Verified indie products](../README.md).
 
-[A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [I](#i) · [K](#k) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [Z](#z)
 
 ## A
 
@@ -11,7 +11,7 @@
 - **[Andro.io MCP](https://mcp.andro.io/)**: Google Play app data for your Claude or ChatGPT agent  
   [facts](../products/androio-mcp.md) · [answers](https://answers.delivery/androio-mcp) · [office](https://tablif.com/town/570a5c61-14d6-4b42-9986-7651448fec9d)
 - **[App Maproom](https://appmaproom.com)**  
-  [office](https://tablif.com/town/d542e724-9507-45a0-972f-e6c9a6fa5e5f)
+  [facts](../products/app-maproom.md) · [answers](https://answers.delivery/app-maproom) · [office](https://tablif.com/town/d542e724-9507-45a0-972f-e6c9a6fa5e5f)
 - **[Ariftly](https://ariftly.io)**  
   [facts](../products/ariftly.md) · [answers](https://answers.delivery/ariftly) · [office](https://tablif.com/town/cdaea6e9-893f-48af-b0b0-520b6847a6ea)
 - **[Assay](https://getassay.io/)**: Every call gets caught, in or out. What matters gets through  
@@ -20,7 +20,7 @@
 ## B
 
 - **[Birthday Song With Name](https://birthdaysongwithname.com)**  
-  [office](https://tablif.com/town/ffe31a78-2b99-4239-8209-98c532a2166a)
+  [facts](../products/birthday-song-with-name.md) · [answers](https://answers.delivery/birthday-song-with-name) · [office](https://tablif.com/town/ffe31a78-2b99-4239-8209-98c532a2166a)
 - **[BookingMachine](https://bookingmachine.io/)**: Quote-first booking for local service businesses  
   [facts](../products/bookingmachine.md) · [answers](https://answers.delivery/bookingmachine) · [office](https://tablif.com/town/d236d431-56ab-41b7-8f83-2a23a5522ad4)
 - **[Buy This Square](https://buythissquare.com)**  
@@ -63,6 +63,11 @@
   [facts](../products/glacier-rush.md) · [answers](https://answers.delivery/glacier-rush) · [office](https://tablif.com/town/763286ba-9e3c-4278-8b3a-e2cf267a43a5)
 - **[Good AI Tools](https://goodaitools.com)**  
   [office](https://tablif.com/town/bc866b99-bab4-4540-9b5c-96efcc23e1c6)
+
+## H
+
+- **[HappyWan Prime](https://happywan-prime.com)**: Independent AI studio for 4–15 second video shots with sound, unaffiliated with Alibaba.  
+  [office](https://tablif.com/town/29963cd6-4aac-4e9c-8d7c-c45902969767)
 
 ## I
 
@@ -107,6 +112,8 @@
 
 - **[Road to Area 51 Wiki](https://roadtoarea51.net)**  
   [facts](../products/road-to-area-51-wiki.md) · [answers](https://answers.delivery/road-to-area-51-wiki) · [office](https://tablif.com/town/10378009-bb51-437b-8820-08a2aae749a4)
+- **[Rosply 2](https://rosply.com/)**: Talk to your PC and watch it do the work  
+  [office](https://tablif.com/town/a48ab40a-e854-41de-9a42-bca74b3b570a)
 
 ## S
 
@@ -118,6 +125,8 @@
   [office](https://tablif.com/town/a88901b4-3aab-4a3e-88b5-189b693d0f63)
 - **[Strac Comply](https://comply.strac.io/)**: Get SOC 2 without the sales call  
   [facts](../products/strac-comply.md) · [answers](https://answers.delivery/strac-comply) · [office](https://tablif.com/town/09f8cbba-e508-4cd6-b640-b21c8d503e96)
+- **[Supportium](https://supportium.itsthesa.com/)**: Now open source: a support bot that points at the button  
+  [office](https://tablif.com/town/4e3a053d-0a45-4af0-afcc-30c05b98509e)
 
 ## T
 
@@ -137,3 +146,8 @@
   [facts](../products/website-accessibility-checker.md) · [answers](https://answers.delivery/website-accessibility-checker) · [office](https://tablif.com/town/28798c36-a06e-463f-ad93-4abb80de2b87)
 - **[Would You Rather: a form that listens](https://wyr.humanbit.in/)**: Build forms with voice. No typing required.  
   [facts](../products/would-you-rather-a-form-that-listens.md) · [answers](https://answers.delivery/would-you-rather-a-form-that-listens) · [office](https://tablif.com/town/37a1521c-9855-4078-8f8f-1e05e9552e49)
+
+## Z
+
+- **[Zipline](https://zipline.fast)**  
+  [office](https://tablif.com/town/b38815ed-99d8-478a-9e97-85bfc35f5eea)

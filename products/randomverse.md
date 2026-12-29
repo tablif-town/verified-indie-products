@@ -383,6 +383,12 @@ No. The feed is not personalized, so there is nothing to train.
 
 > without popularity contests or personalized feeds
 
+### Will I mostly see people I already know?
+
+No. The point is to come across people and moments you would probably not meet otherwise.
+
+> Come across people, perspectives, and moments you would probably never encounter otherwise.
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.

@@ -3,7 +3,7 @@
 8 verified products. Part of [Verified indie products](../README.md).
 
 - **[App Indexer Hub](https://appindexerhub.com)**  
-  [office](https://tablif.com/town/2eaf88c7-1262-46bb-98cf-e2ad750785ee)
+  [facts](../products/app-indexer-hub.md) · [answers](https://answers.delivery/app-indexer-hub) · [office](https://tablif.com/town/2eaf88c7-1262-46bb-98cf-e2ad750785ee)
 - **[GeoAlarm](https://play.google.com/store/apps/details?id=com.relacosm.geospatialalarm)**: Fell asleep on the bus? Wake up at your stop  
   [facts](../products/geoalarm.md) · [answers](https://answers.delivery/geoalarm) · [office](https://tablif.com/town/375f56b4-1f47-439e-adfb-1558070aa60a)
 - **[GhostMail](https://ghostquantum.loc.cc/ghostmail.html)**: Building GhostMail — self-hosted email you pay for once, on your own server.  

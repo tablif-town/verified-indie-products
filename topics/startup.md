@@ -1,6 +1,6 @@
 # Startup
 
-13 verified products. Part of [Verified indie products](../README.md).
+14 verified products. Part of [Verified indie products](../README.md).
 
 - **[AIOHM White Label](https://aiohm.org/white-label)**: White-label AI marketing platform for agencies and consultants  
   [facts](../products/aiohm-white-label.md) · [answers](https://answers.delivery/aiohm-white-label) · [office](https://tablif.com/town/326181bd-56b5-411d-992b-2caa23d335e8)
@@ -14,6 +14,8 @@
   [facts](../products/client-finch.md) · [answers](https://answers.delivery/client-finch) · [office](https://tablif.com/town/591720df-e471-47a0-ba8c-886774eb3c05)
 - **[CueSaaS](https://cuesaas.com)**  
   [office](https://tablif.com/town/d0a9be5c-7181-4921-a1bc-fa224a452d3b)
+- **[Exify Budget & Expense Tracker](http://tryexify.com/)**: Track expenses in 150+ currencies with live exchange rates. Set category budgets, share a team workspace and export PDF or CSV reports. Free, no ads.  
+  [office](https://tablif.com/town/c987c936-6d2c-43f0-8af5-b7c331f545ca)
 - **[Freveo](https://freveo.app/)**: A freelancer workspace that won’t let you start unpaid work  
   [facts](../products/freveo.md) · [answers](https://answers.delivery/freveo) · [race](https://darkhorsepick.com/indy-vs-moxie-vs-plutio-for-getting-paid-before-work-starts) · [office](https://tablif.com/town/09b87829-8829-413d-bbbe-b68e0e666573)
 - **[Gitfolio 2.0](https://gitfolio.in/)**: Turn your GitHub into a personal portfolio in seconds.  

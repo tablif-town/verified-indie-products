@@ -338,6 +338,7 @@ Yes. The painters category covers walls, ceilings and villas, and its card shows
 - [How to hire a freelance interior designer in Riyadh](https://answers.delivery/laqeeni/how-to-hire-a-freelance-interior-designer-in-riyadh)
 - [Local services to book before you move into a new home](https://answers.delivery/laqeeni/local-services-to-book-before-you-move-into-a-new-home)
 - [How to book pest control in Riyadh and compare prices](https://answers.delivery/laqeeni/pest-control-riyadh-price)
+- [How to find water tank cleaning in Riyadh](https://answers.delivery/laqeeni/water-tank-cleaning-riyadh)
 
 ## Raced against well-known names
 

@@ -353,6 +353,7 @@ Yes. CYOA is one of the modes, next to Director and Roleplay.
 - [How to try another story choice without losing the first](https://answers.delivery/the-codex-ai/branch-an-ai-roleplay-story-to-try-a-different-choice)
 - [Character card examples to fill in before you play](https://answers.delivery/the-codex-ai/character-card-examples-to-fill-in-before-you-play)
 - [For writers who want to turn AI scenes into a manuscript](https://answers.delivery/the-codex-ai/for-fiction-writers-who-want-to-turn-ai-assisted-scene)
+- [For writers who want an AI story illustration generator](https://answers.delivery/the-codex-ai/for-people-who-search-for-an-ai-story-illustration-gen)
 - [For SillyTavern users who want a browser-based setup](https://answers.delivery/the-codex-ai/for-sillytavern-users-who-want-their-characters-and-lo)
 - [How to bring a SillyTavern lorebook into your browser](https://answers.delivery/the-codex-ai/how-to-bring-a-sillytavern-lorebook-into-your-browser)
 - [How to connect your own API key for AI roleplay](https://answers.delivery/the-codex-ai/how-to-connect-your-own-api-key-for-ai-roleplay)

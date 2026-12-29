@@ -174,6 +174,18 @@ Only for a short, visible session. Each listening session is bounded, and you ca
 
 > each listening session is bounded and user-visible
 
+### Does it know when the match is over?
+
+Yes. The scoring engine handles games, sets and match completion.
+
+> Match completion
+
+### Are the buttons big enough to hit between points?
+
+Yes. The touch controls are large on-watch buttons for giving a point to either player.
+
+> RallyCue remains a complete tennis scorekeeper with large on-watch controls for awarding a point to either player.
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.

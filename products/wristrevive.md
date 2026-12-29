@@ -402,6 +402,18 @@ It needs a supported Wear OS watch, and the listing does not name models. Open t
 
 > A supported Wear OS watch is required for battery measurements.
 
+### Should I choose the 12-hour or the 24-hour scan?
+
+Take 24 hours if you want a full day and night in one result. Twelve is enough when you only want to look at the day or the night.
+
+> Choose a 12-hour or 24-hour scan to examine battery behavior over time.
+
+### Does a comparison show how big the difference was?
+
+Yes. You see the drain rates, the size of the difference and how confident the result is.
+
+> Review the observed drain rates, size of the difference and confidence in the result.
+
 ## What it does not do
 
 - It doesn't repair an ageing battery.

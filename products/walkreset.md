@@ -188,8 +188,10 @@ Not on the free routine, which only runs from 08:00 to 22:00. With Pro you set y
 
 - [How to take a 5 minute walk every 30 minutes](https://answers.delivery/walkreset/5-minute-walk-every-30-minutes)
 - [For people who want an hourly reminder to move](https://answers.delivery/walkreset/for-people-looking-for-an-hourly-reminder-to-move-on-t)
+- [Getting a reminder to stand up at work that sticks](https://answers.delivery/walkreset/getting-a-reminder-to-stand-up-at-work-that-sticks)
 - [How to break up sitting all day at a desk](https://answers.delivery/walkreset/how-to-break-up-sitting-all-day)
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)
+- [How to set up a walking reminder app on Wear OS](https://answers.delivery/walkreset/how-to-set-up-a-walking-reminder-app-on-wear-os)
 - [How to set a reminder to get up from the computer](https://answers.delivery/walkreset/reminder-to-get-up-from-computer)
 - [How to pick a stand up reminder app you won't ignore](https://answers.delivery/walkreset/stand-up-reminder-app)
 - [How to get a free walking reminder on your watch](https://answers.delivery/walkreset/walking-reminder-app-free)
