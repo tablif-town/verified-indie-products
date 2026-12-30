@@ -288,6 +288,12 @@ No. Wrist alerts after a trigger need Pro and watch notifications turned on. Fre
 
 > With Pro and watch notifications enabled, MotionGuard can send a best-effort wrist alert after a trigger.
 
+### Where is MotionGuard meant to be used?
+
+Anywhere you leave the phone and walk off for a bit, like a desk, a charger, a hotel nightstand or a shared workspace.
+
+> Leave your phone on a desk, charger, hotel nightstand, or shared workspace and arm MotionGuard before you step away.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.
@@ -322,6 +328,7 @@ No. Wrist alerts after a trigger need Pro and watch notifications turned on. Fre
 - [Keeping hands off a phone on a shared office desk](https://answers.delivery/motionguard/keeping-hands-off-a-phone-on-a-shared-office-desk)
 - [Leaving a phone on a library desk during exam week](https://answers.delivery/motionguard/leaving-a-phone-on-a-library-desk-during-exam-week)
 - [How to leave your phone charging on a desk and step away](https://answers.delivery/motionguard/motion-detector-alarm-for-android-phone)
+- [How to get a phone alarm without location or camera access](https://answers.delivery/motionguard/phone-alarm-app-without-location-permission)
 - [How to make your phone sound an alarm if someone moves it](https://answers.delivery/motionguard/phone-alarm-if-moved)
 - [How to find a phone motion alarm that needs no account](https://answers.delivery/motionguard/phone-motion-alarm-app-android)
 - [What to check before you install a phone alarm app](https://answers.delivery/motionguard/what-to-check-before-you-install-a-phone-alarm-app)

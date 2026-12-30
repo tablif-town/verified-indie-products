@@ -48,6 +48,10 @@ No, FidgetDrop operates without user accounts or tracking scripts. Saved setting
 
 - [How to keep your hands busy with Android haptics](https://answers.delivery/fidgetdrop/haptic-fidget-app-for-android)
 
+## Raced against well-known names
+
+- [Fidgetry vs Taptico vs Antistress for Keep your hands busy with taps, clicks and spins you can feel, and the dark horse](https://darkhorsepick.com/fidgetry-vs-taptico-vs-antistress-for-haptic-fidget-toys-on-android)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/92f1d453-7818-4746-b3f2-010ad5a6003f)

@@ -13,7 +13,7 @@
 - **[Client Finch](https://clientfinch.co.uk/)**: Discover UK businesses with actionable website opportunities  
   [facts](../products/client-finch.md) · [answers](https://answers.delivery/client-finch) · [office](https://tablif.com/town/591720df-e471-47a0-ba8c-886774eb3c05)
 - **[CueSaaS](https://cuesaas.com)**  
-  [office](https://tablif.com/town/d0a9be5c-7181-4921-a1bc-fa224a452d3b)
+  [facts](../products/cuesaas.md) · [answers](https://answers.delivery/cuesaas) · [office](https://tablif.com/town/d0a9be5c-7181-4921-a1bc-fa224a452d3b)
 - **[Exify Budget & Expense Tracker](http://tryexify.com/)**: Track expenses in 150+ currencies with live exchange rates. Set category budgets, share a team workspace and export PDF or CSV reports. Free, no ads.  
   [office](https://tablif.com/town/c987c936-6d2c-43f0-8af5-b7c331f545ca)
 - **[Freveo](https://freveo.app/)**: A freelancer workspace that won’t let you start unpaid work  

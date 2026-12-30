@@ -389,6 +389,12 @@ No. The point is to come across people and moments you would probably not meet o
 
 > Come across people, perspectives, and moments you would probably never encounter otherwise.
 
+### What do I do if my post has a typo?
+
+Delete it and share it again. A published post cannot be edited.
+
+> users cannot edit posts once published, but can delete them entirely
+
 ## What it does not do
 
 - It doesn't let you edit a post after it is published.
@@ -417,6 +423,7 @@ No. The point is to come across people and moments you would probably not meet o
 - [Discover content outside your usual social media bubble](https://answers.delivery/randomverse/for-people-who-are-tired-of-feeds-tailored-to-what-the)
 - [Sharing photos and writing without chasing likes](https://answers.delivery/randomverse/for-people-who-share-photos-videos-or-short-writing-fo)
 - [Getting your posts seen when you have no followers](https://answers.delivery/randomverse/get-my-posts-seen-without-followers)
+- [How to break out of a filter bubble on social media](https://answers.delivery/randomverse/how-to-break-out-of-a-filter-bubble)
 - [How to get started on a random social media app](https://answers.delivery/randomverse/how-to-get-started-on-a-random-social-media-app)
 - [How to keep the discovered posts you want to see again](https://answers.delivery/randomverse/how-to-keep-the-random-posts-you-want-to-see-again)
 - [How to read everyday posts from people in other countries](https://answers.delivery/randomverse/how-to-see-everyday-posts-from-people-in-other-countries)

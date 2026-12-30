@@ -451,6 +451,7 @@ Yes. You see the drain rates, the size of the difference and how confident the r
 - [How to test Galaxy Watch battery drain overnight](https://answers.delivery/wristrevive/how-to-test-galaxy-watch-battery-drain-overnight)
 - [How to tell a worn watch battery from a settings problem](https://answers.delivery/wristrevive/is-my-smartwatch-battery-worn-out-or-is-it-my-settings)
 - [How to measure LTE smartwatch battery life yourself](https://answers.delivery/wristrevive/lte-smartwatch-battery-life)
+- [How to find the cause of OnePlus Watch 3 battery drain](https://answers.delivery/wristrevive/oneplus-watch-3-battery-drain)
 - [How to track down Pixel Watch battery drain](https://answers.delivery/wristrevive/pixel-watch-battery-drain)
 - [Samsung smartwatch battery saving tips to test](https://answers.delivery/wristrevive/samsung-smartwatch-battery-saving-tips-to-test)
 - [Check the evidence before you factory reset your watch](https://answers.delivery/wristrevive/should-i-factory-reset-my-smartwatch-to-fix-battery-drain)

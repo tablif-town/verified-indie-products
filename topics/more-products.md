@@ -5,7 +5,7 @@
 - **[App Hub List](https://apphublist.com)**: Find SaaS tools, web apps, and digital products by category, price, and use case.  
   [facts](../products/app-hub-list.md) · [answers](https://answers.delivery/app-hub-list) · [office](https://tablif.com/town/533af7c8-ce4c-4f92-9490-e83d4be6c797)
 - **[audx](https://audx.site/)**: UI Sound Effects for React & Web Apps  
-  [office](https://tablif.com/town/9d343dc9-2e19-4074-9239-a3377b1ad422)
+  [facts](../products/audx.md) · [answers](https://answers.delivery/audx) · [office](https://tablif.com/town/9d343dc9-2e19-4074-9239-a3377b1ad422)
 - **[BYDFi](https://bydfi.com)**: BYDFi brings cryptocurrency markets, price charts and trading tools together on web and mobile.  
   [office](https://tablif.com/town/578fec1d-e925-4a78-9579-7b41348460d4)
 - **[Cala HQ](https://calahq.com/)**: Simple time-off tracking for small teams  

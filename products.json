@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-29",
-  "count": 420,
+  "updated": "2026-12-30",
+  "count": 426,
   "products": [
     {
       "id": "574045",
@@ -379,6 +379,19 @@
       "office": "https://tablif.com/town/314d3f98-61c2-4561-a9eb-456207a5fd75"
     },
     {
+      "id": "823315",
+      "name": "App Discoveries",
+      "url": "https://appdiscoveries.com",
+      "tagline": null,
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/36aad8c1-1f80-4dad-aad7-bd7ed6d6c7ea"
+    },
+    {
       "id": "727563",
       "name": "App Hub List",
       "url": "https://apphublist.com",
@@ -547,8 +560,8 @@
       "topic": "More products",
       "firstSeen": "2026-12-23",
       "verifiedAt": "2026-12-25",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/audx.md",
+      "answers": "https://answers.delivery/audx",
       "races": [],
       "office": "https://tablif.com/town/9d343dc9-2e19-4074-9239-a3377b1ad422"
     },
@@ -770,8 +783,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-26",
       "verifiedAt": "2026-12-26",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/buy-this-square.md",
+      "answers": "https://answers.delivery/buy-this-square",
       "races": [],
       "office": "https://tablif.com/town/37eef4e5-d760-40cb-a10a-4f8b3d1872c3"
     },
@@ -1097,7 +1110,7 @@
     {
       "id": "794728",
       "name": "Concrete Cost Estimate",
-      "url": "https://concretecostestimate.com",
+      "url": "https://concretecostestimate.com/",
       "tagline": "Free concrete cost calculator — yards, bags & total",
       "topic": "Desktop and utilities",
       "firstSeen": "2026-12-27",
@@ -1156,7 +1169,12 @@
       "verifiedAt": "2026-12-24",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/countcue.md",
       "answers": "https://answers.delivery/countcue",
-      "races": [],
+      "races": [
+        {
+          "title": "Google Clock vs MultiTimer vs Multi Timer for Run several named timers on your wrist and know which one ended, and the dark horse",
+          "url": "https://darkhorsepick.com/google-clock-vs-multitimer-vs-multi-timer-for-several-timers-on-a-wear-os-watch"
+        }
+      ],
       "office": "https://tablif.com/town/f0fa9ff4-4fc5-4c90-ac16-5ecbf61f9732"
     },
     {
@@ -1180,8 +1198,8 @@
       "topic": "Startup",
       "firstSeen": "2026-12-26",
       "verifiedAt": "2026-12-26",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/cuesaas.md",
+      "answers": "https://answers.delivery/cuesaas",
       "races": [],
       "office": "https://tablif.com/town/d0a9be5c-7181-4921-a1bc-fa224a452d3b"
     },
@@ -1358,7 +1376,12 @@
       "verifiedAt": "2026-12-24",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/driftcue.md",
       "answers": "https://answers.delivery/driftcue",
-      "races": [],
+      "races": [
+        {
+          "title": "Upright GO 2 vs SitApp vs Posture Pal for Get a nudge about your posture on an Android phone without extra gear, and the dark horse",
+          "url": "https://darkhorsepick.com/upright-go-2-vs-sitapp-vs-posture-pal-for-posture-reminders-on-an-android-phone"
+        }
+      ],
       "office": "https://tablif.com/town/0481085f-7f00-4820-b59a-93bebdd41dee"
     },
     {
@@ -1603,7 +1626,12 @@
       "verifiedAt": "2026-12-24",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/fidgetdrop.md",
       "answers": "https://answers.delivery/fidgetdrop",
-      "races": [],
+      "races": [
+        {
+          "title": "Fidgetry vs Taptico vs Antistress for Keep your hands busy with taps, clicks and spins you can feel, and the dark horse",
+          "url": "https://darkhorsepick.com/fidgetry-vs-taptico-vs-antistress-for-haptic-fidget-toys-on-android"
+        }
+      ],
       "office": "https://tablif.com/town/92f1d453-7818-4746-b3f2-010ad5a6003f"
     },
     {
@@ -1837,8 +1865,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-10",
       "verifiedAt": "2026-12-26",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freepdfworld.md",
+      "answers": "https://answers.delivery/freepdfworld",
       "races": [],
       "office": "https://tablif.com/town/682c8bd3-d2a2-46ae-8a77-49a2e54b5d6f"
     },
@@ -1990,8 +2018,8 @@
       "topic": "Data",
       "firstSeen": "2026-12-23",
       "verifiedAt": "2026-12-25",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/glide.md",
+      "answers": "https://answers.delivery/glide",
       "races": [],
       "office": "https://tablif.com/town/c7ab6788-16e1-4c72-a9a5-186c2c3e914f"
     },
@@ -2016,8 +2044,8 @@
       "topic": "Work and office",
       "firstSeen": "2026-12-26",
       "verifiedAt": "2026-12-26",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/good-ai-tools.md",
+      "answers": "https://answers.delivery/good-ai-tools",
       "races": [],
       "office": "https://tablif.com/town/bc866b99-bab4-4540-9b5c-96efcc23e1c6"
     },
@@ -2185,8 +2213,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-10-25",
       "verifiedAt": "2026-12-26",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/hunt-for-tools.md",
+      "answers": "https://answers.delivery/hunt-for-tools",
       "races": [],
       "office": "https://tablif.com/town/504188ff-0d44-4426-b87b-37929f9e1395"
     },
@@ -2233,7 +2261,7 @@
       "id": "322040",
       "name": "Image Compressor Now",
       "url": "https://imagecompressornow.com/",
-      "tagline": "Compress images free in your browser. Nothing is uploaded.",
+      "tagline": "Compress JPG, PNG, WebP & HEIC free in your browser.",
       "topic": "Work and office",
       "firstSeen": "2026-11-18",
       "verifiedAt": "2026-11-27",
@@ -2534,6 +2562,19 @@
       "answers": "https://answers.delivery/latest-ai-updates",
       "races": [],
       "office": "https://tablif.com/town/7638cf3e-cba7-4a43-9e7f-a071e38a7c17"
+    },
+    {
+      "id": "833867",
+      "name": "Launch Outpost",
+      "url": "https://launchoutpost.com",
+      "tagline": null,
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-30",
+      "verifiedAt": "2026-12-30",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/43833b02-d4aa-4e5a-b1ee-6357ab32abcc"
     },
     {
       "id": "576467",
@@ -2964,6 +3005,19 @@
       "answers": null,
       "races": [],
       "office": "https://tablif.com/town/052c22d8-8cbb-40a3-bcae-e4f827253ee4"
+    },
+    {
+      "id": "763065",
+      "name": "Mr Bugsy",
+      "url": "https://mr-bugsy.vercel.app/",
+      "tagline": "Pre-launch checks for vibe-coded apps",
+      "topic": "AI and agents",
+      "firstSeen": "2026-12-26",
+      "verifiedAt": "2026-12-29",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/919fc4c2-2333-4458-9546-3d237033303b"
     },
     {
       "id": "586654",
@@ -4138,6 +4192,19 @@
       "office": "https://tablif.com/town/bda73373-86cf-4c0c-8979-d15adfa75c6e"
     },
     {
+      "id": "328129",
+      "name": "SaaS Scanner",
+      "url": "https://saasscanner.com/",
+      "tagline": "Scan the SaaS Market to Find the Best Software Tools and Pro",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-19",
+      "verifiedAt": "2026-12-30",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/f4c086ab-646c-4477-95f5-0a4b19f9953b"
+    },
+    {
       "id": "248009",
       "name": "SaaSHunter",
       "url": "https://saashunter.si",
@@ -4429,6 +4496,19 @@
       "office": "https://tablif.com/town/cf9d52e3-bd7c-4ed0-9522-0662efee26df"
     },
     {
+      "id": "315059",
+      "name": "Solver Tools",
+      "url": "https://solvertools.com/",
+      "tagline": "Smart Tools for Everyday Problems.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-15",
+      "verifiedAt": "2026-12-30",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/bf866a81-0735-47be-a11d-e4340917bb3c"
+    },
+    {
       "id": "181194",
       "name": "Somnus",
       "url": "https://somnus.world/",
@@ -4466,6 +4546,19 @@
       "answers": "https://answers.delivery/soultype",
       "races": [],
       "office": "https://tablif.com/town/ef197c70-a65f-4ba4-abbd-e655407c9543"
+    },
+    {
+      "id": "315033",
+      "name": "Source Dir",
+      "url": "https://sourcedir.com/",
+      "tagline": "Premium AI, Professionally Curated.",
+      "topic": "Marketing and sales",
+      "firstSeen": "2026-11-15",
+      "verifiedAt": "2026-12-30",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/5a214923-2a8c-46d8-8932-d293e4bc168d"
     },
     {
       "id": "317973",
@@ -4939,8 +5032,8 @@
       "topic": "Visual and media",
       "firstSeen": "2026-12-27",
       "verifiedAt": "2026-12-27",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/thecompanyindex.md",
+      "answers": "https://answers.delivery/thecompanyindex",
       "races": [],
       "office": "https://tablif.com/town/8a72bc27-0a76-4d5b-aeec-99d6f1e65a36"
     },
@@ -5249,8 +5342,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-12-25",
       "verifiedAt": "2026-12-25",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/treksaas.md",
+      "answers": "https://answers.delivery/treksaas",
       "races": [],
       "office": "https://tablif.com/town/0bce74b6-2f56-44ea-8101-ea065ac8c598"
     },
@@ -5427,8 +5520,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-12-25",
       "verifiedAt": "2026-12-25",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/videoeffect.md",
+      "answers": "https://answers.delivery/videoeffect",
       "races": [],
       "office": "https://tablif.com/town/abc73be9-e2c2-4936-a362-e727695c78b6"
     },
@@ -5545,8 +5638,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-19",
       "verifiedAt": "2026-12-26",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/we-like-tools.md",
+      "answers": "https://answers.delivery/we-like-tools",
       "races": [],
       "office": "https://tablif.com/town/a4e2f858-2e94-4f1b-aec8-09073439c900"
     },
@@ -5859,7 +5952,12 @@
       "verifiedAt": "2026-12-13",
       "facts": null,
       "answers": null,
-      "races": [],
+      "races": [
+        {
+          "title": "I Am vs ThinkUp vs Gratitude for Read affirmations that start from your mood, without paying first, and the dark horse",
+          "url": "https://darkhorsepick.com/i-am-vs-thinkup-vs-gratitude-for-affirmations-that-fit-your-mood"
+        }
+      ],
       "office": "https://tablif.com/town/c6d4661a-8309-44f3-88e7-d88638d3e931"
     },
     {

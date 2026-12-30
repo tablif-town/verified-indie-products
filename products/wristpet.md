@@ -191,8 +191,10 @@ It is rated Everyone on Google Play. Setup and habit management happen in the ph
 - [A Tamagotchi watch app that grows from your habits](https://answers.delivery/wristpet/for-people-searching-for-a-tamagotchi-watch-app-who-wa)
 - [A habit tracker app with a pet that grows as you go](https://answers.delivery/wristpet/habit-tracker-app-with-pet)
 - [How to use a habit tracker offline with no account](https://answers.delivery/wristpet/habit-tracker-offline)
+- [How to set up a simple habit tracker on Android](https://answers.delivery/wristpet/how-to-set-up-a-simple-habit-tracker-on-android)
 - [How to use a Wear OS habit tracker from your wrist](https://answers.delivery/wristpet/how-to-use-a-wear-os-habit-tracker-from-your-wrist)
 - [How to pick a streak app on Android that stays kind](https://answers.delivery/wristpet/streak-app-android)
+- [Using a water habit tracker app through a busy workday](https://answers.delivery/wristpet/using-a-water-habit-tracker-app-through-a-busy-workday)
 - [How to find a virtual pet app for adults that helps](https://answers.delivery/wristpet/virtual-pet-app-for-adults)
 
 ## Raced against well-known names

@@ -73,7 +73,7 @@ The app is built specifically for compatible watches running the Wear OS platfor
 
 ### Is there a recurring subscription fee?
 
-No, the app does not charge a subscription fee; it offers a one-time purchase for Pro features.
+No, the app does not charge a subscription fee; it offers a one-time purchase for Pro features for $3.99.
 
 > There is no subscription.
 
@@ -316,6 +316,18 @@ No. The phone shows recent watch summaries and template names read-only, which i
 No. There is no developer-hosted workout cloud; logs stay on the device where you created them.
 
 > FlexLog does not provide a developer-hosted workout cloud or automatic cross-device history backup.
+
+### Does FlexLog send workouts to Health Connect or Google Fit?
+
+No. The founder confirms it does not sync with Health Connect, Google Fit or other health platforms, so your log stays inside FlexLog.
+
+> does not sync with Health Connect, Google Fit or other health platforms
+
+### Can I see the weight I planned next to what I really lifted?
+
+Yes, in the phone app. It tracks planned sets alongside the weights and reps you record.
+
+> Track planned sets, recorded weights and repetitions
 
 ## What it does not do
 

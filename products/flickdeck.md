@@ -38,7 +38,7 @@ Yes. Besides Home Assistant, it can send generic webhook requests to any endpoin
 
 ### Is Pro a subscription?
 
-No. Pro Lifetime is a one-time Google Play purchase that unlocks unlimited profiles, actions and gesture mappings.
+No. Pro Lifetime is a one-time Google Play purchase for $2.49 that unlocks unlimited profiles, actions and gesture mappings.
 
 > FlickDeck Pro Lifetime is an optional one-time Google Play purchase that unlocks unlimited profiles, actions, and gesture mappings.
 
@@ -174,6 +174,12 @@ Only to the endpoints you set up, and only when you trigger an action. There is 
 
 > Webhook requests are sent only to endpoints you configure when you trigger an action.
 
+### What is the phone app needed for?
+
+Setup, managing the purchase and syncing your configuration to the watch. You build profiles and actions on the phone, then send them to the watch.
+
+> The phone companion is required for setup, purchase management, and phone-to-watch synchronization.
+
 ## What it does not do
 
 - It doesn't do watch timers, launch watch apps or relay actions through the phone in this release.
@@ -199,6 +205,7 @@ Only to the endpoints you set up, and only when you trigger an action. There is 
 - [How to create a Home Assistant webhook for a watch app](https://answers.delivery/flickdeck/how-to-create-a-home-assistant-webhook-for-a-watch-app)
 - [How to run a webhook from your watch with a gesture](https://answers.delivery/flickdeck/run-webhook-from-smartwatch-wrist-gesture)
 - [Running Home Assistant scenes from a watch with full hands](https://answers.delivery/flickdeck/running-home-assistant-scenes-from-a-watch-with-full-hands)
+- [How to stop a watch gesture firing actions by accident](https://answers.delivery/flickdeck/stop-wear-os-gestures-triggering-actions-by-accident)
 - [How to trigger Home Assistant from your Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch)
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)
 - [How to use gesture control on a Wear OS watch](https://answers.delivery/flickdeck/wear-os-gesture-control)

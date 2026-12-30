@@ -30,6 +30,18 @@ Yes. The iPhone must already be paired in your watch's Bluetooth settings, allow
 
 > Choose your iPhone from the phones already paired with your watch.
 
+### Can I reply to iPhone messages from the watch?
+
+No. WearRelay shows supported alerts only. It has no replies, calls, media controls or health syncing.
+
+> It doesn't handle phone calls, message replies, media controls or health syncing.
+
+### How do I know the relay is still connected?
+
+The app shows whether it is connecting, connected or needs attention. The Tile and a supported watch-face complication show the status too.
+
+> Check connection status from the Wear OS Tile or a supported watch-face complication.
+
 ## What it does not do
 
 - It doesn't handle phone calls, text message replies, media playback controls, or fitness data syncing.

@@ -424,6 +424,7 @@ Yes, where possible. The work is done in the client's own environment, including
 - [How to prepare for a free AI architecture call](https://answers.delivery/ai-automation-consulting/how-to-prepare-for-a-free-ai-architecture-call)
 - [How to split AI workloads between private and API models](https://answers.delivery/ai-automation-consulting/how-to-route-ai-workloads-between-private-and-frontier-models-under-co)
 - [How to pick the first AI workflow to put in production](https://answers.delivery/ai-automation-consulting/how-to-scope-the-first-production-ai-workflow)
+- [How to secure AI agents before they touch real systems](https://answers.delivery/ai-automation-consulting/how-to-secure-ai-agents)
 - [How to set up an AI DevOps agent with review gates](https://answers.delivery/ai-automation-consulting/how-to-set-up-an-ai-devops-agent-with-review-gates)
 - [How to move an AI prototype into production](https://answers.delivery/ai-automation-consulting/how-to-transition-ai-prototype-to-production)
 - [How to set up LLM evaluation before changes ship](https://answers.delivery/ai-automation-consulting/llm-evaluation)

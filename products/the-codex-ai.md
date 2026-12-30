@@ -336,6 +336,18 @@ Yes. CYOA is one of the modes, next to Director and Roleplay.
 
 > CYOA, Director, and Roleplay modes
 
+### Can I whisper to one character during a scene?
+
+Yes. The /whisper command sends a private message inside the story.
+
+> trigger world events, send private whispers, and manage timeline branches
+
+### Can I cut the end off a reply I don't like?
+
+Yes. One click trims dialogue that ran on, and there is a /trim command as well.
+
+> instant 1-click dialogue trimming
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.

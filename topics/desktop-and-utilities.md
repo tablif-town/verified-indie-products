@@ -26,7 +26,7 @@
   [facts](../products/chatunwrapped.md) · [answers](https://answers.delivery/chatunwrapped) · [office](https://tablif.com/town/2a8277f7-ef48-4835-87c5-2edda87bdd95)
 - **[Color Glow](https://play.google.com/store/apps/details?id=com.colorglow)**: Your watch screen is a flashlight — white, warm, or color  
   [facts](../products/color-glow.md) · [answers](https://answers.delivery/color-glow) · [office](https://tablif.com/town/f7b466cf-79db-4899-a3ee-86c7fddddcd7)
-- **[Concrete Cost Estimate](https://concretecostestimate.com)**: Free concrete cost calculator — yards, bags & total  
+- **[Concrete Cost Estimate](https://concretecostestimate.com/)**: Free concrete cost calculator — yards, bags & total  
   [office](https://tablif.com/town/5eef28b5-48cc-4247-8ad1-a8153789bcb2)
 - **[Disk Census](https://diskcensus.com/)**: A Mac disk cleaner that works with your AI agents  
   [facts](../products/disk-census.md) · [answers](https://answers.delivery/disk-census) · [office](https://tablif.com/town/7b01e1e1-78d1-478d-b913-a549d07eaf78)
@@ -61,4 +61,4 @@
 - **[WristRevive](https://play.google.com/store/apps/details?id=com.quazmoz.wristrevive)**: Test why your Wear OS watch battery drains so fast  
   [facts](../products/wristrevive.md) · [answers](https://answers.delivery/wristrevive) · [race](https://darkhorsepick.com/accubattery-vs-gsam-vs-battery-guru-for-wear-os-battery-drain) · [race](https://darkhorsepick.com/energy-monitor-vs-wear-battery-guardian-vs-wear-battery-monitor-for-testing-a-battery-fix-on-wear-os) · [office](https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b)
 - **[Zillinity](https://spaces.zillinity.app/)**: Turn your mood into a personalized wellness space  
-  [office](https://tablif.com/town/c6d4661a-8309-44f3-88e7-d88638d3e931)
+  [race](https://darkhorsepick.com/i-am-vs-thinkup-vs-gratitude-for-affirmations-that-fit-your-mood) · [office](https://tablif.com/town/c6d4661a-8309-44f3-88e7-d88638d3e931)

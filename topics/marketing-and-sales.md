@@ -1,6 +1,6 @@
 # Marketing and sales
 
-74 verified products. Part of [Verified indie products](../README.md).
+78 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
@@ -18,6 +18,8 @@
   [facts](../products/ai-x-collection.md) · [answers](https://answers.delivery/ai-x-collection) · [office](https://tablif.com/town/239bc496-3eef-4cd4-9934-522a273a76c4)
 - **[AIGC 160](https://aigc160.com/)**: Create Smarter. Explore Further.  
   [facts](../products/aigc-160.md) · [answers](https://answers.delivery/aigc-160) · [office](https://tablif.com/town/43b13fa1-8af0-458b-ba42-e3d186ac1466)
+- **[App Discoveries](https://appdiscoveries.com)**  
+  [office](https://tablif.com/town/36aad8c1-1f80-4dad-aad7-bd7ed6d6c7ea)
 - **[App Networker](https://appnetworker.com/)**: Your Network for Discovering the Best SaaS Tools and Web App  
   [office](https://tablif.com/town/389c7a24-d804-481d-91ad-d41d5bf605c7)
 - **[Appa List](https://appalist.com/)**: Find tools. Boost productivity.  
@@ -71,7 +73,7 @@
 - **[Heigin](https://heigin.com/)**  
   [facts](../products/heigin.md) · [answers](https://answers.delivery/heigin) · [office](https://tablif.com/town/e505c5d8-55b7-4dc0-b9b2-91f2f691bb4c)
 - **[Hunt for Tools](https://huntfortools.com/)**: Find the Right Tool. Every Time.  
-  [office](https://tablif.com/town/504188ff-0d44-4426-b87b-37929f9e1395)
+  [facts](../products/hunt-for-tools.md) · [answers](https://answers.delivery/hunt-for-tools) · [office](https://tablif.com/town/504188ff-0d44-4426-b87b-37929f9e1395)
 
 ## I
 
@@ -143,6 +145,8 @@
   [facts](../products/saas-networker.md) · [answers](https://answers.delivery/saas-networker) · [office](https://tablif.com/town/71febe25-9aab-4310-9d32-407f24a96168)
 - **[SaaS Range](https://saasrange.com)**  
   [facts](../products/saas-range.md) · [answers](https://answers.delivery/saas-range) · [office](https://tablif.com/town/64b51d18-6cea-4915-addb-d45a2be24e07)
+- **[SaaS Scanner](https://saasscanner.com/)**: Scan the SaaS Market to Find the Best Software Tools and Pro  
+  [office](https://tablif.com/town/f4c086ab-646c-4477-95f5-0a4b19f9953b)
 - **[SaaSHunter](https://saashunter.si)**  
   [facts](../products/saashunter.md) · [answers](https://answers.delivery/saashunter) · [office](https://tablif.com/town/483ce410-73cc-4033-aa55-cd0e1d8b6737)
 - **[Sales Coach](https://refreshqueue.com/)**: Open-source Gong alternative for sales call coaching  
@@ -153,6 +157,10 @@
   [facts](../products/sellio.md) · [answers](https://answers.delivery/sellio) · [office](https://tablif.com/town/4ccf429a-bc40-4c14-9efa-084e1988f38d)
 - **[SerionFlow](https://serionflow.com/)**: SerionFlow turns your domain into an SEO engine for Google, Bing, and AI  
   [facts](../products/serionflow.md) · [answers](https://answers.delivery/serionflow) · [office](https://tablif.com/town/9674de48-0157-4a8c-b191-a43de397d126)
+- **[Solver Tools](https://solvertools.com/)**: Smart Tools for Everyday Problems.  
+  [office](https://tablif.com/town/bf866a81-0735-47be-a11d-e4340917bb3c)
+- **[Source Dir](https://sourcedir.com/)**: Premium AI, Professionally Curated.  
+  [office](https://tablif.com/town/5a214923-2a8c-46d8-8932-d293e4bc168d)
 - **[Stack Directory](https://stackdirectory.com/)**: Where Productivity Stacks Up  
   [facts](../products/stack-directory.md) · [answers](https://answers.delivery/stack-directory) · [office](https://tablif.com/town/553103b3-c0c7-43ee-854f-d6f1c03c7971)
 
@@ -187,7 +195,7 @@
 - **[Toshi List](https://toshilist.com/)**: Curated tools that actually matter.  
   [facts](../products/toshi-list.md) · [answers](https://answers.delivery/toshi-list) · [office](https://tablif.com/town/5d18467d-c72b-45e2-a76c-8e3b953571d3)
 - **[TrekSaaS](https://treksaas.com)**: Discover project planning, documentation and operations software for teams tackling multi-step work.  
-  [office](https://tablif.com/town/0bce74b6-2f56-44ea-8101-ea065ac8c598)
+  [facts](../products/treksaas.md) · [answers](https://answers.delivery/treksaas) · [office](https://tablif.com/town/0bce74b6-2f56-44ea-8101-ea065ac8c598)
 - **[Trustiner](https://trustiner.com/)**: Verified Tools. Trusted Results.  
   [facts](../products/trustiner.md) · [answers](https://answers.delivery/trustiner) · [office](https://tablif.com/town/d9ff1194-3aba-4808-9f9d-d897b8e6ce08)
 
@@ -201,13 +209,13 @@
 ## V
 
 - **[VideoEffect](https://videoeffect.org)**: AI video effects and editing tools in one browser workspace.  
-  [office](https://tablif.com/town/abc73be9-e2c2-4936-a362-e727695c78b6)
+  [facts](../products/videoeffect.md) · [answers](https://answers.delivery/videoeffect) · [office](https://tablif.com/town/abc73be9-e2c2-4936-a362-e727695c78b6)
 - **[Vyne](https://vyne.si/)**: A network for founders where your SI Avatar meets theirs.  
   [facts](../products/vyne.md) · [answers](https://answers.delivery/vyne) · [office](https://tablif.com/town/3bf41479-8f0c-4f51-9a2e-6655871c122c)
 
 ## W
 
 - **[We Like Tools](https://weliketools.com/)**: Explore software for productivity, marketing, design, development, and team workflows.  
-  [office](https://tablif.com/town/a4e2f858-2e94-4f1b-aec8-09073439c900)
+  [facts](../products/we-like-tools.md) · [answers](https://answers.delivery/we-like-tools) · [office](https://tablif.com/town/a4e2f858-2e94-4f1b-aec8-09073439c900)
 - **[Who's Calling - SPAM Guard](https://wcsg.app/)**: Android call screening and spam blocker for unknown callers  
   [facts](../products/whos-calling-spam-guard.md) · [answers](https://answers.delivery/whos-calling-spam-guard) · [office](https://tablif.com/town/11a5a4d7-7156-4e64-9f63-66b4d71af307)

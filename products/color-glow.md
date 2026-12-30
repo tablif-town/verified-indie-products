@@ -30,6 +30,18 @@ Color Glow does not include any advertisements, contains no analytics, and asks 
 
 > It requires no account or network connection, includes no ads or analytics, and requests no runtime permissions.
 
+### Does Color Glow need my phone or the internet?
+
+No. It runs directly on the watch and needs no account or network connection.
+
+> It requires no account or network connection
+
+### Can I open the light without finding the app?
+
+Yes. The Color Glow Tile opens White, your last color or the color picker.
+
+> Launch White, reopen your last color, or jump straight to the color picker without searching through the app launcher.
+
 ## What it does not do
 
 - It doesn't control a physical hardware LED flashlight.

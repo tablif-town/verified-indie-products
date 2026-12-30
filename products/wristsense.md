@@ -108,6 +108,18 @@ Yes. Pro has shareable text summaries, and one is only shared when you choose to
 
 > A session summary is shared only when you choose Share summary
 
+### How much is the WristSense Pro upgrade?
+
+$1.99, paid once on Google Play. There is no subscription.
+
+> $1.99 one-time.
+
+### Is the G-force reading accurate enough for professional work?
+
+No. Readings are approximate and meant for general reference.
+
+> WristSense is for general reference and information only.
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.

@@ -250,12 +250,14 @@ Yes. You can request a new tool through the Contact page or by emailing support&
 - [How to make a resume applicant tracking systems can read](https://answers.delivery/toolsgrid/free-ats-friendly-resume-builder-no-sign-up)
 - [How to create a favicon from an SVG logo](https://answers.delivery/toolsgrid/how-to-create-a-favicon-from-an-svg-logo)
 - [How to fill an ATS friendly resume template](https://answers.delivery/toolsgrid/how-to-fill-an-ats-friendly-resume-template)
+- [How to use an hourly to salary calculator for a raise](https://answers.delivery/toolsgrid/how-to-use-an-hourly-to-salary-calculator-for-a-raise)
 - [How to tell if your pay raise actually beats inflation](https://answers.delivery/toolsgrid/is-my-raise-keeping-up-with-inflation-calculator)
 - [How to merge PDF files without uploading them](https://answers.delivery/toolsgrid/merge-pdf-files-without-uploading-them)
 - [How to estimate a pay raise after taxes](https://answers.delivery/toolsgrid/pay-raise-calculator-after-taxes)
 - [Salary negotiation template with real raise numbers](https://answers.delivery/toolsgrid/salary-negotiation-template-with-real-raise-numbers)
 - [How to sign and fill a PDF without paying for a subscription](https://answers.delivery/toolsgrid/sign-pdf-online-free-without-subscription)
 - [How to remove pages from a PDF without uploading it](https://answers.delivery/toolsgrid/split-pdf-without-uploading)
+- [Using a keyword density checker before publishing a post](https://answers.delivery/toolsgrid/using-a-keyword-density-checker-before-publishing-a-post)
 - [How to make a Wi-Fi QR code with a free generator](https://answers.delivery/toolsgrid/wifi-qr-code-generator)
 
 ## Raced against well-known names

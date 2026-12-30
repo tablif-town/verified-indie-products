@@ -40,7 +40,7 @@
 - **[DailyClue](https://dailyclue.fun/)**: Three free daily puzzles. Play each once a day.  
   [facts](../products/dailyclue.md) · [answers](https://answers.delivery/dailyclue) · [race](https://darkhorsepick.com/nerdle-vs-puzzmo-vs-weaver-games-for-no-signup-daily-puzzles) · [office](https://tablif.com/town/4253f0a0-dc41-4c5f-bd54-693cdb7accda)
 - **[DriftCue](https://play.google.com/store/apps/details?id=com.quazmoz.driftcue)**: Gentle posture cues when your phone angle drifts too low  
-  [facts](../products/driftcue.md) · [answers](https://answers.delivery/driftcue) · [office](https://tablif.com/town/0481085f-7f00-4820-b59a-93bebdd41dee)
+  [facts](../products/driftcue.md) · [answers](https://answers.delivery/driftcue) · [race](https://darkhorsepick.com/upright-go-2-vs-sitapp-vs-posture-pal-for-posture-reminders-on-an-android-phone) · [office](https://tablif.com/town/0481085f-7f00-4820-b59a-93bebdd41dee)
 
 ## E
 

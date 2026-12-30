@@ -185,6 +185,8 @@ Yes. Each Ranking Card has its own share image, and you can also share a direct 
 - [How to handle Chrome extension promotion on a budget](https://answers.delivery/upbiddr/chrome-extension-promotion)
 - [Where to promote your startup with no audience yet](https://answers.delivery/upbiddr/for-founders-asking-where-to-promote-a-startup-when-th)
 - [For mobile app developers promoting a new app](https://answers.delivery/upbiddr/for-mobile-app-developers-looking-for-ways-to-promote-)
+- [Getting a micro SaaS into a directory people browse](https://answers.delivery/upbiddr/getting-a-micro-saas-into-a-directory-people-browse)
+- [How to list my website for free with a ranking card](https://answers.delivery/upbiddr/how-to-list-my-website-for-free-with-a-ranking-card)
 - [How to set up a link in bio page for a creator](https://answers.delivery/upbiddr/how-to-set-up-a-link-in-bio-page-for-a-creator)
 - [How to showcase a new project online](https://answers.delivery/upbiddr/how-to-showcase-my-new-project-online)
 - [How to find free Product Hunt alternatives for a launch](https://answers.delivery/upbiddr/product-hunt-alternatives-free)

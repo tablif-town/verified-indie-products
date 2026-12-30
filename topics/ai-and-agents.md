@@ -1,6 +1,6 @@
 # AI and agents
 
-33 verified products. Part of [Verified indie products](../README.md).
+35 verified products. Part of [Verified indie products](../README.md).
 
 - **[Aanyu](https://aanyu.app/)**: Free, ad-free browser games for preschoolers  
   [office](https://tablif.com/town/8a1ed3b1-c19d-498c-b7c4-3205e83e475b)
@@ -15,7 +15,7 @@
 - **[Ferrata Labs](https://www.ferratalabs.ai/)**: We build Enterprise AI agents that do the actual work  
   [facts](../products/ferrata-labs.md) · [answers](https://answers.delivery/ferrata-labs) · [office](https://tablif.com/town/40d5cb22-c5e0-4cbd-8c02-d24d28822507)
 - **[FidgetDrop](https://play.google.com/store/apps/details?id=com.quazmoz.fidgetdrop)**: Your phone is a fidget toy — 54 haptic fidgets, no ads  
-  [facts](../products/fidgetdrop.md) · [answers](https://answers.delivery/fidgetdrop) · [office](https://tablif.com/town/92f1d453-7818-4746-b3f2-010ad5a6003f)
+  [facts](../products/fidgetdrop.md) · [answers](https://answers.delivery/fidgetdrop) · [race](https://darkhorsepick.com/fidgetry-vs-taptico-vs-antistress-for-haptic-fidget-toys-on-android) · [office](https://tablif.com/town/92f1d453-7818-4746-b3f2-010ad5a6003f)
 - **[FlowpyDisk](https://flowpydisk.com/)**: AI Workspaces for your teams  
   [facts](../products/flowpydisk.md) · [answers](https://answers.delivery/flowpydisk) · [office](https://tablif.com/town/1317d60e-d525-4eeb-9811-c3b2352607d2)
 - **[Foldif](https://foldif.com/)**: Turn your ChatGPT, Claude & Gemini chats into searchable knowledge  
@@ -26,10 +26,14 @@
   [facts](../products/getclip.md) · [answers](https://answers.delivery/getclip) · [office](https://tablif.com/town/14b4de79-9fdf-4a29-8f00-26111bf5d81c)
 - **[Kvizar](https://kvizar.com/)**: Live quizzes the whole room plays  
   [facts](../products/kvizar.md) · [answers](https://answers.delivery/kvizar) · [office](https://tablif.com/town/0c1aaaab-4f22-46bd-bda7-4d7057814eb6)
+- **[Launch Outpost](https://launchoutpost.com)**  
+  [office](https://tablif.com/town/43833b02-d4aa-4e5a-b1ee-6357ab32abcc)
 - **[Memoe](https://memoe.app/)**: No chat box. Talk from any app, and it talks back.  
   [facts](../products/memoe.md) · [answers](https://answers.delivery/memoe) · [office](https://tablif.com/town/e2de877d-f58d-4f5c-b280-a1bb27ec9ad4)
 - **[Milvago AI](https://www.milvago.ai/)**: Open-core - AI usage and Shadow AI control for Endpoint  
   [facts](../products/milvago-ai.md) · [answers](https://answers.delivery/milvago-ai) · [office](https://tablif.com/town/039bec6f-ed9f-4589-b8e2-93eb0be00bc7)
+- **[Mr Bugsy](https://mr-bugsy.vercel.app/)**: Pre-launch checks for vibe-coded apps  
+  [office](https://tablif.com/town/919fc4c2-2333-4458-9546-3d237033303b)
 - **[Nano Banana 3](https://nanabanana3.com)**  
   [facts](../products/nano-banana-3.md) · [answers](https://answers.delivery/nano-banana-3) · [office](https://tablif.com/town/59671537-3c6c-4427-a68c-17f68cb87dbc)
 - **[Night Crew](https://nightcrewapp.com/)**: Keep your Mac awake only while coding agents work lid closed  

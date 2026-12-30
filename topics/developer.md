@@ -9,7 +9,7 @@
 - **[check-host.one](https://check-host.one/)**: Check host availability from 100+ countries  
   [facts](../products/check-hostone.md) · [answers](https://answers.delivery/check-hostone) · [race](https://darkhorsepick.com/check-host-net-vs-ping-pe-vs-globalping-for-is-it-down-checks) · [office](https://tablif.com/town/8cec8f2d-5e00-43b8-8632-3ff521e4a502)
 - **[CountCue](https://play.google.com/store/apps/details?id=com.countcue)**: Multiple named timers on your wrist, with haptic cues  
-  [facts](../products/countcue.md) · [answers](https://answers.delivery/countcue) · [office](https://tablif.com/town/f0fa9ff4-4fc5-4c90-ac16-5ecbf61f9732)
+  [facts](../products/countcue.md) · [answers](https://answers.delivery/countcue) · [race](https://darkhorsepick.com/google-clock-vs-multitimer-vs-multi-timer-for-several-timers-on-a-wear-os-watch) · [office](https://tablif.com/town/f0fa9ff4-4fc5-4c90-ac16-5ecbf61f9732)
 - **[DevTools Hub](https://www.devstoolshub.com/)**: 163 free dev tools that never leave your browser  
   [facts](../products/devtools-hub.md) · [answers](https://answers.delivery/devtools-hub) · [office](https://tablif.com/town/bf466514-259a-4ddc-92b3-9f4c847f2902)
 - **[DMGKit](https://dmgkit.app/)**: Mac app distribution, made simple.  

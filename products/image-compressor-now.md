@@ -1,6 +1,6 @@
 # Image Compressor Now
 
-Compress images free in your browser. Nothing is uploaded.
+Compress JPG, PNG, WebP & HEIC free in your browser.
 
 - **Site:** [imagecompressornow.com](https://imagecompressornow.com/)
 - **Topic:** [Work and office](../topics/work-and-office.md)

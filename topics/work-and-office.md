@@ -24,7 +24,7 @@
 - **[BookingMachine](https://bookingmachine.io/)**: Quote-first booking for local service businesses  
   [facts](../products/bookingmachine.md) · [answers](https://answers.delivery/bookingmachine) · [office](https://tablif.com/town/d236d431-56ab-41b7-8f83-2a23a5522ad4)
 - **[Buy This Square](https://buythissquare.com)**  
-  [office](https://tablif.com/town/37eef4e5-d760-40cb-a10a-4f8b3d1872c3)
+  [facts](../products/buy-this-square.md) · [answers](https://answers.delivery/buy-this-square) · [office](https://tablif.com/town/37eef4e5-d760-40cb-a10a-4f8b3d1872c3)
 
 ## C
 
@@ -55,14 +55,14 @@
 - **[Free PDF Accessibility Checker](https://www.skynettechnologies.com/pdf-accessibility-checker)**: PDF/UA Compliance Testing & Accessibility Issue Detection  
   [facts](../products/skynetaccessibility-scanner.md) · [answers](https://answers.delivery/skynetaccessibility-scanner) · [race](https://darkhorsepick.com/pope-tech-vs-equalize-digital-vs-accessibilitychecker-org-for-budget-accessibility-monitoring) · [office](https://tablif.com/town/114713f7-46b8-4a32-b0c1-69c1b38d39bd)
 - **[FreePDFWorld](https://freepdfworld.org/)**: Free Online PDF Converter & Editing Platform  
-  [office](https://tablif.com/town/682c8bd3-d2a2-46ae-8a77-49a2e54b5d6f)
+  [facts](../products/freepdfworld.md) · [answers](https://answers.delivery/freepdfworld) · [office](https://tablif.com/town/682c8bd3-d2a2-46ae-8a77-49a2e54b5d6f)
 
 ## G
 
 - **[Glacier Rush](https://glacierrush3d.com/)**: Free 3D snow-tube racing game with no energy timers  
   [facts](../products/glacier-rush.md) · [answers](https://answers.delivery/glacier-rush) · [office](https://tablif.com/town/763286ba-9e3c-4278-8b3a-e2cf267a43a5)
 - **[Good AI Tools](https://goodaitools.com)**  
-  [office](https://tablif.com/town/bc866b99-bab4-4540-9b5c-96efcc23e1c6)
+  [facts](../products/good-ai-tools.md) · [answers](https://answers.delivery/good-ai-tools) · [office](https://tablif.com/town/bc866b99-bab4-4540-9b5c-96efcc23e1c6)
 
 ## H
 
@@ -71,7 +71,7 @@
 
 ## I
 
-- **[Image Compressor Now](https://imagecompressornow.com/)**: Compress images free in your browser. Nothing is uploaded.  
+- **[Image Compressor Now](https://imagecompressornow.com/)**: Compress JPG, PNG, WebP & HEIC free in your browser.  
   [facts](../products/image-compressor-now.md) · [answers](https://answers.delivery/image-compressor-now) · [office](https://tablif.com/town/6bf88276-7eb9-4731-a463-8b563a6fec02)
 - **[InviteCove](https://invitecove.com/)**: Digital invitations with animated envelopes & family RSVPs  
   [facts](../products/invitecove.md) · [answers](https://answers.delivery/invitecove) · [office](https://tablif.com/town/79ba5eff-8b75-43ee-8133-d8f0966af697)

@@ -26,7 +26,7 @@ No. Core conversions run on the watch itself, so you can convert with the phone 
 
 ### Is it free, and what does Pro cost?
 
-The app is free to install. Pro is an optional one-time lifetime purchase, with no subscription.
+The app is free to install. Pro is an optional one-time lifetime purchase for $1.49, with no subscription.
 
 > WristConvert Pro is an optional one-time lifetime purchase that adds fixed decimal precision and expanded equivalent-unit results below the primary conversion. There is no subscription.
 

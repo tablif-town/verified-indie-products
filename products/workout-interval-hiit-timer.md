@@ -174,6 +174,18 @@ No. There are no analytics SDKs, no ads and no account.
 
 > No account, no ads and no analytics SDKs.
 
+### Can I save my rest setup for the next workout?
+
+Yes. The free version keeps one saved preset, and Pro raises that to 20.
+
+> Free includes every ready-made workout, all vibration cues, the Tile, the complication and 1 saved preset.
+
+### Can different exercises have different rest lengths?
+
+Yes, with the Pro circuit builder. It takes up to 10 steps, and each step can have its own work and rest length.
+
+> the Pro circuit builder supports up to 10 steps per circuit, and steps can have different work or rest lengths.
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.

@@ -1,12 +1,12 @@
 # Verified indie products
 
-A list of **420** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
+A list of **426** new products whose owners have proven they own them, grouped by what they are for. It is rebuilt every day from [Tablif Town](https://tablif.com), where every new product launch gets an office.
 
 Each entry has the product, its one-line description, and where to read more about it:
 
-- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (340 products)
-- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (340 products)
-- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (64 products)
+- **facts**: a fact sheet in this repository, with short answers, the sentence each one is based on, and links to longer reads (351 products)
+- **answers**: pages that answer buyer questions, with every claim quoted from the product's own site, on [answers.delivery](https://answers.delivery) (351 products)
+- **race**: the product run against three well-known names, question by question, on [darkhorsepick.com](https://darkhorsepick.com) (68 products)
 - **office**: its office in Tablif Town
 
 The whole list as data: [`products.json`](products.json).
@@ -15,14 +15,14 @@ The whole list as data: [`products.json`](products.json).
 
 | Topic | Products | Newest |
 | --- | ---: | --- |
-| [AI and agents](topics/ai-and-agents.md) | 33 | Pet Passport, SkeletIQ, NoonLaunch |
+| [AI and agents](topics/ai-and-agents.md) | 35 | Launch Outpost, Mr Bugsy, Pet Passport |
 | [Constraints and privacy](topics/constraints-and-privacy.md) | 2 | Particle Gateway, MicutVault |
 | [Data](topics/data.md) | 8 | App Indexer Hub, Glide, Snugward |
 | [Desktop and utilities](topics/desktop-and-utilities.md) | 30 | Concrete Cost Estimate, ChatUnwrapped, Color Glow |
 | [Developer](topics/developer.md) | 27 | Sruja, OpenVibeCut, MigraineCast |
 | [Education](topics/education.md) | 13 | Laqeeni Web, Banana Pro AI, AI Tool Grove |
 | [Industry](topics/industry.md) | 67 | ISTMX UI, can., XCLIPS |
-| [Marketing and sales](topics/marketing-and-sales.md) | 74 | NearBot, FeedHire, UniteList |
+| [Marketing and sales](topics/marketing-and-sales.md) | 78 | SaaS Scanner, Solver Tools, Source Dir |
 | [Personal](topics/personal.md) | 54 | MoreGlyph, PrismDesk, DriftCue |
 | [Startup](topics/startup.md) | 14 | Exify Budget & Expense Tracker, CueSaaS, Aligno |
 | [Visual and media](topics/visual-and-media.md) | 34 | KlangKI – KI Song erstellen, TheCompanyIndex, Aralo |
@@ -31,6 +31,18 @@ The whole list as data: [`products.json`](products.json).
 
 ## Newly verified
 
+- **[Launch Outpost](https://launchoutpost.com)**  
+  [AI and agents](topics/ai-and-agents.md) · [office](https://tablif.com/town/43833b02-d4aa-4e5a-b1ee-6357ab32abcc)
+- **[SaaS Scanner](https://saasscanner.com/)**: Scan the SaaS Market to Find the Best Software Tools and Pro  
+  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/f4c086ab-646c-4477-95f5-0a4b19f9953b)
+- **[Solver Tools](https://solvertools.com/)**: Smart Tools for Everyday Problems.  
+  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/bf866a81-0735-47be-a11d-e4340917bb3c)
+- **[Source Dir](https://sourcedir.com/)**: Premium AI, Professionally Curated.  
+  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/5a214923-2a8c-46d8-8932-d293e4bc168d)
+- **[App Discoveries](https://appdiscoveries.com)**  
+  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/36aad8c1-1f80-4dad-aad7-bd7ed6d6c7ea)
+- **[Mr Bugsy](https://mr-bugsy.vercel.app/)**: Pre-launch checks for vibe-coded apps  
+  [AI and agents](topics/ai-and-agents.md) · [office](https://tablif.com/town/919fc4c2-2333-4458-9546-3d237033303b)
 - **[Sruja](https://sruja.ai/)**: Draw software architecture. Spot risks before you ship.  
   [Developer](topics/developer.md) · [office](https://tablif.com/town/745d36ca-fde3-4f82-9664-b80b50e0e328)
 - **[HappyWan Prime](https://happywan-prime.com)**: Independent AI studio for 4–15 second video shots with sound, unaffiliated with Alibaba.  
@@ -39,18 +51,6 @@ The whole list as data: [`products.json`](products.json).
   [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/b38815ed-99d8-478a-9e97-85bfc35f5eea)
 - **[OpenVibeCut](https://openvibecut.com/)**: Free, open-source AI video editor that runs locally  
   [Developer](topics/developer.md) · [office](https://tablif.com/town/9cfa3e0f-a6d8-4a3e-b62e-c5c2691b991c)
-- **[Rosply 2](https://rosply.com/)**: Talk to your PC and watch it do the work  
-  [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/a48ab40a-e854-41de-9a42-bca74b3b570a)
-- **[NearBot](https://nearbot.lockeddoor.ai/)**: 925,244 US businesses, 68 trades · 1,000,000+ AI visits · Fazier back-to-back &#35;1 · Free add: nearbotai.com/add  
-  [Marketing and sales](topics/marketing-and-sales.md) · [office](https://tablif.com/town/663b3d27-c779-48c8-b792-0997b2d45c77)
-- **[Exify Budget & Expense Tracker](http://tryexify.com/)**: Track expenses in 150+ currencies with live exchange rates. Set category budgets, share a team workspace and export PDF or CSV reports. Free, no ads.  
-  [Startup](topics/startup.md) · [office](https://tablif.com/town/c987c936-6d2c-43f0-8af5-b7c331f545ca)
-- **[ISTMX UI](https://ui.istmx.xyz/)**: Animated React components, with the source in your repo  
-  [Industry](topics/industry.md) · [office](https://tablif.com/town/dfec8f37-5e65-4e0e-b6ec-e1807bb47fe8)
-- **[MoreGlyph](https://moreglyph.app/)**: 10,339 animated icons, one shortcut away  
-  [Personal](topics/personal.md) · [office](https://tablif.com/town/2aa6b3e8-9927-47b2-afa9-d69582409703)
-- **[Supportium](https://supportium.itsthesa.com/)**: Now open source: a support bot that points at the button  
-  [Work and office](topics/work-and-office.md) · [office](https://tablif.com/town/4e3a053d-0a45-4af0-afcc-30c05b98509e)
 
 ## Add your product
 

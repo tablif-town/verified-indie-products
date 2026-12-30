@@ -174,6 +174,12 @@ Not on the free routine, which only runs from 08:00 to 22:00. With Pro you set y
 
 > Custom schedules can run overnight when the end time falls on the following day.
 
+### Does it count all the steps I take in a day?
+
+No. It checks steps only while a walking break is in progress. For a daily total, use the step counter your watch already has.
+
+> Step sensing runs only while a walking challenge is in progress, and raw sensor streams are not stored.
+
 ## What it does not do
 
 - It doesn't provide medical treatment or operate as a medical device.

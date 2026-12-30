@@ -48,6 +48,10 @@ No, raw high-frequency sensor readings are not saved. The app only stores derive
 
 - [How to stop slouching while using your phone](https://answers.delivery/driftcue/how-to-stop-looking-down-at-phone)
 
+## Raced against well-known names
+
+- [Upright GO 2 vs SitApp vs Posture Pal for Get a nudge about your posture on an Android phone without extra gear, and the dark horse](https://darkhorsepick.com/upright-go-2-vs-sitapp-vs-posture-pal-for-posture-reminders-on-an-android-phone)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/0481085f-7f00-4820-b59a-93bebdd41dee)

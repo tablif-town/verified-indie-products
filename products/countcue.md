@@ -44,6 +44,10 @@ Yes, you can restart countdowns directly from watch notifications. You can also 
 
 - [How to run multiple countdown timers on Wear OS](https://answers.delivery/countcue/how-to-run-multiple-timers-on-wear-os)
 
+## Raced against well-known names
+
+- [Google Clock vs MultiTimer vs Multi Timer for Run several named timers on your wrist and know which one ended, and the dark horse](https://darkhorsepick.com/google-clock-vs-multitimer-vs-multi-timer-for-several-timers-on-a-wear-os-watch)
+
 ---
 
 Part of [Verified indie products](../README.md) · [office in Tablif Town](https://tablif.com/town/f0fa9ff4-4fc5-4c90-ac16-5ecbf61f9732)

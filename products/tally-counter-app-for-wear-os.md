@@ -14,7 +14,7 @@ Each answer comes with the sentence it is based on, quoted from the product's ow
 
 ### How much does Tally Counter cost?
 
-The Google Play listing shows a price of 0.49 USD.
+TallyCounterisfreetouse.Premiumisaone-timepurchasefor$0.49,withnosubscription.
 
 > Price: 0.49 USD
 
@@ -365,6 +365,18 @@ Yes. An arc around the edge of the screen fills up as the count gets nearer.
 Yes. You can name up to eight counters, so one can hold stitch groups and another the rows.
 
 > Create up to eight named counters
+
+### Can I track two pitchers in the same game?
+
+Yes. Give each pitcher a named counter. You can keep up to eight.
+
+> Create up to eight named counters
+
+### Does tapping the watch face complication add one?
+
+No. It shows the selected count, and a tap opens the app. To add without opening the app, use the Tile.
+
+> Add the watch face complication to see the selected count at a glance, and tap it to open the app.
 
 ## What it does not do
 

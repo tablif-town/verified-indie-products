@@ -14,7 +14,7 @@ Each answer comes with the sentence it is based on, quoted from the product's ow
 
 ### How much does BaroGuard cost?
 
-The Google Play listing shows a price of 1.49 USD.
+BaroGuardis$1.49one-time,withnoaccount,adsorsubscription.
 
 > Price: 1.49 USD
 

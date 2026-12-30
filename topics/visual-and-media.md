@@ -61,7 +61,7 @@
 - **[Terndesk](https://terndesk.com/hello/producthunt)**: Fast keyboard-first email with a CLI. Your mail stays local.  
   [office](https://tablif.com/town/aefe4cc2-51b3-4cc2-a7e8-f2263d491b2f)
 - **[TheCompanyIndex](https://thecompanyindex.com)**  
-  [office](https://tablif.com/town/8a72bc27-0a76-4d5b-aeec-99d6f1e65a36)
+  [facts](../products/thecompanyindex.md) · [answers](https://answers.delivery/thecompanyindex) · [office](https://tablif.com/town/8a72bc27-0a76-4d5b-aeec-99d6f1e65a36)
 - **[Triverse AI](https://triverse.ai/)**: Generate 3D models from images and text with PBR maps  
   [facts](../products/triverse-ai.md) · [answers](https://answers.delivery/triverse-ai) · [office](https://tablif.com/town/73bf2e15-d446-499a-aad5-391a91902779)
 - **[Tunenoodle](https://tunenoodle.com/)**: Create AI music from text, lyrics, images or humming. Preview styles, extend or remix songs, and use free BPM, chord, speed, pitch and reverb tools.  

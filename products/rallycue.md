@@ -164,7 +164,7 @@ No. Speech recognition runs on the device, and the app has no third-party speech
 
 ### Is RallyCue Pro a subscription?
 
-No. Pro is an optional one-time lifetime purchase.
+No.Proisanoptionalone-timelifetimepurchasefor$2.99.
 
 > RallyCue Pro is an optional one-time lifetime purchase
 
@@ -185,6 +185,12 @@ Yes. The scoring engine handles games, sets and match completion.
 Yes. The touch controls are large on-watch buttons for giving a point to either player.
 
 > RallyCue remains a complete tennis scorekeeper with large on-watch controls for awarding a point to either player.
+
+### Does RallyCue work on an Apple Watch?
+
+No. It is a standalone Wear OS app.
+
+> RallyCue is a standalone Wear OS app.
 
 ## What it does not do
 
