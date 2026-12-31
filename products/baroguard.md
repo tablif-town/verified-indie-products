@@ -1,6 +1,6 @@
 # BaroGuard
 
-Pressure trends, altitude and climb rate on Wear OS
+Your watch barometer, with trends and alerts
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.baroguard](https://play.google.com/store/apps/details?id=com.quazmoz.baroguard)
 - **Topic:** [Personal](../topics/personal.md)

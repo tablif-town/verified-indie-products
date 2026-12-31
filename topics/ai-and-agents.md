@@ -14,7 +14,7 @@
   [facts](../products/everyagentsi.md) · [answers](https://answers.delivery/everyagentsi) · [office](https://tablif.com/town/11836660-b314-47b3-bd9e-aca6e4bc7434)
 - **[Ferrata Labs](https://www.ferratalabs.ai/)**: We build Enterprise AI agents that do the actual work  
   [facts](../products/ferrata-labs.md) · [answers](https://answers.delivery/ferrata-labs) · [office](https://tablif.com/town/40d5cb22-c5e0-4cbd-8c02-d24d28822507)
-- **[FidgetDrop](https://play.google.com/store/apps/details?id=com.quazmoz.fidgetdrop)**: Your phone is a fidget toy — 54 haptic fidgets, no ads  
+- **[FidgetDrop](https://play.google.com/store/apps/details?id=com.quazmoz.fidgetdrop)**: Your phone is a fidget toy — 54 haptic fidgets  
   [facts](../products/fidgetdrop.md) · [answers](https://answers.delivery/fidgetdrop) · [race](https://darkhorsepick.com/fidgetry-vs-taptico-vs-antistress-for-haptic-fidget-toys-on-android) · [office](https://tablif.com/town/92f1d453-7818-4746-b3f2-010ad5a6003f)
 - **[FlowpyDisk](https://flowpydisk.com/)**: AI Workspaces for your teams  
   [facts](../products/flowpydisk.md) · [answers](https://answers.delivery/flowpydisk) · [office](https://tablif.com/town/1317d60e-d525-4eeb-9811-c3b2352607d2)
@@ -49,7 +49,7 @@
 - **[Original free browser games (Warship Workshop, Bridge Stress](https://antgames.ai)**: Free original browser games (Warship Workshop, Bridge Stress Test, Scarecrow Smasher, Star Against the Dark) — no pay-to-win, no sign-up, plays in the browser.  
   [office](https://tablif.com/town/876aeaaf-4cdb-4957-927e-d44cf87aa284)
 - **[Pet Passport](https://www.pet-passport.in/)**: A private passport for your pet's whole life  
-  [office](https://tablif.com/town/41f5d4e0-784b-4d57-b05f-93811070ea2b)
+  [facts](../products/pet-passport.md) · [answers](https://answers.delivery/pet-passport) · [office](https://tablif.com/town/41f5d4e0-784b-4d57-b05f-93811070ea2b)
 - **[Rivet](https://github.com/Kaiser0733/rivet)**: AI coding agent that runs on your Android phone  
   [facts](../products/rivet.md) · [answers](https://answers.delivery/rivet) · [office](https://tablif.com/town/ec550186-6d5d-49d1-a2c4-d4554cb30864)
 - **[Semlith](https://semlith.com/)**: Local search over your code and documents for AI agents.  

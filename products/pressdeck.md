@@ -1,6 +1,6 @@
 # PressDeck
 
-Turn Android volume buttons into useful shortcuts
+Your volume buttons, remapped as shortcuts
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.pressdeck](https://play.google.com/store/apps/details?id=com.quazmoz.pressdeck)
 - **Topic:** [Desktop and utilities](../topics/desktop-and-utilities.md)

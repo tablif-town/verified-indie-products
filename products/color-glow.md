@@ -42,6 +42,12 @@ Yes. The Color Glow Tile opens White, your last color or the color picker.
 
 > Launch White, reopen your last color, or jump straight to the color picker without searching through the app launcher.
 
+### How bright does Color Glow get?
+
+It asks for full app-controlled brightness, but the real level depends on your watch model, its settings and its temperature.
+
+> Color Glow requests full app-controlled window brightness
+
 ## What it does not do
 
 - It doesn't control a physical hardware LED flashlight.
@@ -50,6 +56,7 @@ Yes. The Color Glow Tile opens White, your last color or the color picker.
 
 ## Longer reads
 
+- [How to turn on the flashlight on a Galaxy Watch](https://answers.delivery/color-glow/how-to-turn-on-flashlight-on-galaxy-watch)
 - [How to turn a Wear OS display into a wrist light](https://answers.delivery/color-glow/how-to-use-wear-os-watch-screen-as-light)
 
 ---

@@ -1,6 +1,6 @@
 # WristRevive
 
-Test why your Wear OS watch battery drains so fast
+Find out why your watch battery drains
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristrevive](https://play.google.com/store/apps/details?id=com.quazmoz.wristrevive)
 - **Topic:** [Desktop and utilities](../topics/desktop-and-utilities.md)

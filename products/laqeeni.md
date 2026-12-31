@@ -306,6 +306,12 @@ Yes. The painters category covers walls, ceilings and villas, and its card shows
 
 > دهّانين جدران، أسقف، فلل من حوالي ٨ ريال للمتر
 
+### What does furniture assembly start at?
+
+The furniture assembly card shows a starting figure of around 90 SAR for bedrooms, kitchens and closets. Your own price depends on the job, so ask for it on WhatsApp.
+
+> غرف نوم ومطابخ وخزائن من حوالي ٩٠ ريال
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.
@@ -327,6 +333,7 @@ Yes. The painters category covers walls, ceilings and villas, and its card shows
 - [Event planning checklist for a Saudi home occasion](https://answers.delivery/laqeeni/event-planning-checklist-for-a-saudi-home-occasion)
 - [How to find a home baker for a custom cake](https://answers.delivery/laqeeni/find-a-home-baker-for-a-custom-cake-in-saudi-arabia)
 - [For Saudi tradespeople who want customers without fees](https://answers.delivery/laqeeni/for-craftsmen-and-home-service-workers-in-saudi-arabia)
+- [Expat living in Riyadh and finding trusted local help](https://answers.delivery/laqeeni/for-expats-living-in-riyadh-who-need-local-services-at)
 - [For families planning an event with local vendors](https://answers.delivery/laqeeni/for-families-in-saudi-arabia-planning-a-wedding-birthd)
 - [Furniture moving in Riyadh without guessing who to call](https://answers.delivery/laqeeni/furniture-moving-in-riyadh-without-guessing-who-to-call)
 - [Getting a majlis reupholstered in Riyadh before Eid](https://answers.delivery/laqeeni/getting-a-majlis-reupholstered-in-riyadh-before-eid)

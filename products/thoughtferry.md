@@ -1,6 +1,6 @@
 # ThoughtFerry
 
-Capture a thought now, send it where it belongs later
+Capture it now, route it later
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.thoughtferry](https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry)
 - **Topic:** [Personal](../topics/personal.md)

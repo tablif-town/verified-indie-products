@@ -30,6 +30,18 @@ Yes, you can restart countdowns directly from watch notifications. You can also 
 
 > Restart timers quickly from the app or notification actions
 
+### How many timers can I run for free?
+
+Two at once, according to the launch post. It says the one-time Pro purchase allows up to nine.
+
+> Free covers 2 timers at once
+
+### Does CountCue work without a phone?
+
+Yes. It runs on the watch and needs no phone companion.
+
+> Works as a standalone watch timer with no phone companion required
+
 ## What it does not do
 
 - It doesn't allow running more than 2 simultaneous timers on the free tier.

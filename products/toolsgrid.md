@@ -240,6 +240,18 @@ Yes. You can request a new tool through the Contact page or by emailing support&
 
 > If you find a bug, want to request an additional tool, or have thoughts on how we can improve an existing utility
 
+### Which spreadsheet formats does the Excel to PDF converter take?
+
+XLSX, XLS and CSV. The conversion happens in your browser.
+
+> Convert XLSX, XLS, and CSV spreadsheets into clean, searchable vector PDFs in-browser.
+
+### Can I search the text in a PDF made from a spreadsheet?
+
+Yes. The converter makes a PDF with real text in it, so you can search for a name or a number.
+
+> clean, searchable vector PDFs
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)

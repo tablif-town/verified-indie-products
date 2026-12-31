@@ -1,6 +1,6 @@
 # FetchAhead
 
-Save pages, files and feeds offline before you lose signal
+Prepare your internet before you go offline
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.fetchahead](https://play.google.com/store/apps/details?id=com.quazmoz.fetchahead)
 - **Topic:** [Work and office](../topics/work-and-office.md)
@@ -313,6 +313,8 @@ Only when your settings allow. Refreshes wait for the connection, storage and ba
 - [How to save web pages on wifi to read later without data](https://answers.delivery/fetchahead/how-to-save-web-pages-for-offline-reading)
 - [How to save web pages for offline reading on Android before a trip](https://answers.delivery/fetchahead/how-to-save-web-pages-for-offline-reading-on-android)
 - [How to send links from any Android app to an offline pack](https://answers.delivery/fetchahead/how-to-send-links-from-any-android-app-to-an-offline-pack)
+- [How to set up automatic refresh for your offline packs](https://answers.delivery/fetchahead/how-to-set-up-automatic-refresh-for-your-offline-packs)
+- [Keeping repair guides at hand in a basement with no signal](https://answers.delivery/fetchahead/keeping-repair-guides-at-hand-in-a-basement-with-no-signal)
 - [Offline reading on Android during a rural field week](https://answers.delivery/fetchahead/offline-reading-on-android-during-a-rural-field-week)
 - [How to stop losing saved articles across tabs and apps](https://answers.delivery/fetchahead/organize-saved-offline-articles-into-packs)
 - [How to pick a Pocket alternative on Android](https://answers.delivery/fetchahead/pocket-alternative-android)

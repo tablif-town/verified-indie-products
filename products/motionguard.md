@@ -1,6 +1,6 @@
 # MotionGuard
 
-A motion alarm for your phone when you step away
+Arm your phone, alarm on movement
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.motionguard](https://play.google.com/store/apps/details?id=com.quazmoz.motionguard)
 - **Topic:** [Desktop and utilities](../topics/desktop-and-utilities.md)
@@ -322,12 +322,14 @@ Anywhere you leave the phone and walk off for a bit, like a desk, a charger, a h
 - [How to set up a charger removal alert on Android](https://answers.delivery/motionguard/charger-removal-alert)
 - [A phone motion alarm for hotel rooms and shared rooms](https://answers.delivery/motionguard/for-travelers-who-leave-the-phone-charging-on-a-hotel-)
 - [How to arm a phone movement alarm at a café table](https://answers.delivery/motionguard/how-to-arm-a-phone-movement-alarm-at-a-cafe-table)
+- [How to check your phone alarm status from a Wear OS watch](https://answers.delivery/motionguard/how-to-check-your-phone-alarm-status-from-a-wear-os-watch)
 - [How to get a wrist alert when your phone is moved](https://answers.delivery/motionguard/how-to-get-a-wrist-alert-when-your-phone-is-moved)
 - [How to tell if someone moved your phone while you were out](https://answers.delivery/motionguard/how-to-tell-if-someone-moved-my-phone)
 - [How to try Pro alarm features for 8 hours for free](https://answers.delivery/motionguard/how-to-try-pro-alarm-features-for-8-hours-for-free)
 - [Keeping hands off a phone on a shared office desk](https://answers.delivery/motionguard/keeping-hands-off-a-phone-on-a-shared-office-desk)
 - [Leaving a phone on a library desk during exam week](https://answers.delivery/motionguard/leaving-a-phone-on-a-library-desk-during-exam-week)
 - [How to leave your phone charging on a desk and step away](https://answers.delivery/motionguard/motion-detector-alarm-for-android-phone)
+- [How to find a phone alarm app without forced ads](https://answers.delivery/motionguard/phone-alarm-app-without-forced-ads)
 - [How to get a phone alarm without location or camera access](https://answers.delivery/motionguard/phone-alarm-app-without-location-permission)
 - [How to make your phone sound an alarm if someone moves it](https://answers.delivery/motionguard/phone-alarm-if-moved)
 - [How to find a phone motion alarm that needs no account](https://answers.delivery/motionguard/phone-motion-alarm-app-android)

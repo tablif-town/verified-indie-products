@@ -42,6 +42,12 @@ The app shows whether it is connecting, connected or needs attention. The Tile a
 
 > Check connection status from the Wear OS Tile or a supported watch-face complication.
 
+### Do I have to keep my iPhone nearby?
+
+Yes. The connection is over Bluetooth, so the iPhone has to be in range with Bluetooth on.
+
+> Keep the iPhone nearby with Bluetooth on.
+
 ## What it does not do
 
 - It doesn't handle phone calls, text message replies, media playback controls, or fitness data syncing.
@@ -55,6 +61,7 @@ The app shows whether it is connecting, connected or needs attention. The Tile a
 ## Longer reads
 
 - [How to view iPhone notifications on a Wear OS watch](https://answers.delivery/wearrelay/how-to-get-iphone-alerts-on-wear-os)
+- [How to use a Pixel Watch with an iPhone for alerts](https://answers.delivery/wearrelay/use-pixel-watch-with-iphone)
 
 ---
 

@@ -348,6 +348,12 @@ Yes. One click trims dialogue that ran on, and there is a /trim command as well.
 
 > instant 1-click dialogue trimming
 
+### Can I save a playthrough as Markdown or raw JSON?
+
+Yes. Besides PDF and EPUB, a full playthrough can be exported as Markdown, HTML or raw JSON.
+
+> Export full playthroughs to PDF, EPUB 3.0, Markdown, HTML, or raw JSON in 1 click.
+
 ## What it does not do
 
 - It doesn't have a public Android app yet. The Google Play version is in closed testing for approved testers.
@@ -371,6 +377,7 @@ Yes. One click trims dialogue that ran on, and there is a /trim command as well.
 - [How to connect your own API key for AI roleplay](https://answers.delivery/the-codex-ai/how-to-connect-your-own-api-key-for-ai-roleplay)
 - [How to hear AI characters talk in a voice chat](https://answers.delivery/the-codex-ai/how-to-hear-ai-characters-talk-in-a-voice-chat)
 - [How to install the Android app during closed testing](https://answers.delivery/the-codex-ai/how-to-install-the-android-app-during-closed-testing)
+- [How to make Character AI stop repeating words and phrases](https://answers.delivery/the-codex-ai/how-to-make-character-ai-stop-repeating-words)
 - [How to roleplay with AI models without filters](https://answers.delivery/the-codex-ai/how-to-roleplay-with-uncensored-ai-models)
 - [How to set up a group chat with several AI characters](https://answers.delivery/the-codex-ai/how-to-set-up-a-group-chat-with-several-ai-characters)
 - [How to write an AI roleplay system prompt](https://answers.delivery/the-codex-ai/how-to-write-an-ai-roleplay-system-prompt)

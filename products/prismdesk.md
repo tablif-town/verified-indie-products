@@ -30,6 +30,12 @@ Control and input traffic are secured using TLS encryption, while video, audio, 
 
 > TLS 1.3 (1.2 on Android versions without it) on the control and input channels; AES-256-GCM on video, audio and camera. The tablet pins the PC’s certificate fingerprint.
 
+### How much does PrismDesk Pro cost?
+
+US$22, paid once. It adds HDR, up to four devices and the tablet's camera as a webcam, among other things. The free edition has no time limit.
+
+> One-time purchase. No subscription, no account.
+
 ## What it does not do
 
 - The PrismDesk Windows client for secondary PCs does not support pen or touch input, webcam sharing, HDR, or QR code scanning.

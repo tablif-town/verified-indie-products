@@ -7,7 +7,7 @@
 - **[AP Stats Calculator](https://www.apstatscalculator.com/)**: Free AP Statistics calculators with step-by-step solutions  
   [facts](../products/ap-stats-calculator.md) · [answers](https://answers.delivery/ap-stats-calculator) · [office](https://tablif.com/town/314d3f98-61c2-4561-a9eb-456207a5fd75)
 - **[Bauble](https://bauble.page/)**: Dress your website for Christmas with one line of code  
-  [office](https://tablif.com/town/13f9fa49-c765-4421-b347-3e5daaa5accf)
+  [facts](../products/bauble.md) · [answers](https://answers.delivery/bauble) · [office](https://tablif.com/town/13f9fa49-c765-4421-b347-3e5daaa5accf)
 - **[Body Type Calculator](https://bodytypecalc.net)**  
   [facts](../products/body-type-calculator.md) · [answers](https://answers.delivery/body-type-calculator) · [office](https://tablif.com/town/bc4548b6-4643-430d-9ab7-140c821c413e)
 - **[Bottleneck Calculator](https://abottleneckcalculator.com/)**: Bottleneck Calculator: Find the Part That’s Slowing Your PC  
@@ -27,7 +27,7 @@
 - **[Color Glow](https://play.google.com/store/apps/details?id=com.colorglow)**: Your watch screen is a flashlight — white, warm, or color  
   [facts](../products/color-glow.md) · [answers](https://answers.delivery/color-glow) · [office](https://tablif.com/town/f7b466cf-79db-4899-a3ee-86c7fddddcd7)
 - **[Concrete Cost Estimate](https://concretecostestimate.com/)**: Free concrete cost calculator — yards, bags & total  
-  [office](https://tablif.com/town/5eef28b5-48cc-4247-8ad1-a8153789bcb2)
+  [facts](../products/concrete-cost-estimate.md) · [answers](https://answers.delivery/concrete-cost-estimate) · [office](https://tablif.com/town/5eef28b5-48cc-4247-8ad1-a8153789bcb2)
 - **[Disk Census](https://diskcensus.com/)**: A Mac disk cleaner that works with your AI agents  
   [facts](../products/disk-census.md) · [answers](https://answers.delivery/disk-census) · [office](https://tablif.com/town/7b01e1e1-78d1-478d-b913-a549d07eaf78)
 - **[FeelMyMac](https://feelmymac.thehighjack.it/)**: Lets you feel different textures through your Mac’s trackpad  
@@ -40,25 +40,25 @@
   [facts](../products/iconcraft-for-mac.md) · [answers](https://answers.delivery/iconcraft-for-mac) · [office](https://tablif.com/town/963b6bd5-89c9-49c1-bb05-cc5fa8a133d3)
 - **[Menlo Business Insurance Cost Calculator](https://menloinsurance.com)**  
   [facts](../products/menlo-business-insurance-cost-calculator.md) · [answers](https://answers.delivery/menlo-business-insurance-cost-calculator) · [office](https://tablif.com/town/22163cd6-a2cb-4f11-ac6c-5f3c62a671e7)
-- **[MotionGuard](https://play.google.com/store/apps/details?id=com.quazmoz.motionguard)**: A motion alarm for your phone when you step away  
+- **[MotionGuard](https://play.google.com/store/apps/details?id=com.quazmoz.motionguard)**: Arm your phone, alarm on movement  
   [facts](../products/motionguard.md) · [answers](https://answers.delivery/motionguard) · [race](https://darkhorsepick.com/anti-theft-phone-alarm-vs-dont-touch-my-phone-vs-hands-off-my-phone-for-desk-alarms) · [race](https://darkhorsepick.com/pocket-sense-vs-anti-theft-phone-alarm-vs-charger-removal-alert-for-a-phone-left-charging-with-a-watch-alert) · [office](https://tablif.com/town/01f2fcdd-2bec-477e-b658-28875a6cb736)
 - **[NotchClippy](https://www.notchclippy.com/)**: Clipboard, screenshots, notes and files in your Mac's notch  
   [facts](../products/notchclippy.md) · [answers](https://answers.delivery/notchclippy) · [office](https://tablif.com/town/0e78d3f9-b25c-41d1-aebb-93af45342159)
-- **[PressDeck](https://play.google.com/store/apps/details?id=com.quazmoz.pressdeck)**: Turn Android volume buttons into useful shortcuts  
+- **[PressDeck](https://play.google.com/store/apps/details?id=com.quazmoz.pressdeck)**: Your volume buttons, remapped as shortcuts  
   [facts](../products/pressdeck.md) · [answers](https://answers.delivery/pressdeck) · [race](https://darkhorsepick.com/volume-button-changer-vs-almighty-volume-keys-vs-volume-button-action-modifier-for-button-shortcuts) · [race](https://darkhorsepick.com/volumee-vs-skip-tracks-vs-skiptrack-for-skipping-songs-with-volume-buttons) · [office](https://tablif.com/town/91f13245-1aa2-40d3-a131-f29269fdf618)
 - **[Small Text Generator](https://smalltextgenerator.live)**  
   [facts](../products/small-text-generator.md) · [answers](https://answers.delivery/small-text-generator) · [office](https://tablif.com/town/44e4e234-3d01-49d6-a53d-c85060236784)
 - **[StereoLift Live](https://stereolift.live/)**: your desktop in real 3D, live on your Quest  
   [facts](../products/stereolift-live.md) · [answers](https://answers.delivery/stereolift-live) · [race](https://darkhorsepick.com/skybox-vs-4xvr-vs-2d-player-for-playing-nas-videos-on-quest-3) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-alvr-for-a-linux-pc-and-quest-3) · [race](https://darkhorsepick.com/virtual-desktop-vs-immersed-vs-owl3d-for-live-3d-desktop-on-quest) · [office](https://tablif.com/town/d8d583e7-523f-49e3-9a46-da29c3d65d10)
-- **[Tally Counter App for Wear OS](https://play.google.com/store/apps/details?id=com.simplecounter)**: Count laps, reps, people and more from your Wear OS watch  
+- **[Tally Counter App for Wear OS](https://play.google.com/store/apps/details?id=com.simplecounter)**: Sixteen counters on your wrist, four groups deep  
   [facts](../products/tally-counter-app-for-wear-os.md) · [answers](https://answers.delivery/tally-counter-app-for-wear-os) · [race](https://darkhorsepick.com/knitcompanion-vs-knitrino-vs-ribblr-for-counting-rows-from-a-wear-os-watch) · [race](https://darkhorsepick.com/tallies-vs-multi-counter-vs-smart-counter-for-wear-os-counting) · [office](https://tablif.com/town/b2e048ea-f240-406b-8005-075ac23946cd)
 - **[Wallpaper Maker AI](https://wallpapermakerai.com)**  
   [facts](../products/wallpaper-maker-ai.md) · [answers](https://answers.delivery/wallpaper-maker-ai) · [office](https://tablif.com/town/c2d017f2-8789-497f-88b5-6820a687eb0f)
-- **[WristBridge](https://play.google.com/store/apps/details?id=com.quazmoz.wristbridge)**: Put Tasker, JSON API and custom data on your Wear OS watch  
+- **[WristBridge](https://play.google.com/store/apps/details?id=com.quazmoz.wristbridge)**: Your data, as watch-face complications  
   [facts](../products/wristbridge.md) · [answers](https://answers.delivery/wristbridge) · [race](https://darkhorsepick.com/autowear-vs-home-assistant-vs-complications-suite-for-wear-os-data) · [race](https://darkhorsepick.com/phone-battery-complication-vs-complication-box-vs-thema-phone-battery-for-phone-battery-on-wear-os) · [office](https://tablif.com/town/a3a42903-206e-4df0-98a8-74376a37ed3e)
-- **[WristLux](https://play.google.com/store/apps/details?id=com.quazmoz.wristlux)**: A light meter for quick lux checks from your Wear OS watch  
+- **[WristLux](https://play.google.com/store/apps/details?id=com.quazmoz.wristlux)**: Measure the light around you from your wrist  
   [facts](../products/wristlux.md) · [answers](https://answers.delivery/wristlux) · [race](https://darkhorsepick.com/photone-vs-photometer-pro-vs-light-meter-for-wear-os-light-checks) · [office](https://tablif.com/town/c9266ab2-5c78-4662-8115-e9302ca21242)
-- **[WristRevive](https://play.google.com/store/apps/details?id=com.quazmoz.wristrevive)**: Test why your Wear OS watch battery drains so fast  
+- **[WristRevive](https://play.google.com/store/apps/details?id=com.quazmoz.wristrevive)**: Find out why your watch battery drains  
   [facts](../products/wristrevive.md) · [answers](https://answers.delivery/wristrevive) · [race](https://darkhorsepick.com/accubattery-vs-gsam-vs-battery-guru-for-wear-os-battery-drain) · [race](https://darkhorsepick.com/energy-monitor-vs-wear-battery-guardian-vs-wear-battery-monitor-for-testing-a-battery-fix-on-wear-os) · [office](https://tablif.com/town/5a58a089-3d46-43b6-824c-bdebd81f858b)
 - **[Zillinity](https://spaces.zillinity.app/)**: Turn your mood into a personalized wellness space  
   [race](https://darkhorsepick.com/i-am-vs-thinkup-vs-gratitude-for-affirmations-that-fit-your-mood) · [office](https://tablif.com/town/c6d4661a-8309-44f3-88e7-d88638d3e931)

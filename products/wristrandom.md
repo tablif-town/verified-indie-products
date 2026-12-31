@@ -1,6 +1,6 @@
 # WristRandom
 
-Dice, coin flips and team picks on your Wear OS watch
+Dice, coin flips and team picks on your wrist
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristrandom](https://play.google.com/store/apps/details?id=com.quazmoz.wristrandom)
 - **Topic:** [Visual and media](../topics/visual-and-media.md)

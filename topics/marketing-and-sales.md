@@ -1,6 +1,6 @@
 # Marketing and sales
 
-78 verified products. Part of [Verified indie products](../README.md).
+79 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
@@ -19,7 +19,7 @@
 - **[AIGC 160](https://aigc160.com/)**: Create Smarter. Explore Further.  
   [facts](../products/aigc-160.md) · [answers](https://answers.delivery/aigc-160) · [office](https://tablif.com/town/43b13fa1-8af0-458b-ba42-e3d186ac1466)
 - **[App Discoveries](https://appdiscoveries.com)**  
-  [office](https://tablif.com/town/36aad8c1-1f80-4dad-aad7-bd7ed6d6c7ea)
+  [facts](../products/app-discoveries.md) · [answers](https://answers.delivery/app-discoveries) · [office](https://tablif.com/town/36aad8c1-1f80-4dad-aad7-bd7ed6d6c7ea)
 - **[App Networker](https://appnetworker.com/)**: Your Network for Discovering the Best SaaS Tools and Web App  
   [office](https://tablif.com/town/389c7a24-d804-481d-91ad-d41d5bf605c7)
 - **[Appa List](https://appalist.com/)**: Find tools. Boost productivity.  
@@ -53,7 +53,7 @@
 ## F
 
 - **[FeedHire](https://feedhire.me/)**: Jobs from Reddit, Telegram & GitHub in one free feed  
-  [office](https://tablif.com/town/ff3088dd-804f-4811-b216-7f3df909ef8e)
+  [facts](../products/feedhire.md) · [answers](https://answers.delivery/feedhire) · [office](https://tablif.com/town/ff3088dd-804f-4811-b216-7f3df909ef8e)
 - **[Fismbot](https://fismbot.com/)**: AI-powered social content and email marketing platform  
   [facts](../products/fismbot.md) · [answers](https://answers.delivery/fismbot) · [office](https://tablif.com/town/0ef8d91c-5506-4a89-b059-f97f896294b0)
 - **[Flexlio 3.0](https://flexlio.co.uk/)**: Build, sync and export editable banner campaigns in Figma  
@@ -109,12 +109,12 @@
 - **[Mostashaar](https://mostashaar.com/en)**: Mostashaar writes and analyses contracts, analyses cases and answers legal questions in Arabic, English and French — not a substitute for a lawyer  
   [facts](../products/mostashaar.md) · [answers](https://answers.delivery/mostashaar) · [office](https://tablif.com/town/55c10883-88a7-4af2-8151-1a2c5725fa9f)
 - **[MotionUIKit](https://motionuikit.io/)**: The design engineer’s eye your AI agent never had  
-  [office](https://tablif.com/town/052c22d8-8cbb-40a3-bcae-e4f827253ee4)
+  [facts](../products/motionuikit.md) · [answers](https://answers.delivery/motionuikit) · [office](https://tablif.com/town/052c22d8-8cbb-40a3-bcae-e4f827253ee4)
 
 ## N
 
 - **[NearBot](https://nearbot.lockeddoor.ai/)**: 925,244 US businesses, 68 trades · 1,000,000+ AI visits · Fazier back-to-back &#35;1 · Free add: nearbotai.com/add  
-  [office](https://tablif.com/town/663b3d27-c779-48c8-b792-0997b2d45c77)
+  [facts](../products/nearbot.md) · [answers](https://answers.delivery/nearbot) · [office](https://tablif.com/town/663b3d27-c779-48c8-b792-0997b2d45c77)
 
 ## O
 
@@ -145,6 +145,8 @@
   [facts](../products/saas-networker.md) · [answers](https://answers.delivery/saas-networker) · [office](https://tablif.com/town/71febe25-9aab-4310-9d32-407f24a96168)
 - **[SaaS Range](https://saasrange.com)**  
   [facts](../products/saas-range.md) · [answers](https://answers.delivery/saas-range) · [office](https://tablif.com/town/64b51d18-6cea-4915-addb-d45a2be24e07)
+- **[SaaS Roots](https://saasroots.com/)**: Tools that grow from the ground up.  
+  [office](https://tablif.com/town/92247634-d3c7-4a16-9494-5a3641f4e132)
 - **[SaaS Scanner](https://saasscanner.com/)**: Scan the SaaS Market to Find the Best Software Tools and Pro  
   [office](https://tablif.com/town/f4c086ab-646c-4477-95f5-0a4b19f9953b)
 - **[SaaSHunter](https://saashunter.si)**  

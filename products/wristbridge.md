@@ -1,6 +1,6 @@
 # WristBridge
 
-Put Tasker, JSON API and custom data on your Wear OS watch
+Your data, as watch-face complications
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristbridge](https://play.google.com/store/apps/details?id=com.quazmoz.wristbridge)
 - **Topic:** [Desktop and utilities](../topics/desktop-and-utilities.md)

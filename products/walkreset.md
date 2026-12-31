@@ -1,6 +1,6 @@
 # WalkReset
 
-Walking-break reminders that check you actually walked
+A break only counts after a real five-minute walk
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.walkreset](https://play.google.com/store/apps/details?id=com.quazmoz.walkreset)
 - **Topic:** [Personal](../topics/personal.md)
@@ -180,6 +180,18 @@ No. It checks steps only while a walking break is in progress. For a daily total
 
 > Step sensing runs only while a walking challenge is in progress, and raw sensor streams are not stored.
 
+### Can I turn it off for the rest of today without uninstalling?
+
+Yes. Stop for today is one of the controls on the watch, along with snooze, pause and skip.
+
+> Snooze, pause, skip, stop for today, resume or turn reminders off from the watch
+
+### Is there an office-hours schedule?
+
+Yes, in Lifetime Pro. The schedules include 09:00 to 17:00, 07:00 to 18:00 and 07:00 to 19:00. The free routine runs from 08:00 to 22:00.
+
+> More active-hour schedules: 07:00–18:00, 07:00–19:00, 09:00–17:00, 07:00–23:00 and all day
+
 ## What it does not do
 
 - It doesn't provide medical treatment or operate as a medical device.
@@ -196,6 +208,7 @@ No. It checks steps only while a walking break is in progress. For a daily total
 - [For people who want an hourly reminder to move](https://answers.delivery/walkreset/for-people-looking-for-an-hourly-reminder-to-move-on-t)
 - [Getting a reminder to stand up at work that sticks](https://answers.delivery/walkreset/getting-a-reminder-to-stand-up-at-work-that-sticks)
 - [How to break up sitting all day at a desk](https://answers.delivery/walkreset/how-to-break-up-sitting-all-day)
+- [How to get more steps in a day with a desk job](https://answers.delivery/walkreset/how-to-get-more-steps-in-a-day-with-a-desk-job)
 - [How to remember to take regular walking breaks](https://answers.delivery/walkreset/how-to-remember-to-take-walking-breaks)
 - [How to set up a walking reminder app on Wear OS](https://answers.delivery/walkreset/how-to-set-up-a-walking-reminder-app-on-wear-os)
 - [How to set a reminder to get up from the computer](https://answers.delivery/walkreset/reminder-to-get-up-from-computer)

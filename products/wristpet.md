@@ -1,6 +1,6 @@
 # WristPet
 
-A habit tracker where your streaks grow a virtual pet
+A virtual pet that lives on your wrist
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristpet](https://play.google.com/store/apps/details?id=com.quazmoz.wristpet)
 - **Topic:** [Personal](../topics/personal.md)
@@ -173,6 +173,18 @@ Yes. Along with current and longest streaks, it tracks total completions.
 It is rated Everyone on Google Play. Setup and habit management happen in the phone app, so a younger child may need help getting started.
 
 > Content rating: Everyone
+
+### Can I check off a habit from my home screen?
+
+Yes. There is a home-screen widget where you tick off goals and see your pet without opening the app.
+
+> Check off goals and see your pet from a home-screen widget
+
+### Is my habit data backed up online?
+
+No. Habits and pet data are kept on your device, and there is no cloud account behind them.
+
+> WristPet stores habit and pet data locally.
 
 ## What it does not do
 

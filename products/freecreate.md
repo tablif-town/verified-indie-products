@@ -1,8 +1,12 @@
 # FreeCreate
 
-- **Site:** [freecreate.app](https://freecreate.app)
+Multi-model AI video, image & effects studio in your browser
+
+- **Site:** [freecreate.app](https://freecreate.app/)
 - **Topic:** [Visual and media](../topics/visual-and-media.md)
 - **Ownership verified:** 2026-10-15
+
+Create AI videos, motion-control clips, and images with top models in one browser studio. Generate from text or reference photos, apply curated AI effects, and start with free credits at freecreate.app.
 
 ## Longer reads
 

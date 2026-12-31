@@ -1,6 +1,6 @@
 # Tally Counter App for Wear OS
 
-Count laps, reps, people and more from your Wear OS watch
+Sixteen counters on your wrist, four groups deep
 
 - **Site:** [play.google.com/store/apps/details?id=com.simplecounter](https://play.google.com/store/apps/details?id=com.simplecounter)
 - **Topic:** [Desktop and utilities](../topics/desktop-and-utilities.md)
@@ -378,6 +378,12 @@ No. It shows the selected count, and a tap opens the app. To add without opening
 
 > Add the watch face complication to see the selected count at a glance, and tap it to open the app.
 
+### Do I have to set a target?
+
+No. A target is optional, and you can set one up to 10,000.
+
+> Set an optional target of up to 10,000
+
 ## What it does not do
 
 - It doesn't count anything automatically. Every count is a tap or a turn of the crown or bezel.
@@ -414,6 +420,7 @@ No. It shows the selected count, and a tap opens the app. To add without opening
 - [How to keep a count going with gloves on](https://answers.delivery/tally-counter-app-for-wear-os/how-to-keep-a-count-going-with-gloves-on)
 - [How to keep count of crochet stitches in a long row](https://answers.delivery/tally-counter-app-for-wear-os/how-to-keep-count-of-crochet-stitches)
 - [How to keep score of a game on your watch](https://answers.delivery/tally-counter-app-for-wear-os/how-to-keep-score-of-a-game-on-your-watch)
+- [How to keep track of pitch count from your wrist](https://answers.delivery/tally-counter-app-for-wear-os/how-to-keep-track-of-pitch-count)
 - [How to name and organise eight counters on a watch](https://answers.delivery/tally-counter-app-for-wear-os/how-to-name-and-organise-eight-counters-on-a-watch)
 - [How to set up a traffic counting app on your watch](https://answers.delivery/tally-counter-app-for-wear-os/how-to-set-up-a-traffic-counting-app-on-your-watch)
 - [How to do a quick stock count with your hands full](https://answers.delivery/tally-counter-app-for-wear-os/inventory-counter-app-for-wear-os)

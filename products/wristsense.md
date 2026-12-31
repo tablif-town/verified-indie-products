@@ -1,6 +1,6 @@
 # WristSense
 
-See which sensors your Wear OS watch has, then use them
+Every sensor on your wrist, one dashboard
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristsense](https://play.google.com/store/apps/details?id=com.quazmoz.wristsense)
 - **Topic:** [Personal](../topics/personal.md)
@@ -120,6 +120,12 @@ No. Readings are approximate and meant for general reference.
 
 > WristSense is for general reference and information only.
 
+### Can I pick which sensors appear on the dashboard?
+
+Yes. You choose which sensors the dashboard shows, and that is free.
+
+> Choose which sensors appear on your dashboard
+
 ## What it does not do
 
 - It doesn't work as a certified measuring instrument for aviation, safety, medical or professional use.
@@ -139,6 +145,7 @@ No. Readings are approximate and meant for general reference.
 - [How to use a barometer app on a Wear OS watch](https://answers.delivery/wristsense/barometer-app-for-wear-os)
 - [How to use a decibel meter on a Galaxy Watch](https://answers.delivery/wristsense/decibel-meter-galaxy-watch)
 - [Galaxy Watch compass calibration when the heading is off](https://answers.delivery/wristsense/galaxy-watch-compass-calibration)
+- [How to measure g force with a watch or with math](https://answers.delivery/wristsense/how-to-measure-g-force)
 - [How to measure light for plants at home in lux](https://answers.delivery/wristsense/how-to-measure-light-for-plants)
 - [How to use your watch as a spirit level at home](https://answers.delivery/wristsense/how-to-use-your-watch-as-a-spirit-level-at-home)
 

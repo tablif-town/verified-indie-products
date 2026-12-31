@@ -17,7 +17,7 @@
 
 - **[Baby Name Combiner](https://babynamecombiner.com)**: Blend two parents' names into one baby name  
   [facts](../products/baby-name-combiner.md) · [answers](https://answers.delivery/baby-name-combiner) · [office](https://tablif.com/town/44e9f507-ff46-4e14-8d0c-99e787032a5e)
-- **[BaroGuard](https://play.google.com/store/apps/details?id=com.quazmoz.baroguard)**: Pressure trends, altitude and climb rate on Wear OS  
+- **[BaroGuard](https://play.google.com/store/apps/details?id=com.quazmoz.baroguard)**: Your watch barometer, with trends and alerts  
   [facts](../products/baroguard.md) · [answers](https://answers.delivery/baroguard) · [race](https://darkhorsepick.com/altimeter-for-wear-os-vs-barometer-plus-vs-watchbarometer-for-pressure-on-your-watch) · [race](https://darkhorsepick.com/strava-vs-alltrails-vs-gaia-gps-for-tracking-elevation-gain-on-your-wrist) · [office](https://tablif.com/town/52666727-439f-4ead-875e-aa6769a570b0)
 
 ## C
@@ -39,7 +39,7 @@
 
 - **[DailyClue](https://dailyclue.fun/)**: Three free daily puzzles. Play each once a day.  
   [facts](../products/dailyclue.md) · [answers](https://answers.delivery/dailyclue) · [race](https://darkhorsepick.com/nerdle-vs-puzzmo-vs-weaver-games-for-no-signup-daily-puzzles) · [office](https://tablif.com/town/4253f0a0-dc41-4c5f-bd54-693cdb7accda)
-- **[DriftCue](https://play.google.com/store/apps/details?id=com.quazmoz.driftcue)**: Gentle posture cues when your phone angle drifts too low  
+- **[DriftCue](https://play.google.com/store/apps/details?id=com.quazmoz.driftcue)**: Gentle posture cues when your phone angle drifts  
   [facts](../products/driftcue.md) · [answers](https://answers.delivery/driftcue) · [race](https://darkhorsepick.com/upright-go-2-vs-sitapp-vs-posture-pal-for-posture-reminders-on-an-android-phone) · [office](https://tablif.com/town/0481085f-7f00-4820-b59a-93bebdd41dee)
 
 ## E
@@ -51,7 +51,7 @@
 
 - **[FamilyMirror AI -](https://familymirrorai.devs.surf/)**: Discover who your child looks like more — Mom or Dad -  
   [facts](../products/familymirror-ai-.md) · [answers](https://answers.delivery/familymirror-ai-) · [office](https://tablif.com/town/2fa2a44e-f179-45c2-8f52-2797b2684744)
-- **[FlexLog](https://play.google.com/store/apps/details?id=com.flexlog)**: Log sets, reps, weights and rest timers from your wrist  
+- **[FlexLog](https://play.google.com/store/apps/details?id=com.flexlog)**: Log sets, reps and weight from your wrist  
   [facts](../products/flexlog.md) · [answers](https://answers.delivery/flexlog) · [race](https://darkhorsepick.com/strong-vs-jefit-vs-fitbod-for-wear-os-workout-logging) · [office](https://tablif.com/town/ba2c1925-6072-488b-a61c-6f3d3a6f1465)
 - **[Football Krillion](https://footballkrillion.org)**  
   [facts](../products/football-krillion.md) · [answers](https://answers.delivery/football-krillion) · [office](https://tablif.com/town/e2651108-6f55-436e-80a0-88a91556723f)
@@ -92,7 +92,7 @@
 - **[Meet Anvi](https://meetanvi.com/)**: Fun offline preschool learning  
   [facts](../products/meet-anvi.md) · [answers](https://answers.delivery/meet-anvi) · [office](https://tablif.com/town/6d114838-9071-4992-b04c-80ad4b1abe1c)
 - **[MoreGlyph](https://moreglyph.app/)**: 10,339 animated icons, one shortcut away  
-  [office](https://tablif.com/town/2aa6b3e8-9927-47b2-afa9-d69582409703)
+  [facts](../products/moreglyph.md) · [answers](https://answers.delivery/moreglyph) · [office](https://tablif.com/town/2aa6b3e8-9927-47b2-afa9-d69582409703)
 
 ## N
 
@@ -120,7 +120,7 @@
 
 ## R
 
-- **[RallyCue](https://play.google.com/store/apps/details?id=com.quazmoz.rallycue)**: Tennis scorekeeping on your Wear OS watch, by voice or tap  
+- **[RallyCue](https://play.google.com/store/apps/details?id=com.quazmoz.rallycue)**: Tennis scoring from your wrist, by voice or touch  
   [facts](../products/rallycue.md) · [answers](https://answers.delivery/rallycue) · [race](https://darkhorsepick.com/all-sports-score-keeper-vs-score-tennis-padel-vs-tennis-padel-score-for-hands-free-tennis-scoring-on-wear-os) · [race](https://darkhorsepick.com/tennistrkr-vs-breakpoint-vs-tennis-pickleball-scorer-for-wear-os-tennis-scoring) · [office](https://tablif.com/town/a8cd9458-8f7c-4eab-9b82-06316c4bf4d9)
 - **[Randomverse](https://randomverse-social.vercel.app)**: Social, without expectations.  
   [facts](../products/randomverse.md) · [answers](https://answers.delivery/randomverse) · [race](https://darkhorsepick.com/bluesky-vs-tumblr-vs-lemmy-for-browsing-posts-without-an-account) · [race](https://darkhorsepick.com/mastodon-vs-glass-vs-pixelfed-for-algorithm-free-discovery) · [office](https://tablif.com/town/dffb757c-0a76-4c0e-a575-217d0f8f17f5)
@@ -144,7 +144,7 @@
   [facts](../products/tcg-machine.md) · [answers](https://answers.delivery/tcg-machine) · [office](https://tablif.com/town/0379eb3b-b01f-4d5d-bfeb-f03a5507d9df)
 - **[TextFromReel](https://textfromreel.com)**: Instagram transcript generator: paste a public Reel link and get the full text with timestamps in seconds.  
   [facts](../products/textfromreel.md) · [answers](https://answers.delivery/textfromreel) · [office](https://tablif.com/town/9f14c4c6-074c-4764-bfcc-c9c40f11136c)
-- **[ThoughtFerry](https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry)**: Capture a thought now, send it where it belongs later  
+- **[ThoughtFerry](https://play.google.com/store/apps/details?id=com.quazmoz.thoughtferry)**: Capture it now, route it later  
   [facts](../products/thoughtferry.md) · [answers](https://answers.delivery/thoughtferry) · [race](https://darkhorsepick.com/google-keep-vs-obsidian-vs-todoist-for-quick-capture-on-android) · [office](https://tablif.com/town/2b06c788-52b7-49cd-a4dc-b6c407fdadda)
 - **[Tool Pavilion](https://toolpavilion.com)**  
   [facts](../products/tool-pavilion.md) · [answers](https://answers.delivery/tool-pavilion) · [office](https://tablif.com/town/1d679531-9cf4-457d-9dfa-b0b849d973db)
@@ -162,15 +162,15 @@
 
 - **[WagerNest](https://wagernest.app/)**: Wagernest - Live Sports Betting Intelligence tool  
   [facts](../products/wagernest.md) · [answers](https://answers.delivery/wagernest) · [race](https://darkhorsepick.com/action-network-vs-pikkit-vs-outlier-for-crypto-sportsbook-research) · [office](https://tablif.com/town/42b0e802-0c33-4f19-9d58-a26af4fc0d00)
-- **[WalkReset](https://play.google.com/store/apps/details?id=com.quazmoz.walkreset)**: Walking-break reminders that check you actually walked  
+- **[WalkReset](https://play.google.com/store/apps/details?id=com.quazmoz.walkreset)**: A break only counts after a real five-minute walk  
   [facts](../products/walkreset.md) · [answers](https://answers.delivery/walkreset) · [race](https://darkhorsepick.com/fitbit-vs-garmin-vs-samsung-health-for-walking-breaks) · [race](https://darkhorsepick.com/stretchly-vs-workrave-vs-time-out-for-breaks-you-actually-walk) · [office](https://tablif.com/town/00962416-bb20-430d-b5b6-1fc4985a9100)
 - **[Wings Chess](https://wingschess.com/)**: Learn chess with an AI coach that explains every move  
   [facts](../products/wings-chess.md) · [answers](https://answers.delivery/wings-chess) · [office](https://tablif.com/town/42fcd17c-d3d9-4364-9852-348db0d97b7d)
-- **[Workout Interval HIIT Timer](https://play.google.com/store/apps/details?id=com.quazmoz.intervaltimer)**: A Wear OS interval timer you feel instead of watch  
+- **[Workout Interval HIIT Timer](https://play.google.com/store/apps/details?id=com.quazmoz.intervaltimer)**: Interval training paced by haptics  
   [facts](../products/workout-interval-hiit-timer.md) · [answers](https://answers.delivery/workout-interval-hiit-timer) · [race](https://darkhorsepick.com/garmin-vs-apple-watch-vs-suunto-for-run-walk-intervals-on-a-wear-os-watch) · [office](https://tablif.com/town/f9f7fecd-e63c-429a-a812-008f32a2ce69)
-- **[WristPet](https://play.google.com/store/apps/details?id=com.quazmoz.wristpet)**: A habit tracker where your streaks grow a virtual pet  
+- **[WristPet](https://play.google.com/store/apps/details?id=com.quazmoz.wristpet)**: A virtual pet that lives on your wrist  
   [facts](../products/wristpet.md) · [answers](https://answers.delivery/wristpet) · [race](https://darkhorsepick.com/finch-vs-ticktick-vs-loop-habit-tracker-for-wear-os-habits) · [race](https://darkhorsepick.com/habitica-vs-habitkit-vs-finch-for-a-habit-pet-without-an-account) · [office](https://tablif.com/town/558eb62c-a13b-4585-8e15-2692bf1bc288)
-- **[WristSense](https://play.google.com/store/apps/details?id=com.quazmoz.wristsense)**: See which sensors your Wear OS watch has, then use them  
+- **[WristSense](https://play.google.com/store/apps/details?id=com.quazmoz.wristsense)**: Every sensor on your wrist, one dashboard  
   [facts](../products/wristsense.md) · [answers](https://answers.delivery/wristsense) · [race](https://darkhorsepick.com/appfour-compass-vs-arges-sound-meter-vs-sensors-info-for-a-wear-os-sensor-toolkit) · [office](https://tablif.com/town/8d400d64-b3cc-4238-824b-3704183f5190)
 
 ## Y

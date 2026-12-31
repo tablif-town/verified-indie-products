@@ -1,6 +1,6 @@
 # Industry
 
-67 verified products. Part of [Verified indie products](../README.md).
+68 verified products. Part of [Verified indie products](../README.md).
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [X](#x) · [0-9](#0-9)
 
@@ -23,7 +23,7 @@
 ## C
 
 - **[can.](https://getcan.app)**  
-  [office](https://tablif.com/town/33028164-c0f1-40fe-b349-67d469389bab)
+  [facts](../products/can.md) · [answers](https://answers.delivery/can) · [office](https://tablif.com/town/33028164-c0f1-40fe-b349-67d469389bab)
 - **[CanvasSeed](https://canvasseed.com)**  
   [facts](../products/canvasseed.md) · [answers](https://answers.delivery/canvasseed) · [office](https://tablif.com/town/5ce782ba-255b-4a2a-8c18-4f078a7f37a4)
 - **[ContentsKeeper](https://contentskeeper.com/)**: Private on-device AI home inventory for insurance claims  
@@ -77,7 +77,7 @@
 - **[InviteVia](https://inviteviaapp.com/)**: Modern, interactive digital invitations for any event  
   [facts](../products/invitevia.md) · [answers](https://answers.delivery/invitevia) · [office](https://tablif.com/town/f93a920a-a545-4149-a0a0-b9bc292150ec)
 - **[ISTMX UI](https://ui.istmx.xyz/)**: Animated React components, with the source in your repo  
-  [office](https://tablif.com/town/dfec8f37-5e65-4e0e-b6ec-e1807bb47fe8)
+  [facts](../products/istmx-ui.md) · [answers](https://answers.delivery/istmx-ui) · [office](https://tablif.com/town/dfec8f37-5e65-4e0e-b6ec-e1807bb47fe8)
 
 ## K
 
@@ -108,6 +108,8 @@
 
 ## O
 
+- **[obstack](https://obstack.dev/)**: Open-source observability for servers and AI agents  
+  [office](https://tablif.com/town/b88b1cd7-c227-47cf-9b70-610f995fbcfe)
 - **[OTHERA](https://othera.vercel.app/)**: AI Business & Contract Risk Consultant  
   [facts](../products/othera.md) · [answers](https://answers.delivery/othera) · [office](https://tablif.com/town/7bc905a2-4d4e-4b8d-a65a-9acbd4a8537e)
 
@@ -197,7 +199,7 @@
 ## X
 
 - **[XCLIPS](https://github.com/Taidoe/XCLIPS)**: Turn X videos into a full reels-style feed  
-  [office](https://tablif.com/town/f8c44d67-0d9d-4694-b8c9-3726a8518ecb)
+  [facts](../products/xclips.md) · [answers](https://answers.delivery/xclips) · [office](https://tablif.com/town/f8c44d67-0d9d-4694-b8c9-3726a8518ecb)
 
 ## 0-9
 

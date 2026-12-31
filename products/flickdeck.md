@@ -1,6 +1,6 @@
 # FlickDeck
 
-Trigger webhooks and Home Assistant with a wrist flick
+Flick your wrist, fire a webhook
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.flickdeck](https://play.google.com/store/apps/details?id=com.quazmoz.flickdeck)
 - **Topic:** [Work and office](../topics/work-and-office.md)
@@ -203,8 +203,10 @@ Setup, managing the purchase and syncing your configuration to the watch. You bu
 - [Wrist shortcuts for people who build their own automations](https://answers.delivery/flickdeck/for-automation-builders-who-use-a-wear-os-watch-with-a)
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)
 - [How to create a Home Assistant webhook for a watch app](https://answers.delivery/flickdeck/how-to-create-a-home-assistant-webhook-for-a-watch-app)
+- [How to set up separate profiles for desk and bedtime](https://answers.delivery/flickdeck/how-to-set-up-separate-profiles-for-desk-and-bedtime)
 - [How to run a webhook from your watch with a gesture](https://answers.delivery/flickdeck/run-webhook-from-smartwatch-wrist-gesture)
 - [Running Home Assistant scenes from a watch with full hands](https://answers.delivery/flickdeck/running-home-assistant-scenes-from-a-watch-with-full-hands)
+- [How to run watch shortcuts without a cloud account](https://answers.delivery/flickdeck/smartwatch-automation-shortcut-without-cloud-account)
 - [How to stop a watch gesture firing actions by accident](https://answers.delivery/flickdeck/stop-wear-os-gestures-triggering-actions-by-accident)
 - [How to trigger Home Assistant from your Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch)
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)

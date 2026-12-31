@@ -2,7 +2,7 @@
 
 27 verified products. Part of [Verified indie products](../README.md).
 
-- **[AI & Automation Consulting](https://consultant.quinnfavo.com/)**: AI infrastructure, DevOps automation, and LLM workflow consulting.  
+- **[AI & Automation Consulting](https://consultant.quinnfavo.com/)**: AI automation audits and builds for US teams  
   [facts](../products/ai-automation-consulting.md) · [answers](https://answers.delivery/ai-automation-consulting) · [race](https://darkhorsepick.com/alpacked-vs-acosom-vs-kevin-leary-for-ai-infrastructure-handoff) · [race](https://darkhorsepick.com/toptal-vs-arc-vs-contra-for-a-scoped-ai-project-your-team-will-own) · [office](https://tablif.com/town/7ac422a9-3005-444e-8b5c-717410d25b6d)
 - **[AI Prompt PII Redactor](https://www.freetoolwise.com/tools/ai-prompt-pii-redactor)**: Mask secrets before pasting into ChatGPT & Claude locally  
   [facts](../products/freetoolwise.md) · [answers](https://answers.delivery/freetoolwise) · [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
@@ -23,7 +23,7 @@
 - **[My Attractiveness Test](https://myattractivenesstest.org)**  
   [facts](../products/my-attractiveness-test.md) · [answers](https://answers.delivery/my-attractiveness-test) · [office](https://tablif.com/town/c0a28f09-1e65-4919-8d2f-e24046bce1a0)
 - **[OpenVibeCut](https://openvibecut.com/)**: Free, open-source AI video editor that runs locally  
-  [office](https://tablif.com/town/9cfa3e0f-a6d8-4a3e-b62e-c5c2691b991c)
+  [facts](../products/openvibecut.md) · [answers](https://answers.delivery/openvibecut) · [office](https://tablif.com/town/9cfa3e0f-a6d8-4a3e-b62e-c5c2691b991c)
 - **[Palette Studio: Color Maker](https://play.google.com/store/apps/details?id=com.palettestudioo.app)**: Your creative studio for colours, gradients & wallpapers  
   [facts](../products/palette-studio-color-maker.md) · [answers](https://answers.delivery/palette-studio-color-maker) · [office](https://tablif.com/town/110d0761-6f3c-4ebc-a018-9e117b9c7e66)
 - **[PerfOS](https://perfos.pl/)**: AI that creates, launches and optimizes your Meta Ads 24/7.  
@@ -50,7 +50,7 @@
   [facts](../products/toolsbench.md) · [answers](https://answers.delivery/toolsbench) · [race](https://darkhorsepick.com/tinywow-vs-pdf24-vs-10015-io-for-in-browser-file-tasks) · [office](https://tablif.com/town/b02bc1cb-b38f-4def-a8b9-936e365902c2)
 - **[WarmyBiz](https://warmybiz.com/)**: AI Sales Agent to Win Local Business Clients  
   [facts](../products/warmybiz.md) · [answers](https://answers.delivery/warmybiz) · [office](https://tablif.com/town/c5a56c17-0995-4ca6-84e6-c3f1accfa7cd)
-- **[WristConvert](https://play.google.com/store/apps/details?id=com.quazmoz.wristconvert)**: 81 units in 11 categories, converted on your Wear OS watch  
+- **[WristConvert](https://play.google.com/store/apps/details?id=com.quazmoz.wristconvert)**: 81 units converted on your wrist  
   [facts](../products/wristconvert.md) · [answers](https://answers.delivery/wristconvert) · [race](https://darkhorsepick.com/unit-converter-vs-convert-units-vs-unit-converter-pro-plus-for-an-offline-unit-converter-on-your-watch) · [office](https://tablif.com/town/dd1fd3c2-8e58-4b40-9099-f620484d5c47)
 - **[X Wrapped 2026 (Unofficial)](https://x-wrapped-2026-general-td.vercel.app/)**: Turn your year on X into a shareable card  
   [office](https://tablif.com/town/93c4546e-08b9-47c8-b495-850ac90939c0)

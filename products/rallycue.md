@@ -1,6 +1,6 @@
 # RallyCue
 
-Tennis scorekeeping on your Wear OS watch, by voice or tap
+Tennis scoring from your wrist, by voice or touch
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.rallycue](https://play.google.com/store/apps/details?id=com.quazmoz.rallycue)
 - **Topic:** [Personal](../topics/personal.md)
@@ -213,11 +213,14 @@ No. It is a standalone Wear OS app.
 ## Longer reads
 
 - [A tennis score keeper app for Wear OS players](https://answers.delivery/rallycue/for-tennis-players-looking-for-a-tennis-score-keeper-a)
+- [How to call the score in tennis after every point](https://answers.delivery/rallycue/how-to-call-the-score-in-tennis-after-every-point)
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)
 - [How to turn your Wear OS watch into a tennis score counter](https://answers.delivery/rallycue/how-to-turn-your-wear-os-watch-into-a-tennis-score-counter)
 - [How to keep tennis score on a Samsung watch](https://answers.delivery/rallycue/tennis-score-app-samsung-watch)
 - [How to follow tennis score keeping rules point by point](https://answers.delivery/rallycue/tennis-score-keeping-rules)
 - [How tennis tiebreak scoring works, point by point](https://answers.delivery/rallycue/tennis-tiebreak-scoring)
+- [What is deuce in tennis and how do you score it](https://answers.delivery/rallycue/what-is-deuce-in-tennis)
+- [Who serves first in tennis in the second set](https://answers.delivery/rallycue/who-serves-first-in-tennis-second-set)
 
 ## Raced against well-known names
 

@@ -1,6 +1,6 @@
 # DriftCue
 
-Gentle posture cues when your phone angle drifts too low
+Gentle posture cues when your phone angle drifts
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.driftcue](https://play.google.com/store/apps/details?id=com.quazmoz.driftcue)
 - **Topic:** [Personal](../topics/personal.md)
@@ -29,6 +29,12 @@ Optional Pro payments are handled entirely by Google Play. DriftCue receives onl
 No, raw high-frequency sensor readings are not saved. The app only stores derived calibration data, settings, and local session summaries on your device.
 
 > Raw high-frequency orientation samples are not stored. DriftCue stores derived calibration, settings, and local session and event summaries.
+
+### Which part of DriftCue works at a desk?
+
+Desk Camera, which is part of Pro. The free Phone Angle Guard is about how you hold your phone.
+
+> Open Desk Camera and position the front camera so your head, shoulders, and hips are visible.
 
 ## What it does not do
 

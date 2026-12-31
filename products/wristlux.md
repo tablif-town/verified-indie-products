@@ -1,6 +1,6 @@
 # WristLux
 
-A light meter for quick lux checks from your Wear OS watch
+Measure the light around you from your wrist
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristlux](https://play.google.com/store/apps/details?id=com.quazmoz.wristlux)
 - **Topic:** [Desktop and utilities](../topics/desktop-and-utilities.md)

@@ -16,7 +16,7 @@
   [facts](../products/clipzula.md) · [answers](https://answers.delivery/clipzula) · [office](https://tablif.com/town/2379d436-033b-48eb-8d29-984eacfee2d4)
 - **[Fine Voice](https://finevoice.org)**  
   [facts](../products/fine-voice.md) · [answers](https://answers.delivery/fine-voice) · [office](https://tablif.com/town/97a12fec-03cc-406a-af91-ae5a6a4ca305)
-- **[FreeCreate](https://freecreate.app)**  
+- **[FreeCreate](https://freecreate.app/)**: Multi-model AI video, image & effects studio in your browser  
   [facts](../products/freecreate.md) · [answers](https://answers.delivery/freecreate) · [office](https://tablif.com/town/bd81d04d-34c5-4d4a-b6d8-08acd8d42335)
 - **[GeekArt Writing](https://www.geekart.ai/en)**: Shape your draft with AI, without losing control.  
   [facts](../products/geekart-writing.md) · [answers](https://answers.delivery/geekart-writing) · [office](https://tablif.com/town/2ea33873-e830-4f5a-942b-c25889130c96)
@@ -25,7 +25,7 @@
 - **[Haphazard Martians](https://martians.playlandnam.space/)**: Build rovers. Crash rovers. Rovers are your friends now  
   [office](https://tablif.com/town/d0ad101b-4b8c-485b-896c-60c5734abfa7)
 - **[KlangKI – KI Song erstellen](https://kisongerstellen.com/)**: Create AI songs and music for free, without signing up.  
-  [office](https://tablif.com/town/b48e150e-2338-4aac-970f-bf245931e687)
+  [facts](../products/klangki-ki-song-erstellen.md) · [answers](https://answers.delivery/klangki-ki-song-erstellen) · [office](https://tablif.com/town/b48e150e-2338-4aac-970f-bf245931e687)
 - **[Listen al-Gaib: Text to Speech](https://singgih.co/listen-al-gaib)**: Turn Any Book into an Offline Audiobook  
   [office](https://tablif.com/town/ba185fdf-3298-4a0d-9343-529c7988c48e)
 - **[Magi2AI](https://magi2ai.video)**: Generate short videos with dialogue and sound from text or images  
@@ -68,5 +68,5 @@
   [facts](../products/tunenoodle.md) · [answers](https://answers.delivery/tunenoodle) · [office](https://tablif.com/town/20e870f7-c631-45d0-a10f-26c08a8abe56)
 - **[Vibe Ranked](https://viberanked.com/)**: Opinionated AI tool rankings for vibe coders  
   [facts](../products/vibe-ranked.md) · [answers](https://answers.delivery/vibe-ranked) · [office](https://tablif.com/town/3902e9a1-df4c-4257-8120-19678224887a)
-- **[WristRandom](https://play.google.com/store/apps/details?id=com.quazmoz.wristrandom)**: Dice, coin flips and team picks on your Wear OS watch  
+- **[WristRandom](https://play.google.com/store/apps/details?id=com.quazmoz.wristrandom)**: Dice, coin flips and team picks on your wrist  
   [facts](../products/wristrandom.md) · [answers](https://answers.delivery/wristrandom) · [race](https://darkhorsepick.com/dnd-beyond-vs-roll20-vs-foundry-for-rolling-dice-from-your-wrist) · [race](https://darkhorsepick.com/wheel-of-names-vs-picker-wheel-vs-random-org-for-quick-picks-on-a-wear-os-watch) · [office](https://tablif.com/town/b69f2cc2-cfd3-42c5-9171-29b747921a04)

@@ -1,6 +1,6 @@
 # FlexLog
 
-Log sets, reps, weights and rest timers from your wrist
+Log sets, reps and weight from your wrist
 
 - **Site:** [play.google.com/store/apps/details?id=com.flexlog](https://play.google.com/store/apps/details?id=com.flexlog)
 - **Topic:** [Personal](../topics/personal.md)
@@ -328,6 +328,18 @@ No. The founder confirms it does not sync with Health Connect, Google Fit or oth
 Yes, in the phone app. It tracks planned sets alongside the weights and reps you record.
 
 > Track planned sets, recorded weights and repetitions
+
+### Does the Pro purchase unlock anything on the phone?
+
+Pro is a watch upgrade. It adds more custom templates, custom exercises and older history on the watch.
+
+> unlocks additional custom templates, custom exercises and older workout and exercise history on the watch
+
+### What kind of training is it made for?
+
+Strength training: exercises, sets, reps and weight. It is not built for medical monitoring.
+
+> FlexLog is built for strength-training workout logging, not medical monitoring.
 
 ## What it does not do
 

@@ -1,6 +1,6 @@
 # WristConvert
 
-81 units in 11 categories, converted on your Wear OS watch
+81 units converted on your wrist
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.wristconvert](https://play.google.com/store/apps/details?id=com.quazmoz.wristconvert)
 - **Topic:** [Developer](../topics/developer.md)

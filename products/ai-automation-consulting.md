@@ -1,6 +1,6 @@
 # AI & Automation Consulting
 
-AI infrastructure, DevOps automation, and LLM workflow consulting.
+AI automation audits and builds for US teams
 
 - **Site:** [consultant.quinnfavo.com](https://consultant.quinnfavo.com/)
 - **Topic:** [Developer](../topics/developer.md)
@@ -389,6 +389,12 @@ No. GPU hardware only comes up when private inference is definitely part of the 
 Yes, where possible. The work is done in the client's own environment, including AWS and Azure.
 
 > Work is done in the client's own environment where possible, including AWS, Azure, Kubernetes and Terraform
+
+### Can we cancel the Advisory Retainer?
+
+Yes. It runs month to month and you can cancel anytime.
+
+> month-to-month with cancel anytime
 
 ## What it does not do
 

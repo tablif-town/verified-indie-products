@@ -1,6 +1,6 @@
 # FidgetDrop
 
-Your phone is a fidget toy — 54 haptic fidgets, no ads
+Your phone is a fidget toy — 54 haptic fidgets
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.fidgetdrop](https://play.google.com/store/apps/details?id=com.quazmoz.fidgetdrop)
 - **Topic:** [AI and agents](../topics/ai-and-agents.md)

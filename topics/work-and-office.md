@@ -1,8 +1,8 @@
 # Work and office
 
-47 verified products. Part of [Verified indie products](../README.md).
+48 verified products. Part of [Verified indie products](../README.md).
 
-[A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [Z](#z)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [Z](#z)
 
 ## A
 
@@ -42,15 +42,20 @@
 - **[DonePDF – Free PDF Tools](https://donepdf.com/)**: Free online PDF tools. No signup. No watermark.  
   [facts](../products/donepdf-free-pdf-tools.md) · [answers](https://answers.delivery/donepdf-free-pdf-tools) · [race](https://darkhorsepick.com/pdf-candy-vs-pdf2go-vs-sejda-for-private-free-pdf-tools) · [office](https://tablif.com/town/b6078dd0-e233-49c0-8fb0-8fb02392d127)
 
+## E
+
+- **[Exodia AI](https://exodia.lt)**  
+  [office](https://tablif.com/town/53cb9187-45aa-4440-9a71-79d05e6182b5)
+
 ## F
 
-- **[FetchAhead](https://play.google.com/store/apps/details?id=com.quazmoz.fetchahead)**: Save pages, files and feeds offline before you lose signal  
+- **[FetchAhead](https://play.google.com/store/apps/details?id=com.quazmoz.fetchahead)**: Prepare your internet before you go offline  
   [facts](../products/fetchahead.md) · [answers](https://answers.delivery/fetchahead) · [race](https://darkhorsepick.com/instapaper-vs-raindrop-io-vs-wallabag-for-offline-reading) · [race](https://darkhorsepick.com/offline-browser-vs-httrack-vs-website-saver-for-packing-pages-offline-on-android) · [office](https://tablif.com/town/bff0af66-4241-4be0-ae0b-d641e86d9084)
 - **[FixmyPDFs](https://fixmypdfs.cc/)**: Free online PDF editor with no uploads and no watermarks.  
   [facts](../products/fixmypdfs-free-online-pdf-editor.md) · [answers](https://answers.delivery/fixmypdfs-free-online-pdf-editor) · [office](https://tablif.com/town/1e16c673-9d35-4b2f-a382-9cb2a549ac7a)
 - **[FlashQR](https://flashs.online/)**: Free QR Code Generator  
   [office](https://tablif.com/town/26b567e2-7f7c-484d-b1fe-cb06a0347c0f)
-- **[FlickDeck](https://play.google.com/store/apps/details?id=com.quazmoz.flickdeck)**: Trigger webhooks and Home Assistant with a wrist flick  
+- **[FlickDeck](https://play.google.com/store/apps/details?id=com.quazmoz.flickdeck)**: Flick your wrist, fire a webhook  
   [facts](../products/flickdeck.md) · [answers](https://answers.delivery/flickdeck) · [race](https://darkhorsepick.com/home-assistant-vs-tasker-vs-http-shortcuts-for-wear-os-triggers) · [office](https://tablif.com/town/48d709a7-1e8e-423c-84b1-0cfa5998ec93)
 - **[Free PDF Accessibility Checker](https://www.skynettechnologies.com/pdf-accessibility-checker)**: PDF/UA Compliance Testing & Accessibility Issue Detection  
   [facts](../products/skynetaccessibility-scanner.md) · [answers](https://answers.delivery/skynetaccessibility-scanner) · [race](https://darkhorsepick.com/pope-tech-vs-equalize-digital-vs-accessibilitychecker-org-for-budget-accessibility-monitoring) · [office](https://tablif.com/town/114713f7-46b8-4a32-b0c1-69c1b38d39bd)
@@ -67,7 +72,7 @@
 ## H
 
 - **[HappyWan Prime](https://happywan-prime.com)**: Independent AI studio for 4–15 second video shots with sound, unaffiliated with Alibaba.  
-  [office](https://tablif.com/town/29963cd6-4aac-4e9c-8d7c-c45902969767)
+  [facts](../products/happywan-prime.md) · [answers](https://answers.delivery/happywan-prime) · [office](https://tablif.com/town/29963cd6-4aac-4e9c-8d7c-c45902969767)
 
 ## I
 
@@ -113,7 +118,7 @@
 - **[Road to Area 51 Wiki](https://roadtoarea51.net)**  
   [facts](../products/road-to-area-51-wiki.md) · [answers](https://answers.delivery/road-to-area-51-wiki) · [office](https://tablif.com/town/10378009-bb51-437b-8820-08a2aae749a4)
 - **[Rosply 2](https://rosply.com/)**: Talk to your PC and watch it do the work  
-  [office](https://tablif.com/town/a48ab40a-e854-41de-9a42-bca74b3b570a)
+  [facts](../products/rosply-2.md) · [answers](https://answers.delivery/rosply-2) · [office](https://tablif.com/town/a48ab40a-e854-41de-9a42-bca74b3b570a)
 
 ## S
 
@@ -126,7 +131,7 @@
 - **[Strac Comply](https://comply.strac.io/)**: Get SOC 2 without the sales call  
   [facts](../products/strac-comply.md) · [answers](https://answers.delivery/strac-comply) · [office](https://tablif.com/town/09f8cbba-e508-4cd6-b640-b21c8d503e96)
 - **[Supportium](https://supportium.itsthesa.com/)**: Now open source: a support bot that points at the button  
-  [office](https://tablif.com/town/4e3a053d-0a45-4af0-afcc-30c05b98509e)
+  [facts](../products/supportium.md) · [answers](https://answers.delivery/supportium) · [office](https://tablif.com/town/4e3a053d-0a45-4af0-afcc-30c05b98509e)
 
 ## T
 

@@ -1,6 +1,6 @@
 # Workout Interval HIIT Timer
 
-A Wear OS interval timer you feel instead of watch
+Interval training paced by haptics
 
 - **Site:** [play.google.com/store/apps/details?id=com.quazmoz.intervaltimer](https://play.google.com/store/apps/details?id=com.quazmoz.intervaltimer)
 - **Topic:** [Personal](../topics/personal.md)
@@ -186,6 +186,12 @@ Yes, with the Pro circuit builder. It takes up to 10 steps, and each step can ha
 
 > the Pro circuit builder supports up to 10 steps per circuit, and steps can have different work or rest lengths.
 
+### Does it write down weights and reps?
+
+No. It is a timer. The listing mentions no exercise log, so keep your weights in a notebook or another app.
+
+> It's a standalone watch app. You don't need a phone or an account, and the timer keeps running with the screen off.
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.
@@ -203,6 +209,7 @@ Yes, with the Pro circuit builder. It takes up to 10 steps, and each step can ha
 - [An EMOM timer app you can feel on your wrist](https://answers.delivery/workout-interval-hiit-timer/emom-timer-app)
 - [A circuit training timer app that runs on your watch](https://answers.delivery/workout-interval-hiit-timer/for-people-looking-for-a-circuit-training-timer-app-wh)
 - [How to set up a HIIT timer on a Galaxy Watch](https://answers.delivery/workout-interval-hiit-timer/how-to-set-up-a-hiit-timer-on-a-galaxy-watch)
+- [How to time rest between sets from your wrist](https://answers.delivery/workout-interval-hiit-timer/how-to-time-rest-between-sets)
 - [How to use a jump rope interval timer on your wrist](https://answers.delivery/workout-interval-hiit-timer/jump-rope-interval-timer)
 - [How to run a Tabata timer on a Wear OS watch](https://answers.delivery/workout-interval-hiit-timer/tabata-timer-wear-os)
 - [Timing a kettlebell workout without watching a clock](https://answers.delivery/workout-interval-hiit-timer/timing-a-kettlebell-workout-without-watching-a-clock)

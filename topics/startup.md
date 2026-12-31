@@ -15,7 +15,7 @@
 - **[CueSaaS](https://cuesaas.com)**  
   [facts](../products/cuesaas.md) · [answers](https://answers.delivery/cuesaas) · [office](https://tablif.com/town/d0a9be5c-7181-4921-a1bc-fa224a452d3b)
 - **[Exify Budget & Expense Tracker](http://tryexify.com/)**: Track expenses in 150+ currencies with live exchange rates. Set category budgets, share a team workspace and export PDF or CSV reports. Free, no ads.  
-  [office](https://tablif.com/town/c987c936-6d2c-43f0-8af5-b7c331f545ca)
+  [facts](../products/exify-budget-expense-tracker.md) · [answers](https://answers.delivery/exify-budget-expense-tracker) · [office](https://tablif.com/town/c987c936-6d2c-43f0-8af5-b7c331f545ca)
 - **[Freveo](https://freveo.app/)**: A freelancer workspace that won’t let you start unpaid work  
   [facts](../products/freveo.md) · [answers](https://answers.delivery/freveo) · [race](https://darkhorsepick.com/indy-vs-moxie-vs-plutio-for-getting-paid-before-work-starts) · [office](https://tablif.com/town/09b87829-8829-413d-bbbe-b68e0e666573)
 - **[Gitfolio 2.0](https://gitfolio.in/)**: Turn your GitHub into a personal portfolio in seconds.  
