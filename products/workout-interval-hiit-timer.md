@@ -192,6 +192,18 @@ No. It is a timer. The listing mentions no exercise log, so keep your weights in
 
 > It's a standalone watch app. You don't need a phone or an account, and the timer keeps running with the screen off.
 
+### Can I time a Norwegian 4x4 session with it?
+
+Yes, with the Intervals workout, where you pick the work time, rest time and number of rounds. It times the session only; it doesn't set or check your heart-rate zone.
+
+> Intervals: pick your work time, rest time and rounds
+
+### What boxing round length does it start with?
+
+Three rounds of three minutes with one minute of rest. You can change the rounds, round length and rest.
+
+> Boxing: set rounds, round length and rest, starting from 3 × 3:00 with 1:00 rest
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.

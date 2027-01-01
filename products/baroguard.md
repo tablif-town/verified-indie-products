@@ -336,6 +336,24 @@ No. Ambient mode does not keep a session running, so leave the app open.
 
 > ambient mode does not keep a session running
 
+### Does the CSV export contain raw and calibrated pressure?
+
+Yes, both. The file also has the calibration offset in its own column.
+
+> Both, plus the offset as its own column
+
+### Can I see a 48-hour pressure chart?
+
+No. The chart offers 24-hour, 7-day and 30-day windows.
+
+> The chart offers 24-hour, 7-day and 30-day windows; there is no 48-hour window.
+
+### Can I measure height above where I'm standing?
+
+Yes. Set your starting point to zero and the estimate counts from there.
+
+> Enter a known altitude or set your starting point to zero.
+
 ## What it does not do
 
 - It doesn't work on watches without a built-in barometer.

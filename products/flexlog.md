@@ -341,6 +341,36 @@ Strength training: exercises, sets, reps and weight. It is not built for medical
 
 > FlexLog is built for strength-training workout logging, not medical monitoring.
 
+### Can I check how an exercise went last time?
+
+Yes. The watch keeps workout history, per-exercise history and your heaviest-weight records. Without Pro, watch history covers the last seven days.
+
+> Review workout history, exercise history and heaviest-weight records
+
+### Is there a web or desktop version?
+
+No. FlexLog runs on Wear OS watches and Android phones, and the listing mentions no web or desktop app.
+
+> Log exercises, sets, reps and weight on your Wear OS watch or Android phone.
+
+### If I buy Pro later, can I see watch workouts older than seven days?
+
+Yes, that is part of what Pro adds. The free watch version shows the last seven days, and Pro unlocks older workout and exercise history on the watch.
+
+> An optional one-time FlexLog Pro purchase unlocks additional custom templates, custom exercises and older workout and exercise history on the watch.
+
+### Does uninstalling the app delete my workout logs?
+
+Plan for it. Logs live only on the device where you made them and there is no FlexLog cloud, so export your phone journal to a JSON file before you remove the app or reset the phone.
+
+> FlexLog does not provide a developer-hosted workout cloud or automatic cross-device history backup.
+
+### Does FlexLog build a training program for me?
+
+No. It logs what you do. On the phone you can start from a built-in routine or create your own, and on the watch you reuse templates you set up.
+
+> Start from a built-in routine or create your own
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.
@@ -358,6 +388,7 @@ Strength training: exercises, sets, reps and weight. It is not built for medical
 ## Longer reads
 
 - [A setup checklist for a watch-first lifting log](https://answers.delivery/flexlog/a-setup-checklist-for-a-watch-first-lifting-log)
+- [A simple workout log template for strength training](https://answers.delivery/flexlog/a-simple-workout-log-template-for-strength-training)
 - [What to look for in a Wear OS workout tracker](https://answers.delivery/flexlog/best-wear-os-workout-app)
 - [Fitting a full lifting session into a lunch break](https://answers.delivery/flexlog/fitting-a-full-lifting-session-into-a-lunch-break)
 - [How to follow a planned lifting routine set by set](https://answers.delivery/flexlog/follow-a-planned-lifting-routine-on-android)
@@ -377,6 +408,7 @@ Strength training: exercises, sets, reps and weight. It is not built for medical
 - [How to keep a workout log on Android without an account](https://answers.delivery/flexlog/offline-workout-tracker-for-android-2)
 - [How to pick up a gym session after an interruption](https://answers.delivery/flexlog/pause-and-resume-a-gym-workout-on-a-smartwatch)
 - [Picking a gym log after reading forum threads](https://answers.delivery/flexlog/picking-a-gym-log-after-reading-forum-threads)
+- [A free progressive overload app without a subscription](https://answers.delivery/flexlog/progressive-overload-app-free)
 - [Restarting a lifting habit after months away](https://answers.delivery/flexlog/restarting-a-lifting-habit-after-months-away)
 - [How to find a free Strong app alternative for lifting](https://answers.delivery/flexlog/strong-app-alternative-free)
 - [How to know if you lifted more than last session](https://answers.delivery/flexlog/track-lifting-progress-on-a-watch)

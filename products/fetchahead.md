@@ -288,6 +288,54 @@ Only when your settings allow. Refreshes wait for the connection, storage and ba
 
 > Choose content to refresh automatically when your connection, storage and battery settings allow.
 
+### Do I have to build a pack while I still have signal?
+
+Yes. FetchAhead captures content while you are connected, so the pack needs to be ready before you head somewhere with weak or no coverage. Reading afterwards happens offline.
+
+> Prepare before the signal disappears.
+
+### Can I open saved items in airplane mode?
+
+Yes, for supported saved content. Whether an item opens fully depends on its content type and on the offline version FetchAhead managed to save.
+
+> then read supported saved content offline
+
+### Can I add a PDF that is already on my phone?
+
+Yes. You can share supported files into FetchAhead from another app, or add them from inside the app, and put them in a pack.
+
+> Share supported links, text and files directly into FetchAhead or add content from inside the app.
+
+### If the original page goes offline or changes, do I keep my copy?
+
+Yes. Your captured library sits on your phone, so it does not depend on the live page still being there. A refresh that fails keeps your last good copy.
+
+> Your captured library is stored locally and can be deleted item by item or cleared from the app.
+
+### Can I wipe my whole saved library in one go?
+
+Yes. You can clear the library from inside the app, or delete items one at a time if you only want some gone.
+
+> Your captured library is stored locally and can be deleted item by item or cleared from the app.
+
+### Will a saved feed pick up new posts once I am back online?
+
+Only if you picked it for automatic refresh. Refreshes run when your connection, storage and battery settings allow.
+
+> Choose content to refresh automatically when your connection, storage and battery settings allow.
+
+### In what form is a saved web page stored?
+
+Usually as a clean Reader view. When that does not fit, FetchAhead keeps the page in another supported offline format instead.
+
+> Captured web content can be normalized into a clean Reader view or preserved using another supported offline representation.
+
+### Does it show me when a saved copy may be outdated?
+
+Yes. FetchAhead shows whether an item is stored locally and, separately, whether that saved copy may be out of date.
+
+> You can see whether content is actually stored locally and whether the saved copy may be out of date.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.

@@ -186,6 +186,12 @@ No. Habits and pet data are kept on your device, and there is no cloud account b
 
 > WristPet stores habit and pet data locally.
 
+### Can I edit a habit after I've created it?
+
+Yes. You can edit a habit on the phone at any time, so a goal that turned out too big can be made smaller.
+
+> Create, edit, reorder, and archive habits
+
 ## What it does not do
 
 - It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.
@@ -204,6 +210,7 @@ No. Habits and pet data are kept on your device, and there is no cloud account b
 - [A habit tracker app with a pet that grows as you go](https://answers.delivery/wristpet/habit-tracker-app-with-pet)
 - [How to use a habit tracker offline with no account](https://answers.delivery/wristpet/habit-tracker-offline)
 - [How to set up a simple habit tracker on Android](https://answers.delivery/wristpet/how-to-set-up-a-simple-habit-tracker-on-android)
+- [How to stick to new habits after the first week](https://answers.delivery/wristpet/how-to-stick-to-new-habits)
 - [How to use a Wear OS habit tracker from your wrist](https://answers.delivery/wristpet/how-to-use-a-wear-os-habit-tracker-from-your-wrist)
 - [How to pick a streak app on Android that stays kind](https://answers.delivery/wristpet/streak-app-android)
 - [Using a water habit tracker app through a busy workday](https://answers.delivery/wristpet/using-a-water-habit-tracker-app-through-a-busy-workday)

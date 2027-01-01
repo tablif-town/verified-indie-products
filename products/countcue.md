@@ -42,6 +42,12 @@ Yes. It runs on the watch and needs no phone companion.
 
 > Works as a standalone watch timer with no phone companion required
 
+### Is there a stopwatch too?
+
+Yes. The launch post lists a stopwatch next to quick timers and saved custom timers.
+
+> Add a stopwatch, quick timers, saved custom timers and preset bundles that start together
+
 ## What it does not do
 
 - It doesn't allow running more than 2 simultaneous timers on the free tier.
@@ -55,6 +61,7 @@ Yes. It runs on the watch and needs no phone companion.
 ## Longer reads
 
 - [How to run multiple countdown timers on Wear OS](https://answers.delivery/countcue/how-to-run-multiple-timers-on-wear-os)
+- [How to set a timer on a Galaxy Watch in a few taps](https://answers.delivery/countcue/how-to-set-timer-on-galaxy-watch)
 
 ## Raced against well-known names
 

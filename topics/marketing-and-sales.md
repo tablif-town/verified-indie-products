@@ -148,7 +148,7 @@
 - **[SaaS Roots](https://saasroots.com/)**: Tools that grow from the ground up.  
   [office](https://tablif.com/town/92247634-d3c7-4a16-9494-5a3641f4e132)
 - **[SaaS Scanner](https://saasscanner.com/)**: Scan the SaaS Market to Find the Best Software Tools and Pro  
-  [office](https://tablif.com/town/f4c086ab-646c-4477-95f5-0a4b19f9953b)
+  [facts](../products/saas-scanner.md) · [answers](https://answers.delivery/saas-scanner) · [office](https://tablif.com/town/f4c086ab-646c-4477-95f5-0a4b19f9953b)
 - **[SaaSHunter](https://saashunter.si)**  
   [facts](../products/saashunter.md) · [answers](https://answers.delivery/saashunter) · [office](https://tablif.com/town/483ce410-73cc-4033-aa55-cd0e1d8b6737)
 - **[Sales Coach](https://refreshqueue.com/)**: Open-source Gong alternative for sales call coaching  

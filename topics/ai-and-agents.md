@@ -33,7 +33,7 @@
 - **[Milvago AI](https://www.milvago.ai/)**: Open-core - AI usage and Shadow AI control for Endpoint  
   [facts](../products/milvago-ai.md) · [answers](https://answers.delivery/milvago-ai) · [office](https://tablif.com/town/039bec6f-ed9f-4589-b8e2-93eb0be00bc7)
 - **[Mr Bugsy](https://mr-bugsy.vercel.app/)**: Pre-launch checks for vibe-coded apps  
-  [office](https://tablif.com/town/919fc4c2-2333-4458-9546-3d237033303b)
+  [facts](../products/mr-bugsy.md) · [answers](https://answers.delivery/mr-bugsy) · [office](https://tablif.com/town/919fc4c2-2333-4458-9546-3d237033303b)
 - **[Nano Banana 3](https://nanabanana3.com)**  
   [facts](../products/nano-banana-3.md) · [answers](https://answers.delivery/nano-banana-3) · [office](https://tablif.com/town/59671537-3c6c-4427-a68c-17f68cb87dbc)
 - **[Night Crew](https://nightcrewapp.com/)**: Keep your Mac awake only while coding agents work lid closed  

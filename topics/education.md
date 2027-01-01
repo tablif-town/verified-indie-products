@@ -1,6 +1,6 @@
 # Education
 
-13 verified products. Part of [Verified indie products](../README.md).
+14 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI Tool Grove](https://aitoolgrove.com)**: Browse AI tools for writing, research, coding, design and repetitive work.  
   [facts](../products/ai-tool-grove.md) · [answers](https://answers.delivery/ai-tool-grove) · [office](https://tablif.com/town/b46418d0-a1a0-4014-a2ce-82ed2b73dcb2)
@@ -10,6 +10,8 @@
   [facts](../products/cursorflow.md) · [answers](https://answers.delivery/cursorflow) · [race](https://darkhorsepick.com/screen-studio-vs-focusee-vs-cap-for-pay-once-mac-demo-videos) · [office](https://tablif.com/town/13bd168e-51b8-494e-b87c-1a42e31a8667)
 - **[FrontendGeek](https://frontendgeek.com/)**: Curated preparation hub for frontend interviews  
   [facts](../products/frontendgeek.md) · [answers](https://answers.delivery/frontendgeek) · [office](https://tablif.com/town/74ba4753-63f7-43f6-b42a-3859cd2330b0)
+- **[Gomently](https://gomently.com/)**: Online classroom for tutors and schools. Create interactive lessons with AI and see each student’s answers live.  
+  [office](https://tablif.com/town/7bc77b04-95fd-4b2a-89ac-dd52238eec83)
 - **[Laqeeni Web](https://laqeeniweb.com)**: Websites for small businesses in Saudi Arabia: see a free sample of your site before you pay, and order on WhatsApp.  
   [race](https://darkhorsepick.com/salla-vs-zid-vs-shopify-for-a-small-saudi-shop-that-sells-on-whatsapp) · [office](https://tablif.com/town/169c15e5-66c3-42b3-a007-10dbe29e9700)
 - **[Launch Roundup](https://launchroundup.com)**: Browse recent software launches and new product listings from independent makers.  

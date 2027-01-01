@@ -48,6 +48,24 @@ No. The whole check is automatic.
 
 > No person reviews your documents or the report.
 
+### How much does Check Profit cost?
+
+It's $199 per deal, with no subscription. Uploading is free, and you pay only once your files are complete and readable.
+
+> One price per deal. No subscription, no tiers. Upload for free and pay only once your files are complete.
+
+### Which documents do I need to get started?
+
+Two things: P&L statements covering at least two years, and the seller's list of add-backs. If either is missing or can't be read, the check stops and you get a full refund.
+
+> It needs a P&L that covers at least two years and the seller's list of add-backs.
+
+### Is there anything I can try for free?
+
+Yes. A free add-back checker lets you type in the seller's add-backs and see which ones a lender is likely to question. It needs no sign-up.
+
+> Enter the seller's add-backs and see which ones a lender is likely to question, and what they could cost you. Free, no sign-up.
+
 ## What it does not do
 
 - It doesn't provide certified Quality of Earnings reports, formal audits, or legal advice.

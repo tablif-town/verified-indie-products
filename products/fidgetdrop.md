@@ -47,6 +47,7 @@ No, FidgetDrop operates without user accounts or tracking scripts. Saved setting
 ## Longer reads
 
 - [How to keep your hands busy with Android haptics](https://answers.delivery/fidgetdrop/haptic-fidget-app-for-android)
+- [How to pass time without internet on your phone](https://answers.delivery/fidgetdrop/how-to-pass-time-without-internet)
 
 ## Raced against well-known names
 

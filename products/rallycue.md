@@ -192,6 +192,30 @@ No. It is a standalone Wear OS app.
 
 > RallyCue is a standalone Wear OS app.
 
+### Can I use the scoreboard itself as a button?
+
+Yes. Tap either side of the scoreboard to give that player the point, or use the large buttons under it.
+
+> Tap either side of the scoreboard to award the point, or use the large buttons below it.
+
+### Which languages is the app available in?
+
+English, German, Spanish, French, Italian, Japanese, Korean, Dutch, Polish and Portuguese. Voice commands are spoken in English.
+
+> Voice commands are spoken in English.
+
+### How much is RallyCue Pro?
+
+$2.99, paid once. Keeping score by touch or with Point Commands stays free.
+
+> $2.99 one-time.
+
+### How long can Hands-Free mode listen in one match?
+
+Up to 90 minutes, and you can stop it at any time. Hands-Free Match Mode is part of Pro.
+
+> stops after 90 minutes at most, and you can stop it at any time
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.
@@ -216,8 +240,10 @@ No. It is a standalone Wear OS app.
 - [How to call the score in tennis after every point](https://answers.delivery/rallycue/how-to-call-the-score-in-tennis-after-every-point)
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)
 - [How to turn your Wear OS watch into a tennis score counter](https://answers.delivery/rallycue/how-to-turn-your-wear-os-watch-into-a-tennis-score-counter)
+- [How to win a set in tennis and keep count of the games](https://answers.delivery/rallycue/how-to-win-a-set-in-tennis)
 - [How to keep tennis score on a Samsung watch](https://answers.delivery/rallycue/tennis-score-app-samsung-watch)
 - [How to follow tennis score keeping rules point by point](https://answers.delivery/rallycue/tennis-score-keeping-rules)
+- [Tennis scoring for beginners, learned in one match](https://answers.delivery/rallycue/tennis-scoring-for-beginners-learned-in-one-match)
 - [How tennis tiebreak scoring works, point by point](https://answers.delivery/rallycue/tennis-tiebreak-scoring)
 - [What is deuce in tennis and how do you score it](https://answers.delivery/rallycue/what-is-deuce-in-tennis)
 - [Who serves first in tennis in the second set](https://answers.delivery/rallycue/who-serves-first-in-tennis-second-set)

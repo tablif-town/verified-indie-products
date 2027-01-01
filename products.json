@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2026-12-31",
-  "count": 429,
+  "updated": "2027-01-01",
+  "count": 430,
   "products": [
     {
       "id": "574045",
@@ -599,8 +599,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-21",
       "verifiedAt": "2026-12-22",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/backdrop-.md",
+      "answers": "https://answers.delivery/backdrop-",
       "races": [],
       "office": "https://tablif.com/town/44d3d450-4bd2-4250-ade4-0ce43356f35e"
     },
@@ -2050,6 +2050,19 @@
       "office": "https://tablif.com/town/e3785236-fef0-4f43-a730-d9ca1707e107"
     },
     {
+      "id": "231139",
+      "name": "Gomently",
+      "url": "https://gomently.com/",
+      "tagline": "Online classroom for tutors and schools. Create interactive lessons with AI and see each student’s answers live.",
+      "topic": "Education",
+      "firstSeen": "2026-10-15",
+      "verifiedAt": "2026-12-31",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/7bc77b04-95fd-4b2a-89ac-dd52238eec83"
+    },
+    {
       "id": "778566",
       "name": "Good AI Tools",
       "url": "https://goodaitools.com",
@@ -3027,8 +3040,8 @@
       "topic": "AI and agents",
       "firstSeen": "2026-12-26",
       "verifiedAt": "2026-12-29",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/mr-bugsy.md",
+      "answers": "https://answers.delivery/mr-bugsy",
       "races": [],
       "office": "https://tablif.com/town/919fc4c2-2333-4458-9546-3d237033303b"
     },
@@ -3231,8 +3244,8 @@
       "topic": "Industry",
       "firstSeen": "2026-12-26",
       "verifiedAt": "2026-12-30",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/obstack.md",
+      "answers": "https://answers.delivery/obstack",
       "races": [],
       "office": "https://tablif.com/town/b88b1cd7-c227-47cf-9b70-610f995fbcfe"
     },
@@ -4238,8 +4251,8 @@
       "topic": "Marketing and sales",
       "firstSeen": "2026-11-19",
       "verifiedAt": "2026-12-30",
-      "facts": null,
-      "answers": null,
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/saas-scanner.md",
+      "answers": "https://answers.delivery/saas-scanner",
       "races": [],
       "office": "https://tablif.com/town/f4c086ab-646c-4477-95f5-0a4b19f9953b"
     },

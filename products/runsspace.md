@@ -154,6 +154,24 @@ One extra launch for $5, usable at any time with no expiry. It comes with a free
 
 > A Launch Pass ($5) is one extra launch, any time, no expiry.
 
+### Where will people see my product after I launch it?
+
+On the live race field and in the Rockets directory from the moment it launches. For its first week it's also in the Launched this week list.
+
+> Your rocket stands on the live field and in the Rockets directory from the moment it launches, and in the Launched this week list for its first week.
+
+### Can I get a refund on a Spotlight I booked?
+
+Yes, in full, if you ask before its first day begins. Once that day has started, the run counts as delivered unless it didn't appear as booked.
+
+> a booked Spotlight is refunded in full if you ask before its first day begins
+
+### Are paid placements marked as paid?
+
+Yes. A Spotlight is labelled as one, its link is marked sponsored, and it doesn't buy fuel or rank.
+
+> Always labelled SPOTLIGHT. It never buys fuel, rank, altitude or a better chance to win
+
 ## What it does not do
 
 - It doesn't count fuel earned from the mini-game toward the weekly competition.

@@ -108,6 +108,18 @@ No. The visual wheel is part of Pro. Dice, coin flips and random numbers are fre
 
 > One-time Pro unlocks custom saved lists, team splitting, the visual wheel
 
+### Is there an Apple Watch or phone version?
+
+The listing covers Wear OS only. The app runs on the watch itself and has no phone companion to install.
+
+> WristRandom runs directly on Wear OS and does not require a phone companion app or app account.
+
+### Are my lists or results sent anywhere?
+
+No. They stay on the watch. The network is used for Google Play billing and for checking the optional Pro purchase.
+
+> Saved lists and random-result content are not sent to the purchase verifier.
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.

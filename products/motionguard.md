@@ -294,6 +294,36 @@ Anywhere you leave the phone and walk off for a bit, like a desk, a charger, a h
 
 > Leave your phone on a desk, charger, hotel nightstand, or shared workspace and arm MotionGuard before you step away.
 
+### Will it text, call or email me when the alarm goes off?
+
+No. The listing describes a local alarm on the phone itself and, with Pro, a wrist alert on a paired Wear OS watch that depends on the connection. Texts, calls and email are not part of it.
+
+> can sound a local alarm if the phone is moved
+
+### Does the 8-hour pass need an internet connection to start?
+
+Yes, in practice. The pass is granted only after a server checks the rewarded ad, so you need a connection at the moment you claim it.
+
+> Unlock Pro with an optional rewarded ad for an 8-hour Advanced Guard Pass after server verification
+
+### Do I have to accept ad tracking to get the free pass?
+
+You are asked first. The rewarded ad is consent-gated, and the ad providers process data according to the consent choices you make.
+
+> users can optionally tap to watch one rewarded ad (consent-gated, only while the alarm is disarmed)
+
+### Can I disarm the alarm from my watch?
+
+Not according to the listing. Disarming is described from the phone app or the ongoing notification, while the watch shows the phone's last known status and a Tile.
+
+> can be disarmed from the app or ongoing notification
+
+### Does my trigger history leave the phone?
+
+No. The detailed history is kept on the device, and there is no MotionGuard cloud service to send it to.
+
+> Detailed history stays on the device and can be cleared in the app.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.
@@ -329,10 +359,12 @@ Anywhere you leave the phone and walk off for a bit, like a desk, a charger, a h
 - [Keeping hands off a phone on a shared office desk](https://answers.delivery/motionguard/keeping-hands-off-a-phone-on-a-shared-office-desk)
 - [Leaving a phone on a library desk during exam week](https://answers.delivery/motionguard/leaving-a-phone-on-a-library-desk-during-exam-week)
 - [How to leave your phone charging on a desk and step away](https://answers.delivery/motionguard/motion-detector-alarm-for-android-phone)
+- [How to stop battery saver from cutting off a phone alarm](https://answers.delivery/motionguard/phone-alarm-app-stops-working-in-background-android)
 - [How to find a phone alarm app without forced ads](https://answers.delivery/motionguard/phone-alarm-app-without-forced-ads)
 - [How to get a phone alarm without location or camera access](https://answers.delivery/motionguard/phone-alarm-app-without-location-permission)
 - [How to make your phone sound an alarm if someone moves it](https://answers.delivery/motionguard/phone-alarm-if-moved)
 - [How to find a phone motion alarm that needs no account](https://answers.delivery/motionguard/phone-motion-alarm-app-android)
+- [Watching a phone on a busy craft fair table](https://answers.delivery/motionguard/watching-a-phone-on-a-busy-craft-fair-table)
 - [What to check before you install a phone alarm app](https://answers.delivery/motionguard/what-to-check-before-you-install-a-phone-alarm-app)
 - [What to do after a mobile motion alarm goes off](https://answers.delivery/motionguard/what-to-do-after-a-mobile-motion-alarm-goes-off)
 

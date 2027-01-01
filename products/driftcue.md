@@ -36,6 +36,18 @@ Desk Camera, which is part of Pro. The free Phone Angle Guard is about how you h
 
 > Open Desk Camera and position the front camera so your head, shoulders, and hips are visible.
 
+### Can I make the reminders less frequent?
+
+Yes. Choose Fewer cues, set how long a drift must last and adjust the gap between cues.
+
+> Choose Balanced or Fewer cues sensitivity, select how long drift must persist, and control the cooldown between cues.
+
+### Does DriftCue tell me if my posture is correct?
+
+No. It compares you with a position you saved and doesn't define a medically correct one.
+
+> It does not measure your exact neck angle, diagnose posture problems, or define a medically correct position.
+
 ## What it does not do
 
 - It doesn't monitor desk camera posture in the background when you exit the Desk Camera screen.
@@ -53,6 +65,7 @@ Desk Camera, which is part of Pro. The free Phone Angle Guard is about how you h
 ## Longer reads
 
 - [How to stop slouching while using your phone](https://answers.delivery/driftcue/how-to-stop-looking-down-at-phone)
+- [How to stop slouching at a desk during long hours](https://answers.delivery/driftcue/how-to-stop-slouching-at-desk)
 
 ## Raced against well-known names
 

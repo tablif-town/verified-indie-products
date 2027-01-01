@@ -252,6 +252,24 @@ Yes. The converter makes a PDF with real text in it, so you can search for a nam
 
 > clean, searchable vector PDFs
 
+### Can I type my signature instead of drawing it?
+
+Yes. The signature pad lets you draw or type it, then saves it as a PNG with a transparent background.
+
+> Draw or type signatures on an online digital signature pad
+
+### Does the signature pad crop the empty space?
+
+Yes. The transparent PNG is cropped automatically when you export it.
+
+> auto-cropped transparent PNG export
+
+### Can I erase part of a PDF page?
+
+Yes. The PDF editor can erase sections, add text and draw signatures.
+
+> Add text annotations, draw signatures, and erase sections with local rendering.
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)
@@ -260,6 +278,7 @@ Yes. The converter makes a PDF with real text in it, so you can search for a nam
 - [Job hunting with a cover letter for every application](https://answers.delivery/toolsgrid/for-job-seekers-who-need-a-resume-or-cover-letter-as-a)
 - [For writers who need Markdown turned into HTML](https://answers.delivery/toolsgrid/for-writers-developers-and-bloggers-who-need-markdown-)
 - [How to make a resume applicant tracking systems can read](https://answers.delivery/toolsgrid/free-ats-friendly-resume-builder-no-sign-up)
+- [How to convert Excel to PDF without cutting off columns](https://answers.delivery/toolsgrid/how-to-convert-excel-to-pdf-without-cutting-off)
 - [How to create a favicon from an SVG logo](https://answers.delivery/toolsgrid/how-to-create-a-favicon-from-an-svg-logo)
 - [How to fill an ATS friendly resume template](https://answers.delivery/toolsgrid/how-to-fill-an-ats-friendly-resume-template)
 - [How to use an hourly to salary calculator for a raise](https://answers.delivery/toolsgrid/how-to-use-an-hourly-to-salary-calculator-for-a-raise)

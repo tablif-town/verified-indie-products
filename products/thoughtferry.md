@@ -108,6 +108,24 @@ No. It is an optional one-time purchase through Google Play.
 
 > ThoughtFerry Pro is an optional one-time Google Play purchase that adds HTTPS webhook destinations.
 
+### Does ThoughtFerry connect directly to Todoist or Notion?
+
+Not directly. Captures can stay in the inbox, be written as Markdown files or go to your own HTTPS webhook.
+
+> captures stay in the local inbox, can be written to a user-selected document tree as Markdown, or sent to a user-configured HTTPS webhook
+
+### Is there an iPhone version?
+
+The app is built for Android, and the listing mentions no iPhone version.
+
+> ThoughtFerry is built for Android users
+
+### What does the Pro purchase unlock?
+
+HTTPS webhook destinations. It is an optional one-time purchase on Google Play.
+
+> ThoughtFerry Pro is an optional one-time Google Play purchase that adds HTTPS webhook destinations.
+
 ## What it does not do
 
 - It doesn't replace your notes app or task manager; it moves captures into the tools and files you already use.

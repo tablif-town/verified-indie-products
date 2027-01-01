@@ -180,6 +180,24 @@ Setup, managing the purchase and syncing your configuration to the watch. You bu
 
 > The phone companion is required for setup, purchase management, and phone-to-watch synchronization.
 
+### What does the Wear OS Tile do?
+
+It gives quick access to gesture mode, so you can arm a session in one swipe. Actions still fire from a gesture, not from the Tile itself.
+
+> add the Wear OS Tile for quick access to gesture mode
+
+### What ends a gesture session?
+
+You disarm it, or it runs out on its own. Gesture listening only runs between arming and the end of the session.
+
+> Gesture listening starts only when you arm it and stops when the session is disarmed or expires.
+
+### What if I flick twice by mistake?
+
+Cooldowns are there for that. They reduce repeat triggers fired by accident, and you can adjust them.
+
+> Cooldowns that reduce accidental repeat triggers
+
 ## What it does not do
 
 - It doesn't do watch timers, launch watch apps or relay actions through the phone in this release.
@@ -201,13 +219,16 @@ Setup, managing the purchase and syncing your configuration to the watch. You bu
 ## Longer reads
 
 - [Wrist shortcuts for people who build their own automations](https://answers.delivery/flickdeck/for-automation-builders-who-use-a-wear-os-watch-with-a)
+- [For Home Assistant users who want scenes without the phone](https://answers.delivery/flickdeck/for-home-assistant-users-who-want-to-trigger-scenes-fr)
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)
 - [How to create a Home Assistant webhook for a watch app](https://answers.delivery/flickdeck/how-to-create-a-home-assistant-webhook-for-a-watch-app)
 - [How to set up separate profiles for desk and bedtime](https://answers.delivery/flickdeck/how-to-set-up-separate-profiles-for-desk-and-bedtime)
+- [How to set up Wear OS tiles for quick automations](https://answers.delivery/flickdeck/how-to-set-up-wear-os-tiles-for-quick-automations)
 - [How to run a webhook from your watch with a gesture](https://answers.delivery/flickdeck/run-webhook-from-smartwatch-wrist-gesture)
 - [Running Home Assistant scenes from a watch with full hands](https://answers.delivery/flickdeck/running-home-assistant-scenes-from-a-watch-with-full-hands)
 - [How to run watch shortcuts without a cloud account](https://answers.delivery/flickdeck/smartwatch-automation-shortcut-without-cloud-account)
 - [How to stop a watch gesture firing actions by accident](https://answers.delivery/flickdeck/stop-wear-os-gestures-triggering-actions-by-accident)
+- [How to run Tasker style automations on Wear OS](https://answers.delivery/flickdeck/tasker-wear-os)
 - [How to trigger Home Assistant from your Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch)
 - [How to trigger Home Assistant from a Wear OS watch](https://answers.delivery/flickdeck/trigger-home-assistant-automation-from-wear-os-watch-2)
 - [How to use gesture control on a Wear OS watch](https://answers.delivery/flickdeck/wear-os-gesture-control)

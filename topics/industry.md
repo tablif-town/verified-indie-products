@@ -16,7 +16,7 @@
 ## B
 
 - **[BackDrop\_](https://sublimearts.io/en/shop/backdrop)**: A see-through, click-through video layer for Windows  
-  [office](https://tablif.com/town/44d3d450-4bd2-4250-ade4-0ce43356f35e)
+  [facts](../products/backdrop-.md) · [answers](https://answers.delivery/backdrop-) · [office](https://tablif.com/town/44d3d450-4bd2-4250-ade4-0ce43356f35e)
 - **[BuyMePizza](https://buymepizza.com/)**: Accept crypto tips with 0% fees. 100% direct to your wallet  
   [facts](../products/buymepizza.md) · [answers](https://answers.delivery/buymepizza) · [office](https://tablif.com/town/813d0715-5b82-46a9-9b8d-65f42b7d1b64)
 
@@ -109,7 +109,7 @@
 ## O
 
 - **[obstack](https://obstack.dev/)**: Open-source observability for servers and AI agents  
-  [office](https://tablif.com/town/b88b1cd7-c227-47cf-9b70-610f995fbcfe)
+  [facts](../products/obstack.md) · [answers](https://answers.delivery/obstack) · [office](https://tablif.com/town/b88b1cd7-c227-47cf-9b70-610f995fbcfe)
 - **[OTHERA](https://othera.vercel.app/)**: AI Business & Contract Risk Consultant  
   [facts](../products/othera.md) · [answers](https://answers.delivery/othera) · [office](https://tablif.com/town/7bc905a2-4d4e-4b8d-a65a-9acbd4a8537e)
 

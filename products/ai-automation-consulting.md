@@ -396,6 +396,18 @@ Yes. It runs month to month and you can cancel anytime.
 
 > month-to-month with cancel anytime
 
+### How quickly do retainer clients get a reply?
+
+Within one business day. The retainer also includes a monthly review of cost, evals and incidents, and a block of hands-on hours agreed up front.
+
+> priority async access with reply within 1 business day
+
+### What does the free call cover?
+
+Goals, constraints, fit and scoping. Detailed architecture work is scoped separately as paid consulting.
+
+> The free initial consultation is for goals, constraints, fit, and scoping.
+
 ## What it does not do
 
 - It doesn't offer on-site work; engagements run remotely and the listed clients are US-based.
@@ -416,6 +428,7 @@ Yes. It runs month to month and you can cancel anytime.
 
 ## Longer reads
 
+- [How to set up an AI agent audit trail people can read](https://answers.delivery/ai-automation-consulting/ai-agent-audit-trail)
 - [How to get AI agent observability before production](https://answers.delivery/ai-automation-consulting/ai-agent-observability)
 - [AI governance checklist for teams running LLMs](https://answers.delivery/ai-automation-consulting/ai-governance-checklist-for-teams-running-llms)
 - [How to use an AI readiness assessment template](https://answers.delivery/ai-automation-consulting/ai-readiness-assessment-template)

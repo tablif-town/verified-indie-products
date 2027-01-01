@@ -36,6 +36,18 @@ US$22, paid once. It adds HDR, up to four devices and the tablet's camera as a w
 
 > One-time purchase. No subscription, no account.
 
+### Can I connect the tablet with a cable instead of Wi-Fi?
+
+Yes, through USB tethering on the Android device. There is no separate USB mode to switch on.
+
+> What you do is turn on USB tethering on the Android device
+
+### Do I have to enter the PIN every time?
+
+No. The app asks for the six digits the first time and then remembers them.
+
+> The app asks for the six digits shown at the top of the host's Connect page, then remembers them.
+
 ## What it does not do
 
 - The PrismDesk Windows client for secondary PCs does not support pen or touch input, webcam sharing, HDR, or QR code scanning.
@@ -48,6 +60,7 @@ US$22, paid once. It adds HDR, up to four devices and the tablet's camera as a w
 
 ## Longer reads
 
+- [How to use an Android tablet as a drawing tablet for PC](https://answers.delivery/prismdesk/use-android-tablet-as-drawing-tablet-for-pc)
 - [How to use an Android tablet as a Windows monitor](https://answers.delivery/prismdesk/use-tablet-as-second-monitor-windows)
 
 ---

@@ -312,6 +312,30 @@ The furniture assembly card shows a starting figure of around 90 SAR for bedroom
 
 > غرف نوم ومطابخ وخزائن من حوالي ٩٠ ريال
 
+### Can I find someone to fit a kitchen or a dressing room?
+
+Yes. There is a separate section for installing and maintaining kitchens and dressing rooms.
+
+> تركيب وصيانة مطابخ وغرف ملابس
+
+### Is there a carpenter if a wardrobe needs fixing, not just assembling?
+
+Yes. Carpenters are listed for custom closets, doors and repairs, with a guide price of around 79 SAR an hour.
+
+> تفصيل دواليب وأبواب وتصليح من حوالي ٧٩ ريال للساعة
+
+### Can I find a leak detection company through Laqeeni?
+
+Leak detection is one of the home repair categories. Check which companies cover your area before you message them.
+
+> كشف تسربات
+
+### Can one business appear in several cities?
+
+Yes. A business picks a main city and can add the others it works in.
+
+> A business picks its main city and can add the other cities it works in.
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.
@@ -345,6 +369,7 @@ The furniture assembly card shows a starting figure of around 90 SAR for bedroom
 - [How to find a trusted AC technician in Riyadh](https://answers.delivery/laqeeni/how-to-find-a-trusted-ac-technician-in-riyadh)
 - [How to order home-cooked meals from productive families](https://answers.delivery/laqeeni/how-to-find-home-cooks-in-riyadh)
 - [How to hire a freelance interior designer in Riyadh](https://answers.delivery/laqeeni/how-to-hire-a-freelance-interior-designer-in-riyadh)
+- [How to find an IKEA assembly service in Riyadh](https://answers.delivery/laqeeni/ikea-assembly-service-riyadh)
 - [Local services to book before you move into a new home](https://answers.delivery/laqeeni/local-services-to-book-before-you-move-into-a-new-home)
 - [How to book pest control in Riyadh and compare prices](https://answers.delivery/laqeeni/pest-control-riyadh-price)
 - [How to find water tank cleaning in Riyadh](https://answers.delivery/laqeeni/water-tank-cleaning-riyadh)
