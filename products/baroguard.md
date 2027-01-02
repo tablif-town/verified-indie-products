@@ -385,6 +385,7 @@ Yes. Set your starting point to zero and the estimate counts from there.
 - [How to estimate altitude on your watch with no signal](https://answers.delivery/baroguard/estimate-altitude-without-gps-on-wear-os)
 - [What to do when your Galaxy Watch altimeter is not working](https://answers.delivery/baroguard/galaxy-watch-altimeter-not-working)
 - [How many stairs equal 1000 feet of elevation gain](https://answers.delivery/baroguard/how-many-stairs-equal-1000-feet-of-elevation-gain)
+- [How to calculate altitude from barometric pressure](https://answers.delivery/baroguard/how-to-calculate-altitude-from-barometric-pressure)
 - [How to calibrate a watch barometer to a known reading](https://answers.delivery/baroguard/how-to-calibrate-a-watch-barometer-to-a-known-reading)
 - [How to put air pressure on your watch face and Tile](https://answers.delivery/baroguard/how-to-put-air-pressure-on-your-watch-face-and-tile)
 - [How to read your watch barometer in inches of mercury](https://answers.delivery/baroguard/how-to-read-your-watch-barometer-in-inches-of-mercury)

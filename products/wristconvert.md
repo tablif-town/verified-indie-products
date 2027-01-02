@@ -108,6 +108,24 @@ Yes, on the watch. The order matters, because the first three can appear in the 
 
 > Reorder them on the watch
 
+### Are there ads or a subscription?
+
+Neither. Converting is free, and Pro is an optional one-time purchase.
+
+> WristConvert has no app account, ads, analytics, tracking SDK, cloud sync, or developer backend.
+
+### Can I open a conversion straight from my watch face?
+
+Yes, your top favourite, through an optional complication on compatible watch faces.
+
+> Your top favourite can also be opened from an optional short-text watch-face complication on compatible watch faces.
+
+### Can I set how many decimals the result shows?
+
+With Pro. The one-time purchase adds fixed decimal precision, plus extra equivalent units below the result.
+
+> adds fixed decimal precision and expanded equivalent-unit results below the primary conversion
+
 ## What it does not do
 
 - It doesn't convert currencies or show live exchange rates.

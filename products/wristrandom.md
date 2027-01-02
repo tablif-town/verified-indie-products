@@ -120,6 +120,12 @@ No. They stay on the watch. The network is used for Google Play billing and for 
 
 > Saved lists and random-result content are not sent to the purchase verifier.
 
+### Does the watch face show a new random number by itself?
+
+No. The Tile and the complication are shortcuts into the app. They don't generate results in the background.
+
+> These surfaces are event-driven and do not generate random results in the background.
+
 ## What it does not do
 
 - It doesn't offer certified or cryptographic randomness, so it is not meant for gambling or safety decisions.
@@ -137,6 +143,7 @@ No. They stay on the watch. The network is used for Google Play billing and for 
 ## Longer reads
 
 - [How to choose who goes first in a game fairly](https://answers.delivery/wristrandom/how-to-choose-who-goes-first-in-a-game)
+- [How to pick a random number without a phone or computer](https://answers.delivery/wristrandom/how-to-pick-a-random-number)
 - [How to set up a random name picker from a list](https://answers.delivery/wristrandom/how-to-set-up-a-random-name-picker-from-a-list)
 - [How to use a spin the wheel decision maker on your watch](https://answers.delivery/wristrandom/spin-the-wheel-decision-maker)
 - [How to split a list into random teams from your watch](https://answers.delivery/wristrandom/split-a-list-into-random-teams)

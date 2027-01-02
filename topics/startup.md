@@ -3,7 +3,7 @@
 14 verified products. Part of [Verified indie products](../README.md).
 
 - **[AIOHM White Label](https://aiohm.org/white-label)**: White-label AI marketing platform for agencies and consultants  
-  [facts](../products/aiohm-white-label.md) · [answers](https://answers.delivery/aiohm-white-label) · [office](https://tablif.com/town/326181bd-56b5-411d-992b-2caa23d335e8)
+  [facts](../products/aiohm-white-label.md) · [answers](https://answers.delivery/aiohm-white-label) · [race](https://darkhorsepick.com/suitedash-vs-assembly-vs-manyrequests-for-an-agency-client-portal-that-runs-campaigns) · [office](https://tablif.com/town/326181bd-56b5-411d-992b-2caa23d335e8)
 - **[Aligno](https://aligno.ai/)**: The product OS for teams building with AI  
   [facts](../products/aligno.md) · [answers](https://answers.delivery/aligno) · [office](https://tablif.com/town/8962ac7e-f910-453c-b4d6-94ab4473f631)
 - **[Bretzel SEO](https://bretzel-seo.fr/)**: All-in-one local SEO toolkit for agencies and freelancers  

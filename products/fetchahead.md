@@ -336,6 +336,54 @@ Yes. FetchAhead shows whether an item is stored locally and, separately, whether
 
 > You can see whether content is actually stored locally and whether the saved copy may be out of date.
 
+### Can I add something from inside the app, without sharing from another app?
+
+Yes. You can share links, text and files in from other apps, or add content from inside FetchAhead itself.
+
+> Share supported links, text and files directly into FetchAhead or add content from inside the app.
+
+### Can I save a Wikipedia article and the pages it links to?
+
+You can save the article, and Smart Scope can add nearby pages while you decide how far it goes. It saves the pages you pick, not a full offline copy of Wikipedia.
+
+> Smart Scope can prepare nearby pages, a relevant section, documentation structure, supported feed or collection while keeping the scope bounded and under your control.
+
+### What if the video I want is bigger than 64 MiB?
+
+It will not save through the direct video action. That action only takes supported public MP4 and WebM files up to 64 MiB.
+
+> FetchAhead can save supported public progressive MP4 and WebM files up to 64 MiB through its direct video action.
+
+### Can it save a video that plays inside a news article?
+
+Only if it is a supported public MP4 or WebM file. FetchAhead is not a streaming-site downloader, so most embedded players will not save.
+
+> It is not a streaming-site downloader and does not bypass DRM, paywalls, authentication or access controls.
+
+### What does a limited representation mean?
+
+When a site cannot be captured fully, FetchAhead saves a simpler version of it instead. What you can open offline depends on what it managed to save.
+
+> Offline availability depends on the content type and the representation FetchAhead was able to save.
+
+### Can I keep automatic refresh off mobile data?
+
+Refresh runs only when your connection, storage and battery settings allow, so you decide the conditions it waits for.
+
+> Choose content to refresh automatically when your connection, storage and battery settings allow.
+
+### Do I have to read everything in the Reader view?
+
+No. A web page can be cleaned into the Reader view or kept in another supported offline form.
+
+> Captured web content can be normalized into a clean Reader view or preserved using another supported offline representation.
+
+### How much space will my saved library take?
+
+It depends on what you save, since everything is stored on the phone. You can remove items one by one or clear the library to free space.
+
+> Your captured library is stored locally and can be deleted item by item or cleared from the app.
+
 ## What it does not do
 
 - It doesn't download from streaming sites or get around DRM, paywalls or logins.
@@ -355,6 +403,9 @@ Yes. FetchAhead shows whether an item is stored locally and, separately, whether
 - [A weekly checklist to keep your offline library tidy](https://answers.delivery/fetchahead/a-weekly-checklist-to-keep-your-offline-library-tidy)
 - [How to know which saved pages will open offline](https://answers.delivery/fetchahead/check-if-saved-pages-work-offline-android)
 - [Checklist for moving off Pocket to a free app](https://answers.delivery/fetchahead/checklist-for-moving-off-pocket-to-a-free-app)
+- [How to queue up web novel chapters before you lose signal](https://answers.delivery/fetchahead/download-web-novel-chapters-to-read-offline-on-android)
+- [How to download Wikipedia pages offline on Android](https://answers.delivery/fetchahead/download-wikipedia-offline-android)
+- [Getting through moving week before the home internet is on](https://answers.delivery/fetchahead/getting-through-moving-week-before-the-home-internet-is-on)
 - [Getting work files ready for a site with no signal](https://answers.delivery/fetchahead/getting-work-files-ready-for-a-site-with-no-signal)
 - [How to save a public video file to watch offline](https://answers.delivery/fetchahead/how-to-save-a-public-video-file-to-watch-offline)
 - [How to save a webpage offline on Android from Chrome](https://answers.delivery/fetchahead/how-to-save-a-webpage-offline-on-android-from-chrome)
@@ -362,9 +413,11 @@ Yes. FetchAhead shows whether an item is stored locally and, separately, whether
 - [How to save web pages for offline reading on Android before a trip](https://answers.delivery/fetchahead/how-to-save-web-pages-for-offline-reading-on-android)
 - [How to send links from any Android app to an offline pack](https://answers.delivery/fetchahead/how-to-send-links-from-any-android-app-to-an-offline-pack)
 - [How to set up automatic refresh for your offline packs](https://answers.delivery/fetchahead/how-to-set-up-automatic-refresh-for-your-offline-packs)
+- [How to turn a cluttered web page into a clean offline read](https://answers.delivery/fetchahead/how-to-turn-a-cluttered-web-page-into-a-clean-offline-read)
 - [Keeping repair guides at hand in a basement with no signal](https://answers.delivery/fetchahead/keeping-repair-guides-at-hand-in-a-basement-with-no-signal)
 - [Offline reading on Android during a rural field week](https://answers.delivery/fetchahead/offline-reading-on-android-during-a-rural-field-week)
 - [How to stop losing saved articles across tabs and apps](https://answers.delivery/fetchahead/organize-saved-offline-articles-into-packs)
+- [Pack template for a weekly meeting in a no signal room](https://answers.delivery/fetchahead/pack-template-for-a-weekly-meeting-in-a-no-signal-room)
 - [How to pick a Pocket alternative on Android](https://answers.delivery/fetchahead/pocket-alternative-android)
 - [How to read on a commute with patchy signal](https://answers.delivery/fetchahead/read-articles-offline-on-subway-android)
 - [How to set up a read later app on Android](https://answers.delivery/fetchahead/read-later-app-android)
@@ -372,6 +425,8 @@ Yes. FetchAhead shows whether an item is stored locally and, separately, whether
 - [How to keep offline docs readable when a refresh fails](https://answers.delivery/fetchahead/save-documentation-offline-for-android)
 - [How to keep study material usable without wifi](https://answers.delivery/fetchahead/save-pdfs-and-pages-for-studying-offline)
 - [How to save a whole documentation section for offline use](https://answers.delivery/fetchahead/save-whole-documentation-section-offline)
+- [How to find one detail across pages you saved offline](https://answers.delivery/fetchahead/search-inside-saved-web-pages-offline)
+- [Travel documents checklist with offline copies](https://answers.delivery/fetchahead/travel-documents-checklist-with-offline-copies)
 - [What to put in an offline pack before a long flight](https://answers.delivery/fetchahead/what-to-put-in-an-offline-pack-before-a-long-flight)
 
 ## Raced against well-known names

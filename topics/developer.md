@@ -1,11 +1,9 @@
 # Developer
 
-27 verified products. Part of [Verified indie products](../README.md).
+28 verified products. Part of [Verified indie products](../README.md).
 
 - **[AI & Automation Consulting](https://consultant.quinnfavo.com/)**: AI automation audits and builds for US teams  
   [facts](../products/ai-automation-consulting.md) · [answers](https://answers.delivery/ai-automation-consulting) · [race](https://darkhorsepick.com/alpacked-vs-acosom-vs-kevin-leary-for-ai-infrastructure-handoff) · [race](https://darkhorsepick.com/toptal-vs-arc-vs-contra-for-a-scoped-ai-project-your-team-will-own) · [office](https://tablif.com/town/7ac422a9-3005-444e-8b5c-717410d25b6d)
-- **[AI Prompt PII Redactor](https://www.freetoolwise.com/tools/ai-prompt-pii-redactor)**: Mask secrets before pasting into ChatGPT & Claude locally  
-  [facts](../products/freetoolwise.md) · [answers](https://answers.delivery/freetoolwise) · [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
 - **[check-host.one](https://check-host.one/)**: Check host availability from 100+ countries  
   [facts](../products/check-hostone.md) · [answers](https://answers.delivery/check-hostone) · [race](https://darkhorsepick.com/check-host-net-vs-ping-pe-vs-globalping-for-is-it-down-checks) · [office](https://tablif.com/town/8cec8f2d-5e00-43b8-8632-3ff521e4a502)
 - **[CountCue](https://play.google.com/store/apps/details?id=com.countcue)**: Multiple named timers on your wrist, with haptic cues  
@@ -26,6 +24,8 @@
   [facts](../products/openvibecut.md) · [answers](https://answers.delivery/openvibecut) · [office](https://tablif.com/town/9cfa3e0f-a6d8-4a3e-b62e-c5c2691b991c)
 - **[Palette Studio: Color Maker](https://play.google.com/store/apps/details?id=com.palettestudioo.app)**: Your creative studio for colours, gradients & wallpapers  
   [facts](../products/palette-studio-color-maker.md) · [answers](https://answers.delivery/palette-studio-color-maker) · [office](https://tablif.com/town/110d0761-6f3c-4ebc-a018-9e117b9c7e66)
+- **[PDF Redaction Checker](https://www.freetoolwise.com/tools/pdf-redaction-checker)**: Catch hidden copyable text under PDF black boxes locally  
+  [facts](../products/freetoolwise.md) · [answers](https://answers.delivery/freetoolwise) · [office](https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9)
 - **[PerfOS](https://perfos.pl/)**: AI that creates, launches and optimizes your Meta Ads 24/7.  
   [facts](../products/perfos.md) · [answers](https://answers.delivery/perfos) · [office](https://tablif.com/town/8a79e875-c23c-445f-ab58-8bf6b168469f)
 - **[Prodfix AI](https://prodfixai.com)**  
@@ -44,6 +44,8 @@
   [office](https://tablif.com/town/745d36ca-fde3-4f82-9664-b80b50e0e328)
 - **[Supervisor](https://supervisor.gg/)**: AI-powered content moderation API for Discord and web apps  
   [facts](../products/supervisor.md) · [answers](https://answers.delivery/supervisor) · [office](https://tablif.com/town/bc76c4bc-45d3-4a94-8307-a47c4efec3d5)
+- **[SystemsPal](https://systemspal.com/)**: AI software for contractors  
+  [office](https://tablif.com/town/054b1060-a1c6-4668-a500-311192e42a16)
 - **[Tactile UI](https://tactileui.dev/)**: UI components that work like real hardware  
   [facts](../products/tactile-ui.md) · [answers](https://answers.delivery/tactile-ui) · [office](https://tablif.com/town/716f4b60-09aa-4c13-8dc1-00b1c422b1e9)
 - **[ToolsBench](https://toolsbench.net/)**: 190+ free tools for PDFs, images and code. No sign-up  

@@ -1,12 +1,12 @@
-# AI Prompt PII Redactor
+# PDF Redaction Checker
 
-Mask secrets before pasting into ChatGPT & Claude locally
+Catch hidden copyable text under PDF black boxes locally
 
-- **Site:** [freetoolwise.com/tools/ai-prompt-pii-redactor](https://www.freetoolwise.com/tools/ai-prompt-pii-redactor)
+- **Site:** [freetoolwise.com/tools/pdf-redaction-checker](https://www.freetoolwise.com/tools/pdf-redaction-checker)
 - **Topic:** [Developer](../topics/developer.md)
 - **Ownership verified:** 2026-11-27
 
-Mask emails, API keys, passwords, credit cards, and client names locally in your browser before pasting prompts into ChatGPT, Claude, or Gemini — then restore real values in 1 click. Runs 100% client-side with zero server uploads, no account signup, and no paywalls.
+Drop any redacted PDF into PDF Redaction Checker to audit it 100% locally in your browser. It inspects PDF text streams, black-box overlays, hidden metadata, and annotations in seconds, then reports whether sensitive text is truly removed or still copy-pasteable — with zero file uploads, zero signup, and completely free. Part of FreeToolWise (100+ privacy-first browser tools).
 
 ## Quick answers
 

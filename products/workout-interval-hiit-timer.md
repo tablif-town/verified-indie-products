@@ -204,6 +204,12 @@ Three rounds of three minutes with one minute of rest. You can change the rounds
 
 > Boxing: set rounds, round length and rest, starting from 3 × 3:00 with 1:00 rest
 
+### How many steps can a custom circuit have?
+
+Up to 10 steps per circuit. The circuit builder is part of the one-time Pro purchase.
+
+> A one-time Pro purchase adds the circuit builder (up to 10 steps per circuit), up to 20 saved presets and one-tap Quick Start from the Tile.
+
 ## What it does not do
 
 - It doesn't allow free users to save more than 1 workout preset.
@@ -220,6 +226,7 @@ Three rounds of three minutes with one minute of rest. You can change the rounds
 - [How to time boxing rounds from your wrist](https://answers.delivery/workout-interval-hiit-timer/boxing-round-timer-app)
 - [An EMOM timer app you can feel on your wrist](https://answers.delivery/workout-interval-hiit-timer/emom-timer-app)
 - [A circuit training timer app that runs on your watch](https://answers.delivery/workout-interval-hiit-timer/for-people-looking-for-a-circuit-training-timer-app-wh)
+- [How to do Norwegian 4x4 intervals without watching a clock](https://answers.delivery/workout-interval-hiit-timer/how-to-do-norwegian-4x4)
 - [How to set up a HIIT timer on a Galaxy Watch](https://answers.delivery/workout-interval-hiit-timer/how-to-set-up-a-hiit-timer-on-a-galaxy-watch)
 - [How to time rest between sets from your wrist](https://answers.delivery/workout-interval-hiit-timer/how-to-time-rest-between-sets)
 - [How to use a jump rope interval timer on your wrist](https://answers.delivery/workout-interval-hiit-timer/jump-rope-interval-timer)

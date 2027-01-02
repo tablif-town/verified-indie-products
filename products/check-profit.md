@@ -80,6 +80,7 @@ Yes. A free add-back checker lets you type in the seller's add-backs and see whi
 
 - [How to calculate SDE from a tax return, step by step](https://answers.delivery/check-profit/how-to-calculate-sde-from-tax-return)
 - [How to verify seller add-backs before buying a business](https://answers.delivery/check-profit/how-to-check-seller-add-backs-small-business)
+- [Questions to ask when buying a small business](https://answers.delivery/check-profit/questions-to-ask-when-buying-a-small-business)
 
 ## Raced against well-known names
 

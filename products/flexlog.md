@@ -371,6 +371,48 @@ No. It logs what you do. On the phone you can start from a built-in routine or c
 
 > Start from a built-in routine or create your own
 
+### Does the rest countdown start on its own after a set?
+
+Yes, rest countdowns are automatic on the watch, and supported watches give a haptic cue. On the phone the countdown is optional.
+
+> Set automatic rest countdowns with supported haptic cues
+
+### Does FlexLog track heart rate while I lift?
+
+Not that the listing describes. It records exercises, sets, reps and weight, and it is built for strength-training logging rather than health monitoring.
+
+> FlexLog is built for strength-training workout logging, not medical monitoring.
+
+### Does FlexLog sync with Strava or other fitness apps?
+
+No. The founder confirmed it does not sync with Health Connect, Google Fit or other health platforms, so your log stays inside FlexLog.
+
+> Is it right that FlexLog does not sync with Health Connect, Google Fit or other health platforms?
+
+### Can I log supersets?
+
+There is no superset mode in the listing. You can switch exercises during an active session, which is how you would move between two lifts.
+
+> Keep track of your active session, switch exercises, pause or resume, and review what you completed.
+
+### How much does FlexLog Pro cost?
+
+$3.99, paid once. There is no subscription.
+
+> $3.99 one-time.
+
+### Does FlexLog draw progress charts?
+
+The store listing does not mention charts. It lists workout history, exercise history and records of your heaviest weights.
+
+> Review workout history, exercise history and heaviest-weight records
+
+### Can I bring in my log from another workout app?
+
+Do not count on it. The import is described for FlexLog's own phone journal, not for files from other apps.
+
+> it does not claim compatibility with JSON files from other workout apps
+
 ## What it does not do
 
 - It doesn't store more than seven days of history in the free version.
@@ -390,6 +432,7 @@ No. It logs what you do. On the phone you can start from a built-in routine or c
 - [A setup checklist for a watch-first lifting log](https://answers.delivery/flexlog/a-setup-checklist-for-a-watch-first-lifting-log)
 - [A simple workout log template for strength training](https://answers.delivery/flexlog/a-simple-workout-log-template-for-strength-training)
 - [What to look for in a Wear OS workout tracker](https://answers.delivery/flexlog/best-wear-os-workout-app)
+- [Finding a track sets and reps app for a new program](https://answers.delivery/flexlog/finding-a-track-sets-and-reps-app-for-a-new-program)
 - [Fitting a full lifting session into a lunch break](https://answers.delivery/flexlog/fitting-a-full-lifting-session-into-a-lunch-break)
 - [How to follow a planned lifting routine set by set](https://answers.delivery/flexlog/follow-a-planned-lifting-routine-on-android)
 - [Getting through a crowded gym session with no phone](https://answers.delivery/flexlog/getting-through-a-crowded-gym-session-with-no-phone)
@@ -401,13 +444,17 @@ No. It logs what you do. On the phone you can start from a built-in routine or c
 - [How to save a copy of your phone workout log](https://answers.delivery/flexlog/how-to-save-a-copy-of-your-phone-workout-log)
 - [How to see your watch workouts on your Android phone](https://answers.delivery/flexlog/how-to-see-your-watch-workouts-on-your-android-phone)
 - [How to set up a gym log on an Android phone](https://answers.delivery/flexlog/how-to-set-up-a-gym-log-on-an-android-phone)
+- [How to swap a paper gym notebook for an app](https://answers.delivery/flexlog/how-to-swap-a-paper-gym-notebook-for-an-app)
 - [How to track a workout and rest periods on Wear OS](https://answers.delivery/flexlog/how-to-track-a-workout-and-rest-periods-on-wear-os)
+- [How to track progress in the gym from month to month](https://answers.delivery/flexlog/how-to-track-progress-in-gym)
 - [How to turn a past workout into a reusable routine](https://answers.delivery/flexlog/how-to-turn-a-past-workout-into-a-reusable-routine)
 - [How to log gym sets when your phone has no signal](https://answers.delivery/flexlog/log-workouts-without-internet)
 - [How to keep a workout log without making an account](https://answers.delivery/flexlog/offline-workout-tracker-for-android)
 - [How to keep a workout log on Android without an account](https://answers.delivery/flexlog/offline-workout-tracker-for-android-2)
 - [How to pick up a gym session after an interruption](https://answers.delivery/flexlog/pause-and-resume-a-gym-workout-on-a-smartwatch)
 - [Picking a gym log after reading forum threads](https://answers.delivery/flexlog/picking-a-gym-log-after-reading-forum-threads)
+- [How to track weight lifting on a Pixel Watch](https://answers.delivery/flexlog/pixel-watch-weight-lifting)
+- [How to keep a PR tracker at the gym on your watch](https://answers.delivery/flexlog/pr-tracker-gym)
 - [A free progressive overload app without a subscription](https://answers.delivery/flexlog/progressive-overload-app-free)
 - [Restarting a lifting habit after months away](https://answers.delivery/flexlog/restarting-a-lifting-habit-after-months-away)
 - [How to find a free Strong app alternative for lifting](https://answers.delivery/flexlog/strong-app-alternative-free)

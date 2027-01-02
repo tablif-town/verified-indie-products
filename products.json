@@ -1,8 +1,8 @@
 {
   "name": "Verified indie products",
   "source": "https://tablif.com",
-  "updated": "2027-01-01",
-  "count": 430,
+  "updated": "2027-01-02",
+  "count": 431,
   "products": [
     {
       "id": "574045",
@@ -153,19 +153,6 @@
       "office": "https://tablif.com/town/fcd65fe4-25e9-4653-824a-11319c5496fb"
     },
     {
-      "id": "301081",
-      "name": "AI Prompt PII Redactor",
-      "url": "https://www.freetoolwise.com/tools/ai-prompt-pii-redactor",
-      "tagline": "Mask secrets before pasting into ChatGPT & Claude locally",
-      "topic": "Developer",
-      "firstSeen": "2026-11-11",
-      "verifiedAt": "2026-11-27",
-      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freetoolwise.md",
-      "answers": "https://answers.delivery/freetoolwise",
-      "races": [],
-      "office": "https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9"
-    },
-    {
       "id": "400517",
       "name": "AI Queue Master",
       "url": "https://chromewebstore.google.com/detail/ai-queue-master/iljbijbhapflcghijedeannghibkipai",
@@ -279,7 +266,12 @@
       "verifiedAt": "2026-11-26",
       "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/aiohm-white-label.md",
       "answers": "https://answers.delivery/aiohm-white-label",
-      "races": [],
+      "races": [
+        {
+          "title": "SuiteDash vs Assembly vs ManyRequests for giving clients their own login while your team plans and sends their email and social campaigns under your brand, and the dark horse",
+          "url": "https://darkhorsepick.com/suitedash-vs-assembly-vs-manyrequests-for-an-agency-client-portal-that-runs-campaigns"
+        }
+      ],
       "office": "https://tablif.com/town/326181bd-56b5-411d-992b-2caa23d335e8"
     },
     {
@@ -3473,6 +3465,19 @@
       "office": "https://tablif.com/town/52202f4d-e3e3-41d2-9c82-bfc7b9113e3e"
     },
     {
+      "id": "301081",
+      "name": "PDF Redaction Checker",
+      "url": "https://www.freetoolwise.com/tools/pdf-redaction-checker",
+      "tagline": "Catch hidden copyable text under PDF black boxes locally",
+      "topic": "Developer",
+      "firstSeen": "2026-11-11",
+      "verifiedAt": "2026-11-27",
+      "facts": "https://github.com/tablif-town/verified-indie-products/blob/main/products/freetoolwise.md",
+      "answers": "https://answers.delivery/freetoolwise",
+      "races": [],
+      "office": "https://tablif.com/town/a0744e89-10cc-4559-9786-4949fcff9ab9"
+    },
+    {
       "id": "611630",
       "name": "PeanutProfit",
       "url": "https://peanutprofit.com/",
@@ -4923,6 +4928,19 @@
       "answers": "https://answers.delivery/supportium",
       "races": [],
       "office": "https://tablif.com/town/4e3a053d-0a45-4af0-afcc-30c05b98509e"
+    },
+    {
+      "id": "548739",
+      "name": "SystemsPal",
+      "url": "https://systemspal.com/",
+      "tagline": "AI software for contractors",
+      "topic": "Developer",
+      "firstSeen": "2026-12-13",
+      "verifiedAt": "2027-01-02",
+      "facts": null,
+      "answers": null,
+      "races": [],
+      "office": "https://tablif.com/town/054b1060-a1c6-4668-a500-311192e42a16"
     },
     {
       "id": "312110",

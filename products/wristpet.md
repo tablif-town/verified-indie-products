@@ -192,6 +192,24 @@ Yes. You can edit a habit on the phone at any time, so a goal that turned out to
 
 > Create, edit, reorder, and archive habits
 
+### Can I use WristPet for cleaning and other chores?
+
+Yes. Household routines are one of the uses it lists, next to things like fitness, reading and hydration.
+
+> Use WristPet for fitness, hydration, reading, meditation, stretching, deep work, language learning, and household routines
+
+### How do I earn coins in WristPet?
+
+By completing goals. Each goal you finish earns XP and coins.
+
+> Earn XP and coins when you complete goals
+
+### Can I share habits between two phones?
+
+No cloud sync is described. Habit and pet data is stored locally, with no account.
+
+> WristPet stores habit and pet data locally.
+
 ## What it does not do
 
 - It doesn't show full statistics on the watch, which is kept to synced goals and daily progress.

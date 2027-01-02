@@ -324,6 +324,54 @@ No. The detailed history is kept on the device, and there is no MotionGuard clou
 
 > Detailed history stays on the device and can be cleared in the app.
 
+### Can I keep using the free version for good?
+
+Yes. The motion alarm, Normal sensitivity, testing and history stay free; only the Pro extras are paid or unlocked by a pass.
+
+> Normal sensitivity, the motion alarm, testing and history stay free.
+
+### Can my phone's power saving stop the alarm from working?
+
+It can. Android power management, the phone's hardware and audio policy can all affect how MotionGuard behaves, so run a test on your own phone first.
+
+> Android power management, device hardware, audio policy, and connectivity can affect behavior.
+
+### Can I choose how long the settle delay is?
+
+Yes. You pick a settle delay before you tap Arm, which gives you time to put the phone down and step back.
+
+> Choose a settle delay, tap Arm, and let the phone settle.
+
+### Can it guard my bag or laptop as well?
+
+Only through the phone itself. MotionGuard sounds an alarm when the phone is moved, not when something next to it is.
+
+> MotionGuard monitors movement during the session and can sound a local alarm if the phone is moved.
+
+### Does it take a photo of whoever moved my phone?
+
+No. The app does not ask for camera permission, so it records what triggered the alarm, not who.
+
+> Core motion monitoring runs locally and does not request Android location, camera, or microphone permission.
+
+### Can I watch the reward ad on my watch?
+
+No. The optional reward ad is on the phone app, and only while the alarm is disarmed.
+
+> On the phone app, users can optionally tap to watch one rewarded ad (consent-gated, only while the alarm is disarmed)
+
+### What do I need to set up before the first alarm?
+
+Very little. There is no account to create; you pick a settle delay, tap Arm and let the phone settle.
+
+> MotionGuard does not require an account or a MotionGuard cloud service.
+
+### Can I use the app without ever seeing an ad?
+
+Yes. Rewarded ads only appear when you ask for one, and the free core works without them.
+
+> Rewarded ads are not shown automatically and are not shown while MotionGuard is arming, armed, alarming, or disarming.
+
 ## What it does not do
 
 - It doesn't prevent theft. It sounds an alarm when the phone is moved.
@@ -350,10 +398,14 @@ No. The detailed history is kept on the device, and there is no MotionGuard clou
 - [How to pick a free anti theft alarm app for Android](https://answers.delivery/motionguard/anti-theft-alarm-app-for-android-free)
 - [How to get a phone alarm app without a subscription](https://answers.delivery/motionguard/anti-touch-phone-alarm-without-subscription)
 - [How to set up a charger removal alert on Android](https://answers.delivery/motionguard/charger-removal-alert)
+- [How to choose between a motion alarm and a phone tracker](https://answers.delivery/motionguard/difference-between-anti-theft-alarm-and-find-my-phone)
 - [A phone motion alarm for hotel rooms and shared rooms](https://answers.delivery/motionguard/for-travelers-who-leave-the-phone-charging-on-a-hotel-)
 - [How to arm a phone movement alarm at a café table](https://answers.delivery/motionguard/how-to-arm-a-phone-movement-alarm-at-a-cafe-table)
 - [How to check your phone alarm status from a Wear OS watch](https://answers.delivery/motionguard/how-to-check-your-phone-alarm-status-from-a-wear-os-watch)
+- [How to decide whether a paid alarm upgrade is worth it](https://answers.delivery/motionguard/how-to-decide-whether-a-paid-alarm-upgrade-is-worth-it)
 - [How to get a wrist alert when your phone is moved](https://answers.delivery/motionguard/how-to-get-a-wrist-alert-when-your-phone-is-moved)
+- [How to keep your phone safe at the beach](https://answers.delivery/motionguard/how-to-keep-your-phone-safe-at-the-beach)
+- [How to protect an Android phone from theft](https://answers.delivery/motionguard/how-to-protect-android-phone-from-theft)
 - [How to tell if someone moved your phone while you were out](https://answers.delivery/motionguard/how-to-tell-if-someone-moved-my-phone)
 - [How to try Pro alarm features for 8 hours for free](https://answers.delivery/motionguard/how-to-try-pro-alarm-features-for-8-hours-for-free)
 - [Keeping hands off a phone on a shared office desk](https://answers.delivery/motionguard/keeping-hands-off-a-phone-on-a-shared-office-desk)

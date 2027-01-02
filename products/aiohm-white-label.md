@@ -174,6 +174,24 @@ Yes. Each brand gets its own isolated environment.
 
 > Isolated brand environments, cross-tenant observability, ship readiness, and agency-level oversight.
 
+### Is there a free trial?
+
+Yes. You can try the hosted workspace free for 7 days, with no card. The trial account and its data are deleted after those 7 days.
+
+> Try the workspace free for 7 days
+
+### Can I get a refund on the white-label licence?
+
+Yes, in full, if you cancel before handover. After you've been given access to the source code, the fee is non-refundable.
+
+> Cancel before handover for a full licence refund. After source access is handed over, the licence fee is non-refundable.
+
+### Does anything get published without approval?
+
+The platform has an approval step before anything goes out, and you choose who approves campaigns.
+
+> an approval step before anything goes out
+
 ## What it does not do
 
 - It doesn't execute model calls without checking monthly request and token ceilings.
@@ -198,6 +216,10 @@ Yes. Each brand gets its own isolated environment.
 - [How to run self hosted marketing automation for clients](https://answers.delivery/aiohm-white-label/self-hosted-marketing-automation)
 - [How to pick a social media post approval tool](https://answers.delivery/aiohm-white-label/social-media-post-approval-tool)
 - [What to look for in a white label AI chatbot platform](https://answers.delivery/aiohm-white-label/white-label-ai-chatbot-platform)
+
+## Raced against well-known names
+
+- [SuiteDash vs Assembly vs ManyRequests for giving clients their own login while your team plans and sends their email and social campaigns under your brand, and the dark horse](https://darkhorsepick.com/suitedash-vs-assembly-vs-manyrequests-for-an-agency-client-portal-that-runs-campaigns)
 
 ---
 

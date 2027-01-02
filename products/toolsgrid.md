@@ -270,6 +270,12 @@ Yes. The PDF editor can erase sections, add text and draw signatures.
 
 > Add text annotations, draw signatures, and erase sections with local rendering.
 
+### Can I edit the cover letter directly on the page?
+
+Yes. The cover letter builder has a live preview that you can edit as if it were the paper.
+
+> live preview, direct paper editing
+
 ## Longer reads
 
 - [How to shrink JPG and PNG files without uploading them](https://answers.delivery/toolsgrid/compress-images-without-uploading-to-a-server)
@@ -281,6 +287,7 @@ Yes. The PDF editor can erase sections, add text and draw signatures.
 - [How to convert Excel to PDF without cutting off columns](https://answers.delivery/toolsgrid/how-to-convert-excel-to-pdf-without-cutting-off)
 - [How to create a favicon from an SVG logo](https://answers.delivery/toolsgrid/how-to-create-a-favicon-from-an-svg-logo)
 - [How to fill an ATS friendly resume template](https://answers.delivery/toolsgrid/how-to-fill-an-ats-friendly-resume-template)
+- [How to make a transparent signature for your documents](https://answers.delivery/toolsgrid/how-to-make-a-transparent-signature)
 - [How to use an hourly to salary calculator for a raise](https://answers.delivery/toolsgrid/how-to-use-an-hourly-to-salary-calculator-for-a-raise)
 - [How to tell if your pay raise actually beats inflation](https://answers.delivery/toolsgrid/is-my-raise-keeping-up-with-inflation-calculator)
 - [How to merge PDF files without uploading them](https://answers.delivery/toolsgrid/merge-pdf-files-without-uploading-them)

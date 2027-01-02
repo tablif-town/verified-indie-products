@@ -198,6 +198,60 @@ Cooldowns are there for that. They reduce repeat triggers fired by accident, and
 
 > Cooldowns that reduce accidental repeat triggers
 
+### Do I need to create an account?
+
+No. FlickDeck works without an account and without a developer-run cloud backend.
+
+> FlickDeck does not require an account and does not use a developer-operated cloud backend.
+
+### Will every gesture be recognised?
+
+Not always. Recognition is not guaranteed, which is why there is a test mode and why it should not be used for safety-critical actions.
+
+> Gesture recognition is not guaranteed and should not be used for safety-critical actions.
+
+### Can I keep a home profile and a desk profile on the free version?
+
+No. Free covers one profile with one action and one gesture mapping; Pro unlocks unlimited profiles.
+
+> Free includes one complete setup with one profile, one action, and one gesture mapping.
+
+### Can I set it up with an iPhone?
+
+No. Setup needs a compatible Android phone along with the Wear OS watch.
+
+> FlickDeck requires a compatible Android phone and Wear OS watch.
+
+### Will the watch tell me when a session starts or ends?
+
+Yes. Haptic feedback covers session status as well as success, failure and rejection.
+
+> Haptic feedback for success, failure, rejection, and session status
+
+### Can I use it during a workout?
+
+Yes. Workouts are one of the profile types, so you can map a gesture to a webhook you use while training.
+
+> Profiles for home, desk, presentations, workouts, bedtime, and custom workflows
+
+### Does Home Assistant have to be open to the internet?
+
+Not for use at home. Plain HTTP works for a validated target on your trusted local network. From anywhere else you need a public address with HTTPS.
+
+> Public webhook URLs must use HTTPS. Plain HTTP is limited to validated local-network targets, such as a Home Assistant instance on a trusted network.
+
+### How will I feel that a request failed?
+
+The watch gives haptic feedback, with separate signals for success, failure and a rejected gesture.
+
+> Haptic feedback for success, failure, rejection, and session status
+
+### Do I have to pay to try one Home Assistant automation?
+
+No. The free version includes one profile, one action and one gesture, and Home Assistant webhooks are part of it.
+
+> Free includes one complete setup with one profile, one action, and one gesture mapping.
+
 ## What it does not do
 
 - It doesn't do watch timers, launch watch apps or relay actions through the phone in this release.
@@ -218,12 +272,16 @@ Cooldowns are there for that. They reduce repeat triggers fired by accident, and
 
 ## Longer reads
 
+- [Changing presentation slides with a flick of the wrist](https://answers.delivery/flickdeck/changing-presentation-slides-with-a-flick-of-the-wrist)
 - [Wrist shortcuts for people who build their own automations](https://answers.delivery/flickdeck/for-automation-builders-who-use-a-wear-os-watch-with-a)
 - [For Home Assistant users who want scenes without the phone](https://answers.delivery/flickdeck/for-home-assistant-users-who-want-to-trigger-scenes-fr)
 - [How to set up Home Assistant shortcuts on Wear OS](https://answers.delivery/flickdeck/home-assistant-wear-os-shortcuts)
+- [How to run homelab tasks from your watch with a flick](https://answers.delivery/flickdeck/homelab)
 - [How to create a Home Assistant webhook for a watch app](https://answers.delivery/flickdeck/how-to-create-a-home-assistant-webhook-for-a-watch-app)
 - [How to set up separate profiles for desk and bedtime](https://answers.delivery/flickdeck/how-to-set-up-separate-profiles-for-desk-and-bedtime)
 - [How to set up Wear OS tiles for quick automations](https://answers.delivery/flickdeck/how-to-set-up-wear-os-tiles-for-quick-automations)
+- [How to test watch gesture control before going live](https://answers.delivery/flickdeck/how-to-test-watch-gesture-control-before-going-live)
+- [How to fire an n8n webhook trigger from your wrist](https://answers.delivery/flickdeck/n8n-webhook-trigger)
 - [How to run a webhook from your watch with a gesture](https://answers.delivery/flickdeck/run-webhook-from-smartwatch-wrist-gesture)
 - [Running Home Assistant scenes from a watch with full hands](https://answers.delivery/flickdeck/running-home-assistant-scenes-from-a-watch-with-full-hands)
 - [How to run watch shortcuts without a cloud account](https://answers.delivery/flickdeck/smartwatch-automation-shortcut-without-cloud-account)

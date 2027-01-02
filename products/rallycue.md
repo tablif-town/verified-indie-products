@@ -216,6 +216,18 @@ Up to 90 minutes, and you can stop it at any time. Hands-Free Match Mode is part
 
 > stops after 90 minutes at most, and you can stop it at any time
 
+### Can I read the score on an always-on display?
+
+Yes. On watches that have one, the score stays readable in a low-power view.
+
+> On watches with an always-on display, the score stays readable in a low-power view.
+
+### Do voice commands work in languages other than English?
+
+No. The app's screens come in ten languages, but the spoken commands are in English.
+
+> Voice commands are spoken in English.
+
 ## What it does not do
 
 - It doesn't support sports other than tennis.
@@ -238,6 +250,7 @@ Up to 90 minutes, and you can stop it at any time. Hands-Free Match Mode is part
 
 - [A tennis score keeper app for Wear OS players](https://answers.delivery/rallycue/for-tennis-players-looking-for-a-tennis-score-keeper-a)
 - [How to call the score in tennis after every point](https://answers.delivery/rallycue/how-to-call-the-score-in-tennis-after-every-point)
+- [How to remember the tennis score during a match](https://answers.delivery/rallycue/how-to-remember-tennis-score)
 - [How to track tennis scores on a smartwatch easily](https://answers.delivery/rallycue/how-to-track-tennis-score-on-smartwatch)
 - [How to turn your Wear OS watch into a tennis score counter](https://answers.delivery/rallycue/how-to-turn-your-wear-os-watch-into-a-tennis-score-counter)
 - [How to win a set in tennis and keep count of the games](https://answers.delivery/rallycue/how-to-win-a-set-in-tennis)

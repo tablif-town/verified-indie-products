@@ -44,10 +44,6 @@ By processing volume. A short question costs less, and a long question or an att
 
   > Case file uploads — — Up to 100 pages No page limit By agreement
 
-- It doesn't include legislative changes after 2025 yet.
-
-  > Legislative content is updated through 2025
-
 ## Longer reads
 
 - [Legal AI for lawyers that shows its sources](https://answers.delivery/mostashaar/legal-ai-for-lawyers)

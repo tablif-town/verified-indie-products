@@ -62,6 +62,24 @@ No. Trainings, academies, conferences, festivals and conscious brands are listed
 
 > Multi-channel campaigns for bigger audiences, sponsor visibility, ticket momentum, and stronger pre-event engagement.
 
+### What does the OHM Email System include?
+
+Email sequence setup for welcome flows, nurture, follow-up and launch support. It's listed at €197.
+
+> Email sequence setup for welcome flows, nurture, follow-up, and launch support.
+
+### Who does the work on my campaigns?
+
+OHM delivers it under its own brand through what it calls a managed fulfilment network, so partners may do part of the work.
+
+> Delivered under the OHM brand through our managed fulfilment network.
+
+### What do I get with OHM SEO Growth?
+
+A programme for 20 priority keywords, with on-page work, one search-led article a month, authority development and reporting. It's listed at €677.
+
+> A wider event SEO programme for 20 priority keywords, deeper on-page work, one monthly search-led article, authority development, and reporting.
+
 ## What it does not do
 
 - It doesn't deliver every service with its own in-house team; work runs through a managed fulfilment network under the OHM brand.

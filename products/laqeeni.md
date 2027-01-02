@@ -336,6 +336,12 @@ Yes. A business picks a main city and can add the others it works in.
 
 > A business picks its main city and can add the other cities it works in.
 
+### Who decides the final price of a job?
+
+You and the business. Laqeeni isn't a party to the agreement and takes no money.
+
+> لا نكون طرفاً في أي اتفاق ولا نضمنه ولا نستلم أي مبلغ
+
 ## What it does not do
 
 - It doesn't process payments or handle price negotiations between the customer and the craftsman.
@@ -372,6 +378,7 @@ Yes. A business picks a main city and can add the others it works in.
 - [How to find an IKEA assembly service in Riyadh](https://answers.delivery/laqeeni/ikea-assembly-service-riyadh)
 - [Local services to book before you move into a new home](https://answers.delivery/laqeeni/local-services-to-book-before-you-move-into-a-new-home)
 - [How to book pest control in Riyadh and compare prices](https://answers.delivery/laqeeni/pest-control-riyadh-price)
+- [How to pick a water leak detection company in Riyadh](https://answers.delivery/laqeeni/water-leak-detection-company-in-riyadh)
 - [How to find water tank cleaning in Riyadh](https://answers.delivery/laqeeni/water-tank-cleaning-riyadh)
 
 ## Raced against well-known names
